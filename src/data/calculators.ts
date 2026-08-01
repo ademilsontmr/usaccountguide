@@ -10,10 +10,63 @@ import {
   type AmortRow,
 } from "@/lib/finance";
 
+export type CalcKey =
+  | "amortYears"
+  | "amount"
+  | "auto"
+  | "balance"
+  | "business"
+  | "contribution"
+  | "costs"
+  | "currentPayment"
+  | "currentRate"
+  | "debt"
+  | "debts"
+  | "down"
+  | "draw"
+  | "dti"
+  | "extra"
+  | "fee"
+  | "feeA"
+  | "feeB"
+  | "fees"
+  | "grace"
+  | "housing"
+  | "income"
+  | "insurance"
+  | "interest"
+  | "loans"
+  | "ltv"
+  | "mortgage"
+  | "newRate"
+  | "newYears"
+  | "noi"
+  | "originalYears"
+  | "other"
+  | "payment"
+  | "perYear"
+  | "price"
+  | "principal"
+  | "rate"
+  | "rateA"
+  | "rateB"
+  | "remaining"
+  | "repayYears"
+  | "student"
+  | "targetYears"
+  | "tax"
+  | "trade"
+  | "value"
+  | "years"
+  | "yearsA"
+  | "yearsB";
+
+export type CalcValues = Record<CalcKey, number>;
+
 export type FieldType = "currency" | "percent" | "number" | "years" | "months";
 
 export interface Field {
-  id: string;
+  id: CalcKey;
   label: string;
   type: FieldType;
   min: number;
@@ -60,7 +113,7 @@ export interface Calculator {
   category: CategoryId;
   keywords: string[];
   fields: Field[];
-  compute: (v: Record<string, number>) => CalcOutput;
+  compute: (v: CalcValues) => CalcOutput;
   formula: string;
   formulaNote: string;
   howItWorks: string[];
@@ -195,12 +248,12 @@ export const calculators: Calculator[] = [
       return {
         ...base,
         metrics: [
-          base.metrics[0],
+          base.metrics[0]!,
           { label: "Effective APR", value: percent(apr), hint: "Rate plus fees" },
           { label: "Origination fee", value: currency(fees) },
           { label: "Cash you receive", value: currency(v.amount - fees) },
-          base.metrics[1],
-          base.metrics[2],
+          base.metrics[1]!,
+          base.metrics[2]!,
         ],
       };
     },
@@ -358,10 +411,10 @@ export const calculators: Calculator[] = [
       return {
         ...out,
         metrics: [
-          out.metrics[0],
+          out.metrics[0]!,
           { label: "Amount financed", value: currency(principal) },
           { label: "Sales tax", value: currency(tax) },
-          out.metrics[1],
+          out.metrics[1]!,
           { label: "Total cost of car", value: currency(v.down + v.trade + totals(out.schedule ?? []).paid) },
         ],
       };
@@ -506,10 +559,10 @@ export const calculators: Calculator[] = [
       return {
         ...out,
         metrics: [
-          out.metrics[0],
+          out.metrics[0]!,
           { label: "Balance at repayment", value: currency(capitalised), hint: "After in-study interest" },
           { label: "Interest during study", value: currency(capitalised - v.amount) },
-          out.metrics[1],
+          out.metrics[1]!,
           { label: "Total repaid", value: currency(totals(out.schedule ?? []).paid) },
         ],
       };
@@ -1420,7 +1473,7 @@ export const calculators: Calculator[] = [
       const balloonMonths = v.years * 12;
       const pay = monthlyPayment(v.amount, v.rate, amortMonths);
       const schedule = buildSchedule(v.amount, v.rate, amortMonths).slice(0, balloonMonths);
-      const balloon = schedule.length ? schedule[schedule.length - 1].balance : v.amount;
+      const balloon = schedule.length ? schedule[schedule.length - 1]!.balance : v.amount;
       const t = totals(schedule);
       const fullPay = monthlyPayment(v.amount, v.rate, balloonMonths);
       return {
