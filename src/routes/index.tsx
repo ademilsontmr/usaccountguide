@@ -1,24 +1,145 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { ArrowRight, ShieldCheck } from "lucide-react";
+import { SiteShell } from "@/components/site-shell";
+import { Card } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { calculators, categories } from "@/data/calculators";
+import { guides } from "@/data/guides";
+import { glossary } from "@/data/glossary";
+import { site, trustSignals } from "@/data/site";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const TITLE = "LoanWise365 — Loan & Financial Calculators You Can Trust";
+const DESC =
+  "Free, expert-reviewed loan and financial calculators with full amortization schedules, plain-English guides and a complete borrowing glossary.";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESC },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESC },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "/" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [{ rel: "canonical", href: "/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: site.name,
+          description: DESC,
+          potentialAction: {
+            "@type": "SearchAction",
+            target: "/calculators?q={search_term_string}",
+            "query-input": "required name=search_term_string",
+          },
+        }),
+      },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
+  const featured = calculators.filter((c) => c.featured);
+  const trending = calculators.filter((c) => c.trending);
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <SiteShell>
+      <section className="hero-surface border-b border-border">
+        <div className="mx-auto max-w-6xl px-4 py-20 text-center">
+          <p className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-3 py-1 text-xs font-medium text-muted-foreground">
+            <ShieldCheck className="size-3.5" aria-hidden="true" /> Independent · Expert reviewed · No lender payments
+          </p>
+          <h1 className="mx-auto mt-6 max-w-3xl text-4xl leading-tight sm:text-6xl">
+            What would you like to calculate?
+          </h1>
+          <p className="mx-auto mt-5 max-w-2xl text-lg text-muted-foreground">{site.description}</p>
+          <div className="mt-8 flex flex-wrap justify-center gap-2">
+            {categories.map((c) => (
+              <Link
+                key={c.id}
+                to="/calculators"
+                className="rounded-full border border-border bg-background px-4 py-2 text-sm font-medium transition-colors hover:bg-accent"
+              >
+                {c.name}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 py-16">
+        <h2 className="font-display text-3xl">Featured calculators</h2>
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {featured.map((c) => (
+            <Link key={c.slug} to="/calculators/$slug" params={{ slug: c.slug }}>
+              <Card className="h-full p-6 shadow-card transition-shadow hover:shadow-lift">
+                <h3 className="font-display text-xl">{c.name}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{c.tagline}</p>
+                <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-accent-foreground">
+                  Open <ArrowRight className="size-4" aria-hidden="true" />
+                </span>
+              </Card>
+            </Link>
+          ))}
+        </div>
+        <div className="mt-8">
+          <Button asChild variant="outline"><Link to="/calculators">Browse all {calculators.length} calculators</Link></Button>
+        </div>
+      </section>
+
+      <section className="border-y border-border bg-surface">
+        <div className="mx-auto grid max-w-6xl gap-6 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
+          {trustSignals.map((t) => (
+            <div key={t.label}>
+              <p className="font-medium">{t.label}</p>
+              <p className="mt-1 text-sm text-muted-foreground">{t.detail}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="mx-auto grid max-w-6xl gap-10 px-4 py-16 lg:grid-cols-2">
+        <div>
+          <h2 className="font-display text-3xl">Editor's picks</h2>
+          <ul className="mt-6 grid gap-4">
+            {guides.slice(0, 4).map((g) => (
+              <li key={g.slug}>
+                <Link to="/guides/$slug" params={{ slug: g.slug }} className="block rounded-xl border border-border p-5 hover:bg-accent">
+                  <p className="text-xs uppercase tracking-wide text-muted-foreground">{g.category} · {g.readTime}</p>
+                  <p className="mt-1 font-medium">{g.title}</p>
+                  <p className="mt-1 text-sm text-muted-foreground">{g.excerpt}</p>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h2 className="font-display text-3xl">Trending now</h2>
+          <ul className="mt-6 grid gap-3">
+            {trending.map((c) => (
+              <li key={c.slug}>
+                <Link to="/calculators/$slug" params={{ slug: c.slug }} className="block rounded-xl border border-border p-4 hover:bg-accent">
+                  <span className="font-medium">{c.name}</span>
+                  <span className="block text-sm text-muted-foreground">{c.tagline}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <h2 className="mt-10 font-display text-3xl">Glossary</h2>
+          <div className="mt-4 flex flex-wrap gap-2">
+            {glossary.slice(0, 12).map((g) => (
+              <Link key={g.slug} to="/glossary/$slug" params={{ slug: g.slug }} className="rounded-full border border-border px-3 py-1.5 text-sm hover:bg-accent">
+                {g.term}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+    </SiteShell>
   );
 }
