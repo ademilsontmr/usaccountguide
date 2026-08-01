@@ -1,0 +1,86 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { SiteShell } from "@/components/site-shell";
+import { authors, site, trustSignals } from "@/data/site";
+
+const TITLE = "About LoanWise365 — Editorial Policy & Methodology";
+const DESC =
+  "Who we are, how our calculators are built and reviewed, and the editorial standards behind every LoanWise365 page.";
+
+export const Route = createFileRoute("/about")({
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESC },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESC },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "/about" },
+    ],
+    links: [{ rel: "canonical", href: "/about" }],
+  }),
+  component: AboutPage,
+});
+
+function AboutPage() {
+  return (
+    <SiteShell>
+      <div className="mx-auto max-w-3xl px-4 py-14">
+        <h1 className="text-4xl">About {site.name}</h1>
+        <div className="prose-content mt-6">
+          <p>
+            {site.name} publishes free financial calculators and educational guides. This page is maintained by the{" "}
+            {site.name} editorial team to explain how our content is produced and reviewed.
+          </p>
+          <h2>Editorial policy</h2>
+          <p>
+            Every calculator publishes the formula it uses on the page itself, so results can be independently verified.
+            Guides are written by a named author and checked by a second credentialed reviewer before publication, and
+            each page carries its publication and last-updated dates.
+          </p>
+          <h2>How we make money</h2>
+          <p>
+            No lender pays for placement, ranking or favourable coverage on this site. Where affiliate arrangements exist
+            in future, they will be disclosed clearly on the page concerned and will never influence editorial ordering.
+          </p>
+          <h2>Review methodology</h2>
+          <ul>
+            <li>Calculator logic is tested against published amortization standards and independent worked examples.</li>
+            <li>Guides are re-reviewed at least twice a year, and sooner when rules or market conditions change.</li>
+            <li>Corrections are made promptly and the updated date on the page is revised.</li>
+          </ul>
+          <h2>Important disclaimer</h2>
+          <p>
+            {site.name} provides general educational information, not financial, legal or tax advice. Calculator outputs
+            are estimates based on the inputs you provide and standard assumptions; your lender's figures are definitive.
+          </p>
+        </div>
+        <h2 className="mt-12 font-display text-2xl">Our experts</h2>
+        <ul className="mt-5 grid gap-4">
+          {authors.map((a) => (
+            <li key={a.slug} className="rounded-xl border border-border p-5">
+              <div className="flex items-center gap-3">
+                <span className="grid size-10 place-items-center rounded-full bg-primary-soft text-sm font-semibold text-accent-foreground">
+                  {a.initials}
+                </span>
+                <div>
+                  <p className="font-medium">{a.name}</p>
+                  <p className="text-sm text-muted-foreground">{a.role} · {a.credentials}</p>
+                </div>
+              </div>
+              <p className="mt-3 text-sm text-muted-foreground">{a.bio}</p>
+            </li>
+          ))}
+        </ul>
+        <h2 className="mt-12 font-display text-2xl">Our commitments</h2>
+        <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+          {trustSignals.map((t) => (
+            <li key={t.label} className="rounded-xl border border-border p-4">
+              <p className="font-medium">{t.label}</p>
+              <p className="mt-1 text-sm text-muted-foreground">{t.detail}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </SiteShell>
+  );
+}
