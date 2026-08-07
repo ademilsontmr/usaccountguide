@@ -5,30 +5,33 @@
   Cache-Control: public, max-age=31536000, immutable
 
 /favicon.ico
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=604800, immutable
 
 /favicon.svg
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=604800, immutable
 
 /favicon-16x16.png
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=604800, immutable
 
 /favicon-32x32.png
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=604800, immutable
 
 /favicon-48x48.png
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=604800, immutable
 
 /apple-touch-icon.png
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=604800, immutable
 
 /icon-192.png
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=604800, immutable
 
 /icon-512.png
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=604800, immutable
 
 /og-default.png
+  Cache-Control: public, max-age=604800, immutable
+
+/404.html
   Cache-Control: public, max-age=86400
 
 /sitemap.xml
@@ -38,4 +41,4 @@
   Cache-Control: public, max-age=86400
 
 /*
-  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Cache-Control: public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400

@@ -28,13 +28,18 @@ function validateHtml(html, routePath) {
   if (!html.includes("<title")) {
     throw new Error("missing <title>");
   }
-  if (routePath !== "/" && !html.includes(`loanwise365.com${routePath}`)) {
+  if (routePath !== "/" && !html.includes(`loanwise365.com${routePath.replace(/\/+$/, "")}/`)) {
     throw new Error("missing canonical URL");
   }
 }
 
+function requestUrl(routePath) {
+  if (routePath === "/") return `${ORIGIN}/`;
+  return `${ORIGIN}${routePath.replace(/\/+$/, "")}/`;
+}
+
 async function prerenderRoute(worker, routePath) {
-  const response = await worker.fetch(new Request(`${ORIGIN}${routePath}`), env, ctx);
+  const response = await worker.fetch(new Request(requestUrl(routePath)), env, ctx);
   if (!response.ok) {
     throw new Error(`HTTP ${response.status}`);
   }
@@ -54,6 +59,7 @@ async function prerenderRoute(worker, routePath) {
 }
 
 async function main() {
+  process.env.PRERENDER = "1";
   const worker = await import(WORKER_PATH);
   const handler = worker.default;
 

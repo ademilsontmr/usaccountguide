@@ -25,8 +25,7 @@ const csrfMiddleware = createCsrfMiddleware({
 });
 
 export const startInstance = createStart(() => ({
-  // SSR at build time (scripts/prerender-static.mjs) bakes meta/JSON-LD into .output/public.
-  // At runtime ASSETS serves that HTML first (see server.ts) — Worker SSR only on cache miss.
-  defaultSsr: true,
+  // Prerender (scripts/prerender-static.mjs) needs SSR; runtime should prefer static ASSETS.
+  defaultSsr: process.env.PRERENDER === "1",
   requestMiddleware: [errorMiddleware, csrfMiddleware],
 }));

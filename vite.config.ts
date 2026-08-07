@@ -18,7 +18,9 @@ export default defineConfig({
     cloudflare: {
       wrangler: {
         assets: {
-          not_found_handling: "single-page-application",
+          not_found_handling: "404-page",
+          html_handling: "force-trailing-slash",
+          run_worker_first: false,
         },
       },
     },
