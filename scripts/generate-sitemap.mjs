@@ -13,6 +13,8 @@ function extractSlugs(file, pattern) {
   return [...readFileSync(file, "utf8").matchAll(pattern)].map((m) => m[1]);
 }
 
+const CATEGORY_IDS = ["loans", "mortgage", "auto", "student", "business", "debt", "interest"];
+
 const calcSlugs = extractSlugs("src/data/calculators.ts", /slug: "([^"]+)"/g);
 const guideSlugs = extractSlugs("src/data/guides.ts", /slug: "([^"]+)"/g);
 const glossarySlugs = extractSlugs("src/data/glossary.ts", /slug: "([^"]+)"/g);
@@ -27,6 +29,12 @@ const entries = [
   { path: "/disclaimer", changefreq: "monthly", priority: "0.3", lastmod: LEGAL_DATE },
   { path: "/affiliate-disclosure", changefreq: "monthly", priority: "0.3", lastmod: LEGAL_DATE },
   { path: "/calculators", changefreq: "weekly", priority: "0.9", lastmod: CONTENT_DATE },
+  ...CATEGORY_IDS.map((id) => ({
+    path: `/calculators/${id}`,
+    changefreq: "weekly",
+    priority: "0.85",
+    lastmod: CONTENT_DATE,
+  })),
   ...calcSlugs.map((slug) => ({
     path: `/calculators/${slug}`,
     changefreq: "monthly",
@@ -47,6 +55,7 @@ const entries = [
     priority: "0.6",
     lastmod: CONTENT_DATE,
   })),
+  { path: "/authors", changefreq: "monthly", priority: "0.5", lastmod: LEGAL_DATE },
   ...authorSlugs.map((slug) => ({
     path: `/authors/${slug}`,
     changefreq: "monthly",

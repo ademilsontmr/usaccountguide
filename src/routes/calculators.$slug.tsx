@@ -1,7 +1,12 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { CalculatorCategoryHub } from "@/components/calculator-category-hub";
 import { SiteShell } from "@/components/site-shell";
 import { CalculatorView } from "@/components/calculator-view";
-import { calculatorBySlug } from "@/data/calculators";
+import {
+  calculatorBySlug,
+  categoryById,
+  isCategoryId,
+} from "@/data/calculators";
 import { guideBySlug } from "@/data/guides";
 import { authors } from "@/data/site";
 import {
@@ -16,15 +21,70 @@ import { pageOgImage } from "@/lib/og-image";
 
 export const Route = createFileRoute("/calculators/$slug")({
   loader: ({ params }) => {
+    if (isCategoryId(params.slug)) {
+      const category = categoryById(params.slug)!;
+      return {
+        kind: "category" as const,
+        name: category.name,
+        title: category.title,
+        description: category.description,
+      };
+    }
+
     const calc = calculatorBySlug(params.slug);
     if (!calc) throw notFound();
-    return { name: calc.name, description: calc.description };
+    return {
+      kind: "calculator" as const,
+      name: calc.name,
+      description: calc.description,
+    };
   },
   head: ({ loaderData, params }) => {
     if (!loaderData) return NOT_FOUND_SEO;
-    const title = `${loaderData.name} — Free & Expert Reviewed | LoanWise365`;
-    const calc = calculatorBySlug(params.slug);
     const path = `/calculators/${params.slug}`;
+
+    if (loaderData.kind === "category") {
+      const category = categoryById(params.slug)!;
+      const schemas: Record<string, unknown>[] = [
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          name: category.title,
+          description: category.description,
+          url: absoluteUrl(path),
+          publisher: organizationSchema,
+        },
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Calculators", path: "/calculators" },
+          { name: category.name, path },
+        ]),
+      ];
+
+      if (category.faqs.length) {
+        schemas.push({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: category.faqs.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a },
+          })),
+        });
+      }
+
+      return {
+        ...pageSeo({
+          title: `${category.title} | LoanWise365`,
+          description: category.description,
+          path,
+        }),
+        scripts: [jsonLdScript(schemas)],
+      };
+    }
+
+    const calc = calculatorBySlug(params.slug);
+    const title = `${loaderData.name} — Free & Expert Reviewed | LoanWise365`;
     const schemas: Record<string, unknown>[] = [
       {
         "@context": "https://schema.org",
@@ -71,16 +131,34 @@ export const Route = createFileRoute("/calculators/$slug")({
 
 function Page() {
   const { slug } = Route.useParams();
+
+  if (isCategoryId(slug)) {
+    return (
+      <SiteShell>
+        <CalculatorCategoryHub categoryId={slug} />
+      </SiteShell>
+    );
+  }
+
   const calc = calculatorBySlug(slug);
   if (!calc) return null;
   const author = authors[0]!;
+
   return (
     <SiteShell>
       <div className="mx-auto max-w-6xl px-4 py-12">
         <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
-          <Link to="/" className="hover:text-foreground">Home</Link>
+          <Link to="/" className="hover:text-foreground">
+            Home
+          </Link>
           <span className="px-2">/</span>
-          <Link to="/calculators" className="hover:text-foreground">Calculators</Link>
+          <Link to="/calculators" className="hover:text-foreground">
+            Calculators
+          </Link>
+          <span className="px-2">/</span>
+          <Link to="/calculators/$slug" params={{ slug: calc.category }} className="hover:text-foreground">
+            {categoryById(calc.category)?.name}
+          </Link>
           <span className="px-2">/</span>
           <span className="text-foreground">{calc.name}</span>
         </nav>
@@ -101,7 +179,11 @@ function Page() {
                 if (!guide) return null;
                 return (
                   <li key={g}>
-                    <Link to="/guides/$slug" params={{ slug: g }} className="block rounded-xl border border-border p-4 hover:bg-accent">
+                    <Link
+                      to="/guides/$slug"
+                      params={{ slug: g }}
+                      className="block rounded-xl border border-border p-4 hover:bg-accent"
+                    >
                       <span className="font-medium">{guide.title}</span>
                       <span className="block text-sm text-muted-foreground">{guide.excerpt}</span>
                     </Link>

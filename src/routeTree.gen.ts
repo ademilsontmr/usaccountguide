@@ -17,6 +17,7 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DisclaimerRouteImport } from './routes/disclaimer'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as AuthorsIndexRouteImport } from './routes/authors.index'
 import { Route as AuthorsSlugRouteImport } from './routes/authors.$slug'
 import { Route as CalculatorsIndexRouteImport } from './routes/calculators.index'
 import { Route as CalculatorsSlugRouteImport } from './routes/calculators.$slug'
@@ -63,6 +64,11 @@ const PrivacyRoute = PrivacyRouteImport.update({
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthorsIndexRoute = AuthorsIndexRouteImport.update({
+  id: '/authors/',
+  path: '/authors/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthorsSlugRoute = AuthorsSlugRouteImport.update({
@@ -114,6 +120,7 @@ export interface FileRoutesByFullPath {
   '/calculators/$slug': typeof CalculatorsSlugRoute
   '/glossary/$slug': typeof GlossarySlugRoute
   '/guides/$slug': typeof GuidesSlugRoute
+  '/authors/': typeof AuthorsIndexRoute
   '/calculators/': typeof CalculatorsIndexRoute
   '/glossary/': typeof GlossaryIndexRoute
   '/guides/': typeof GuidesIndexRoute
@@ -131,6 +138,7 @@ export interface FileRoutesByTo {
   '/calculators/$slug': typeof CalculatorsSlugRoute
   '/glossary/$slug': typeof GlossarySlugRoute
   '/guides/$slug': typeof GuidesSlugRoute
+  '/authors': typeof AuthorsIndexRoute
   '/calculators': typeof CalculatorsIndexRoute
   '/glossary': typeof GlossaryIndexRoute
   '/guides': typeof GuidesIndexRoute
@@ -149,6 +157,7 @@ export interface FileRoutesById {
   '/calculators/$slug': typeof CalculatorsSlugRoute
   '/glossary/$slug': typeof GlossarySlugRoute
   '/guides/$slug': typeof GuidesSlugRoute
+  '/authors/': typeof AuthorsIndexRoute
   '/calculators/': typeof CalculatorsIndexRoute
   '/glossary/': typeof GlossaryIndexRoute
   '/guides/': typeof GuidesIndexRoute
@@ -168,6 +177,7 @@ export interface FileRouteTypes {
     | '/calculators/$slug'
     | '/glossary/$slug'
     | '/guides/$slug'
+    | '/authors/'
     | '/calculators/'
     | '/glossary/'
     | '/guides/'
@@ -185,6 +195,7 @@ export interface FileRouteTypes {
     | '/calculators/$slug'
     | '/glossary/$slug'
     | '/guides/$slug'
+    | '/authors'
     | '/calculators'
     | '/glossary'
     | '/guides'
@@ -202,6 +213,7 @@ export interface FileRouteTypes {
     | '/calculators/$slug'
     | '/glossary/$slug'
     | '/guides/$slug'
+    | '/authors/'
     | '/calculators/'
     | '/glossary/'
     | '/guides/'
@@ -220,6 +232,7 @@ export interface RootRouteChildren {
   CalculatorsSlugRoute: typeof CalculatorsSlugRoute
   GlossarySlugRoute: typeof GlossarySlugRoute
   GuidesSlugRoute: typeof GuidesSlugRoute
+  AuthorsIndexRoute: typeof AuthorsIndexRoute
   CalculatorsIndexRoute: typeof CalculatorsIndexRoute
   GlossaryIndexRoute: typeof GlossaryIndexRoute
   GuidesIndexRoute: typeof GuidesIndexRoute
@@ -281,6 +294,13 @@ declare module '@tanstack/react-router' {
       path: '/terms'
       fullPath: '/terms'
       preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/authors/': {
+      id: '/authors/'
+      path: '/authors'
+      fullPath: '/authors/'
+      preLoaderRoute: typeof AuthorsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/authors/$slug': {
@@ -348,6 +368,7 @@ const rootRouteChildren: RootRouteChildren = {
   CalculatorsSlugRoute: CalculatorsSlugRoute,
   GlossarySlugRoute: GlossarySlugRoute,
   GuidesSlugRoute: GuidesSlugRoute,
+  AuthorsIndexRoute: AuthorsIndexRoute,
   CalculatorsIndexRoute: CalculatorsIndexRoute,
   GlossaryIndexRoute: GlossaryIndexRoute,
   GuidesIndexRoute: GuidesIndexRoute,

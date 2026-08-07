@@ -3,6 +3,7 @@ import { Menu, TrendingUp } from "lucide-react";
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { categories } from "@/data/calculators";
 import { site } from "@/data/site";
 
 const nav = [
@@ -73,12 +74,22 @@ export function SiteShell({ children }: { children: ReactNode }) {
               <li><Link to="/calculators/auto-loan-calculator" className="hover:text-foreground">Auto Loan Calculator</Link></li>
               <li><Link to="/calculators" className="hover:text-foreground">All calculators</Link></li>
             </ul>
+            <ul className="mt-4 grid gap-2 text-sm text-muted-foreground">
+              {categories.map((c) => (
+                <li key={c.id}>
+                  <Link to="/calculators/$slug" params={{ slug: c.id }} className="hover:text-foreground">
+                    {c.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
           <div>
             <h2 className="text-sm font-semibold">Learn</h2>
             <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
               <li><Link to="/guides" className="hover:text-foreground">Financial guides</Link></li>
               <li><Link to="/glossary" className="hover:text-foreground">Glossary</Link></li>
+              <li><Link to="/authors" className="hover:text-foreground">Our experts</Link></li>
             </ul>
           </div>
           <div>

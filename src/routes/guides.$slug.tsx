@@ -33,6 +33,40 @@ export const Route = createFileRoute("/guides/$slug")({
     const path = `/guides/${params.slug}`;
     const author = authorBySlug(loaderData.author);
     const reviewer = authorBySlug(loaderData.reviewer);
+    const guide = guideBySlug(params.slug);
+    const schemas: Record<string, unknown>[] = [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        headline: loaderData.title,
+        description: loaderData.excerpt,
+        url: absoluteUrl(path),
+        image: pageOgImage(path),
+        datePublished: loaderData.published,
+        dateModified: loaderData.updated,
+        author: author ? personSchema(author.name, author.role) : undefined,
+        reviewedBy: reviewer ? personSchema(reviewer.name, reviewer.role) : undefined,
+        publisher: organizationSchema,
+        mainEntityOfPage: absoluteUrl(path),
+      },
+      breadcrumbSchema([
+        { name: "Home", path: "/" },
+        { name: "Guides", path: "/guides" },
+        { name: loaderData.title, path },
+      ]),
+    ];
+
+    if (guide?.faqs?.length) {
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: guide.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      });
+    }
 
     return {
       ...pageSeo({
@@ -42,29 +76,7 @@ export const Route = createFileRoute("/guides/$slug")({
         ogType: "article",
         ogImage: pageOgImage(path),
       }),
-      scripts: [
-        jsonLdScript([
-          {
-            "@context": "https://schema.org",
-            "@type": "Article",
-            headline: loaderData.title,
-            description: loaderData.excerpt,
-            url: absoluteUrl(path),
-            image: pageOgImage(path),
-            datePublished: loaderData.published,
-            dateModified: loaderData.updated,
-            author: author ? personSchema(author.name, author.role) : undefined,
-            reviewedBy: reviewer ? personSchema(reviewer.name, reviewer.role) : undefined,
-            publisher: organizationSchema,
-            mainEntityOfPage: absoluteUrl(path),
-          },
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Guides", path: "/guides" },
-            { name: loaderData.title, path },
-          ]),
-        ]),
-      ],
+      scripts: [jsonLdScript(schemas)],
     };
   },
   component: GuidePage,

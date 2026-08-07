@@ -1,22 +1,26 @@
-import { calculators } from "../data/calculators";
+import { calculators, categories } from "../data/calculators";
 import { guides } from "../data/guides";
+import { glossary } from "../data/glossary";
 import { authors } from "../data/site";
 
-/** Paths to prerender at build time — high-traffic static and linked content pages. */
+/** All indexable paths — prerendered at build time for crawler-visible HTML. */
 export function getPrerenderPaths(): string[] {
-  const highTrafficCalculators = calculators.filter((c) => c.featured || c.trending);
-
   return [
     "/",
     "/about",
     "/contact",
     "/privacy",
     "/terms",
+    "/disclaimer",
+    "/affiliate-disclosure",
     "/calculators",
+    ...categories.map((c) => `/calculators/${c.id}`),
+    ...calculators.map((c) => `/calculators/${c.slug}`),
     "/guides",
-    "/glossary",
-    ...highTrafficCalculators.map((c) => `/calculators/${c.slug}`),
     ...guides.map((g) => `/guides/${g.slug}`),
+    "/glossary",
+    ...glossary.map((g) => `/glossary/${g.slug}`),
+    "/authors",
     ...authors.map((a) => `/authors/${a.slug}`),
   ];
 }

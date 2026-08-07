@@ -1,4 +1,4 @@
-import { calculators } from "@/data/calculators";
+import { calculators, categories } from "@/data/calculators";
 import { guides } from "@/data/guides";
 import { glossary } from "@/data/glossary";
 import { authors } from "@/data/site";
@@ -28,6 +28,12 @@ export function getSitemapEntries(): SitemapEntry[] {
     { path: "/about", changefreq: "monthly", priority: "0.6", lastmod: LEGAL_DATE },
     ...LEGAL_PAGES,
     { path: "/calculators", changefreq: "weekly", priority: "0.9", lastmod: CONTENT_DATE },
+    ...categories.map((c) => ({
+      path: `/calculators/${c.id}`,
+      changefreq: "weekly" as const,
+      priority: "0.85",
+      lastmod: CONTENT_DATE,
+    })),
     ...calculators.map((c) => ({
       path: `/calculators/${c.slug}`,
       changefreq: "monthly" as const,
@@ -48,6 +54,7 @@ export function getSitemapEntries(): SitemapEntry[] {
       priority: "0.6",
       lastmod: CONTENT_DATE,
     })),
+    { path: "/authors", changefreq: "monthly", priority: "0.5", lastmod: LEGAL_DATE },
     ...authors.map((a) => ({
       path: `/authors/${a.slug}`,
       changefreq: "monthly" as const,

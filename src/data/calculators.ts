@@ -133,14 +133,172 @@ export const categories: {
   name: string;
   blurb: string;
   icon: string;
+  title: string;
+  description: string;
+  intro: string[];
+  faqs: FAQ[];
 }[] = [
-  { id: "loans", name: "Loans", blurb: "Personal, secured and general-purpose borrowing.", icon: "Landmark" },
-  { id: "mortgage", name: "Mortgage & Home", blurb: "Home buying, affordability and equity.", icon: "Home" },
-  { id: "auto", name: "Auto", blurb: "Car financing, trade-ins and total cost.", icon: "Car" },
-  { id: "student", name: "Student", blurb: "Education debt and repayment planning.", icon: "GraduationCap" },
-  { id: "business", name: "Business", blurb: "Commercial lending and cash-flow impact.", icon: "Briefcase" },
-  { id: "debt", name: "Debt Payoff", blurb: "Consolidation, snowball and payoff strategy.", icon: "TrendingDown" },
-  { id: "interest", name: "Interest & Rates", blurb: "APR, compounding and the true cost of money.", icon: "Percent" },
+  {
+    id: "loans",
+    name: "Loans",
+    blurb: "Personal, secured and general-purpose borrowing.",
+    icon: "Landmark",
+    title: "Loan Calculators — Payments, Interest & Amortization",
+    description:
+      "Free loan calculators for personal and general-purpose borrowing. Model payments, total interest, amortization schedules and early payoff scenarios.",
+    intro: [
+      "Whether you are comparing a personal loan, estimating a consolidation offer or checking what a fixed rate actually costs over time, the numbers matter more than the headline APR. Our loan calculators use standard amortization maths — the same formulas lenders use — so you can see monthly payment, total interest and a full payment schedule before you apply.",
+      "Every calculator in this category includes live results, CSV export, published formulas and expert-reviewed methodology. Adjust amount, rate and term and watch how small changes in rate or term length compound into thousands of dollars over the life of the loan.",
+    ],
+    faqs: [
+      {
+        q: "What is the difference between APR and interest rate on a loan?",
+        a: "The interest rate is the cost of borrowing the principal. APR includes the interest rate plus mandatory fees, giving a truer annual cost. Use our APR calculator alongside any loan calculator when fees apply.",
+      },
+      {
+        q: "How accurate are these loan calculators?",
+        a: "They model fixed-rate amortizing loans using the standard payment formula. Variable rates, fee structures and lender-specific rounding may differ slightly from your final offer.",
+      },
+    ],
+  },
+  {
+    id: "mortgage",
+    name: "Mortgage & Home",
+    blurb: "Home buying, affordability and equity.",
+    icon: "Home",
+    title: "Mortgage & Home Calculators — Affordability, Payments & Equity",
+    description:
+      "Mortgage payment, affordability, refinancing, HELOC and home equity calculators with amortization schedules and total interest breakdowns.",
+    intro: [
+      "Buying or refinancing a home is usually the largest financial decision most people make. Mortgage calculators help you translate rate quotes and listing prices into a monthly payment you can actually sustain — and show how much of that payment builds equity versus interest over 15 or 30 years.",
+      "Use these tools to stress-test down payments, compare refinance break-even points, estimate HELOC payments and check whether a home fits your debt-to-income ratio before you get pre-approved.",
+    ],
+    faqs: [
+      {
+        q: "How much house can I afford?",
+        a: "A common guideline is a housing payment below 28% of gross monthly income and total debt below 36%. Our affordability and debt-to-income calculators apply these ratios to your inputs.",
+      },
+      {
+        q: "Does the mortgage calculator include taxes and insurance?",
+        a: "The core mortgage calculator models principal and interest only. Add property tax, insurance and HOA separately when budgeting your full housing cost.",
+      },
+    ],
+  },
+  {
+    id: "auto",
+    name: "Auto",
+    blurb: "Car financing, trade-ins and total cost.",
+    icon: "Car",
+    title: "Auto Loan Calculators — Car Payments & Total Cost",
+    description:
+      "Auto loan payment calculators with trade-in, tax and total cost of ownership estimates for new and used vehicle financing.",
+    intro: [
+      "Dealer financing often focuses on the monthly payment, not the total cost. Auto loan calculators reveal what you will actually pay over the full term — including how a longer loan lowers the payment but raises total interest.",
+      "Model trade-in value, sales tax and down payment together so you can compare dealer offers with credit union or bank pre-approval on equal terms.",
+    ],
+    faqs: [
+      {
+        q: "What loan term is best for a car?",
+        a: "Shorter terms mean higher payments but less total interest. Many advisers recommend 36–48 months for used cars and up to 60 months for new cars, depending on the rate.",
+      },
+      {
+        q: "Should I finance through the dealer or my bank?",
+        a: "Compare the APR and total cost, not just the payment. A lower rate from your bank can save more than a dealer discount tied to captive financing.",
+      },
+    ],
+  },
+  {
+    id: "student",
+    name: "Student",
+    blurb: "Education debt and repayment planning.",
+    icon: "GraduationCap",
+    title: "Student Loan Calculators — Repayment & Monthly Payments",
+    description:
+      "Student loan payment and repayment calculators. Estimate monthly payments, total interest and payoff timelines for education debt.",
+    intro: [
+      "Student loans often have long repayment windows and multiple servicers, which makes the true cost easy to underestimate. These calculators show how standard fixed-rate repayment behaves over 10, 15 or 20 years.",
+      "Use them to plan extra payments, compare refinance scenarios and understand how interest accrues on your remaining balance each month.",
+    ],
+    faqs: [
+      {
+        q: "Do these calculators support income-driven repayment?",
+        a: "They model level-payment amortization. Income-driven plans with changing payments require servicer-specific tools; use these calculators for fixed-rate and refinance comparisons.",
+      },
+      {
+        q: "Is it worth paying extra on student loans?",
+        a: "Extra payments reduce total interest and shorten the term. Compare your loan rate to other priorities — such as employer match or high-interest debt — before accelerating payoff.",
+      },
+    ],
+  },
+  {
+    id: "business",
+    name: "Business",
+    blurb: "Commercial lending and cash-flow impact.",
+    icon: "Briefcase",
+    title: "Business Loan Calculators — Commercial Payments & Cash Flow",
+    description:
+      "Business loan payment calculators for term loans and commercial borrowing. Model monthly payments, total cost and cash-flow impact.",
+    intro: [
+      "Commercial loans affect cash flow directly — a payment that looks manageable on paper can strain operations in a slow quarter. Business loan calculators translate rate, term and amount into a fixed monthly obligation you can compare against projected revenue.",
+      "Review total interest and the amortization schedule before signing, especially when a lender offers a longer term to reduce the payment.",
+    ],
+    faqs: [
+      {
+        q: "What is a typical business loan term?",
+        a: "Term loans commonly run 1–10 years depending on use — equipment, working capital or expansion. Match the term to the useful life of what you are financing.",
+      },
+      {
+        q: "Does this include SBA loan fees?",
+        a: "The calculator models principal and interest on the net amount borrowed. SBA guarantee fees and closing costs should be added separately when comparing offers.",
+      },
+    ],
+  },
+  {
+    id: "debt",
+    name: "Debt Payoff",
+    blurb: "Consolidation, snowball and payoff strategy.",
+    icon: "TrendingDown",
+    title: "Debt Payoff Calculators — Snowball, Avalanche & Consolidation",
+    description:
+      "Debt payoff, consolidation and snowball vs avalanche calculators. Compare strategies and estimate time to become debt-free.",
+    intro: [
+      "Paying off debt is as much strategy as maths. Snowball prioritizes smallest balances for motivation; avalanche targets highest rates for minimum total interest. Consolidation can simplify payments but only saves money when the new rate is genuinely lower.",
+      "These calculators let you model each approach with your actual balances and rates — so you pick a plan based on numbers, not rules of thumb.",
+    ],
+    faqs: [
+      {
+        q: "Snowball or avalanche — which saves more?",
+        a: "Avalanche usually minimizes total interest because it attacks the highest APR first. Snowball can be faster psychologically when small wins keep you on track.",
+      },
+      {
+        q: "When does debt consolidation make sense?",
+        a: "When the new loan APR is lower than the weighted average of your current debts and you do not run balances back up on cleared cards.",
+      },
+    ],
+  },
+  {
+    id: "interest",
+    name: "Interest & Rates",
+    blurb: "APR, compounding and the true cost of money.",
+    icon: "Percent",
+    title: "Interest & APR Calculators — Simple, Compound & True Cost",
+    description:
+      "APR, simple interest, compound interest and rate comparison calculators. Understand the true cost of borrowing and saving.",
+    intro: [
+      "Interest is the price of money over time — but simple interest, compound interest and APR measure it differently. Confusing them leads to bad comparisons, especially on savings products versus loans.",
+      "Use these calculators to convert between rate types, see compounding frequency effects and calculate APR when fees are bundled into a loan offer.",
+    ],
+    faqs: [
+      {
+        q: "What is compound interest?",
+        a: "Interest calculated on both principal and previously earned interest. It accelerates growth on savings and increases total cost on debt when unpaid interest is added to the balance.",
+      },
+      {
+        q: "Why is APR higher than the stated rate?",
+        a: "APR includes mandatory finance charges spread over the loan term. Origination fees and certain closing costs raise APR above the nominal interest rate.",
+      },
+    ],
+  },
 ];
 
 const UPDATED = "2026-07-28";
@@ -1596,3 +1754,5 @@ export const calculators: Calculator[] = [
 
 export const calculatorBySlug = (slug: string) => calculators.find((c) => c.slug === slug);
 export const calculatorsByCategory = (id: CategoryId) => calculators.filter((c) => c.category === id);
+export const categoryById = (id: string) => categories.find((c) => c.id === id);
+export const isCategoryId = (id: string): id is CategoryId => categories.some((c) => c.id === id);

@@ -34,7 +34,11 @@ function Page() {
         </p>
         {categories.map((cat) => (
           <section key={cat.id} className="mt-12">
-            <h2 className="font-display text-2xl">{cat.name}</h2>
+            <h2 className="font-display text-2xl">
+              <Link to="/calculators/$slug" params={{ slug: cat.id }} className="hover:text-accent-foreground">
+                {cat.name}
+              </Link>
+            </h2>
             <p className="text-sm text-muted-foreground">{cat.blurb}</p>
             <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {calculatorsByCategory(cat.id).map((c) => (

@@ -1,0 +1,75 @@
+import { Link } from "@tanstack/react-router";
+import { Card } from "@/components/ui/card";
+import {
+  calculatorsByCategory,
+  type CategoryId,
+  categoryById,
+} from "@/data/calculators";
+
+export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }) {
+  const category = categoryById(categoryId)!;
+  const items = calculatorsByCategory(categoryId);
+
+  return (
+    <div className="mx-auto max-w-6xl px-4 py-14">
+      <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
+        <Link to="/" className="hover:text-foreground">
+          Home
+        </Link>
+        <span className="px-2">/</span>
+        <Link to="/calculators" className="hover:text-foreground">
+          Calculators
+        </Link>
+        <span className="px-2">/</span>
+        <span className="text-foreground">{category.name}</span>
+      </nav>
+
+      <h1 className="mt-4 text-4xl">{category.title}</h1>
+      <p className="mt-3 max-w-3xl text-lg text-muted-foreground">{category.description}</p>
+
+      <div className="prose prose-neutral mt-8 max-w-3xl dark:prose-invert">
+        {category.intro.map((paragraph) => (
+          <p key={paragraph.slice(0, 40)} className="text-muted-foreground">
+            {paragraph}
+          </p>
+        ))}
+      </div>
+
+      <section className="mt-12">
+        <h2 className="font-display text-2xl">
+          {items.length} {category.name.toLowerCase()} calculator{items.length === 1 ? "" : "s"}
+        </h2>
+        <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {items.map((c) => (
+            <Link key={c.slug} to="/calculators/$slug" params={{ slug: c.slug }}>
+              <Card className="h-full p-5 shadow-card transition-shadow hover:shadow-lift">
+                <h3 className="font-medium">{c.name}</h3>
+                <p className="mt-1 text-sm text-muted-foreground">{c.tagline}</p>
+              </Card>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {category.faqs.length > 0 ? (
+        <section className="mt-14">
+          <h2 className="font-display text-2xl">Frequently asked questions</h2>
+          <dl className="mt-6 grid gap-6">
+            {category.faqs.map((faq) => (
+              <div key={faq.q}>
+                <dt className="font-medium">{faq.q}</dt>
+                <dd className="mt-2 text-sm text-muted-foreground">{faq.a}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ) : null}
+
+      <p className="mt-12 text-sm text-muted-foreground">
+        <Link to="/calculators" className="text-accent-foreground hover:underline">
+          ← All calculators
+        </Link>
+      </p>
+    </div>
+  );
+}
