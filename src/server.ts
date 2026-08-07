@@ -2,8 +2,6 @@ import "./lib/error-capture";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
-import { buildOgSvg } from "./lib/og-image";
-import { buildSitemapXml } from "./lib/sitemap";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -20,8 +18,6 @@ async function getServerEntry(): Promise<ServerEntry> {
   return serverEntryPromise;
 }
 
-// h3 swallows in-handler throws into a normal 500 Response with body
-// {"unhandled":true,"message":"HTTPError"} — try/catch alone never fires for those.
 async function normalizeCatastrophicSsrResponse(response: Response): Promise<Response> {
   if (response.status < 500) return response;
   const contentType = response.headers.get("content-type") ?? "";
@@ -46,25 +42,19 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+/** Prefer static assets (free, unlimited on Cloudflare) before invoking SSR. */
+async function tryStaticAsset(request: Request, env: unknown): Promise<Response | null> {
+  const assets = (env as { ASSETS?: { fetch: (req: Request) => Promise<Response> } })?.ASSETS;
+  if (!assets) return null;
+
+  const response = await assets.fetch(request);
+  return response.status === 404 ? null : response;
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
-    const url = new URL(request.url);
-    if (url.pathname === "/sitemap.xml") {
-      return new Response(buildSitemapXml(), {
-        headers: { "content-type": "application/xml; charset=utf-8" },
-      });
-    }
-
-    if (url.pathname === "/og") {
-      const title = url.searchParams.get("title") ?? "LoanWise365";
-      const subtitle = url.searchParams.get("subtitle") ?? undefined;
-      return new Response(buildOgSvg(title, subtitle), {
-        headers: {
-          "content-type": "image/svg+xml; charset=utf-8",
-          "cache-control": "public, max-age=86400, s-maxage=604800",
-        },
-      });
-    }
+    const staticResponse = await tryStaticAsset(request, env);
+    if (staticResponse) return staticResponse;
 
     try {
       const handler = await getServerEntry();

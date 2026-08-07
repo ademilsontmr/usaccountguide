@@ -25,5 +25,8 @@ const csrfMiddleware = createCsrfMiddleware({
 });
 
 export const startInstance = createStart(() => ({
+  // SPA: HTML shell only — route components hydrate on the client.
+  // Static assets (JS/CSS/OG/sitemap) are served without Worker invocations.
+  defaultSsr: false,
   requestMiddleware: [errorMiddleware, csrfMiddleware],
 }));

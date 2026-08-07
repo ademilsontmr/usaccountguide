@@ -40,7 +40,7 @@ export const Route = createFileRoute("/guides/$slug")({
         description: loaderData.excerpt,
         path,
         ogType: "article",
-        ogImage: pageOgImage(path, loaderData.title, loaderData.excerpt),
+        ogImage: pageOgImage(path),
       }),
       scripts: [
         jsonLdScript([
@@ -50,7 +50,7 @@ export const Route = createFileRoute("/guides/$slug")({
             headline: loaderData.title,
             description: loaderData.excerpt,
             url: absoluteUrl(path),
-            image: pageOgImage(path, loaderData.title, loaderData.excerpt),
+            image: pageOgImage(path),
             datePublished: loaderData.published,
             dateModified: loaderData.updated,
             author: author ? personSchema(author.name, author.role) : undefined,

@@ -8,11 +8,15 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
   tanstackStart: {
-    // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
-    // nitro/vite builds from this
     server: { entry: "server" },
-    // Prerender requires dist/server/server.js (static/Vercel preset). This project deploys
-    // to Cloudflare Workers via Nitro (.output/) — SSR handles HTML generation instead.
-    // High-traffic paths are listed in prerender-paths.mjs for future static migration.
+  },
+  nitro: {
+    cloudflare: {
+      wrangler: {
+        assets: {
+          not_found_handling: "single-page-application",
+        },
+      },
+    },
   },
 });

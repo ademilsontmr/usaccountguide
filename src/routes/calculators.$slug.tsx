@@ -61,7 +61,7 @@ export const Route = createFileRoute("/calculators/$slug")({
         title,
         description: loaderData.description,
         path,
-        ogImage: pageOgImage(path, loaderData.name, calc?.tagline),
+        ogImage: pageOgImage(path),
       }),
       scripts: [jsonLdScript(schemas)],
     };
