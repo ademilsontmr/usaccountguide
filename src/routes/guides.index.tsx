@@ -1,21 +1,22 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { guides } from "@/data/guides";
+import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 
 const TITLE = "Financial Guides — Borrowing Explained | LoanWise365";
 const DESC = "Expert-reviewed guides on loan interest, APR, mortgages, credit scores and debt payoff strategy.";
 
 export const Route = createFileRoute("/guides/")({
   head: () => ({
-    meta: [
-      { title: TITLE },
-      { name: "description", content: DESC },
-      { property: "og:title", content: TITLE },
-      { property: "og:description", content: DESC },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "/guides" },
+    ...pageSeo({ title: TITLE, description: DESC, path: "/guides" }),
+    scripts: [
+      jsonLdScript(
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Guides", path: "/guides" },
+        ]),
+      ),
     ],
-    links: [{ rel: "canonical", href: "/guides" }],
   }),
   component: GuidesIndex,
 });

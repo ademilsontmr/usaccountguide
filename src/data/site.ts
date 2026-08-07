@@ -4,6 +4,7 @@ export const site = {
   tagline: "Financial intelligence for every borrowing decision",
   description:
     "Independent loan and financial calculators, plain-English guides and a complete borrowing glossary. Free, ad-light and built on transparent methodology.",
+  contactEmail: "editorial@loanwise365.com",
 };
 
 export interface Author {

@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { glossary } from "@/data/glossary";
+import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 
 const TITLE = "Financial Glossary — Loan & Credit Terms Explained | LoanWise365";
 const DESC =
@@ -8,15 +9,15 @@ const DESC =
 
 export const Route = createFileRoute("/glossary/")({
   head: () => ({
-    meta: [
-      { title: TITLE },
-      { name: "description", content: DESC },
-      { property: "og:title", content: TITLE },
-      { property: "og:description", content: DESC },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "/glossary" },
+    ...pageSeo({ title: TITLE, description: DESC, path: "/glossary" }),
+    scripts: [
+      jsonLdScript(
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Glossary", path: "/glossary" },
+        ]),
+      ),
     ],
-    links: [{ rel: "canonical", href: "/glossary" }],
   }),
   component: GlossaryIndex,
 });

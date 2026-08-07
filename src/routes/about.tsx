@@ -1,6 +1,7 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { authors, site, trustSignals } from "@/data/site";
+import { breadcrumbSchema, jsonLdScript, organizationSchema, pageSeo } from "@/lib/seo";
 
 const TITLE = "About LoanWise365 — Editorial Policy & Methodology";
 const DESC =
@@ -8,15 +9,16 @@ const DESC =
 
 export const Route = createFileRoute("/about")({
   head: () => ({
-    meta: [
-      { title: TITLE },
-      { name: "description", content: DESC },
-      { property: "og:title", content: TITLE },
-      { property: "og:description", content: DESC },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "/about" },
+    ...pageSeo({ title: TITLE, description: DESC, path: "/about" }),
+    scripts: [
+      jsonLdScript([
+        organizationSchema,
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "About", path: "/about" },
+        ]),
+      ]),
     ],
-    links: [{ rel: "canonical", href: "/about" }],
   }),
   component: AboutPage,
 });
@@ -58,7 +60,7 @@ function AboutPage() {
         <ul className="mt-5 grid gap-4">
           {authors.map((a) => (
             <li key={a.slug} className="rounded-xl border border-border p-5">
-              <div className="flex items-center gap-3">
+              <Link to="/authors/$slug" params={{ slug: a.slug }} className="flex items-center gap-3 hover:opacity-90">
                 <span className="grid size-10 place-items-center rounded-full bg-primary-soft text-sm font-semibold text-accent-foreground">
                   {a.initials}
                 </span>
@@ -66,7 +68,7 @@ function AboutPage() {
                   <p className="font-medium">{a.name}</p>
                   <p className="text-sm text-muted-foreground">{a.role} · {a.credentials}</p>
                 </div>
-              </div>
+              </Link>
               <p className="mt-3 text-sm text-muted-foreground">{a.bio}</p>
             </li>
           ))}

@@ -1,0 +1,83 @@
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { Mail, MessageSquare } from "lucide-react";
+import { SiteShell } from "@/components/site-shell";
+import { site } from "@/data/site";
+import { breadcrumbSchema, jsonLdScript, organizationSchema, pageSeo } from "@/lib/seo";
+
+const TITLE = "Contact LoanWise365 — Editorial & Feedback";
+const DESC =
+  "Get in touch with the LoanWise365 editorial team for corrections, methodology questions or general feedback.";
+
+export const Route = createFileRoute("/contact")({
+  head: () => ({
+    ...pageSeo({ title: TITLE, description: DESC, path: "/contact" }),
+    scripts: [
+      jsonLdScript([
+        organizationSchema,
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Contact", path: "/contact" },
+        ]),
+      ]),
+    ],
+  }),
+  component: ContactPage,
+});
+
+function ContactPage() {
+  return (
+    <SiteShell>
+      <div className="mx-auto max-w-3xl px-4 py-14">
+        <h1 className="text-4xl">Contact us</h1>
+        <p className="mt-3 text-lg text-muted-foreground">
+          We welcome corrections, methodology questions and feedback on how we can improve {site.name}.
+        </p>
+        <div className="mt-10 grid gap-6 sm:grid-cols-2">
+          <div className="rounded-xl border border-border p-6">
+            <Mail className="size-5 text-accent-foreground" aria-hidden="true" />
+            <h2 className="mt-3 font-display text-xl">Editorial enquiries</h2>
+            <p className="mt-2 text-sm text-muted-foreground">
+              Calculator methodology, guide corrections, or editorial policy questions.
+            </p>
+            <a
+              href={`mailto:${site.contactEmail}?subject=LoanWise365%20editorial%20enquiry`}
+              className="mt-4 inline-block text-sm font-medium text-accent-foreground hover:underline"
+            >
+              {site.contactEmail}
+            </a>
+          </div>
+          <div className="rounded-xl border border-border p-6">
+            <MessageSquare className="size-5 text-accent-foreground" aria-hidden="true" />
+            <h2 className="mt-3 font-display text-xl">General feedback</h2>
+            <p className="mt-2 text-sm text-muted-foreground">
+              Feature suggestions, usability issues or questions about our content.
+            </p>
+            <a
+              href={`mailto:${site.contactEmail}?subject=LoanWise365%20feedback`}
+              className="mt-4 inline-block text-sm font-medium text-accent-foreground hover:underline"
+            >
+              Send feedback
+            </a>
+          </div>
+        </div>
+        <div className="prose-content mt-10">
+          <h2>Response times</h2>
+          <p>
+            We aim to respond to editorial corrections within two business days. General feedback is reviewed weekly.
+            We do not provide personalised financial advice by email.
+          </p>
+          <h2>Before you write</h2>
+          <ul>
+            <li>For calculator discrepancies, include your inputs and the expected result</li>
+            <li>For guide corrections, link to the specific page and section</li>
+            <li>We do not accept paid placement or lender partnership pitches through this channel</li>
+          </ul>
+        </div>
+        <p className="mt-8 text-sm text-muted-foreground">
+          Learn more about our standards on the{" "}
+          <Link to="/about" className="text-accent-foreground hover:underline">about page</Link>.
+        </p>
+      </div>
+    </SiteShell>
+  );
+}

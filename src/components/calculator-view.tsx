@@ -1,6 +1,5 @@
 import { useMemo, useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { Bar, BarChart, CartesianGrid, Cell, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -8,11 +7,10 @@ import { Label } from "@/components/ui/label";
 import { Slider } from "@/components/ui/slider";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { CalculatorChartsPanel } from "@/components/calculator-charts-panel";
 import { toCSV, currency2 } from "@/lib/finance";
 import type { Calculator, CalcValues } from "@/data/calculators";
 import { calculatorBySlug } from "@/data/calculators";
-
-const CHART = ["var(--chart-1)", "var(--chart-2)", "var(--chart-3)", "var(--chart-4)"];
 
 export function CalculatorView({ calc }: { calc: Calculator }) {
   const [values, setValues] = useState<CalcValues>(
@@ -94,36 +92,7 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
               {out.schedule?.length ? <TabsTrigger value="schedule">Schedule</TabsTrigger> : null}
             </TabsList>
             <TabsContent value="chart" className="pt-4">
-              <div className="h-64">
-                <ResponsiveContainer width="100%" height="100%">
-                  {chartData.length > 1 ? (
-                    <BarChart data={chartData}>
-                      <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" />
-                      <XAxis dataKey="month" tick={{ fontSize: 11 }} />
-                      <YAxis tick={{ fontSize: 11 }} width={60} />
-                      <Tooltip />
-                      <Bar dataKey="Balance" fill="var(--chart-1)" radius={2} />
-                    </BarChart>
-                  ) : (
-                    <PieChart>
-                      <Pie data={out.breakdown ?? []} dataKey="value" nameKey="name" innerRadius={55} outerRadius={95}>
-                        {(out.breakdown ?? []).map((_, i) => (
-                          <Cell key={i} fill={CHART[i % CHART.length]} />
-                        ))}
-                      </Pie>
-                      <Tooltip />
-                    </PieChart>
-                  )}
-                </ResponsiveContainer>
-              </div>
-              <ul className="mt-4 flex flex-wrap gap-4 text-sm text-muted-foreground">
-                {(out.breakdown ?? []).map((b, i) => (
-                  <li key={b.name} className="flex items-center gap-2">
-                    <span className="size-3 rounded-full" style={{ background: CHART[i % CHART.length] }} />
-                    {b.name}: {currency2(b.value)}
-                  </li>
-                ))}
-              </ul>
+              <CalculatorChartsPanel chartData={chartData} breakdown={out.breakdown} />
             </TabsContent>
             {out.schedule?.length ? (
               <TabsContent value="schedule" className="pt-4">

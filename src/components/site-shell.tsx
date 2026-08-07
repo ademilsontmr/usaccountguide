@@ -85,6 +85,11 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <h2 className="text-sm font-semibold">Trust</h2>
             <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
               <li><Link to="/about" className="hover:text-foreground">About & editorial policy</Link></li>
+              <li><Link to="/contact" className="hover:text-foreground">Contact</Link></li>
+              <li><Link to="/privacy" className="hover:text-foreground">Privacy policy</Link></li>
+              <li><Link to="/terms" className="hover:text-foreground">Terms of use</Link></li>
+              <li><Link to="/disclaimer" className="hover:text-foreground">Disclaimer</Link></li>
+              <li><Link to="/affiliate-disclosure" className="hover:text-foreground">Affiliate disclosure</Link></li>
             </ul>
           </div>
         </div>

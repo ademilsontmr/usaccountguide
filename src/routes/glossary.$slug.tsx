@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { glossaryBySlug } from "@/data/glossary";
 import { calculatorBySlug } from "@/data/calculators";
+import { absoluteUrl, breadcrumbSchema, jsonLdScript, NOT_FOUND_SEO, pageSeo } from "@/lib/seo";
 
 export const Route = createFileRoute("/glossary/$slug")({
   loader: ({ params }) => {
@@ -10,29 +11,37 @@ export const Route = createFileRoute("/glossary/$slug")({
     return { term: g.term, definition: g.definition };
   },
   head: ({ loaderData, params }) => {
-    if (!loaderData) return { meta: [{ title: "Term not found" }, { name: "robots", content: "noindex" }] };
+    if (!loaderData) return NOT_FOUND_SEO;
     const title = `${loaderData.term} — Definition & Meaning | LoanWise365`;
+    const path = `/glossary/${params.slug}`;
+
     return {
-      meta: [
-        { title },
-        { name: "description", content: loaderData.definition },
-        { property: "og:title", content: title },
-        { property: "og:description", content: loaderData.definition },
-        { property: "og:type", content: "article" },
-        { property: "og:url", content: `/glossary/${params.slug}` },
-      ],
-      links: [{ rel: "canonical", href: `/glossary/${params.slug}` }],
+      ...pageSeo({
+        title,
+        description: loaderData.definition,
+        path,
+        ogType: "article",
+      }),
       scripts: [
-        {
-          type: "application/ld+json",
-          children: JSON.stringify({
+        jsonLdScript([
+          {
             "@context": "https://schema.org",
             "@type": "DefinedTerm",
             name: loaderData.term,
             description: loaderData.definition,
-            inDefinedTermSet: "LoanWise365 Financial Glossary",
-          }),
-        },
+            url: absoluteUrl(path),
+            inDefinedTermSet: {
+              "@type": "DefinedTermSet",
+              name: "LoanWise365 Financial Glossary",
+              url: absoluteUrl("/glossary"),
+            },
+          },
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Glossary", path: "/glossary" },
+            { name: loaderData.term, path },
+          ]),
+        ]),
       ],
     };
   },

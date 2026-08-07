@@ -2,6 +2,8 @@ import "./lib/error-capture";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
+import { buildOgSvg } from "./lib/og-image";
+import { buildSitemapXml } from "./lib/sitemap";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -46,6 +48,24 @@ function isH3SwallowedErrorBody(body: string): boolean {
 
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
+    const url = new URL(request.url);
+    if (url.pathname === "/sitemap.xml") {
+      return new Response(buildSitemapXml(), {
+        headers: { "content-type": "application/xml; charset=utf-8" },
+      });
+    }
+
+    if (url.pathname === "/og") {
+      const title = url.searchParams.get("title") ?? "LoanWise365";
+      const subtitle = url.searchParams.get("subtitle") ?? undefined;
+      return new Response(buildOgSvg(title, subtitle), {
+        headers: {
+          "content-type": "image/svg+xml; charset=utf-8",
+          "cache-control": "public, max-age=86400, s-maxage=604800",
+        },
+      });
+    }
+
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);

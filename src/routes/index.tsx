@@ -7,6 +7,7 @@ import { calculators, categories } from "@/data/calculators";
 import { guides } from "@/data/guides";
 import { glossary } from "@/data/glossary";
 import { site, trustSignals } from "@/data/site";
+import { absoluteUrl, jsonLdScript, organizationSchema, pageSeo } from "@/lib/seo";
 
 const TITLE = "LoanWise365 — Loan & Financial Calculators You Can Trust";
 const DESC =
@@ -14,31 +15,19 @@ const DESC =
 
 export const Route = createFileRoute("/")({
   head: () => ({
-    meta: [
-      { title: TITLE },
-      { name: "description", content: DESC },
-      { property: "og:title", content: TITLE },
-      { property: "og:description", content: DESC },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "/" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "/" }],
+    ...pageSeo({ title: TITLE, description: DESC, path: "/" }),
     scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
+      jsonLdScript([
+        {
           "@context": "https://schema.org",
           "@type": "WebSite",
           name: site.name,
+          url: absoluteUrl("/"),
           description: DESC,
-          potentialAction: {
-            "@type": "SearchAction",
-            target: "/calculators?q={search_term_string}",
-            "query-input": "required name=search_term_string",
-          },
-        }),
-      },
+          publisher: organizationSchema,
+        },
+        organizationSchema,
+      ]),
     ],
   }),
   component: Index,

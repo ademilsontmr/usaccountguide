@@ -4,6 +4,15 @@ import { CalculatorView } from "@/components/calculator-view";
 import { calculatorBySlug } from "@/data/calculators";
 import { guideBySlug } from "@/data/guides";
 import { authors } from "@/data/site";
+import {
+  absoluteUrl,
+  breadcrumbSchema,
+  jsonLdScript,
+  NOT_FOUND_SEO,
+  organizationSchema,
+  pageSeo,
+} from "@/lib/seo";
+import { pageOgImage } from "@/lib/og-image";
 
 export const Route = createFileRoute("/calculators/$slug")({
   loader: ({ params }) => {
@@ -12,45 +21,49 @@ export const Route = createFileRoute("/calculators/$slug")({
     return { name: calc.name, description: calc.description };
   },
   head: ({ loaderData, params }) => {
-    if (!loaderData)
-      return { meta: [{ title: "Calculator not found" }, { name: "robots", content: "noindex" }] };
+    if (!loaderData) return NOT_FOUND_SEO;
     const title = `${loaderData.name} — Free & Expert Reviewed | LoanWise365`;
     const calc = calculatorBySlug(params.slug);
+    const path = `/calculators/${params.slug}`;
+    const schemas: Record<string, unknown>[] = [
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        name: loaderData.name,
+        url: absoluteUrl(path),
+        applicationCategory: "FinanceApplication",
+        operatingSystem: "Web",
+        offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+        description: loaderData.description,
+        publisher: organizationSchema,
+      },
+      breadcrumbSchema([
+        { name: "Home", path: "/" },
+        { name: "Calculators", path: "/calculators" },
+        { name: loaderData.name, path },
+      ]),
+    ];
+
+    if (calc?.faqs?.length) {
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: calc.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      });
+    }
+
     return {
-      meta: [
-        { title },
-        { name: "description", content: loaderData.description },
-        { property: "og:title", content: title },
-        { property: "og:description", content: loaderData.description },
-        { property: "og:type", content: "website" },
-        { property: "og:url", content: `/calculators/${params.slug}` },
-      ],
-      links: [{ rel: "canonical", href: `/calculators/${params.slug}` }],
-      scripts: [
-        {
-          type: "application/ld+json",
-          children: JSON.stringify([
-            {
-              "@context": "https://schema.org",
-              "@type": "SoftwareApplication",
-              name: loaderData.name,
-              applicationCategory: "FinanceApplication",
-              operatingSystem: "Web",
-              offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-              description: loaderData.description,
-            },
-            {
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              mainEntity: (calc?.faqs ?? []).map((f) => ({
-                "@type": "Question",
-                name: f.q,
-                acceptedAnswer: { "@type": "Answer", text: f.a },
-              })),
-            },
-          ]),
-        },
-      ],
+      ...pageSeo({
+        title,
+        description: loaderData.description,
+        path,
+        ogImage: pageOgImage(path, loaderData.name, calc?.tagline),
+      }),
+      scripts: [jsonLdScript(schemas)],
     };
   },
   component: Page,

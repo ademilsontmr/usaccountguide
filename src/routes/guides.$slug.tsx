@@ -3,37 +3,67 @@ import { SiteShell } from "@/components/site-shell";
 import { guideBySlug } from "@/data/guides";
 import { authorBySlug } from "@/data/site";
 import { calculatorBySlug } from "@/data/calculators";
+import {
+  absoluteUrl,
+  breadcrumbSchema,
+  jsonLdScript,
+  NOT_FOUND_SEO,
+  organizationSchema,
+  pageSeo,
+  personSchema,
+} from "@/lib/seo";
+import { pageOgImage } from "@/lib/og-image";
 
 export const Route = createFileRoute("/guides/$slug")({
   loader: ({ params }) => {
     const g = guideBySlug(params.slug);
     if (!g) throw notFound();
-    return { title: g.title, excerpt: g.excerpt, updated: g.updated, published: g.published };
+    return {
+      title: g.title,
+      excerpt: g.excerpt,
+      updated: g.updated,
+      published: g.published,
+      author: g.author,
+      reviewer: g.reviewer,
+    };
   },
   head: ({ loaderData, params }) => {
-    if (!loaderData) return { meta: [{ title: "Guide not found" }, { name: "robots", content: "noindex" }] };
+    if (!loaderData) return NOT_FOUND_SEO;
+    const title = `${loaderData.title} | LoanWise365`;
+    const path = `/guides/${params.slug}`;
+    const author = authorBySlug(loaderData.author);
+    const reviewer = authorBySlug(loaderData.reviewer);
+
     return {
-      meta: [
-        { title: `${loaderData.title} | LoanWise365` },
-        { name: "description", content: loaderData.excerpt },
-        { property: "og:title", content: loaderData.title },
-        { property: "og:description", content: loaderData.excerpt },
-        { property: "og:type", content: "article" },
-        { property: "og:url", content: `/guides/${params.slug}` },
-      ],
-      links: [{ rel: "canonical", href: `/guides/${params.slug}` }],
+      ...pageSeo({
+        title,
+        description: loaderData.excerpt,
+        path,
+        ogType: "article",
+        ogImage: pageOgImage(path, loaderData.title, loaderData.excerpt),
+      }),
       scripts: [
-        {
-          type: "application/ld+json",
-          children: JSON.stringify({
+        jsonLdScript([
+          {
             "@context": "https://schema.org",
             "@type": "Article",
             headline: loaderData.title,
             description: loaderData.excerpt,
+            url: absoluteUrl(path),
+            image: pageOgImage(path, loaderData.title, loaderData.excerpt),
             datePublished: loaderData.published,
             dateModified: loaderData.updated,
-          }),
-        },
+            author: author ? personSchema(author.name, author.role) : undefined,
+            reviewedBy: reviewer ? personSchema(reviewer.name, reviewer.role) : undefined,
+            publisher: organizationSchema,
+            mainEntityOfPage: absoluteUrl(path),
+          },
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Guides", path: "/guides" },
+            { name: loaderData.title, path },
+          ]),
+        ]),
       ],
     };
   },
@@ -57,7 +87,15 @@ function GuidePage() {
         <h1 className="mt-4 text-4xl">{g.title}</h1>
         <p className="mt-3 text-lg text-muted-foreground">{g.excerpt}</p>
         <p className="mt-4 text-sm text-muted-foreground">
-          By {author?.name} · Reviewed by {reviewer?.name} · Published {g.published} · Updated {g.updated} · {g.readTime}
+          By{" "}
+          <Link to="/authors/$slug" params={{ slug: g.author }} className="text-accent-foreground hover:underline">
+            {author?.name}
+          </Link>
+          {" · "}Reviewed by{" "}
+          <Link to="/authors/$slug" params={{ slug: g.reviewer }} className="text-accent-foreground hover:underline">
+            {reviewer?.name}
+          </Link>
+          {" · "}Published {g.published} · Updated {g.updated} · {g.readTime}
         </p>
         <nav aria-label="Table of contents" className="mt-8 rounded-xl border border-border p-5">
           <h2 className="text-sm font-semibold">On this page</h2>
@@ -109,6 +147,25 @@ function GuidePage() {
             })}
           </ul>
         </section>
+        {g.related.length ? (
+          <section className="mt-10">
+            <h2 className="font-display text-2xl">Related guides</h2>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+              {g.related.map((r) => {
+                const related = guideBySlug(r);
+                if (!related) return null;
+                return (
+                  <li key={r}>
+                    <Link to="/guides/$slug" params={{ slug: r }} className="block rounded-xl border border-border p-4 hover:bg-accent">
+                      <span className="font-medium">{related.title}</span>
+                      <span className="block text-sm text-muted-foreground">{related.excerpt}</span>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        ) : null}
       </article>
     </SiteShell>
   );

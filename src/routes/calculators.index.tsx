@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { Card } from "@/components/ui/card";
 import { calculators, categories, calculatorsByCategory } from "@/data/calculators";
+import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 
 const TITLE = "All Loan & Financial Calculators — LoanWise365";
 const DESC =
@@ -9,15 +10,15 @@ const DESC =
 
 export const Route = createFileRoute("/calculators/")({
   head: () => ({
-    meta: [
-      { title: TITLE },
-      { name: "description", content: DESC },
-      { property: "og:title", content: TITLE },
-      { property: "og:description", content: DESC },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "/calculators" },
+    ...pageSeo({ title: TITLE, description: DESC, path: "/calculators" }),
+    scripts: [
+      jsonLdScript(
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Calculators", path: "/calculators" },
+        ]),
+      ),
     ],
-    links: [{ rel: "canonical", href: "/calculators" }],
   }),
   component: Page,
 });
