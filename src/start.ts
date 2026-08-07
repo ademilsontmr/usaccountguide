@@ -25,8 +25,8 @@ const csrfMiddleware = createCsrfMiddleware({
 });
 
 export const startInstance = createStart(() => ({
-  // SSR: full HTML with meta tags and JSON-LD for crawlers and social previews.
-  // Static assets still served from ASSETS before the Worker runs (see server.ts).
+  // SSR at build time (scripts/prerender-static.mjs) bakes meta/JSON-LD into .output/public.
+  // At runtime ASSETS serves that HTML first (see server.ts) — Worker SSR only on cache miss.
   defaultSsr: true,
   requestMiddleware: [errorMiddleware, csrfMiddleware],
 }));

@@ -42,7 +42,7 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
-/** Prefer static assets (free, unlimited on Cloudflare) before invoking SSR. */
+/** Prefer prerendered HTML in ASSETS (no Worker CPU) before invoking SSR. */
 async function tryStaticAsset(request: Request, env: unknown): Promise<Response | null> {
   const assets = (env as { ASSETS?: { fetch: (req: Request) => Promise<Response> } })?.ASSETS;
   if (!assets) return null;

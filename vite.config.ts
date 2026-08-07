@@ -9,8 +9,8 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 export default defineConfig({
   tanstackStart: {
     server: { entry: "server" },
-    // Prerender requires dist/server/server.js — incompatible with Nitro cloudflare-module.
-    // HTML for crawlers is served via defaultSsr: true in src/start.ts instead.
+    // TanStack prerender targets dist/server — incompatible with Nitro cloudflare-module.
+    // Post-build prerender: scripts/prerender-static.mjs writes HTML to .output/public.
     spa: { enabled: false },
     prerender: { enabled: false },
   },

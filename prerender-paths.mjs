@@ -1,8 +1,4 @@
-/**
- * Reference list of all indexable paths (mirrors src/lib/prerender-paths.ts).
- * Not wired to vite.config — prerender is incompatible with Nitro cloudflare-module.
- * SSR (defaultSsr: true) serves crawler-visible HTML instead.
- */
+/** Indexable paths for sitemap + post-build prerender (mirrors src/lib/prerender-paths.ts). */
 import { readFileSync } from "node:fs";
 
 const CATEGORY_IDS = ["loans", "mortgage", "auto", "student", "business", "debt", "interest"];

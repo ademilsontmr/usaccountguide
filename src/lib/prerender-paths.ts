@@ -3,7 +3,7 @@ import { guides } from "../data/guides";
 import { glossary } from "../data/glossary";
 import { authors } from "../data/site";
 
-/** All indexable paths — prerendered at build time for crawler-visible HTML. */
+/** All indexable paths — prerendered at build time (scripts/prerender-static.mjs). */
 export function getPrerenderPaths(): string[] {
   return [
     "/",
