@@ -16,10 +16,6 @@ export default defineConfig({
         assets: {
           not_found_handling: "single-page-application",
         },
-        routes: [
-          { pattern: "loanwise365.com", custom_domain: true },
-          { pattern: "www.loanwise365.com", custom_domain: true },
-        ],
       },
     },
   },
