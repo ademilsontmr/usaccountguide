@@ -288,6 +288,9 @@ export function computeScenario(slug: string) {
 
 export const scenariosByKind = (kind: ScenarioKind) => scenarios.filter((s) => s.kind === kind);
 
+export const scenariosByCalculator = (calculatorSlug: string) =>
+  scenarios.filter((s) => s.calculatorSlug === calculatorSlug);
+
 export const SCENARIO_KIND_LABELS: Record<ScenarioKind, string> = {
   loan: "Personal loans",
   mortgage: "Mortgages",

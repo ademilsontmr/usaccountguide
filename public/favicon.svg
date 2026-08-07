@@ -1,14 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="LoanWise365">
-  <rect width="32" height="32" rx="14" fill="#0F59F2"/>
+  <rect width="32" height="32" rx="7" fill="#0F59F2"/>
   <g
-    transform="translate(8 8) scale(0.666667)"
     fill="none"
     stroke="#F9FCFF"
-    stroke-width="2"
+    stroke-width="1.75"
     stroke-linecap="round"
     stroke-linejoin="round"
   >
-    <path d="M16 7h6v6"/>
-    <path d="m22 7-8.5 8.5-5-5L2 17"/>
+    <path d="M19 12.25h4.5v4.5"/>
+    <path d="M23.5 12.25 17.125 18.625 13.375 14.875 8.5 19.75"/>
   </g>
 </svg>

@@ -8,7 +8,10 @@ import {
   isCategoryId,
 } from "@/data/calculators";
 import { guideBySlug } from "@/data/guides";
+import { glossaryBySlug } from "@/data/glossary";
+import { scenariosByCalculator } from "@/data/scenarios";
 import { authorBySlug } from "@/data/site";
+import { glossarySlugsFromCalculator } from "@/lib/calculator-content";
 import {
   absoluteUrl,
   authorPersonSchema,
@@ -147,11 +150,29 @@ function Page() {
 
   const calc = calculatorBySlug(slug);
   if (!calc) return null;
-  const author = authors[0]!;
+
+  const reviewer = authorBySlug("elena-marsh")!;
+  const relatedScenarios = scenariosByCalculator(slug).slice(0, 6);
+  const glossarySlugs = glossarySlugsFromCalculator(calc);
+  const glossaryTerms = glossarySlugs
+    .map((termSlug) => glossaryBySlug(termSlug))
+    .filter((t): t is NonNullable<typeof t> => Boolean(t));
+
+  const tocItems = [
+    { id: "calculator", label: "Calculator" },
+    { id: "how-it-works", label: "How it works" },
+    { id: "example", label: "Worked example" },
+    { id: "pros-cons", label: "Pros & cons" },
+    { id: "faqs", label: "FAQs" },
+    { id: "related-calculators", label: "Related calculators" },
+    ...(relatedScenarios.length ? [{ id: "scenarios", label: "Example scenarios" }] : []),
+    ...(glossaryTerms.length ? [{ id: "key-terms", label: "Key terms" }] : []),
+    ...(calc.guides?.length ? [{ id: "related-guides", label: "Related guides" }] : []),
+  ];
 
   return (
     <SiteShell>
-      <div className="mx-auto max-w-6xl px-4 py-12">
+      <article className="mx-auto max-w-6xl px-4 py-12">
         <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
           <Link to="/" className="hover:text-foreground">
             Home
@@ -167,16 +188,89 @@ function Page() {
           <span className="px-2">/</span>
           <span className="text-foreground">{calc.name}</span>
         </nav>
+
         <h1 className="mt-4 text-4xl">{calc.h1}</h1>
-        <p className="mt-3 max-w-2xl text-lg text-muted-foreground">{calc.tagline}</p>
+        <p className="mt-3 max-w-3xl text-lg text-muted-foreground">{calc.tagline}</p>
+        <p className="mt-4 max-w-3xl text-foreground">{calc.description}</p>
         <p className="mt-3 text-sm text-muted-foreground">
-          Reviewed by {author.name}, {author.role} · Updated {calc.updated}
+          Reviewed by{" "}
+          <Link to="/authors/$slug" params={{ slug: reviewer.slug }} className="text-accent-foreground hover:underline">
+            {reviewer.name}
+          </Link>
+          , {reviewer.role} · Updated {calc.updated}
         </p>
-        <div className="mt-10">
+
+        <nav aria-label="Table of contents" className="mt-8 rounded-xl border border-border p-5">
+          <h2 className="text-sm font-semibold">On this page</h2>
+          <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted-foreground">
+            {tocItems.map((item) => (
+              <li key={item.id}>
+                <a href={`#${item.id}`} className="hover:text-foreground">
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <section id="calculator" className="mt-10 scroll-mt-24">
           <CalculatorView calc={calc} />
-        </div>
+        </section>
+
+        {relatedScenarios.length > 0 ? (
+          <section id="scenarios" className="mt-12 scroll-mt-24">
+            <h2 className="font-display text-2xl">Pre-calculated scenarios</h2>
+            <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
+              Real-world payment examples for common amounts and rates — each links back to this calculator with
+              pre-filled inputs.
+            </p>
+            <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {relatedScenarios.map((s) => (
+                <li key={s.slug}>
+                  <Link
+                    to="/scenarios/$slug"
+                    params={{ slug: s.slug }}
+                    className="block h-full rounded-xl border border-border p-4 transition-colors hover:bg-accent"
+                  >
+                    <span className="font-medium leading-snug">{s.title}</span>
+                    <span className="mt-2 block line-clamp-2 text-sm text-muted-foreground">{s.description}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 text-sm text-muted-foreground">
+              <Link to="/scenarios" className="text-accent-foreground hover:underline">
+                Browse all payment scenarios →
+              </Link>
+            </p>
+          </section>
+        ) : null}
+
+        {glossaryTerms.length > 0 ? (
+          <section id="key-terms" className="mt-12 scroll-mt-24">
+            <h2 className="font-display text-2xl">Key terms explained</h2>
+            <p className="mt-2 text-sm text-muted-foreground">
+              Definitions for the borrowing concepts referenced on this page.
+            </p>
+            <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+              {glossaryTerms.map((term) => (
+                <li key={term.slug} className="rounded-xl border border-border p-4">
+                  <Link
+                    to="/glossary/$slug"
+                    params={{ slug: term.slug }}
+                    className="font-medium text-accent-foreground hover:underline"
+                  >
+                    {term.term}
+                  </Link>
+                  <p className="mt-2 text-sm text-muted-foreground">{term.short}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
+
         {calc.guides?.length ? (
-          <section className="mt-10">
+          <section id="related-guides" className="mt-12 scroll-mt-24">
             <h2 className="font-display text-2xl">Related guides</h2>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2">
               {calc.guides.map((g) => {
@@ -198,7 +292,20 @@ function Page() {
             </ul>
           </section>
         ) : null}
-      </div>
+
+        <p className="mt-12 rounded-xl border border-border bg-surface p-5 text-sm text-muted-foreground">
+          {calc.name} outputs are estimates for educational purposes only, not financial advice. Every formula is
+          published on this page so results can be verified independently. See our{" "}
+          <Link to="/about" className="text-accent-foreground hover:underline">
+            editorial policy
+          </Link>{" "}
+          and{" "}
+          <Link to="/disclaimer" className="text-accent-foreground hover:underline">
+            disclaimer
+          </Link>
+          .
+        </p>
+      </article>
     </SiteShell>
   );
 }

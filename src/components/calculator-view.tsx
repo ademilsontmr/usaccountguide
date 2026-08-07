@@ -132,26 +132,30 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
       </div>
 
       <div className="lg:col-span-2 grid gap-6">
-        <Card className="p-6 shadow-card prose-content">
+        <Card id="how-it-works" className="p-6 shadow-card prose-content scroll-mt-24">
           <h2 className="font-display text-2xl">How the {calc.name.toLowerCase()} works</h2>
           <p className="rounded-lg bg-muted p-4 font-mono text-sm text-foreground">{calc.formula}</p>
           <p><RichText text={calc.formulaNote} /></p>
           <ul>{calc.howItWorks.map((h) => <RichListItem key={h} text={h} />)}</ul>
-          <h3>Worked example</h3>
-          <RichParagraph text={calc.example} />
-          <div className="grid gap-6 sm:grid-cols-2">
-            <div>
-              <h3>Pros</h3>
-              <ul>{calc.pros.map((p) => <RichListItem key={p} text={p} />)}</ul>
+          <section id="example" className="scroll-mt-24">
+            <h3>Worked example</h3>
+            <RichParagraph text={calc.example} />
+          </section>
+          <section id="pros-cons" className="scroll-mt-24">
+            <div className="grid gap-6 sm:grid-cols-2">
+              <div>
+                <h3>Pros</h3>
+                <ul>{calc.pros.map((p) => <RichListItem key={p} text={p} />)}</ul>
+              </div>
+              <div>
+                <h3>Cons</h3>
+                <ul>{calc.cons.map((c) => <RichListItem key={c} text={c} />)}</ul>
+              </div>
             </div>
-            <div>
-              <h3>Cons</h3>
-              <ul>{calc.cons.map((c) => <RichListItem key={c} text={c} />)}</ul>
-            </div>
-          </div>
+          </section>
         </Card>
 
-        <Card className="p-6 shadow-card">
+        <Card id="faqs" className="p-6 shadow-card scroll-mt-24">
           <h2 className="font-display text-2xl">Frequently asked questions</h2>
           <Accordion type="single" collapsible className="mt-2">
             {calc.faqs.map((f, i) => (
@@ -165,7 +169,7 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
           </Accordion>
         </Card>
 
-        <Card className="p-6 shadow-card">
+        <Card id="related-calculators" className="p-6 shadow-card scroll-mt-24">
           <h2 className="font-display text-2xl">Related calculators</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             {calc.related.map((slug) => {
