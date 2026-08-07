@@ -1,7 +1,14 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { authors, site, trustSignals } from "@/data/site";
-import { breadcrumbSchema, jsonLdScript, organizationSchema, pageSeo } from "@/lib/seo";
+import {
+  absoluteUrl,
+  breadcrumbSchema,
+  jsonLdScript,
+  organizationRef,
+  organizationSchema,
+  pageSeo,
+} from "@/lib/seo";
 
 const TITLE = "About LoanWise365 — Editorial Policy & Methodology";
 const DESC =
@@ -19,6 +26,17 @@ export const Route = createFileRoute("/about")({
     ...pageSeo({ title: TITLE, description: DESC, path: "/about", keywords: KEYWORDS }),
     scripts: [
       jsonLdScript([
+        {
+          "@context": "https://schema.org",
+          "@type": "AboutPage",
+          "@id": absoluteUrl("/about"),
+          url: absoluteUrl("/about"),
+          name: TITLE,
+          description: DESC,
+          publisher: organizationRef,
+          about: organizationRef,
+          mainEntity: organizationRef,
+        },
         organizationSchema,
         breadcrumbSchema([
           { name: "Home", path: "/" },

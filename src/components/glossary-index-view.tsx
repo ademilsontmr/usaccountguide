@@ -49,12 +49,20 @@ function pageNumbers(current: number, total: number): (number | "ellipsis")[] {
   return pages;
 }
 
-export function GlossaryIndexView() {
-  const [query, setQuery] = useState("");
+interface GlossaryIndexViewProps {
+  initialQuery?: string;
+}
+
+export function GlossaryIndexView({ initialQuery = "" }: GlossaryIndexViewProps) {
+  const [query, setQuery] = useState(initialQuery);
   const [category, setCategory] = useState<string | null>(null);
   const [letter, setLetter] = useState<string | null>(null);
   const [page, setPage] = useState(1);
   const resultsRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setQuery(initialQuery);
+  }, [initialQuery]);
 
   const normalizedQuery = normalize(query);
 

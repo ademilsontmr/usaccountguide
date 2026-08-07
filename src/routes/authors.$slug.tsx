@@ -7,9 +7,9 @@ import {
   breadcrumbSchema,
   jsonLdScript,
   NOT_FOUND_SEO,
-  organizationSchema,
+  authorPersonSchema,
+  organizationRef,
   pageSeo,
-  personSchema,
 } from "@/lib/seo";
 
 export const Route = createFileRoute("/authors/$slug")({
@@ -43,11 +43,7 @@ export const Route = createFileRoute("/authors/$slug")({
             "@context": "https://schema.org",
             "@type": "ProfilePage",
             url: absoluteUrl(path),
-            mainEntity: {
-              ...personSchema(author.name, author.role),
-              description: author.bio,
-              worksFor: organizationSchema,
-            },
+            mainEntity: authorPersonSchema(author),
           },
           breadcrumbSchema([
             { name: "Home", path: "/" },

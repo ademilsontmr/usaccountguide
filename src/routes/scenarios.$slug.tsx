@@ -8,11 +8,14 @@ import { guideBySlug } from "@/data/guides";
 import { glossaryBySlug } from "@/data/glossary";
 import {
   absoluteUrl,
+  authorPersonSchema,
   breadcrumbSchema,
   jsonLdScript,
   NOT_FOUND_SEO,
+  organizationRef,
   pageSeo,
 } from "@/lib/seo";
+import { authorBySlug } from "@/data/site";
 
 export const Route = createFileRoute("/scenarios/$slug")({
   loader: ({ params }) => {
@@ -32,6 +35,7 @@ export const Route = createFileRoute("/scenarios/$slug")({
     if (!loaderData) return NOT_FOUND_SEO;
     const path = `/scenarios/${params.slug}`;
     const scenario = scenarioBySlug(params.slug)!;
+    const reviewer = authorBySlug("elena-marsh")!;
 
     return {
       ...pageSeo({
@@ -51,6 +55,8 @@ export const Route = createFileRoute("/scenarios/$slug")({
             url: absoluteUrl(path),
             applicationCategory: "FinanceApplication",
             offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+            publisher: organizationRef,
+            author: authorPersonSchema(reviewer),
           },
           breadcrumbSchema([
             { name: "Home", path: "/" },

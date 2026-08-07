@@ -7,7 +7,9 @@ const LEGAL_DATE = "2026-08-07";
 
 function absoluteUrl(path) {
   if (!path || path === "/") return `https://${DOMAIN}/`;
-  return `https://${DOMAIN}${path.startsWith("/") ? path : `/${path}`}`;
+  const normalized = (path.startsWith("/") ? path : `/${path}`).replace(/\/+$/, "");
+  if (/\.[a-z0-9]+$/i.test(normalized)) return `https://${DOMAIN}${normalized}`;
+  return `https://${DOMAIN}${normalized}/`;
 }
 
 function extractSlugs(file, pattern) {

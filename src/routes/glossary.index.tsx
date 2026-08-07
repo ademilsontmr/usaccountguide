@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { z } from "zod";
 import { GlossaryIndexView } from "@/components/glossary-index-view";
 import { SiteShell } from "@/components/site-shell";
 import { glossary } from "@/data/glossary";
-import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
+import { absoluteUrl, breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 
 const TITLE = "Financial Glossary — Loan & Credit Terms Explained | LoanWise365";
 const DESC =
@@ -16,7 +17,12 @@ const KEYWORDS = [
   "borrowing terminology",
 ];
 
+const glossarySearchSchema = z.object({
+  q: z.string().optional(),
+});
+
 export const Route = createFileRoute("/glossary/")({
+  validateSearch: glossarySearchSchema,
   head: () => ({
     ...pageSeo({ title: TITLE, description: DESC, path: "/glossary", keywords: KEYWORDS }),
     scripts: [
@@ -30,12 +36,12 @@ export const Route = createFileRoute("/glossary/")({
           "@type": "DefinedTermSet",
           name: "LoanWise365 Financial Glossary",
           description: DESC,
-          url: "https://loanwise365.com/glossary",
+          url: absoluteUrl("/glossary"),
           hasDefinedTerm: glossary.map((g) => ({
             "@type": "DefinedTerm",
             name: g.term,
             description: g.definition,
-            url: `https://loanwise365.com/glossary/${g.slug}`,
+            url: absoluteUrl(`/glossary/${g.slug}`),
           })),
         },
       ]),
@@ -45,6 +51,8 @@ export const Route = createFileRoute("/glossary/")({
 });
 
 function GlossaryIndex() {
+  const { q } = Route.useSearch();
+
   return (
     <SiteShell>
       <div className="mx-auto max-w-6xl px-4 py-14">
@@ -55,7 +63,7 @@ function GlossaryIndex() {
         </p>
 
         <div className="mt-8">
-          <GlossaryIndexView />
+          <GlossaryIndexView initialQuery={q ?? ""} />
         </div>
       </div>
     </SiteShell>

@@ -1,7 +1,8 @@
-import { site } from "@/data/site";
+import { site, type Author } from "@/data/site";
 
 export const SITE_URL = `https://${site.domain}`;
 export const OG_IMAGE = `${SITE_URL}/og-default.png`;
+export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 
 /** Default robots directive for indexable pages (Google-friendly). */
 export const ROBOTS_INDEX =
@@ -10,10 +11,20 @@ export const ROBOTS_INDEX =
 /** Robots directive for pages that must not appear in search results. */
 export const ROBOTS_NOINDEX = "noindex, nofollow";
 
+/** Canonical URL with trailing slash on page paths (matches Cloudflare redirect behavior). */
 export function absoluteUrl(path: string): string {
   if (!path || path === "/") return `${SITE_URL}/`;
-  const normalized = path.startsWith("/") ? path : `/${path}`;
-  return `${SITE_URL}${normalized}`;
+
+  const [pathname, search = ""] = path.split("?");
+  let normalized = pathname.startsWith("/") ? pathname : `/${pathname}`;
+  normalized = normalized.replace(/\/+$/, "");
+
+  const suffix = search ? `?${search}` : "";
+  if (/\.[a-z0-9]+$/i.test(normalized)) {
+    return `${SITE_URL}${normalized}${suffix}`;
+  }
+
+  return `${SITE_URL}${normalized}/${suffix}`;
 }
 
 interface PageSeoOptions {
@@ -78,13 +89,71 @@ export function jsonLdScript(data: Record<string, unknown> | Record<string, unkn
   };
 }
 
+export const organizationRef = { "@id": ORGANIZATION_ID };
+
 export const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": ORGANIZATION_ID,
   name: site.name,
-  url: SITE_URL,
+  url: absoluteUrl("/"),
+  logo: {
+    "@type": "ImageObject",
+    url: OG_IMAGE,
+    width: 1200,
+    height: 630,
+  },
   description: site.description,
+  email: site.contactEmail,
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "editorial",
+    email: site.contactEmail,
+    availableLanguage: ["English"],
+  },
+  knowsAbout: [
+    "Personal finance",
+    "Mortgage lending",
+    "Consumer credit",
+    "Debt management",
+    "Loan calculators",
+  ],
 };
+
+export function websiteSchema(description: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE_URL}/#website`,
+    name: site.name,
+    url: absoluteUrl("/"),
+    description,
+    publisher: organizationRef,
+    potentialAction: {
+      "@type": "SearchAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: `${absoluteUrl("/glossary")}?q={search_term_string}`,
+      },
+      "query-input": "required name=search_term_string",
+    },
+  };
+}
+
+export function itemListSchema(name: string, items: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    numberOfItems: items.length,
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      url: absoluteUrl(item.path),
+    })),
+  };
+}
 
 export function breadcrumbSchema(items: { name: string; path: string }[]) {
   return {
@@ -99,11 +168,28 @@ export function breadcrumbSchema(items: { name: string; path: string }[]) {
   };
 }
 
+export function authorPersonSchema(author: Author) {
+  return {
+    "@type": "Person",
+    "@id": absoluteUrl(`/authors/${author.slug}`),
+    name: author.name,
+    jobTitle: author.role,
+    description: author.bio,
+    url: absoluteUrl(`/authors/${author.slug}`),
+    worksFor: organizationRef,
+    knowsAbout: author.credentials
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean),
+  };
+}
+
 export function personSchema(name: string, jobTitle: string) {
   return {
     "@type": "Person",
     name,
     jobTitle,
+    worksFor: organizationRef,
   };
 }
 

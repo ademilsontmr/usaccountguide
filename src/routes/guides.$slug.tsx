@@ -10,9 +10,9 @@ import {
   breadcrumbSchema,
   jsonLdScript,
   NOT_FOUND_SEO,
-  organizationSchema,
+  authorPersonSchema,
+  organizationRef,
   pageSeo,
-  personSchema,
 } from "@/lib/seo";
 import { pageOgImage } from "@/lib/og-image";
 
@@ -46,9 +46,9 @@ export const Route = createFileRoute("/guides/$slug")({
         image: pageOgImage(path),
         datePublished: loaderData.published,
         dateModified: loaderData.updated,
-        author: author ? personSchema(author.name, author.role) : undefined,
-        reviewedBy: reviewer ? personSchema(reviewer.name, reviewer.role) : undefined,
-        publisher: organizationSchema,
+        author: author ? authorPersonSchema(author) : undefined,
+        reviewedBy: reviewer ? authorPersonSchema(reviewer) : undefined,
+        publisher: organizationRef,
         mainEntityOfPage: absoluteUrl(path),
       },
       breadcrumbSchema([

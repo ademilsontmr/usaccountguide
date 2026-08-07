@@ -8,7 +8,7 @@ import { guides } from "@/data/guides";
 import { glossary } from "@/data/glossary";
 import { scenarios } from "@/data/scenarios";
 import { site, trustSignals } from "@/data/site";
-import { absoluteUrl, jsonLdScript, organizationSchema, pageSeo } from "@/lib/seo";
+import { jsonLdScript, organizationSchema, pageSeo, websiteSchema } from "@/lib/seo";
 
 const TITLE = "LoanWise365 — Loan & Financial Calculators You Can Trust";
 const DESC =
@@ -26,17 +26,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     ...pageSeo({ title: TITLE, description: DESC, path: "/", keywords: KEYWORDS }),
     scripts: [
-      jsonLdScript([
-        {
-          "@context": "https://schema.org",
-          "@type": "WebSite",
-          name: site.name,
-          url: absoluteUrl("/"),
-          description: DESC,
-          publisher: organizationSchema,
-        },
-        organizationSchema,
-      ]),
+      jsonLdScript([websiteSchema(DESC), organizationSchema]),
     ],
   }),
   component: Index,

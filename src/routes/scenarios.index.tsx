@@ -7,7 +7,7 @@ import {
   scenariosByKind,
   type ScenarioKind,
 } from "@/data/scenarios";
-import { jsonLdScript, pageSeo } from "@/lib/seo";
+import { absoluteUrl, itemListSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 
 const TITLE = "Loan Payment Scenarios — Pre-Calculated US Finance Examples | LoanWise365";
 const DESC =
@@ -28,14 +28,20 @@ export const Route = createFileRoute("/scenarios/")({
       ],
     }),
     scripts: [
-      jsonLdScript({
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: "Loan Payment Scenarios",
-        description: DESC,
-        url: "https://loanwise365.com/scenarios",
-        numberOfItems: scenarios.length,
-      }),
+      jsonLdScript([
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          name: "Loan Payment Scenarios",
+          description: DESC,
+          url: absoluteUrl("/scenarios"),
+          numberOfItems: scenarios.length,
+        },
+        itemListSchema(
+          "Loan Payment Scenarios",
+          scenarios.map((s) => ({ name: s.title, path: `/scenarios/${s.slug}` })),
+        ),
+      ]),
     ],
   }),
   component: ScenariosIndex,

@@ -8,13 +8,14 @@ import {
   isCategoryId,
 } from "@/data/calculators";
 import { guideBySlug } from "@/data/guides";
-import { authors } from "@/data/site";
+import { authorBySlug } from "@/data/site";
 import {
   absoluteUrl,
+  authorPersonSchema,
   breadcrumbSchema,
   jsonLdScript,
   NOT_FOUND_SEO,
-  organizationSchema,
+  organizationRef,
   pageSeo,
 } from "@/lib/seo";
 import { pageOgImage } from "@/lib/og-image";
@@ -52,7 +53,7 @@ export const Route = createFileRoute("/calculators/$slug")({
           name: category.title,
           description: category.description,
           url: absoluteUrl(path),
-          publisher: organizationSchema,
+          publisher: organizationRef,
         },
         breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -85,6 +86,7 @@ export const Route = createFileRoute("/calculators/$slug")({
     }
 
     const calc = calculatorBySlug(params.slug);
+    const reviewer = authorBySlug("elena-marsh")!;
     const title = `${loaderData.name} — Free & Expert Reviewed | LoanWise365`;
     const schemas: Record<string, unknown>[] = [
       {
@@ -96,7 +98,8 @@ export const Route = createFileRoute("/calculators/$slug")({
         operatingSystem: "Web",
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
         description: loaderData.description,
-        publisher: organizationSchema,
+        publisher: organizationRef,
+        author: authorPersonSchema(reviewer),
       },
       breadcrumbSchema([
         { name: "Home", path: "/" },
