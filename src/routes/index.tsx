@@ -12,10 +12,18 @@ import { absoluteUrl, jsonLdScript, organizationSchema, pageSeo } from "@/lib/se
 const TITLE = "LoanWise365 — Loan & Financial Calculators You Can Trust";
 const DESC =
   "Free, expert-reviewed loan and financial calculators with full amortization schedules, plain-English guides and a complete borrowing glossary.";
+const KEYWORDS = [
+  "loan calculator",
+  "financial calculator",
+  "mortgage calculator",
+  "debt calculator",
+  "loanwise365",
+  "free loan calculator",
+];
 
 export const Route = createFileRoute("/")({
   head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/" }),
+    ...pageSeo({ title: TITLE, description: DESC, path: "/", keywords: KEYWORDS }),
     scripts: [
       jsonLdScript([
         {

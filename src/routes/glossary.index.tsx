@@ -6,10 +6,18 @@ import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 const TITLE = "Financial Glossary — Loan & Credit Terms Explained | LoanWise365";
 const DESC =
   "In-depth definitions of borrowing terms: APR, APY, PMI, LTV, DTI, amortization and more — with examples, FAQs and calculator links.";
+const KEYWORDS = [
+  "financial glossary",
+  "loan terms",
+  "credit definitions",
+  "APR definition",
+  "mortgage glossary",
+  "borrowing terminology",
+];
 
 export const Route = createFileRoute("/glossary/")({
   head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/glossary" }),
+    ...pageSeo({ title: TITLE, description: DESC, path: "/glossary", keywords: KEYWORDS }),
     scripts: [
       jsonLdScript(
         breadcrumbSchema([

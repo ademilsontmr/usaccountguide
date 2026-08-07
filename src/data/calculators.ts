@@ -135,6 +135,7 @@ export const categories: {
   icon: string;
   title: string;
   description: string;
+  keywords: string[];
   intro: string[];
   faqs: FAQ[];
 }[] = [
@@ -146,6 +147,13 @@ export const categories: {
     title: "Loan Calculators — Payments, Interest & Amortization",
     description:
       "Free loan calculators for personal and general-purpose borrowing. Model payments, total interest, amortization schedules and early payoff scenarios.",
+    keywords: [
+      "loan calculators",
+      "personal loan calculator",
+      "loan payment calculator",
+      "amortization calculator",
+      "borrowing calculator",
+    ],
     intro: [
       "Whether you are comparing a personal loan, estimating a consolidation offer or checking what a fixed rate actually costs over time, the numbers matter more than the headline APR. Our loan calculators use standard amortization maths — the same formulas lenders use — so you can see monthly payment, total interest and a full payment schedule before you apply.",
       "Every calculator in this category includes live results, CSV export, published formulas and expert-reviewed methodology. Adjust amount, rate and term and watch how small changes in rate or term length compound into thousands of dollars over the life of the loan.",
@@ -169,6 +177,13 @@ export const categories: {
     title: "Mortgage & Home Calculators — Affordability, Payments & Equity",
     description:
       "Mortgage payment, affordability, refinancing, HELOC and home equity calculators with amortization schedules and total interest breakdowns.",
+    keywords: [
+      "mortgage calculators",
+      "home loan calculator",
+      "mortgage payment calculator",
+      "affordability calculator",
+      "refinance calculator",
+    ],
     intro: [
       "Buying or refinancing a home is usually the largest financial decision most people make. Mortgage calculators help you translate rate quotes and listing prices into a monthly payment you can actually sustain — and show how much of that payment builds equity versus interest over 15 or 30 years.",
       "Use these tools to stress-test down payments, compare refinance break-even points, estimate HELOC payments and check whether a home fits your debt-to-income ratio before you get pre-approved.",
@@ -192,6 +207,13 @@ export const categories: {
     title: "Auto Loan Calculators — Car Payments & Total Cost",
     description:
       "Auto loan payment calculators with trade-in, tax and total cost of ownership estimates for new and used vehicle financing.",
+    keywords: [
+      "auto loan calculator",
+      "car payment calculator",
+      "car finance calculator",
+      "vehicle loan calculator",
+      "auto loan payment",
+    ],
     intro: [
       "Dealer financing often focuses on the monthly payment, not the total cost. Auto loan calculators reveal what you will actually pay over the full term — including how a longer loan lowers the payment but raises total interest.",
       "Model trade-in value, sales tax and down payment together so you can compare dealer offers with credit union or bank pre-approval on equal terms.",
@@ -215,6 +237,13 @@ export const categories: {
     title: "Student Loan Calculators — Repayment & Monthly Payments",
     description:
       "Student loan payment and repayment calculators. Estimate monthly payments, total interest and payoff timelines for education debt.",
+    keywords: [
+      "student loan calculator",
+      "student loan repayment",
+      "education debt calculator",
+      "student loan payment",
+      "college loan calculator",
+    ],
     intro: [
       "Student loans often have long repayment windows and multiple servicers, which makes the true cost easy to underestimate. These calculators show how standard fixed-rate repayment behaves over 10, 15 or 20 years.",
       "Use them to plan extra payments, compare refinance scenarios and understand how interest accrues on your remaining balance each month.",
@@ -238,6 +267,13 @@ export const categories: {
     title: "Business Loan Calculators — Commercial Payments & Cash Flow",
     description:
       "Business loan payment calculators for term loans and commercial borrowing. Model monthly payments, total cost and cash-flow impact.",
+    keywords: [
+      "business loan calculator",
+      "commercial loan calculator",
+      "small business loan payment",
+      "SBA loan calculator",
+      "business financing calculator",
+    ],
     intro: [
       "Commercial loans affect cash flow directly — a payment that looks manageable on paper can strain operations in a slow quarter. Business loan calculators translate rate, term and amount into a fixed monthly obligation you can compare against projected revenue.",
       "Review total interest and the amortization schedule before signing, especially when a lender offers a longer term to reduce the payment.",
@@ -261,6 +297,13 @@ export const categories: {
     title: "Debt Payoff Calculators — Snowball, Avalanche & Consolidation",
     description:
       "Debt payoff, consolidation and snowball vs avalanche calculators. Compare strategies and estimate time to become debt-free.",
+    keywords: [
+      "debt payoff calculator",
+      "debt consolidation calculator",
+      "debt snowball calculator",
+      "debt avalanche calculator",
+      "pay off debt calculator",
+    ],
     intro: [
       "Paying off debt is as much strategy as maths. Snowball prioritizes smallest balances for motivation; avalanche targets highest rates for minimum total interest. Consolidation can simplify payments but only saves money when the new rate is genuinely lower.",
       "These calculators let you model each approach with your actual balances and rates — so you pick a plan based on numbers, not rules of thumb.",
@@ -284,6 +327,13 @@ export const categories: {
     title: "Interest & APR Calculators — Simple, Compound & True Cost",
     description:
       "APR, simple interest, compound interest and rate comparison calculators. Understand the true cost of borrowing and saving.",
+    keywords: [
+      "interest calculator",
+      "APR calculator",
+      "compound interest calculator",
+      "simple interest calculator",
+      "annual percentage rate",
+    ],
     intro: [
       "Interest is the price of money over time — but simple interest, compound interest and APR measure it differently. Confusing them leads to bad comparisons, especially on savings products versus loans.",
       "Use these calculators to convert between rate types, see compounding frequency effects and calculate APR when fees are bundled into a loan offer.",

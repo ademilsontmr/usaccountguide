@@ -5,10 +5,18 @@ import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 
 const TITLE = "Financial Guides — Borrowing Explained | LoanWise365";
 const DESC = "Expert-reviewed guides on loan interest, APR, mortgages, credit scores and debt payoff strategy.";
+const KEYWORDS = [
+  "financial guides",
+  "loan guides",
+  "borrowing explained",
+  "mortgage guide",
+  "debt payoff guide",
+  "personal finance education",
+];
 
 export const Route = createFileRoute("/guides/")({
   head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/guides" }),
+    ...pageSeo({ title: TITLE, description: DESC, path: "/guides", keywords: KEYWORDS }),
     scripts: [
       jsonLdScript(
         breadcrumbSchema([

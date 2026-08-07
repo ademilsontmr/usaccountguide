@@ -7,10 +7,18 @@ import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 const TITLE = "All Loan & Financial Calculators — LoanWise365";
 const DESC =
   "Browse every LoanWise365 calculator: loans, mortgages, auto finance, student debt, business lending, debt payoff and interest.";
+const KEYWORDS = [
+  "loan calculators",
+  "financial calculators",
+  "free calculators",
+  "mortgage calculator",
+  "debt calculator",
+  "borrowing tools",
+];
 
 export const Route = createFileRoute("/calculators/")({
   head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/calculators" }),
+    ...pageSeo({ title: TITLE, description: DESC, path: "/calculators", keywords: KEYWORDS }),
     scripts: [
       jsonLdScript(
         breadcrumbSchema([

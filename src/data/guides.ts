@@ -3,6 +3,7 @@ export interface Guide {
   title: string;
   excerpt: string;
   category: string;
+  keywords: string[];
   readTime: string;
   author: string;
   reviewer: string;
@@ -22,6 +23,13 @@ export const guides: Guide[] = [
     excerpt:
       "Why your first payment is mostly interest, how amortization front-loads lender profit, and what that means for overpayments.",
     category: "Fundamentals",
+    keywords: [
+      "how loan interest works",
+      "loan interest explained",
+      "amortization interest",
+      "why payments are mostly interest",
+      "loan overpayment",
+    ],
     readTime: "7 min",
     author: "elena-marsh",
     reviewer: "daniel-okafor",
@@ -83,6 +91,13 @@ export const guides: Guide[] = [
     excerpt:
       "Two loans quoted at the same rate can cost thousands apart. Here is how to read the number that actually matters.",
     category: "Rates",
+    keywords: [
+      "APR vs interest rate",
+      "APR explained",
+      "interest rate vs APR",
+      "true cost of borrowing",
+      "loan fees APR",
+    ],
     readTime: "6 min",
     author: "elena-marsh",
     reviewer: "priya-raman",
@@ -133,6 +148,13 @@ export const guides: Guide[] = [
     excerpt:
       "One method is mathematically cheaper. The other is finished more often. Here is how to choose between them honestly.",
     category: "Debt",
+    keywords: [
+      "debt snowball vs avalanche",
+      "debt payoff strategy",
+      "snowball method",
+      "avalanche method",
+      "pay off debt faster",
+    ],
     readTime: "8 min",
     author: "priya-raman",
     reviewer: "elena-marsh",
@@ -192,6 +214,13 @@ export const guides: Guide[] = [
     excerpt:
       "Deposit, DTI, PITI and PMI explained in order, with the numbers lenders actually test you against.",
     category: "Mortgage",
+    keywords: [
+      "first time home buyer guide",
+      "first mortgage guide",
+      "home buying checklist",
+      "DTI mortgage",
+      "PMI down payment",
+    ],
     readTime: "10 min",
     author: "daniel-okafor",
     reviewer: "elena-marsh",
@@ -249,6 +278,13 @@ export const guides: Guide[] = [
     excerpt:
       "The gap between a 640 and a 760 score, translated into monthly payments and lifetime interest.",
     category: "Credit",
+    keywords: [
+      "credit score borrowing costs",
+      "credit score loan rates",
+      "FICO score mortgage",
+      "credit score interest rate",
+      "improve credit before loan",
+    ],
     readTime: "6 min",
     author: "priya-raman",
     reviewer: "daniel-okafor",

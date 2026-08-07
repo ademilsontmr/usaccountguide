@@ -6,10 +6,11 @@ import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 const TITLE = "Privacy Policy | LoanWise365";
 const DESC =
   "How LoanWise365 collects, uses and protects your information. We do not sell personal data or require accounts to use our calculators.";
+const KEYWORDS = ["privacy policy", "loanwise365 privacy", "data protection", "calculator privacy"];
 
 export const Route = createFileRoute("/privacy")({
   head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/privacy" }),
+    ...pageSeo({ title: TITLE, description: DESC, path: "/privacy", keywords: KEYWORDS }),
     scripts: [
       jsonLdScript(
         breadcrumbSchema([

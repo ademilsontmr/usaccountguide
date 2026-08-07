@@ -78,6 +78,7 @@ export const Route = createFileRoute("/calculators/$slug")({
           title: `${category.title} | LoanWise365`,
           description: category.description,
           path,
+          keywords: category.keywords,
         }),
         scripts: [jsonLdScript(schemas)],
       };
@@ -121,6 +122,7 @@ export const Route = createFileRoute("/calculators/$slug")({
         title,
         description: loaderData.description,
         path,
+        keywords: calc.keywords,
         ogImage: pageOgImage(path),
       }),
       scripts: [jsonLdScript(schemas)],

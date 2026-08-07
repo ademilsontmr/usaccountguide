@@ -3,6 +3,13 @@ import { site } from "@/data/site";
 export const SITE_URL = `https://${site.domain}`;
 export const OG_IMAGE = `${SITE_URL}/og-default.png`;
 
+/** Default robots directive for indexable pages (Google-friendly). */
+export const ROBOTS_INDEX =
+  "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
+
+/** Robots directive for pages that must not appear in search results. */
+export const ROBOTS_NOINDEX = "noindex, nofollow";
+
 export function absoluteUrl(path: string): string {
   if (!path || path === "/") return `${SITE_URL}/`;
   const normalized = path.startsWith("/") ? path : `/${path}`;
@@ -13,15 +20,21 @@ interface PageSeoOptions {
   title: string;
   description: string;
   path: string;
+  keywords?: string[];
   ogType?: "website" | "article";
   ogImage?: string;
   noindex?: boolean;
+}
+
+export function formatKeywords(keywords: string[]): string {
+  return keywords.join(", ");
 }
 
 export function pageSeo({
   title,
   description,
   path,
+  keywords,
   ogType = "website",
   ogImage = OG_IMAGE,
   noindex = false,
@@ -32,6 +45,7 @@ export function pageSeo({
     meta: [
       { title },
       { name: "description", content: description },
+      ...(keywords?.length ? [{ name: "keywords", content: formatKeywords(keywords) }] : []),
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: ogType },
@@ -43,7 +57,15 @@ export function pageSeo({
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
       { name: "twitter:image", content: ogImage },
-      ...(noindex ? [{ name: "robots", content: "noindex, nofollow" as const }] : []),
+      ...(noindex
+        ? [
+            { name: "robots", content: ROBOTS_NOINDEX },
+            { name: "googlebot", content: ROBOTS_NOINDEX },
+          ]
+        : [
+            { name: "robots", content: ROBOTS_INDEX },
+            { name: "googlebot", content: ROBOTS_INDEX },
+          ]),
     ],
     links: [{ rel: "canonical", href: url }],
   };

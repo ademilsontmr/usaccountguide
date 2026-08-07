@@ -7,10 +7,16 @@ import { breadcrumbSchema, jsonLdScript, organizationSchema, pageSeo } from "@/l
 const TITLE = "Contact LoanWise365 — Editorial & Feedback";
 const DESC =
   "Get in touch with the LoanWise365 editorial team for corrections, methodology questions or general feedback.";
+const KEYWORDS = [
+  "contact loanwise365",
+  "editorial feedback",
+  "calculator correction",
+  "financial content contact",
+];
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/contact" }),
+    ...pageSeo({ title: TITLE, description: DESC, path: "/contact", keywords: KEYWORDS }),
     scripts: [
       jsonLdScript([
         organizationSchema,

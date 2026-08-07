@@ -16,6 +16,7 @@ export interface GlossaryTerm {
   definition: string;
   category: string;
   updated: string;
+  keywords: string[];
   related: string[];
   calculators: string[];
   sections: GlossarySection[];
@@ -26,7 +27,35 @@ export interface GlossaryTerm {
 
 const UPDATED = "2026-08-07";
 
-export const glossary: GlossaryTerm[] = [
+const GLOSSARY_KEYWORDS: Record<string, string[]> = {
+  apr: ["APR", "annual percentage rate", "loan APR", "borrowing cost", "APR vs interest rate"],
+  apy: ["APY", "annual percentage yield", "savings APY", "compound interest savings", "deposit yield"],
+  principal: ["loan principal", "principal balance", "principal vs interest", "outstanding principal"],
+  interest: ["loan interest", "interest rate", "compound interest", "simple interest", "cost of borrowing"],
+  pmi: ["PMI", "private mortgage insurance", "mortgage insurance", "remove PMI", "80 percent LTV"],
+  "origination-fee": ["origination fee", "loan origination fee", "lender fees", "upfront loan fees"],
+  debt: ["debt definition", "consumer debt", "secured debt", "unsecured debt", "debt management"],
+  "credit-score": ["credit score", "FICO score", "credit rating", "creditworthiness", "loan credit score"],
+  "debt-to-income": ["debt to income ratio", "DTI ratio", "DTI calculator", "mortgage DTI limit"],
+  "loan-to-value": ["loan to value", "LTV ratio", "mortgage LTV", "home equity ratio"],
+  refinancing: ["loan refinancing", "refinance mortgage", "refinance break even", "rate and term refinance"],
+  amortization: ["loan amortization", "amortization schedule", "amortizing loan", "principal and interest"],
+  collateral: ["loan collateral", "secured loan", "collateral asset", "repossession foreclosure"],
+  "fixed-rate": ["fixed rate loan", "fixed interest rate", "fixed mortgage rate", "rate lock"],
+  "variable-rate": ["variable rate loan", "adjustable rate", "ARM mortgage", "floating interest rate"],
+  "balloon-payment": ["balloon payment", "balloon loan", "lump sum loan payment", "balloon maturity"],
+  default: ["loan default", "debt default", "loan delinquency", "foreclosure repossession"],
+  equity: ["home equity", "equity definition", "property equity", "home value minus mortgage"],
+};
+
+function attachKeywords(term: Omit<GlossaryTerm, "keywords">): GlossaryTerm {
+  return {
+    ...term,
+    keywords: GLOSSARY_KEYWORDS[term.slug] ?? [term.term, term.short, `${term.term} definition`],
+  };
+}
+
+const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
   {
     slug: "apr",
     term: "APR",
@@ -1065,6 +1094,8 @@ export const glossary: GlossaryTerm[] = [
     ],
   },
 ];
+
+export const glossary: GlossaryTerm[] = glossaryEntries.map(attachKeywords);
 
 export const glossaryBySlug = (slug: string) => glossary.find((g) => g.slug === slug);
 

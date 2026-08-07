@@ -6,10 +6,11 @@ import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 const TITLE = "Disclaimer | LoanWise365";
 const DESC =
   "Important disclaimer: LoanWise365 provides educational information only, not financial, legal or tax advice.";
+const KEYWORDS = ["financial disclaimer", "not financial advice", "loanwise365 disclaimer", "calculator disclaimer"];
 
 export const Route = createFileRoute("/disclaimer")({
   head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/disclaimer" }),
+    ...pageSeo({ title: TITLE, description: DESC, path: "/disclaimer", keywords: KEYWORDS }),
     scripts: [
       jsonLdScript(
         breadcrumbSchema([

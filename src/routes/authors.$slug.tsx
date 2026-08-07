@@ -25,7 +25,18 @@ export const Route = createFileRoute("/authors/$slug")({
     const author = authorBySlug(params.slug)!;
 
     return {
-      ...pageSeo({ title, description: loaderData.bio, path }),
+      ...pageSeo({
+        title,
+        description: loaderData.bio,
+        path,
+        keywords: [
+          author.name,
+          author.role,
+          "loanwise365 expert",
+          "financial analyst",
+          author.credentials.split(",")[0]?.trim() ?? "loan expert",
+        ],
+      }),
       scripts: [
         jsonLdScript([
           {

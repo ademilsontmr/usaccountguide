@@ -6,10 +6,16 @@ import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 const TITLE = "Affiliate Disclosure | LoanWise365";
 const DESC =
   "How LoanWise365 handles affiliate relationships, sponsored links and editorial independence.";
+const KEYWORDS = [
+  "affiliate disclosure",
+  "editorial independence",
+  "sponsored links disclosure",
+  "loanwise365 affiliates",
+];
 
 export const Route = createFileRoute("/affiliate-disclosure")({
   head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/affiliate-disclosure" }),
+    ...pageSeo({ title: TITLE, description: DESC, path: "/affiliate-disclosure", keywords: KEYWORDS }),
     scripts: [
       jsonLdScript(
         breadcrumbSchema([

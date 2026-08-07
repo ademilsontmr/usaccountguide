@@ -73,6 +73,7 @@ export const Route = createFileRoute("/guides/$slug")({
         title,
         description: loaderData.excerpt,
         path,
+        keywords: guide?.keywords,
         ogType: "article",
         ogImage: pageOgImage(path),
       }),

@@ -6,10 +6,17 @@ import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 const TITLE = "Our Financial Experts — LoanWise365 Editorial Team";
 const DESC =
   "Meet the credentialed analysts and editors who review every LoanWise365 calculator, guide and glossary entry.";
+const KEYWORDS = [
+  "financial experts",
+  "loan analysts",
+  "editorial team",
+  "loanwise365 authors",
+  "calculator reviewers",
+];
 
 export const Route = createFileRoute("/authors/")({
   head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/authors" }),
+    ...pageSeo({ title: TITLE, description: DESC, path: "/authors", keywords: KEYWORDS }),
     scripts: [
       jsonLdScript(
         breadcrumbSchema([

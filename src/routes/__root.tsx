@@ -11,7 +11,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { pageSeo } from "../lib/seo";
+import { ROBOTS_INDEX } from "../lib/seo";
 import { site } from "../data/site";
 import { NotFoundPage } from "../components/not-found-page";
 import { SiteShell } from "../components/site-shell";
@@ -58,26 +58,20 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   );
 }
 
-const ROOT_SEO = pageSeo({
-  title: `${site.name} — Loan & Financial Calculators You Can Trust`,
-  description: site.description,
-  path: "/",
-});
-
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      ...ROOT_SEO.meta,
       { name: "author", content: site.name },
+      { name: "robots", content: ROBOTS_INDEX },
+      { name: "googlebot", content: ROBOTS_INDEX },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
-      ...ROOT_SEO.links,
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "icon", href: "/favicon.ico", sizes: "any" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
