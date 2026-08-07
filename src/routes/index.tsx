@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { calculators, categories } from "@/data/calculators";
 import { guides } from "@/data/guides";
 import { glossary } from "@/data/glossary";
+import { scenarios } from "@/data/scenarios";
 import { site, trustSignals } from "@/data/site";
 import { absoluteUrl, jsonLdScript, organizationSchema, pageSeo } from "@/lib/seo";
 
@@ -85,8 +86,13 @@ function Index() {
             </Link>
           ))}
         </div>
-        <div className="mt-8">
-          <Button asChild variant="outline"><Link to="/calculators">Browse all {calculators.length} calculators</Link></Button>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Button asChild variant="outline">
+            <Link to="/calculators">Browse all {calculators.length} calculators</Link>
+          </Button>
+          <Button asChild variant="outline">
+            <Link to="/scenarios">{scenarios.length} payment scenarios</Link>
+          </Button>
         </div>
       </section>
 

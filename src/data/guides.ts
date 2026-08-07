@@ -14,6 +14,7 @@ export interface Guide {
   sources: string[];
   calculators: string[];
   related: string[];
+  terms?: string[];
 }
 
 export const guides: Guide[] = [
@@ -40,7 +41,7 @@ export const guides: Guide[] = [
         id: "the-balance-rule",
         heading: "Interest is charged on the balance, not the loan",
         body: [
-          "The single most useful fact about borrowing is that interest accrues on what you currently owe, not on what you originally borrowed. Each month the lender multiplies your outstanding balance by one-twelfth of the annual rate, and that figure is deducted from your payment before anything reduces the debt.",
+          "The single most useful fact about borrowing is that interest accrues on what you currently owe, not on what you originally borrowed. Each month the lender multiplies your outstanding [[principal|/glossary/principal]] by one-twelfth of the annual rate, and that figure is deducted from your payment before anything reduces the debt.",
           "This is why the same rate can feel wildly different on two loans. A short term drives the balance down fast, so little interest accumulates. A long term keeps the balance high for years, and the interest compounds accordingly.",
         ],
       },
@@ -48,8 +49,8 @@ export const guides: Guide[] = [
         id: "front-loading",
         heading: "Why early payments are mostly interest",
         body: [
-          "Amortization produces one level payment for the whole term. Because the balance is highest at the start, the interest portion is also highest at the start — on a typical 30-year mortgage, roughly three quarters of the first year's payments go to the lender rather than to your equity.",
-          "The split flips slowly. Most borrowers do not cross the point where more than half of each payment reduces principal until well past the loan's midpoint.",
+          "[[Amortization|/glossary/amortization]] produces one level payment for the whole term. Because the balance is highest at the start, the interest portion is also highest at the start — on a typical 30-year mortgage, roughly three quarters of the first year's payments go to the lender rather than to your equity.",
+          "The split flips slowly. Most borrowers do not cross the point where more than half of each payment reduces principal until well past the loan's midpoint. Use our [[extra payment calculator|/calculators/extra-payment-calculator]] to see how overpayments change this curve.",
         ],
       },
       {
@@ -57,7 +58,7 @@ export const guides: Guide[] = [
         heading: "The overpayment multiplier",
         body: [
           "Because an extra payment goes entirely to principal, it removes every future interest charge that portion of the balance would have generated. A single $1,000 overpayment in year one of a 30-year loan at 6.25% avoids roughly $5,300 of interest.",
-          "The same $1,000 paid in year twenty avoids only a few hundred dollars. Timing, not size, is the dominant variable.",
+          "The same $1,000 paid in year twenty avoids only a few hundred dollars. Timing, not size, is the dominant variable — see [[How Loan Interest Actually Works|/guides/how-loan-interest-works]] for the full breakdown.",
         ],
       },
       {
@@ -84,6 +85,7 @@ export const guides: Guide[] = [
     ],
     calculators: ["loan-calculator", "extra-payment-calculator", "mortgage-calculator"],
     related: ["apr-vs-interest-rate", "debt-snowball-vs-avalanche"],
+    terms: ["amortization", "principal", "interest"],
   },
   {
     slug: "apr-vs-interest-rate",
@@ -108,7 +110,7 @@ export const guides: Guide[] = [
         id: "definitions",
         heading: "What each number measures",
         body: [
-          "The interest rate prices the money you borrow. The APR prices the whole transaction: the rate plus mandatory fees, expressed as an annualised percentage. Where there are no fees, the two are identical. Where fees exist, the APR is always higher.",
+          "The interest rate prices the money you borrow. The [[APR|/glossary/apr]] prices the whole transaction: the rate plus mandatory fees, expressed as an annualised percentage. Where there are no fees, the two are identical. Where fees exist, the APR is always higher.",
         ],
       },
       {
@@ -116,14 +118,14 @@ export const guides: Guide[] = [
         heading: "Why the gap matters",
         body: [
           "Lenders compete on the headline rate because it is the number borrowers shop on. Fees are where margin hides. A 6.00% loan with $6,000 of closing costs can be more expensive than a 6.35% loan with none.",
-          "APR normalises this, which is why regulators mandate its disclosure. It is the only rate figure designed for direct comparison.",
+          "APR normalises this, which is why regulators mandate its disclosure. It is the only rate figure designed for direct comparison — model it with our [[APR calculator|/calculators/apr-calculator]] or [[loan comparison calculator|/calculators/loan-comparison-calculator]].",
         ],
       },
       {
         id: "limits",
         heading: "Where APR breaks down",
         body: [
-          "APR assumes you hold the loan for the full term. If you expect to sell, refinance or repay early, up-front fees are amortized over a much shorter period and your true cost is higher than the disclosed APR.",
+          "APR assumes you hold the loan for the full term. If you expect to sell, [[refinance|/glossary/refinancing]] or repay early, up-front fees are amortized over a much shorter period and your true cost is higher than the disclosed APR.",
           "For short holding periods, compare the total of payments plus fees at your expected exit date instead.",
         ],
       },
@@ -141,6 +143,7 @@ export const guides: Guide[] = [
     sources: ["Truth in Lending Act (Regulation Z) disclosure requirements"],
     calculators: ["apr-calculator", "loan-comparison-calculator", "personal-loan-calculator"],
     related: ["how-loan-interest-works", "credit-score-and-borrowing-costs"],
+    terms: ["apr", "interest", "origination-fee"],
   },
   {
     slug: "debt-snowball-vs-avalanche",
@@ -165,8 +168,8 @@ export const guides: Guide[] = [
         id: "methods",
         heading: "The two methods",
         body: [
-          "Both methods pay minimums on everything and direct all spare cash at one target debt. The avalanche targets the highest interest rate first. The snowball targets the smallest balance first.",
-          "When a debt clears, its payment rolls into the next target, which is why both accelerate over time.",
+          "Both methods pay minimums on everything and direct all spare cash at one target debt. The avalanche targets the highest [[interest|/glossary/interest]] rate first. The snowball targets the smallest balance first.",
+          "When a debt clears, its payment rolls into the next target, which is why both accelerate over time. Model either strategy with our [[debt payoff calculator|/calculators/debt-payoff-calculator]].",
         ],
       },
       {
@@ -207,6 +210,7 @@ export const guides: Guide[] = [
     sources: ["Journal of Consumer Research — debt repayment and motivation", "Consumer Financial Protection Bureau"],
     calculators: ["debt-payoff-calculator", "debt-consolidation-calculator", "debt-to-income-calculator"],
     related: ["how-loan-interest-works", "credit-score-and-borrowing-costs"],
+    terms: ["debt", "interest"],
   },
   {
     slug: "first-time-buyer-mortgage-guide",
@@ -232,14 +236,14 @@ export const guides: Guide[] = [
         heading: "Start with the payment, not the price",
         body: [
           "Lenders qualify you on the total monthly obligation — principal, interest, taxes and insurance — as a share of gross income. Work backwards from a payment you can sustain rather than forwards from a house price you like.",
-          "A useful discipline: cap total housing costs at 28% of gross income even if the lender permits more.",
+          "A useful discipline: cap total housing costs at 28% of gross income even if the lender permits more. Check your ratio with our [[affordability calculator|/calculators/affordability-calculator]] and [[debt-to-income calculator|/calculators/debt-to-income-calculator]].",
         ],
       },
       {
         id: "deposit",
         heading: "How much deposit you really need",
         body: [
-          "Twenty percent avoids private mortgage insurance and usually unlocks better rate bands. Below that, PMI adds roughly 0.3–1.5% of the balance annually until you amortize back to 80% loan-to-value.",
+          "Twenty percent avoids [[PMI|/glossary/pmi]] and usually unlocks better rate bands. Below that, PMI adds roughly 0.3–1.5% of the balance annually until you amortize back to 80% [[loan-to-value|/glossary/loan-to-value]].",
           "Do not drain your emergency fund to reach 20%. Owning a home creates new unavoidable costs, and being illiquid on completion day is a worse position than paying PMI for two years.",
         ],
       },
@@ -247,7 +251,7 @@ export const guides: Guide[] = [
         id: "dti",
         heading: "Clear consumer debt before you apply",
         body: [
-          "Every $100 of monthly debt payment removed frees roughly $15,000–$17,000 of mortgage borrowing capacity at current rates. Paying off a small car loan entirely can matter more than a larger deposit.",
+          "Every $100 of monthly debt payment removed frees roughly $15,000–$17,000 of mortgage borrowing capacity at current rates. Paying off a small car loan entirely can matter more than a larger deposit — see [[debt-to-income ratio|/glossary/debt-to-income]] for how lenders measure this.",
         ],
       },
       {
@@ -271,6 +275,7 @@ export const guides: Guide[] = [
     sources: ["Consumer Financial Protection Bureau — Buying a house", "Qualified Mortgage rule, 12 CFR 1026.43"],
     calculators: ["mortgage-calculator", "affordability-calculator", "debt-to-income-calculator"],
     related: ["how-loan-interest-works", "apr-vs-interest-rate"],
+    terms: ["pmi", "debt-to-income", "loan-to-value", "amortization"],
   },
   {
     slug: "credit-score-and-borrowing-costs",
@@ -295,14 +300,14 @@ export const guides: Guide[] = [
         id: "pricing",
         heading: "Scores are priced in rate bands",
         body: [
-          "Lenders do not read your score as a continuous number; they slot it into bands. Crossing a band boundary — commonly at 620, 660, 700, 740 and 780 — changes your rate in a step, which is why a twelve-point improvement can be worth more than a sixty-point one.",
+          "Lenders do not read your score as a continuous number; they slot it into bands. Crossing a band boundary — commonly at 620, 660, 700, 740 and 780 — changes your rate in a step, which is why a twelve-point improvement can be worth more than a sixty-point one. Read our [[credit score|/glossary/credit-score]] definition for the full picture.",
         ],
       },
       {
         id: "cost",
         heading: "Translating points into money",
         body: [
-          "On a $350,000 30-year mortgage, moving from a 640 to a 760 score has historically been worth well over a percentage point of rate — roughly $250 a month and comfortably six figures over the full term.",
+          "On a $350,000 30-year mortgage, moving from a 640 to a 760 score has historically been worth well over a percentage point of rate — roughly $250 a month and comfortably six figures over the full term. Compare scenarios with our [[loan comparison calculator|/calculators/loan-comparison-calculator]].",
         ],
       },
       {
@@ -327,6 +332,7 @@ export const guides: Guide[] = [
     sources: ["FICO score factor weightings", "Consumer Financial Protection Bureau — Credit reports and scores"],
     calculators: ["personal-loan-calculator", "loan-comparison-calculator", "debt-to-income-calculator"],
     related: ["apr-vs-interest-rate", "debt-snowball-vs-avalanche"],
+    terms: ["credit-score", "apr"],
   },
 ];
 

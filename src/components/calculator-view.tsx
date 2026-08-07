@@ -8,6 +8,7 @@ import { Slider } from "@/components/ui/slider";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { CalculatorChartsPanel } from "@/components/calculator-charts-panel";
+import { RichListItem, RichParagraph, RichText } from "@/components/rich-text";
 import { toCSV, currency2 } from "@/lib/finance";
 import type { Calculator, CalcValues } from "@/data/calculators";
 import { calculatorBySlug } from "@/data/calculators";
@@ -76,7 +77,11 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
               </div>
             ))}
           </div>
-          {out.note ? <p className="mt-4 rounded-lg bg-muted p-3 text-sm text-muted-foreground">{out.note}</p> : null}
+          {out.note ? (
+            <p className="mt-4 rounded-lg bg-muted p-3 text-sm text-muted-foreground">
+              <RichText text={out.note} />
+            </p>
+          ) : null}
           <div className="mt-5 flex flex-wrap gap-2">
             {out.schedule?.length ? (
               <Button variant="outline" size="sm" onClick={download}>Export CSV</Button>
@@ -130,18 +135,18 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
         <Card className="p-6 shadow-card prose-content">
           <h2 className="font-display text-2xl">How the {calc.name.toLowerCase()} works</h2>
           <p className="rounded-lg bg-muted p-4 font-mono text-sm text-foreground">{calc.formula}</p>
-          <p>{calc.formulaNote}</p>
-          <ul>{calc.howItWorks.map((h) => <li key={h}>{h}</li>)}</ul>
+          <p><RichText text={calc.formulaNote} /></p>
+          <ul>{calc.howItWorks.map((h) => <RichListItem key={h} text={h} />)}</ul>
           <h3>Worked example</h3>
-          <p>{calc.example}</p>
+          <RichParagraph text={calc.example} />
           <div className="grid gap-6 sm:grid-cols-2">
             <div>
               <h3>Pros</h3>
-              <ul>{calc.pros.map((p) => <li key={p}>{p}</li>)}</ul>
+              <ul>{calc.pros.map((p) => <RichListItem key={p} text={p} />)}</ul>
             </div>
             <div>
               <h3>Cons</h3>
-              <ul>{calc.cons.map((c) => <li key={c}>{c}</li>)}</ul>
+              <ul>{calc.cons.map((c) => <RichListItem key={c} text={c} />)}</ul>
             </div>
           </div>
         </Card>
@@ -152,7 +157,9 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
             {calc.faqs.map((f, i) => (
               <AccordionItem key={f.q} value={`f${i}`}>
                 <AccordionTrigger className="text-left">{f.q}</AccordionTrigger>
-                <AccordionContent className="text-muted-foreground">{f.a}</AccordionContent>
+                <AccordionContent className="text-muted-foreground">
+                  <RichText text={f.a} />
+                </AccordionContent>
               </AccordionItem>
             ))}
           </Accordion>

@@ -2,6 +2,7 @@ import { calculators, categories } from "../data/calculators";
 import { guides } from "../data/guides";
 import { glossary } from "../data/glossary";
 import { authors } from "../data/site";
+import { getScenarioPaths } from "../data/scenarios";
 
 /** All indexable paths — prerendered at build time (scripts/prerender-static.mjs). */
 export function getPrerenderPaths(): string[] {
@@ -22,5 +23,7 @@ export function getPrerenderPaths(): string[] {
     ...glossary.map((g) => `/glossary/${g.slug}`),
     "/authors",
     ...authors.map((a) => `/authors/${a.slug}`),
+    "/scenarios",
+    ...getScenarioPaths(),
   ];
 }

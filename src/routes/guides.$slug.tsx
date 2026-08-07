@@ -1,8 +1,10 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
+import { RichParagraph } from "@/components/rich-text";
 import { guideBySlug } from "@/data/guides";
 import { authorBySlug } from "@/data/site";
 import { calculatorBySlug } from "@/data/calculators";
+import { glossaryBySlug } from "@/data/glossary";
 import {
   absoluteUrl,
   breadcrumbSchema,
@@ -125,7 +127,7 @@ function GuidePage() {
             <section key={s.id} id={s.id}>
               <h2>{s.heading}</h2>
               {s.body.map((p) => (
-                <p key={p}>{p}</p>
+                <RichParagraph key={p} text={p} />
               ))}
             </section>
           ))}
@@ -133,7 +135,7 @@ function GuidePage() {
           {g.faqs.map((f) => (
             <div key={f.q}>
               <h3>{f.q}</h3>
-              <p>{f.a}</p>
+              <RichParagraph text={f.a} />
             </div>
           ))}
           <h2>Sources</h2>
@@ -143,6 +145,28 @@ function GuidePage() {
             ))}
           </ul>
         </div>
+        {g.terms?.length ? (
+          <section className="mt-10">
+            <h2 className="font-display text-2xl">Related glossary terms</h2>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {g.terms.map((t) => {
+                const term = glossaryBySlug(t);
+                if (!term) return null;
+                return (
+                  <li key={t}>
+                    <Link
+                      to="/glossary/$slug"
+                      params={{ slug: t }}
+                      className="rounded-full border border-border px-3 py-1 text-sm text-accent-foreground hover:bg-accent"
+                    >
+                      {term.term}
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        ) : null}
         <section className="mt-10">
           <h2 className="font-display text-2xl">Use the calculators</h2>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">

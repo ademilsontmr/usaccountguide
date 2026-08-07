@@ -155,13 +155,13 @@ export const categories: {
       "borrowing calculator",
     ],
     intro: [
-      "Whether you are comparing a personal loan, estimating a consolidation offer or checking what a fixed rate actually costs over time, the numbers matter more than the headline APR. Our loan calculators use standard amortization maths — the same formulas lenders use — so you can see monthly payment, total interest and a full payment schedule before you apply.",
+      "Whether you are comparing a personal loan, estimating a consolidation offer or checking what a fixed rate actually costs over time, the numbers matter more than the headline APR. Our loan calculators use standard [[amortization|/glossary/amortization]] maths — the same formulas lenders use — so you can see monthly payment, total interest and a full payment schedule before you apply.",
       "Every calculator in this category includes live results, CSV export, published formulas and expert-reviewed methodology. Adjust amount, rate and term and watch how small changes in rate or term length compound into thousands of dollars over the life of the loan.",
     ],
     faqs: [
       {
         q: "What is the difference between APR and interest rate on a loan?",
-        a: "The interest rate is the cost of borrowing the principal. APR includes the interest rate plus mandatory fees, giving a truer annual cost. Use our APR calculator alongside any loan calculator when fees apply.",
+        a: "The interest rate is the cost of borrowing the principal. [[APR|/glossary/apr]] includes the interest rate plus mandatory fees, giving a truer annual cost. Use our [[APR calculator|/calculators/apr-calculator]] alongside any loan calculator when fees apply.",
       },
       {
         q: "How accurate are these loan calculators?",
@@ -186,16 +186,16 @@ export const categories: {
     ],
     intro: [
       "Buying or refinancing a home is usually the largest financial decision most people make. Mortgage calculators help you translate rate quotes and listing prices into a monthly payment you can actually sustain — and show how much of that payment builds equity versus interest over 15 or 30 years.",
-      "Use these tools to stress-test down payments, compare refinance break-even points, estimate HELOC payments and check whether a home fits your debt-to-income ratio before you get pre-approved.",
+      "Use these tools to stress-test down payments, compare [[refinancing|/glossary/refinancing]] break-even points, estimate [[HELOC|/calculators/heloc-calculator]] payments and check whether a home fits your [[debt-to-income ratio|/glossary/debt-to-income]] before you get pre-approved.",
     ],
     faqs: [
       {
         q: "How much house can I afford?",
-        a: "A common guideline is a housing payment below 28% of gross monthly income and total debt below 36%. Our affordability and debt-to-income calculators apply these ratios to your inputs.",
+        a: "A common guideline is a housing payment below 28% of gross monthly income and total debt below 36%. Our [[affordability calculator|/calculators/affordability-calculator]] and [[debt-to-income calculator|/calculators/debt-to-income-calculator]] apply these ratios to your inputs.",
       },
       {
         q: "Does the mortgage calculator include taxes and insurance?",
-        a: "The core mortgage calculator models principal and interest only. Add property tax, insurance and HOA separately when budgeting your full housing cost.",
+        a: "The core mortgage calculator models principal and interest only. Add property tax, insurance and [[PMI|/glossary/pmi]] separately when budgeting your full housing cost.",
       },
     ],
   },
@@ -398,8 +398,8 @@ export const calculators: Calculator[] = [
     formulaNote:
       "P is the principal, r is the periodic (monthly) interest rate — the annual rate divided by 12 — and n is the total number of payments.",
     howItWorks: [
-      "Each payment is split between interest owed on the outstanding balance and principal that reduces it.",
-      "Early payments are interest-heavy; the principal share grows every month as the balance falls.",
+      "Each payment is split between interest owed on the outstanding balance and [[principal|/glossary/principal]] that reduces it.",
+      "Early payments are interest-heavy; the principal share grows every month as the balance falls — see [[how loan interest works|/guides/how-loan-interest-works]].",
       "Shortening the term raises the payment but can cut total interest dramatically.",
     ],
     example:
@@ -412,7 +412,7 @@ export const calculators: Calculator[] = [
     cons: [
       "Front-loaded interest means early payoff saves less than people expect.",
       "Longer terms lower the payment but sharply increase lifetime cost.",
-      "Advertised rates exclude fees; compare APR, not the headline rate.",
+      "Advertised rates exclude fees; compare [[APR|/glossary/apr]], not the headline rate.",
     ],
     faqs: [
       {
@@ -557,9 +557,9 @@ export const calculators: Calculator[] = [
     formulaNote:
       "Only the first term is the loan. Escrowed taxes and insurance frequently add 20–30% on top of principal and interest.",
     howItWorks: [
-      "Your down payment sets the loan-to-value ratio, which drives both your rate and whether PMI applies.",
+      "Your down payment sets the [[loan-to-value|/glossary/loan-to-value]] ratio, which drives both your rate and whether [[PMI|/glossary/pmi]] applies.",
       "Taxes and insurance are escrowed monthly by most servicers and change over time.",
-      "PMI generally falls away once the balance reaches 78–80% of the original value.",
+      "PMI generally falls away once the balance reaches 78–80% of the original value — see our [[first-time buyer guide|/guides/first-time-buyer-mortgage-guide]].",
     ],
     example:
       "On a $450,000 home with 15% down at 6.35% over 30 years, principal and interest come to roughly $2,381, and escrow plus PMI push the real payment past $2,900.",
@@ -580,7 +580,7 @@ export const calculators: Calculator[] = [
       },
       {
         q: "How much deposit do I need to avoid PMI?",
-        a: "Twenty percent. Below that, loan-to-value exceeds 80% and most conventional lenders require private mortgage insurance until the balance amortizes back down.",
+        a: "Twenty percent. Below that, loan-to-value exceeds 80% and most conventional lenders require [[PMI|/glossary/pmi]] until the balance amortizes back down.",
       },
       {
         q: "Should I choose a 15-year or 30-year mortgage?",
@@ -887,7 +887,7 @@ export const calculators: Calculator[] = [
     faqs: [
       {
         q: "Snowball or avalanche — which is better?",
-        a: "Avalanche (highest rate first) is mathematically cheapest. Snowball (smallest balance first) produces faster wins and better adherence. The best method is the one you actually finish.",
+        a: "Avalanche (highest rate first) is mathematically cheapest. Snowball (smallest balance first) produces faster wins and better adherence. Read our [[debt snowball vs avalanche guide|/guides/debt-snowball-vs-avalanche]] to choose.",
       },
       {
         q: "Why does paying the minimum take so long?",
@@ -1032,7 +1032,7 @@ export const calculators: Calculator[] = [
     formulaNote:
       "APR is the discount rate that makes the present value of your payments equal the cash you actually received after fees. There is no closed form — it is solved iteratively.",
     howItWorks: [
-      "Two loans with identical rates can have very different APRs once fees are counted.",
+      "Two loans with identical rates can have very different APRs once fees are counted — read [[APR vs interest rate|/guides/apr-vs-interest-rate]].",
       "APR assumes you keep the loan for the full term; paying off early raises your effective cost.",
       "Lenders must disclose APR, which makes it the only fair comparison metric.",
     ],
@@ -1051,7 +1051,7 @@ export const calculators: Calculator[] = [
     faqs: [
       {
         q: "What is the difference between APR and interest rate?",
-        a: "The interest rate prices the borrowed money. APR includes the rate plus mandatory fees expressed as an annual percentage, so it reflects the total cost of credit.",
+        a: "The interest rate prices the borrowed money. [[APR|/glossary/apr]] includes the rate plus mandatory fees expressed as an annual percentage, so it reflects the total cost of credit.",
       },
       {
         q: "Is a lower APR always better?",
@@ -1317,6 +1317,7 @@ export const calculators: Calculator[] = [
     ],
     related: ["early-payoff-calculator", "mortgage-calculator", "loan-calculator", "refinancing-calculator"],
     updated: UPDATED,
+    featured: true,
   },
   {
     slug: "affordability-calculator",
@@ -1593,6 +1594,7 @@ export const calculators: Calculator[] = [
     ],
     related: ["mortgage-calculator", "extra-payment-calculator", "apr-calculator", "loan-comparison-calculator"],
     updated: UPDATED,
+    featured: true,
     trending: true,
   },
   {

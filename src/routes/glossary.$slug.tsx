@@ -1,7 +1,9 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
+import { RichListItem, RichParagraph, RichText } from "@/components/rich-text";
 import { glossaryBySlug } from "@/data/glossary";
 import { calculatorBySlug } from "@/data/calculators";
+import { guideBySlug } from "@/data/guides";
 import { authors } from "@/data/site";
 import {
   absoluteUrl,
@@ -131,7 +133,7 @@ function TermPage() {
             <section key={s.id} id={s.id}>
               <h2>{s.heading}</h2>
               {s.body.map((p) => (
-                <p key={p.slice(0, 48)}>{p}</p>
+                <RichParagraph key={p.slice(0, 48)} text={p} />
               ))}
             </section>
           ))}
@@ -139,7 +141,9 @@ function TermPage() {
           {g.example ? (
             <section id="example" className="mt-8 rounded-xl border border-border bg-surface p-5">
               <h2>Example</h2>
-              <p className="text-muted-foreground">{g.example}</p>
+              <p className="text-muted-foreground">
+                <RichText text={g.example} />
+              </p>
             </section>
           ) : null}
 
@@ -157,11 +161,35 @@ function TermPage() {
             {g.faqs.map((f) => (
               <div key={f.q}>
                 <h3>{f.q}</h3>
-                <p>{f.a}</p>
+                <RichParagraph text={f.a} />
               </div>
             ))}
           </section>
         </div>
+
+        {g.guides?.length ? (
+          <section className="mt-10">
+            <h2 className="font-display text-xl">Related guides</h2>
+            <ul className="mt-3 grid gap-3">
+              {g.guides.map((slug) => {
+                const guide = guideBySlug(slug);
+                if (!guide) return null;
+                return (
+                  <li key={slug}>
+                    <Link
+                      to="/guides/$slug"
+                      params={{ slug }}
+                      className="block rounded-xl border border-border p-4 hover:bg-accent"
+                    >
+                      <span className="font-medium">{guide.title}</span>
+                      <span className="mt-1 block text-sm text-muted-foreground">{guide.excerpt}</span>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        ) : null}
 
         <div className="mt-10 grid gap-8 sm:grid-cols-2">
           <div>

@@ -1,4 +1,5 @@
 import { readFileSync, writeFileSync } from "node:fs";
+import { SCENARIO_SLUGS } from "../scenario-slugs.mjs";
 
 const DOMAIN = "loanwise365.com";
 const CONTENT_DATE = "2026-07-28";
@@ -17,7 +18,10 @@ const CATEGORY_IDS = ["loans", "mortgage", "auto", "student", "business", "debt"
 
 const calcSlugs = extractSlugs("src/data/calculators.ts", /slug: "([^"]+)"/g);
 const guideSlugs = extractSlugs("src/data/guides.ts", /slug: "([^"]+)"/g);
-const glossarySlugs = extractSlugs("src/data/glossary.ts", /slug: "([^"]+)"/g);
+const glossarySlugs = [
+  ...extractSlugs("src/data/glossary.ts", /slug: "([^"]+)"/g),
+  ...extractSlugs("src/data/glossary-additions.ts", /term\(\s*\n?\s*"([^"]+)"/g),
+];
 const authorSlugs = extractSlugs("src/data/site.ts", /slug: "([^"]+)"/g);
 
 const entries = [
@@ -61,6 +65,13 @@ const entries = [
     changefreq: "monthly",
     priority: "0.5",
     lastmod: LEGAL_DATE,
+  })),
+  { path: "/scenarios", changefreq: "weekly", priority: "0.75", lastmod: CONTENT_DATE },
+  ...SCENARIO_SLUGS.map((slug) => ({
+    path: `/scenarios/${slug}`,
+    changefreq: "monthly",
+    priority: "0.7",
+    lastmod: CONTENT_DATE,
   })),
 ];
 

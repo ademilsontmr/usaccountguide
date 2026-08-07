@@ -1,0 +1,105 @@
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { SiteShell } from "@/components/site-shell";
+import { Card } from "@/components/ui/card";
+import {
+  SCENARIO_KIND_LABELS,
+  scenarios,
+  scenariosByKind,
+  type ScenarioKind,
+} from "@/data/scenarios";
+import { jsonLdScript, pageSeo } from "@/lib/seo";
+
+const TITLE = "Loan Payment Scenarios — Pre-Calculated US Finance Examples | LoanWise365";
+const DESC =
+  "Pre-calculated loan, mortgage, auto and debt payoff scenarios for common US borrowing amounts and rates. Instant payments, interest totals and links to full calculators.";
+
+export const Route = createFileRoute("/scenarios/")({
+  head: () => ({
+    ...pageSeo({
+      title: TITLE,
+      description: DESC,
+      path: "/scenarios",
+      keywords: [
+        "loan payment examples",
+        "mortgage payment calculator",
+        "personal loan payment",
+        "debt payoff timeline",
+        "home affordability by income",
+      ],
+    }),
+    scripts: [
+      jsonLdScript({
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: "Loan Payment Scenarios",
+        description: DESC,
+        url: "https://loanwise365.com/scenarios",
+        numberOfItems: scenarios.length,
+      }),
+    ],
+  }),
+  component: ScenariosIndex,
+});
+
+const KIND_ORDER: ScenarioKind[] = [
+  "loan",
+  "mortgage",
+  "auto",
+  "debt",
+  "affordability",
+  "extra",
+];
+
+function ScenariosIndex() {
+  return (
+    <SiteShell>
+      <div className="mx-auto max-w-6xl px-4 py-14">
+        <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
+          <Link to="/" className="hover:text-foreground">
+            Home
+          </Link>
+          <span className="px-2">/</span>
+          <span className="text-foreground">Scenarios</span>
+        </nav>
+
+        <h1 className="mt-4 text-4xl">Pre-calculated payment scenarios</h1>
+        <p className="mt-3 max-w-3xl text-lg text-muted-foreground">
+          {scenarios.length} ready-made examples for the loan amounts, mortgage prices and debt balances
+          Americans search most often — each with monthly payment, total interest and a link to the full
+          calculator.
+        </p>
+
+        {KIND_ORDER.map((kind) => {
+          const items = scenariosByKind(kind);
+          if (!items.length) return null;
+          return (
+            <section key={kind} className="mt-12">
+              <h2 className="font-display text-2xl">{SCENARIO_KIND_LABELS[kind]}</h2>
+              <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {items.map((s) => (
+                  <Link key={s.slug} to="/scenarios/$slug" params={{ slug: s.slug }}>
+                    <Card className="h-full p-4 shadow-card transition-shadow hover:shadow-lift">
+                      <p className="font-medium leading-snug">{s.title}</p>
+                      <p className="mt-2 line-clamp-2 text-sm text-muted-foreground">{s.description}</p>
+                    </Card>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          );
+        })}
+
+        <p className="mt-12 text-sm text-muted-foreground">
+          Need a custom combination?{" "}
+          <Link to="/calculators" className="text-accent-foreground hover:underline">
+            Browse all calculators
+          </Link>
+          {" · "}
+          <Link to="/guides" className="text-accent-foreground hover:underline">
+            Read our guides
+          </Link>
+        </p>
+      </div>
+    </SiteShell>
+  );
+}

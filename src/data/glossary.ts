@@ -19,6 +19,7 @@ export interface GlossaryTerm {
   keywords: string[];
   related: string[];
   calculators: string[];
+  guides?: string[];
   sections: GlossarySection[];
   example?: string;
   keyTakeaways: string[];
@@ -66,6 +67,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
     updated: UPDATED,
     related: ["apy", "interest", "origination-fee"],
     calculators: ["apr-calculator", "loan-comparison-calculator"],
+    guides: ["apr-vs-interest-rate", "how-loan-interest-works"],
     sections: [
       {
         id: "what-apr-measures",
@@ -79,8 +81,8 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
         id: "apr-vs-rate",
         heading: "APR vs interest rate",
         body: [
-          "The interest rate applies only to the cost of borrowing the principal. APR widens the lens to include fees the lender requires you to pay to get the loan. On mortgages, APR also accounts for points and some closing costs; on personal loans, it typically includes origination fees deducted from proceeds.",
-          "The gap between rate and APR tells you how fee-heavy the product is. A wide spread signals that a meaningful share of your cost arrives up front rather than spread across payments.",
+          "The interest rate applies only to the cost of borrowing the principal. APR widens the lens to include fees the lender requires you to pay to get the loan. On mortgages, APR also accounts for points and some closing costs; on personal loans, it typically includes [[origination fees|/glossary/origination-fee]] deducted from proceeds.",
+          "The gap between rate and APR tells you how fee-heavy the product is. A wide spread signals that a meaningful share of your cost arrives up front rather than spread across payments. Our [[APR vs interest rate guide|/guides/apr-vs-interest-rate]] walks through real examples.",
         ],
       },
       {
@@ -296,13 +298,14 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
     updated: UPDATED,
     related: ["loan-to-value", "equity", "amortization"],
     calculators: ["mortgage-calculator", "affordability-calculator"],
+    guides: ["first-time-buyer-mortgage-guide"],
     sections: [
       {
         id: "why-pmi-exists",
         heading: "Why lenders require PMI",
         body: [
           "When you put down less than 20%, the lender's cushion against a price decline is thin. PMI transfers part of that default risk to an insurer, which allows the lender to approve the loan. You pay the premium; the coverage protects the lender, not you.",
-          "PMI made homeownership accessible for millions of buyers who could not yet save a full 20% down payment. The trade-off is hundreds of dollars per month added to the housing payment until equity thresholds are met.",
+          "PMI made homeownership accessible for millions of buyers who could not yet save a full 20% down payment. The trade-off is hundreds of dollars per month added to the housing payment until [[loan-to-value|/glossary/loan-to-value]] thresholds are met — see our [[first-time buyer guide|/guides/first-time-buyer-mortgage-guide]] for the full checklist.",
         ],
       },
       {
@@ -467,7 +470,8 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
     category: "Credit",
     updated: UPDATED,
     related: ["debt-to-income", "default", "debt"],
-    calculators: ["personal-loan-calculator", "loan-calculator"],
+    calculators: ["personal-loan-calculator", "loan-comparison-calculator"],
+    guides: ["credit-score-and-borrowing-costs", "apr-vs-interest-rate"],
     sections: [
       {
         id: "what-scores-predict",
@@ -482,7 +486,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
         heading: "What moves your score",
         body: [
           "Payment history is the largest factor — on-time payments build score; 30-day lates hurt quickly. Credit utilisation (balances vs limits) is second: keeping revolving utilisation under 30%, and ideally under 10%, supports higher scores.",
-          "Length of history, credit mix (cards, instalment loans, mortgage) and recent hard inquiries matter less but still count. Closing old cards can shorten history and raise utilisation, accidentally lowering score.",
+          "Length of history, credit mix (cards, instalment loans, mortgage) and recent hard inquiries matter less but still count. Our [[credit score guide|/guides/credit-score-and-borrowing-costs]] translates score bands into real dollar costs on a mortgage.",
         ],
       },
       {
@@ -526,6 +530,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
     updated: UPDATED,
     related: ["credit-score", "debt", "loan-to-value"],
     calculators: ["debt-to-income-calculator", "affordability-calculator"],
+    guides: ["first-time-buyer-mortgage-guide", "credit-score-and-borrowing-costs"],
     sections: [
       {
         id: "how-dti-is-calculated",
@@ -539,8 +544,8 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
         id: "underwriting-limits",
         heading: "Typical underwriting limits",
         body: [
-          "Many conventional mortgages cap back-end DTI near 43% for qualified loans, though strong compensating factors (high credit, reserves) can stretch higher. FHA may allow more flexibility. Auto and personal lenders set their own thresholds.",
-          "Below 36% back-end is generally considered comfortable. Above 43%, new credit becomes harder and financial shock — job loss, medical bills — leaves little margin.",
+          "Many conventional mortgages cap back-end DTI near 43% for qualified loans, though strong compensating factors (high [[credit score|/glossary/credit-score]], reserves) can stretch higher. FHA may allow more flexibility. Auto and personal lenders set their own thresholds.",
+          "Below 36% back-end is generally considered comfortable. Above 43%, new credit becomes harder and financial shock — job loss, medical bills — leaves little margin. Model yours with the [[debt-to-income calculator|/calculators/debt-to-income-calculator]].",
         ],
       },
       {
@@ -698,14 +703,15 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
     category: "Loan mechanics",
     updated: UPDATED,
     related: ["principal", "interest", "balloon-payment"],
-    calculators: ["loan-calculator", "mortgage-calculator"],
+    calculators: ["loan-calculator", "mortgage-calculator", "extra-payment-calculator"],
+    guides: ["how-loan-interest-works"],
     sections: [
       {
         id: "level-payments",
         heading: "Why payments stay level while split changes",
         body: [
-          "Fully amortizing loans use equal payments over the term. Each payment satisfies current interest due; the remainder reduces principal. As principal falls, interest portion shrinks, so principal portion grows even though total payment is fixed.",
-          "This mathematics produce the characteristic front-loaded interest curve on long mortgages — a feature of the formula, not lender trickery.",
+          "Fully amortizing loans use equal payments over the term. Each payment satisfies current interest due; the remainder reduces [[principal|/glossary/principal]]. As principal falls, interest portion shrinks, so principal portion grows even though total payment is fixed.",
+          "This mathematics produce the characteristic front-loaded interest curve on long mortgages — a feature of the formula, not lender trickery. Read [[How Loan Interest Actually Works|/guides/how-loan-interest-works]] for why early payments feel like they barely move the balance.",
         ],
       },
       {
@@ -1095,7 +1101,9 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
   },
 ];
 
-export const glossary: GlossaryTerm[] = glossaryEntries.map(attachKeywords);
+import { glossaryAdditions } from "./glossary-additions";
+
+export const glossary: GlossaryTerm[] = [...glossaryEntries, ...glossaryAdditions].map(attachKeywords);
 
 export const glossaryBySlug = (slug: string) => glossary.find((g) => g.slug === slug);
 

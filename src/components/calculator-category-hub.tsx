@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Card } from "@/components/ui/card";
+import { RichParagraph, RichText } from "@/components/rich-text";
 import {
   calculatorsByCategory,
   type CategoryId,
@@ -29,9 +30,7 @@ export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }
 
       <div className="prose prose-neutral mt-8 max-w-3xl dark:prose-invert">
         {category.intro.map((paragraph) => (
-          <p key={paragraph.slice(0, 40)} className="text-muted-foreground">
-            {paragraph}
-          </p>
+          <RichParagraph key={paragraph.slice(0, 40)} text={paragraph} className="text-muted-foreground" />
         ))}
       </div>
 
@@ -58,7 +57,9 @@ export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }
             {category.faqs.map((faq) => (
               <div key={faq.q}>
                 <dt className="font-medium">{faq.q}</dt>
-                <dd className="mt-2 text-sm text-muted-foreground">{faq.a}</dd>
+                <dd className="mt-2 text-sm text-muted-foreground">
+                  <RichText text={faq.a} />
+                </dd>
               </div>
             ))}
           </dl>
