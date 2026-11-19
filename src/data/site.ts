@@ -7,6 +7,12 @@ export const site = {
   contactEmail: "smartxdigitalx@gmail.com",
   /** Google AdSense publisher ID (must match public/ads.txt). */
   adsenseClient: "ca-pub-7369074864505211",
+  /**
+   * Bing Webmaster Tools verification code (the content of its
+   * <meta name="msvalidate.01"> tag). Leave empty if the site was verified by
+   * importing it from Google Search Console.
+   */
+  bingVerification: "",
 };
 
 export interface Author {

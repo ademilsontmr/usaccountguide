@@ -8,6 +8,7 @@
     "build": "node scripts/generate-sitemap.mjs && node scripts/generate-favicons.mjs && node scripts/generate-og-images.mjs && vite build && node scripts/patch-wrangler.mjs && node scripts/prerender-static.mjs",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
+    "indexnow": "node scripts/indexnow.mjs",
     "lint": "eslint .",
     "format": "prettier --write ."
   },
