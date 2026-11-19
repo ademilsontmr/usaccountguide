@@ -244,7 +244,7 @@ export function GlossaryIndexView({ initialQuery = "" }: GlossaryIndexViewProps)
 
         {totalPages > 1 ? (
           <Pagination className="mt-10">
-            <PaginationContent>
+            <PaginationContent className="flex-wrap justify-center">
               <PaginationItem>
                 <PaginationPrevious
                   href="#"

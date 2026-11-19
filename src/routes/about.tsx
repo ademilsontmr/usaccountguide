@@ -58,11 +58,17 @@ function AboutPage() {
             {site.name} publishes free financial calculators and educational guides. This page is maintained by the{" "}
             {site.name} editorial team to explain how our content is produced and reviewed.
           </p>
-          <h2>Editorial policy</h2>
+          <h2 id="editorial-policy">Editorial policy</h2>
           <p>
             Every calculator publishes the formula it uses on the page itself, so results can be independently verified.
-            Guides are written by a named author and checked by a second credentialed reviewer before publication, and
-            each page carries its publication and last-updated dates.
+            Guides are written by a named specialist and checked by a second credentialed reviewer before publication.
+            Calculators and glossary definitions are reviewed by a named specialist. Every page carries its publication
+            and last-updated dates, and when a page changes materially a dated note under the byline says what changed.
+            Meet the team on our{" "}
+            <Link to="/authors/" className="text-accent-foreground hover:underline">
+              experts page
+            </Link>
+            .
           </p>
           <h2>How we make money</h2>
           <p>

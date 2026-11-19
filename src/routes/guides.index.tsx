@@ -1,10 +1,11 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
-import { guides } from "@/data/guides";
-import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
+import { GuidesList, GuidesPagination, guidesForPage, guidesPageCount, sortedGuides } from "@/components/guides-listing";
+import { breadcrumbSchema, itemListSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 
 const TITLE = "Financial Guides — Borrowing Explained | LoanWise365";
-const DESC = "Expert-reviewed guides on loan interest, APR, mortgages, credit scores and debt payoff strategy.";
+const DESC =
+  "Expert-reviewed guides on loan payments, APR, mortgages, refinancing, debt-to-income, credit scores and debt payoff strategy.";
 const KEYWORDS = [
   "financial guides",
   "loan guides",
@@ -18,12 +19,16 @@ export const Route = createFileRoute("/guides/")({
   head: () => ({
     ...pageSeo({ title: TITLE, description: DESC, path: "/guides", keywords: KEYWORDS }),
     scripts: [
-      jsonLdScript(
+      jsonLdScript([
+        itemListSchema(
+          "Financial guides",
+          guidesForPage(1).map((g) => ({ name: g.title, path: `/guides/${g.slug}` })),
+        ),
         breadcrumbSchema([
           { name: "Home", path: "/" },
           { name: "Guides", path: "/guides" },
         ]),
-      ),
+      ]),
     ],
   }),
   component: GuidesIndex,
@@ -32,22 +37,15 @@ export const Route = createFileRoute("/guides/")({
 function GuidesIndex() {
   return (
     <SiteShell>
-      <div className="mx-auto max-w-4xl px-4 py-14">
+      <div className="mx-auto max-w-5xl px-4 py-14">
         <h1 className="text-4xl">Financial guides</h1>
-        <p className="mt-3 text-muted-foreground">{DESC}</p>
-        <ul className="mt-8 grid gap-4">
-          {guides.map((g) => (
-            <li key={g.slug}>
-              <Link to="/guides/$slug" params={{ slug: g.slug }} className="block rounded-xl border border-border p-6 hover:bg-accent">
-                <p className="text-xs uppercase tracking-wide text-muted-foreground">
-                  {g.category} · {g.readTime} · Updated {g.updated}
-                </p>
-                <h2 className="mt-2 font-display text-xl">{g.title}</h2>
-                <p className="mt-2 text-sm text-muted-foreground">{g.excerpt}</p>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <p className="mt-3 max-w-2xl text-lg text-muted-foreground">{DESC}</p>
+        <p className="mt-2 text-sm text-muted-foreground">
+          {sortedGuides.length} guides · written and reviewed by our credentialed specialists
+          {guidesPageCount > 1 ? ` · Page 1 of ${guidesPageCount}` : ""}
+        </p>
+        <GuidesList page={1} />
+        <GuidesPagination page={1} />
       </div>
     </SiteShell>
   );

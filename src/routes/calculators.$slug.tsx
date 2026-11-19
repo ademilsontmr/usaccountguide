@@ -10,12 +10,14 @@ import {
 import { guideBySlug } from "@/data/guides";
 import { glossaryBySlug } from "@/data/glossary";
 import { scenariosByCalculator } from "@/data/scenarios";
-import { authorBySlug } from "@/data/site";
+import { authorBySlug, calculatorReviewerSlug } from "@/data/site";
 import { glossarySlugsFromCalculator } from "@/lib/calculator-content";
 import {
   absoluteUrl,
   authorPersonSchema,
   breadcrumbSchema,
+  faqPageSchema,
+  fitTitle,
   jsonLdScript,
   NOT_FOUND_SEO,
   organizationRef,
@@ -66,20 +68,12 @@ export const Route = createFileRoute("/calculators/$slug")({
       ];
 
       if (category.faqs.length) {
-        schemas.push({
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: category.faqs.map((f) => ({
-            "@type": "Question",
-            name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        });
+        schemas.push(faqPageSchema(category.faqs));
       }
 
       return {
         ...pageSeo({
-          title: `${category.title} | LoanWise365`,
+          title: fitTitle(`${category.title} | LoanWise365`, category.title),
           description: category.description,
           path,
           keywords: category.keywords,
@@ -89,8 +83,14 @@ export const Route = createFileRoute("/calculators/$slug")({
     }
 
     const calc = calculatorBySlug(params.slug);
-    const reviewer = authorBySlug("elena-marsh")!;
-    const title = `${loaderData.name} — Free & Expert Reviewed | LoanWise365`;
+    const reviewer = authorBySlug(calculatorReviewerSlug(calc?.category ?? ""))!;
+    const title = fitTitle(
+      `${loaderData.name} — Free & Expert Reviewed | LoanWise365`,
+      `Free ${loaderData.name} — Expert Reviewed`,
+      `Free ${loaderData.name} | LoanWise365`,
+      `${loaderData.name} | LoanWise365`,
+      loaderData.name,
+    );
     const schemas: Record<string, unknown>[] = [
       {
         "@context": "https://schema.org",
@@ -112,15 +112,7 @@ export const Route = createFileRoute("/calculators/$slug")({
     ];
 
     if (calc?.faqs?.length) {
-      schemas.push({
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: calc.faqs.map((f) => ({
-          "@type": "Question",
-          name: f.q,
-          acceptedAnswer: { "@type": "Answer", text: f.a },
-        })),
-      });
+      schemas.push(faqPageSchema(calc.faqs));
     }
 
     return {
@@ -151,7 +143,7 @@ function Page() {
   const calc = calculatorBySlug(slug);
   if (!calc) return null;
 
-  const reviewer = authorBySlug("elena-marsh")!;
+  const reviewer = authorBySlug(calculatorReviewerSlug(calc.category))!;
   const relatedScenarios = scenariosByCalculator(slug).slice(0, 6);
   const glossarySlugs = glossarySlugsFromCalculator(calc);
   const glossaryTerms = glossarySlugs

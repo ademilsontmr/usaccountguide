@@ -1,15 +1,22 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { RichListItem, RichParagraph, RichText } from "@/components/rich-text";
+import { EditorialByline } from "@/components/editorial-byline";
+import { authorBySlug, glossaryReviewerSlug } from "@/data/site";
+
+const glossaryReviewer = (category: string) => authorBySlug(glossaryReviewerSlug(category))!;
 import { glossaryBySlug } from "@/data/glossary";
 import { calculatorBySlug } from "@/data/calculators";
 import { guideBySlug } from "@/data/guides";
-import { authors } from "@/data/site";
 import {
   absoluteUrl,
   breadcrumbSchema,
+  authorPersonSchema,
+  faqPageSchema,
+  fitTitle,
   jsonLdScript,
   NOT_FOUND_SEO,
+  organizationRef,
   pageSeo,
 } from "@/lib/seo";
 
@@ -17,11 +24,18 @@ export const Route = createFileRoute("/glossary/$slug")({
   loader: ({ params }) => {
     const g = glossaryBySlug(params.slug);
     if (!g) throw notFound();
-    return { term: g.term, definition: g.definition };
+    return { term: g.term, definition: g.definition, updated: g.updated };
   },
   head: ({ loaderData, params }) => {
     if (!loaderData) return NOT_FOUND_SEO;
-    const title = `${loaderData.term} — Definition, Examples & FAQs | LoanWise365`;
+    const title = fitTitle(
+      `${loaderData.term} — Definition, Examples & FAQs | LoanWise365`,
+      `${loaderData.term} — Definition & Examples | LoanWise365`,
+      `${loaderData.term}: Definition, Examples & FAQs`,
+      `${loaderData.term} — Definition | LoanWise365`,
+      `${loaderData.term}: Definition & Examples`,
+      `${loaderData.term} Definition`,
+    );
     const path = `/glossary/${params.slug}`;
     const term = glossaryBySlug(params.slug)!;
     const schemas: Record<string, unknown>[] = [
@@ -37,6 +51,18 @@ export const Route = createFileRoute("/glossary/$slug")({
           url: absoluteUrl("/glossary"),
         },
       },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": absoluteUrl(path),
+        url: absoluteUrl(path),
+        name: loaderData.term,
+        dateModified: loaderData.updated,
+        lastReviewed: loaderData.updated,
+        reviewedBy: authorPersonSchema(glossaryReviewer(term.category)),
+        publisher: organizationRef,
+        mainEntity: { "@type": "DefinedTerm", name: loaderData.term, url: absoluteUrl(path) },
+      },
       breadcrumbSchema([
         { name: "Home", path: "/" },
         { name: "Glossary", path: "/glossary" },
@@ -45,15 +71,7 @@ export const Route = createFileRoute("/glossary/$slug")({
     ];
 
     if (term.faqs.length) {
-      schemas.push({
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: term.faqs.map((f) => ({
-          "@type": "Question",
-          name: f.q,
-          acceptedAnswer: { "@type": "Answer", text: f.a },
-        })),
-      });
+      schemas.push(faqPageSchema(term.faqs));
     }
 
     return {
@@ -74,7 +92,6 @@ function TermPage() {
   const { slug } = Route.useParams();
   const g = glossaryBySlug(slug);
   if (!g) return null;
-  const reviewer = authors[0]!;
 
   return (
     <SiteShell>
@@ -94,9 +111,7 @@ function TermPage() {
           {g.short} · {g.category}
         </p>
         <p className="mt-4 text-lg text-foreground">{g.definition}</p>
-        <p className="mt-4 text-sm text-muted-foreground">
-          Reviewed by {reviewer.name}, {reviewer.role} · Updated {g.updated}
-        </p>
+        <EditorialByline reviewer={glossaryReviewer(g.category)} updated={g.updated} changeNote={g.changeNote} />
 
         <nav aria-label="Table of contents" className="mt-8 rounded-xl border border-border p-5">
           <h2 className="text-sm font-semibold">On this page</h2>

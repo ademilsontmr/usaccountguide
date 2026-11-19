@@ -14,6 +14,12 @@ const glossarySlugs = [
   ...extractSlugs("src/data/glossary.ts", /slug: "([^"]+)"/g),
   ...extractSlugs("src/data/glossary-additions.ts", /term\(\s*\n?\s*"([^"]+)"/g),
 ];
+/** Keep in sync with GUIDES_PER_PAGE in src/components/guides-listing.tsx. */
+const GUIDES_PER_PAGE = 6;
+const guidePagePaths = Array.from(
+  { length: Math.max(0, Math.ceil(guideSlugs.length / GUIDES_PER_PAGE) - 1) },
+  (_, i) => `/guides/page/${i + 2}`,
+);
 const authorSlugs = extractSlugs("src/data/site.ts", /slug: "([^"]+)"/g);
 
 export const PRERENDER_PATHS = [
@@ -28,6 +34,7 @@ export const PRERENDER_PATHS = [
   ...CATEGORY_IDS.map((id) => `/calculators/${id}`),
   ...calcSlugs.map((slug) => `/calculators/${slug}`),
   "/guides",
+  ...guidePagePaths,
   ...guideSlugs.map((slug) => `/guides/${slug}`),
   "/glossary",
   ...glossarySlugs.map((slug) => `/glossary/${slug}`),

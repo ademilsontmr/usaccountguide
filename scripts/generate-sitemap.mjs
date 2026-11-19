@@ -2,8 +2,26 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { SCENARIO_SLUGS } from "../scenario-slugs.mjs";
 
 const DOMAIN = "loanwise365.com";
-const CONTENT_DATE = "2026-07-28";
 const LEGAL_DATE = "2026-08-07";
+
+/** Read `const UPDATED = "YYYY-MM-DD"` from a data file so sitemap lastmod matches on-page dates. */
+function readUpdated(file) {
+  const match = readFileSync(file, "utf8").match(/const UPDATED = "(\d{4}-\d{2}-\d{2})"/);
+  if (!match) throw new Error(`UPDATED constant not found in ${file}`);
+  return match[1];
+}
+
+const CALC_DATE = readUpdated("src/data/calculators.ts");
+const GLOSSARY_DATE = readUpdated("src/data/glossary.ts");
+
+/** Per-guide `updated` dates, paired with slugs in file order. */
+const guideUpdated = Object.fromEntries(
+  [...readFileSync("src/data/guides.ts", "utf8").matchAll(/slug: "([^"]+)"[\s\S]*?updated: "([^"]+)"/g)].map(
+    (m) => [m[1], m[2]],
+  ),
+);
+const GUIDES_DATE = Object.values(guideUpdated).sort().at(-1);
+const CONTENT_DATE = [CALC_DATE, GLOSSARY_DATE, GUIDES_DATE].sort().at(-1);
 
 function absoluteUrl(path) {
   if (!path || path === "/") return `https://${DOMAIN}/`;
@@ -24,6 +42,9 @@ const glossarySlugs = [
   ...extractSlugs("src/data/glossary.ts", /slug: "([^"]+)"/g),
   ...extractSlugs("src/data/glossary-additions.ts", /term\(\s*\n?\s*"([^"]+)"/g),
 ];
+/** Keep in sync with GUIDES_PER_PAGE in src/components/guides-listing.tsx. */
+const GUIDES_PER_PAGE = 6;
+const guidePageCount = Math.max(1, Math.ceil(guideSlugs.length / GUIDES_PER_PAGE));
 const authorSlugs = extractSlugs("src/data/site.ts", /slug: "([^"]+)"/g);
 
 const entries = [
@@ -45,21 +66,27 @@ const entries = [
     path: `/calculators/${slug}`,
     changefreq: "monthly",
     priority: "0.8",
-    lastmod: CONTENT_DATE,
+    lastmod: CALC_DATE,
   })),
-  { path: "/guides", changefreq: "weekly", priority: "0.8", lastmod: CONTENT_DATE },
+  { path: "/guides", changefreq: "weekly", priority: "0.8", lastmod: GUIDES_DATE },
+  ...Array.from({ length: guidePageCount - 1 }, (_, i) => ({
+    path: `/guides/page/${i + 2}`,
+    changefreq: "weekly",
+    priority: "0.5",
+    lastmod: GUIDES_DATE,
+  })),
   ...guideSlugs.map((slug) => ({
     path: `/guides/${slug}`,
     changefreq: "monthly",
     priority: "0.7",
-    lastmod: CONTENT_DATE,
+    lastmod: guideUpdated[slug] ?? GUIDES_DATE,
   })),
-  { path: "/glossary", changefreq: "weekly", priority: "0.7", lastmod: CONTENT_DATE },
+  { path: "/glossary", changefreq: "weekly", priority: "0.7", lastmod: GLOSSARY_DATE },
   ...glossarySlugs.map((slug) => ({
     path: `/glossary/${slug}`,
     changefreq: "monthly",
     priority: "0.6",
-    lastmod: CONTENT_DATE,
+    lastmod: GLOSSARY_DATE,
   })),
   { path: "/authors", changefreq: "monthly", priority: "0.5", lastmod: LEGAL_DATE },
   ...authorSlugs.map((slug) => ({
@@ -73,7 +100,7 @@ const entries = [
     path: `/scenarios/${slug}`,
     changefreq: "monthly",
     priority: "0.7",
-    lastmod: CONTENT_DATE,
+    lastmod: CALC_DATE,
   })),
 ];
 

@@ -1,44 +1,75 @@
-/assets/*
-  Cache-Control: public, max-age=31536000, immutable
-
-/og/*
-  Cache-Control: public, max-age=31536000, immutable
-
-/favicon.ico
-  Cache-Control: public, max-age=604800, immutable
-
-/favicon.svg
-  Cache-Control: public, max-age=604800, immutable
-
-/favicon-16x16.png
-  Cache-Control: public, max-age=604800, immutable
-
-/favicon-32x32.png
-  Cache-Control: public, max-age=604800, immutable
-
-/favicon-48x48.png
-  Cache-Control: public, max-age=604800, immutable
-
-/apple-touch-icon.png
-  Cache-Control: public, max-age=604800, immutable
-
-/icon-192.png
-  Cache-Control: public, max-age=604800, immutable
-
-/icon-512.png
-  Cache-Control: public, max-age=604800, immutable
-
-/og-default.png
-  Cache-Control: public, max-age=604800, immutable
-
-/404.html
-  Cache-Control: public, max-age=86400
-
-/sitemap.xml
-  Cache-Control: public, max-age=3600
-
-/robots.txt
-  Cache-Control: public, max-age=86400
+# Rules apply in file order and repeated headers are JOINED with a comma.
+# Keep the broad /* rule first; narrower rules detach ("! Cache-Control")
+# the inherited value before setting their own, so each response carries
+# exactly one Cache-Control.
 
 /*
   Cache-Control: public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+
+/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/og/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/favicon.ico
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/favicon.svg
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/favicon-16x16.png
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/favicon-32x32.png
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/favicon-48x48.png
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/apple-touch-icon.png
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/icon-192.png
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/icon-512.png
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/og-default.png
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/site.webmanifest
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/404.html
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+
+/sitemap.xml
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+
+/ads.txt
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+
+/robots.txt
+  ! Cache-Control
+  Cache-Control: public, max-age=86400

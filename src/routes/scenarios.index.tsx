@@ -9,9 +9,9 @@ import {
 } from "@/data/scenarios";
 import { absoluteUrl, itemListSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 
-const TITLE = "Loan Payment Scenarios — Pre-Calculated US Finance Examples | LoanWise365";
+const TITLE = "Loan Payment Scenarios & Examples | LoanWise365";
 const DESC =
-  "Pre-calculated loan, mortgage, auto and debt payoff scenarios for common US borrowing amounts and rates. Instant payments, interest totals and links to full calculators.";
+  "Pre-calculated loan, mortgage, auto and debt payoff scenarios for common US amounts and rates, with monthly payments, total interest and full calculators.";
 
 export const Route = createFileRoute("/scenarios/")({
   head: () => ({

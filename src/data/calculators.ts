@@ -174,7 +174,7 @@ export const categories: {
     name: "Mortgage & Home",
     blurb: "Home buying, affordability and equity.",
     icon: "Home",
-    title: "Mortgage & Home Calculators — Affordability, Payments & Equity",
+    title: "Mortgage Calculators — Affordability, Payments & Equity",
     description:
       "Mortgage payment, affordability, refinancing, HELOC and home equity calculators with amortization schedules and total interest breakdowns.",
     keywords: [
@@ -294,7 +294,7 @@ export const categories: {
     name: "Debt Payoff",
     blurb: "Consolidation, snowball and payoff strategy.",
     icon: "TrendingDown",
-    title: "Debt Payoff Calculators — Snowball, Avalanche & Consolidation",
+    title: "Debt Calculators — Snowball, Avalanche & Consolidation",
     description:
       "Debt payoff, consolidation and snowball vs avalanche calculators. Compare strategies and estimate time to become debt-free.",
     keywords: [
@@ -389,7 +389,7 @@ export const calculators: Calculator[] = [
     h1: "Loan Calculator",
     tagline: "Payment, interest and full amortization for any fixed-rate loan.",
     description:
-      "Calculate the monthly payment, total interest and complete amortization schedule of any fixed-rate loan. Adjust amount, rate and term and see results update instantly.",
+      "Calculate the monthly payment, total interest and full amortization schedule of any fixed-rate loan. Adjust amount, rate and term and see results instantly.",
     category: "loans",
     keywords: ["loan calculator", "loan payment calculator", "amortization calculator"],
     fields: loanFields(25000, 8.5, 5),
@@ -429,7 +429,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["personal-loan-calculator", "apr-calculator", "extra-payment-calculator", "loan-comparison-calculator"],
-    guides: ["how-loan-interest-works", "apr-vs-interest-rate"],
+    guides: ["how-loan-interest-works", "apr-vs-interest-rate", "how-to-calculate-loan-payment"],
     updated: UPDATED,
     featured: true,
   },
@@ -500,7 +500,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["loan-calculator", "debt-consolidation-calculator", "apr-calculator", "debt-to-income-calculator"],
-    guides: ["apr-vs-interest-rate", "credit-score-and-borrowing-costs"],
+    guides: ["apr-vs-interest-rate", "credit-score-and-borrowing-costs", "how-to-calculate-loan-payment", "debt-consolidation-loan-guide"],
     updated: UPDATED,
     featured: true,
   },
@@ -588,7 +588,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["affordability-calculator", "refinancing-calculator", "extra-payment-calculator", "heloc-calculator"],
-    guides: ["first-time-buyer-mortgage-guide", "how-loan-interest-works"],
+    guides: ["first-time-buyer-mortgage-guide", "how-loan-interest-works", "15-vs-30-year-mortgage", "how-much-house-can-i-afford"],
     updated: UPDATED,
     featured: true,
     trending: true,
@@ -647,6 +647,7 @@ export const calculators: Calculator[] = [
       "Terms beyond 60 months almost guarantee negative equity.",
       "Dealer add-ons are often financed at the loan rate.",
     ],
+    guides: ["how-to-calculate-loan-payment"],
     faqs: [
       {
         q: "How long should a car loan be?",
@@ -988,7 +989,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["debt-payoff-calculator", "personal-loan-calculator", "debt-to-income-calculator", "loan-comparison-calculator"],
-    guides: ["debt-snowball-vs-avalanche"],
+    guides: ["debt-snowball-vs-avalanche", "debt-consolidation-loan-guide"],
     updated: UPDATED,
   },
   {
@@ -1301,6 +1302,7 @@ export const calculators: Calculator[] = [
       "On a $280,000 balance at 6.25% with 27 years left, an extra $250 a month clears the loan roughly 6 years early and saves well over $80,000 in interest.",
     pros: ["Guaranteed, risk-free return equal to your rate", "Builds equity faster", "Shortens the term without refinancing"],
     cons: ["Money becomes illiquid", "Some loans charge early repayment penalties", "May beat or lose to investing depending on your rate"],
+    guides: ["extra-mortgage-payments-savings"],
     faqs: [
       {
         q: "Is it better to overpay the mortgage or invest?",
@@ -1387,7 +1389,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["mortgage-calculator", "debt-to-income-calculator", "loan-calculator", "heloc-calculator"],
-    guides: ["first-time-buyer-mortgage-guide"],
+    guides: ["first-time-buyer-mortgage-guide", "how-much-house-can-i-afford", "debt-to-income-ratio-explained"],
     updated: UPDATED,
     featured: true,
   },
@@ -1438,6 +1440,7 @@ export const calculators: Calculator[] = [
       "With $7,900 gross monthly income, a $1,950 housing payment and $780 of other debts, back-end DTI is 34.6% — comfortably within lender limits.",
     pros: ["Fast diagnostic of borrowing capacity", "Identifies which debt to clear first", "Used by virtually every lender"],
     cons: ["Ignores assets and savings", "Gross income overstates affordability", "Does not reflect cost of living differences"],
+    guides: ["debt-to-income-ratio-explained", "how-much-house-can-i-afford"],
     faqs: [
       {
         q: "What is a good debt-to-income ratio?",
@@ -1578,6 +1581,7 @@ export const calculators: Calculator[] = [
       "Refinancing a $310,000 balance from 7.4% to 6.05% with $6,200 of costs saves around $370 a month and breaks even in roughly 17 months.",
     pros: ["Lower payment improves cash flow", "Can shorten the term at similar cost", "Option to remove PMI as equity grows"],
     cons: ["Closing costs are real and immediate", "Term resets extend interest", "Requires re-qualifying"],
+    guides: ["mortgage-refinance-break-even"],
     faqs: [
       {
         q: "When is refinancing worth it?",
@@ -1646,6 +1650,7 @@ export const calculators: Calculator[] = [
       "Clearing an $18,500 balance at 9.4% in 3 years instead of 6 raises the payment from about $338 to $592 but saves roughly $2,500 in interest.",
     pros: ["Guaranteed return equal to your interest rate", "Frees future cash flow", "Improves DTI for future borrowing"],
     cons: ["Higher committed monthly outlay", "Reduces liquidity", "Possible prepayment penalties"],
+    guides: ["extra-mortgage-payments-savings"],
     faqs: [
       {
         q: "Is there a penalty for paying off a loan early?",

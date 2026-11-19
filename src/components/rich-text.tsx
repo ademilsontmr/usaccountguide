@@ -4,6 +4,25 @@ import { Link } from "@tanstack/react-router";
 /** Inline internal links: [[label|/path]] */
 const LINK_PATTERN = /\[\[([^|\]]+)\|([^\]]+)\]\]/g;
 
+/** **bold** spans inside plain-text segments. */
+const BOLD_PATTERN = /\*\*([^*]+)\*\*/g;
+
+function withBold(text: string, keyPrefix: string): ReactNode[] {
+  const parts: ReactNode[] = [];
+  let last = 0;
+  for (const m of text.matchAll(BOLD_PATTERN)) {
+    if (m.index > last) parts.push(text.slice(last, m.index));
+    parts.push(
+      <strong key={`${keyPrefix}-b-${m.index}`} className="font-semibold text-foreground">
+        {m[1]}
+      </strong>,
+    );
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return parts;
+}
+
 function parseRichText(text: string, keyPrefix: string): ReactNode[] {
   const nodes: ReactNode[] = [];
   let lastIndex = 0;
@@ -12,7 +31,7 @@ function parseRichText(text: string, keyPrefix: string): ReactNode[] {
   const pattern = new RegExp(LINK_PATTERN);
   while ((match = pattern.exec(text)) !== null) {
     if (match.index > lastIndex) {
-      nodes.push(text.slice(lastIndex, match.index));
+      nodes.push(...withBold(text.slice(lastIndex, match.index), `${keyPrefix}-${lastIndex}`));
     }
     const label = match[1]!;
     const href = match[2]!;
@@ -29,7 +48,7 @@ function parseRichText(text: string, keyPrefix: string): ReactNode[] {
   }
 
   if (lastIndex < text.length) {
-    nodes.push(text.slice(lastIndex));
+    nodes.push(...withBold(text.slice(lastIndex), `${keyPrefix}-${lastIndex}`));
   }
 
   return nodes;

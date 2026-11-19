@@ -16,6 +16,12 @@ const nav = [
 export function SiteShell({ children }: { children: ReactNode }) {
   return (
     <div className="flex min-h-dvh flex-col bg-background">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-primary-foreground"
+      >
+        Skip to content
+      </a>
       <header className="sticky top-0 z-50 border-b border-border/70 bg-background/85 backdrop-blur">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4">
           <Link to="/" className="flex items-center gap-2 font-semibold">
@@ -59,7 +65,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
           </div>
         </div>
       </header>
-      <main className="flex-1">{children}</main>
+      <main id="main-content" tabIndex={-1} className="flex-1 focus:outline-none">
+        {children}
+      </main>
       <footer className="border-t border-border bg-surface">
         <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
           <div>
@@ -67,7 +75,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <p className="mt-2 text-sm text-muted-foreground">{site.tagline}</p>
           </div>
           <div>
-            <h2 className="text-sm font-semibold">Calculators</h2>
+            <p className="text-sm font-semibold">Calculators</p>
             <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
               <li><Link to="/calculators/loan-calculator" className="hover:text-foreground">Loan Calculator</Link></li>
               <li><Link to="/calculators/mortgage-calculator" className="hover:text-foreground">Mortgage Calculator</Link></li>
@@ -85,7 +93,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             </ul>
           </div>
           <div>
-            <h2 className="text-sm font-semibold">Learn</h2>
+            <p className="text-sm font-semibold">Learn</p>
             <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
               <li><Link to="/guides" className="hover:text-foreground">Financial guides</Link></li>
               <li><Link to="/scenarios" className="hover:text-foreground">Payment scenarios</Link></li>
@@ -94,7 +102,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             </ul>
           </div>
           <div>
-            <h2 className="text-sm font-semibold">Trust</h2>
+            <p className="text-sm font-semibold">Trust</p>
             <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
               <li><Link to="/about" className="hover:text-foreground">About & editorial policy</Link></li>
               <li><Link to="/contact" className="hover:text-foreground">Contact</Link></li>

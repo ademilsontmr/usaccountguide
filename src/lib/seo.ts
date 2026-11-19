@@ -37,6 +37,11 @@ interface PageSeoOptions {
   noindex?: boolean;
 }
 
+/** First candidate that fits in a Google SERP title (~60 chars), else the shortest. */
+export function fitTitle(...candidates: string[]): string {
+  return candidates.find((c) => c.length <= 60) ?? candidates[candidates.length - 1] ?? "";
+}
+
 export function formatKeywords(keywords: string[]): string {
   return keywords.join(", ");
 }
@@ -63,11 +68,15 @@ export function pageSeo({
       { property: "og:url", content: url },
       { property: "og:site_name", content: site.name },
       { property: "og:image", content: ogImage },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: title },
       { property: "og:locale", content: "en_US" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
       { name: "twitter:image", content: ogImage },
+      { name: "twitter:image:alt", content: title },
       ...(noindex
         ? [
             { name: "robots", content: ROBOTS_NOINDEX },
@@ -78,7 +87,8 @@ export function pageSeo({
             { name: "googlebot", content: ROBOTS_INDEX },
           ]),
     ],
-    links: [{ rel: "canonical", href: url }],
+    // A noindex page must not declare a canonical (conflicting signals).
+    links: noindex ? [] : [{ rel: "canonical", href: url }],
   };
 }
 
@@ -86,6 +96,23 @@ export function jsonLdScript(data: Record<string, unknown> | Record<string, unkn
   return {
     type: "application/ld+json" as const,
     children: JSON.stringify(data),
+  };
+}
+
+/** Strip inline link markup ([[label|/path]] → label) for plain-text contexts like JSON-LD. */
+export function stripRichText(text: string): string {
+  return text.replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g, "$1").replace(/\*\*([^*]+)\*\*/g, "$1");
+}
+
+export function faqPageSchema(faqs: { q: string; a: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: stripRichText(f.q),
+      acceptedAnswer: { "@type": "Answer", text: stripRichText(f.a) },
+    })),
   };
 }
 
@@ -99,9 +126,9 @@ export const organizationSchema = {
   url: absoluteUrl("/"),
   logo: {
     "@type": "ImageObject",
-    url: OG_IMAGE,
-    width: 1200,
-    height: 630,
+    url: `${SITE_URL}/icon-512.png`,
+    width: 512,
+    height: 512,
   },
   description: site.description,
   email: site.contactEmail,
@@ -177,10 +204,8 @@ export function authorPersonSchema(author: Author) {
     description: author.bio,
     url: absoluteUrl(`/authors/${author.slug}`),
     worksFor: organizationRef,
-    knowsAbout: author.credentials
-      .split(",")
-      .map((s) => s.trim())
-      .filter(Boolean),
+    knowsAbout: author.expertise,
+    ...(author.sameAs?.length ? { sameAs: author.sameAs } : {}),
   };
 }
 

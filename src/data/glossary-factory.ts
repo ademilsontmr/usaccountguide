@@ -8,6 +8,8 @@ export type GlossarySection = {
 
 export type GlossaryFAQ = { q: string; a: string };
 
+import type { ChangeNote } from "@/components/editorial-byline";
+
 export type TermDraft = {
   slug: string;
   term: string;
@@ -21,6 +23,8 @@ export type TermDraft = {
   example: string;
   keyTakeaways: string[];
   faqs: GlossaryFAQ[];
+  /** Optional note describing the latest real update, shown under the byline. */
+  changeNote?: ChangeNote;
 };
 
 export type GlossaryEntry = TermDraft & { updated: string };

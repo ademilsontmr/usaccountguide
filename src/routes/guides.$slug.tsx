@@ -1,13 +1,17 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
-import { RichParagraph } from "@/components/rich-text";
-import { guideBySlug } from "@/data/guides";
+import { RichParagraph, RichText } from "@/components/rich-text";
+import { GuideContentBlocks, guidePlainText } from "@/components/guide-blocks";
+import { EditorialByline } from "@/components/editorial-byline";
 import { authorBySlug } from "@/data/site";
+import { guideBySlug } from "@/data/guides";
 import { calculatorBySlug } from "@/data/calculators";
 import { glossaryBySlug } from "@/data/glossary";
 import {
   absoluteUrl,
   breadcrumbSchema,
+  faqPageSchema,
+  fitTitle,
   jsonLdScript,
   NOT_FOUND_SEO,
   authorPersonSchema,
@@ -31,11 +35,11 @@ export const Route = createFileRoute("/guides/$slug")({
   },
   head: ({ loaderData, params }) => {
     if (!loaderData) return NOT_FOUND_SEO;
-    const title = `${loaderData.title} | LoanWise365`;
+    const title = fitTitle(`${loaderData.title} | LoanWise365`, loaderData.title);
     const path = `/guides/${params.slug}`;
+    const guide = guideBySlug(params.slug);
     const author = authorBySlug(loaderData.author);
     const reviewer = authorBySlug(loaderData.reviewer);
-    const guide = guideBySlug(params.slug);
     const schemas: Record<string, unknown>[] = [
       {
         "@context": "https://schema.org",
@@ -46,10 +50,26 @@ export const Route = createFileRoute("/guides/$slug")({
         image: pageOgImage(path),
         datePublished: loaderData.published,
         dateModified: loaderData.updated,
+        ...(guide
+          ? {
+              articleSection: guide.category,
+              keywords: guide.keywords.join(", "),
+              wordCount: guidePlainText(guide.sections.flatMap((s) => s.body)).split(/\s+/).length,
+            }
+          : {}),
         author: author ? authorPersonSchema(author) : undefined,
-        reviewedBy: reviewer ? authorPersonSchema(reviewer) : undefined,
         publisher: organizationRef,
         mainEntityOfPage: absoluteUrl(path),
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": absoluteUrl(path),
+        url: absoluteUrl(path),
+        name: loaderData.title,
+        lastReviewed: loaderData.updated,
+        reviewedBy: reviewer ? authorPersonSchema(reviewer) : undefined,
+        publisher: organizationRef,
       },
       breadcrumbSchema([
         { name: "Home", path: "/" },
@@ -59,15 +79,7 @@ export const Route = createFileRoute("/guides/$slug")({
     ];
 
     if (guide?.faqs?.length) {
-      schemas.push({
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: guide.faqs.map((f) => ({
-          "@type": "Question",
-          name: f.q,
-          acceptedAnswer: { "@type": "Answer", text: f.a },
-        })),
-      });
+      schemas.push(faqPageSchema(guide.faqs));
     }
 
     return {
@@ -89,8 +101,6 @@ function GuidePage() {
   const { slug } = Route.useParams();
   const g = guideBySlug(slug);
   if (!g) return null;
-  const author = authorBySlug(g.author);
-  const reviewer = authorBySlug(g.reviewer);
   return (
     <SiteShell>
       <article className="mx-auto max-w-3xl px-4 py-12">
@@ -99,19 +109,37 @@ function GuidePage() {
           <span className="px-2">/</span>
           <Link to="/guides" className="hover:text-foreground">Guides</Link>
         </nav>
-        <h1 className="mt-4 text-4xl">{g.title}</h1>
-        <p className="mt-3 text-lg text-muted-foreground">{g.excerpt}</p>
         <p className="mt-4 text-sm text-muted-foreground">
-          By{" "}
-          <Link to="/authors/$slug" params={{ slug: g.author }} className="text-accent-foreground hover:underline">
-            {author?.name}
-          </Link>
-          {" · "}Reviewed by{" "}
-          <Link to="/authors/$slug" params={{ slug: g.reviewer }} className="text-accent-foreground hover:underline">
-            {reviewer?.name}
-          </Link>
-          {" · "}Published {g.published} · Updated {g.updated} · {g.readTime}
+          <span className="font-medium text-accent-foreground">{g.category}</span>
+          <span className="px-2">·</span>
+          {g.readTime} read
         </p>
+        <h1 className="mt-2 text-4xl">{g.title}</h1>
+        <p className="mt-3 text-lg text-muted-foreground">{g.excerpt}</p>
+        <EditorialByline
+          author={authorBySlug(g.author)}
+          reviewer={authorBySlug(g.reviewer)}
+          published={g.published}
+          updated={g.updated}
+          changeNote={g.changeNote}
+        />
+        {g.keyTakeaways?.length ? (
+          <section aria-labelledby="key-takeaways" className="mt-8 rounded-2xl border border-primary/30 bg-primary-soft p-5">
+            <h2 id="key-takeaways" className="text-sm font-semibold uppercase tracking-wide text-accent-foreground">
+              Key takeaways
+            </h2>
+            <ul className="mt-3 grid gap-2 text-sm text-foreground">
+              {g.keyTakeaways.map((k) => (
+                <li key={k} className="flex gap-2">
+                  <span aria-hidden="true" className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" />
+                  <span>
+                    <RichText text={k} />
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
         <nav aria-label="Table of contents" className="mt-8 rounded-xl border border-border p-5">
           <h2 className="text-sm font-semibold">On this page</h2>
           <ul className="mt-2 grid gap-1 text-sm text-muted-foreground">
@@ -126,9 +154,7 @@ function GuidePage() {
           {g.sections.map((s) => (
             <section key={s.id} id={s.id}>
               <h2>{s.heading}</h2>
-              {s.body.map((p) => (
-                <RichParagraph key={p} text={p} />
-              ))}
+              <GuideContentBlocks body={s.body} />
             </section>
           ))}
           <h2>Frequently asked questions</h2>

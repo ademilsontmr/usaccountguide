@@ -1176,7 +1176,7 @@ export const glossaryAdditions = [
     "piti",
     "PITI",
     "Principal, interest, taxes, insurance",
-    "The four components of a typical monthly mortgage housing payment.",
+    "The four components of a typical monthly mortgage payment: principal, interest, property taxes and homeowners insurance.",
     "Mortgage",
     ["escrow", "property-tax", "homeowners-insurance", "amortization"],
     ["mortgage-calculator", "affordability-calculator"],
@@ -1215,7 +1215,7 @@ export const glossaryAdditions = [
     "Homeowners association dues",
     "Regular payments to a homeowners association for shared community maintenance and amenities.",
     "Mortgage",
-    ["piti", "property-tax", "mortgage-calculator", "closing-costs"],
+    ["piti", "property-tax", "escrow", "closing-costs"],
     ["affordability-calculator", "mortgage-calculator"],
     "What HOA fees cover",
     [
@@ -1584,7 +1584,7 @@ export const glossaryAdditions = [
     "Interest on principal only",
     "Interest calculated solely on the original principal amount, without interest-on-interest.",
     "Fundamentals",
-    ["compound-interest", "interest", "apr", "loan-calculator"],
+    ["compound-interest", "interest", "apr", "principal"],
     ["simple-interest-calculator", "interest-calculator"],
     "Where simple interest appears",
     [
@@ -1695,7 +1695,7 @@ export const glossaryAdditions = [
     "Length of repayment",
     "The scheduled duration over which a loan is repaid, such as 30 years for a mortgage or 5 years for a personal loan.",
     "Loan mechanics",
-    ["maturity-date", "amortization", "interest", "loan-calculator"],
+    ["maturity-date", "amortization", "interest", "installment-loan"],
     ["loan-calculator", "mortgage-calculator", "personal-loan-calculator"],
     "Term and payment trade-off",
     [

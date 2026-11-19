@@ -1,3 +1,16 @@
+import type { ChangeNote } from "@/components/editorial-byline";
+
+/** Rich content blocks a guide section can mix with plain paragraphs. Strings support [[label|/path]] links. */
+export type GuideBlock =
+  | { type: "list"; ordered?: boolean; items: string[] }
+  | { type: "table"; caption: string; columns: string[]; rows: string[][]; note?: string }
+  | { type: "callout"; tone: "tip" | "warning" | "info"; title: string; text: string }
+  | { type: "steps"; items: { title: string; text: string }[] }
+  | { type: "formula"; expression: string; legend: { symbol: string; meaning: string }[] }
+  | { type: "example"; title: string; rows: { label: string; value: string }[]; text?: string };
+
+export type GuideContent = string | GuideBlock;
+
 export interface Guide {
   slug: string;
   title: string;
@@ -9,7 +22,11 @@ export interface Guide {
   reviewer: string;
   published: string;
   updated: string;
-  sections: { id: string; heading: string; body: string[] }[];
+  /** Optional note describing the latest real update, shown under the byline. */
+  changeNote?: ChangeNote;
+  /** Three to five one-line answers shown in a box above the article body. */
+  keyTakeaways?: string[];
+  sections: { id: string; heading: string; body: GuideContent[] }[];
   faqs: { q: string; a: string }[];
   sources: string[];
   calculators: string[];
@@ -84,7 +101,7 @@ export const guides: Guide[] = [
       "Federal Reserve — Consumer Credit Statistical Release G.19",
     ],
     calculators: ["loan-calculator", "extra-payment-calculator", "mortgage-calculator"],
-    related: ["apr-vs-interest-rate", "debt-snowball-vs-avalanche"],
+    related: ["apr-vs-interest-rate", "debt-snowball-vs-avalanche", "how-to-calculate-loan-payment"],
     terms: ["amortization", "principal", "interest"],
   },
   {
@@ -142,12 +159,12 @@ export const guides: Guide[] = [
     ],
     sources: ["Truth in Lending Act (Regulation Z) disclosure requirements"],
     calculators: ["apr-calculator", "loan-comparison-calculator", "personal-loan-calculator"],
-    related: ["how-loan-interest-works", "credit-score-and-borrowing-costs"],
+    related: ["how-loan-interest-works", "credit-score-and-borrowing-costs", "mortgage-refinance-break-even"],
     terms: ["apr", "interest", "origination-fee"],
   },
   {
     slug: "debt-snowball-vs-avalanche",
-    title: "Debt Snowball vs Avalanche: Which Actually Clears Debt Faster?",
+    title: "Debt Snowball vs Avalanche: Which Clears Debt Faster?",
     excerpt:
       "One method is mathematically cheaper. The other is finished more often. Here is how to choose between them honestly.",
     category: "Debt",
@@ -209,7 +226,7 @@ export const guides: Guide[] = [
     ],
     sources: ["Journal of Consumer Research — debt repayment and motivation", "Consumer Financial Protection Bureau"],
     calculators: ["debt-payoff-calculator", "debt-consolidation-calculator", "debt-to-income-calculator"],
-    related: ["how-loan-interest-works", "credit-score-and-borrowing-costs"],
+    related: ["how-loan-interest-works", "credit-score-and-borrowing-costs", "debt-consolidation-loan-guide"],
     terms: ["debt", "interest"],
   },
   {
@@ -274,7 +291,7 @@ export const guides: Guide[] = [
     ],
     sources: ["Consumer Financial Protection Bureau — Buying a house", "Qualified Mortgage rule, 12 CFR 1026.43"],
     calculators: ["mortgage-calculator", "affordability-calculator", "debt-to-income-calculator"],
-    related: ["how-loan-interest-works", "apr-vs-interest-rate"],
+    related: ["how-loan-interest-works", "apr-vs-interest-rate", "how-much-house-can-i-afford"],
     terms: ["pmi", "debt-to-income", "loan-to-value", "amortization"],
   },
   {
@@ -331,8 +348,1010 @@ export const guides: Guide[] = [
     ],
     sources: ["FICO score factor weightings", "Consumer Financial Protection Bureau — Credit reports and scores"],
     calculators: ["personal-loan-calculator", "loan-comparison-calculator", "debt-to-income-calculator"],
-    related: ["apr-vs-interest-rate", "debt-snowball-vs-avalanche"],
+    related: ["apr-vs-interest-rate", "debt-snowball-vs-avalanche", "debt-to-income-ratio-explained"],
     terms: ["credit-score", "apr"],
+  },
+  {
+    slug: "how-to-calculate-loan-payment",
+    title: "How to Calculate a Monthly Loan Payment (Formula + Examples)",
+    excerpt:
+      "The exact amortization formula lenders use, worked step by step on a $20,000 loan — plus how term length changes what you pay.",
+    category: "Fundamentals",
+    keywords: [
+      "how to calculate loan payment",
+      "monthly payment formula",
+      "loan payment formula",
+      "amortization formula",
+      "calculate monthly loan payment",
+      "loan payment calculation example",
+    ],
+    readTime: "8 min",
+    author: "elena-marsh",
+    reviewer: "priya-raman",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "A fixed-rate loan payment is M = P × r(1 + r)^n ÷ [(1 + r)^n − 1], where r is the monthly rate and n the number of payments.",
+      "A $20,000 loan at 7.5% for 5 years costs $400.76 a month and $4,045.54 in total interest.",
+      "Stretching the same loan to 7 years cuts the payment by $94 but adds $1,723 of interest.",
+      "Always convert the annual rate to a monthly rate and the term to months before using the formula.",
+    ],
+    sections: [
+      {
+        id: "formula",
+        heading: "The loan payment formula",
+        body: [
+          "Almost every fixed-rate installment loan — personal loans, auto loans and fixed-rate mortgages — uses the same [[amortization|/glossary/amortization]] formula. It finds the single payment that, made every month, pays the loan off to exactly zero by the final month while covering the interest that accrues along the way.",
+          {
+            type: "formula",
+            expression: "M = P × r(1 + r)^n ÷ [(1 + r)^n − 1]",
+            legend: [
+              { symbol: "M", meaning: "Monthly payment (principal + interest)" },
+              { symbol: "P", meaning: "Principal — the amount you borrow" },
+              { symbol: "r", meaning: "Monthly interest rate = annual rate ÷ 12 (as a decimal)" },
+              { symbol: "n", meaning: "Number of monthly payments = years × 12" },
+            ],
+          },
+          "The formula gives principal and interest only. On a mortgage, property tax, insurance and [[PMI|/glossary/pmi]] are added on top — together they make up [[PITI|/glossary/piti]].",
+        ],
+      },
+      {
+        id: "step-by-step",
+        heading: "Step-by-step: a $20,000 loan at 7.5% for 5 years",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Convert the rate", text: "7.5% ÷ 100 = 0.075 per year. Divide by 12: r = 0.00625 per month." },
+              { title: "Convert the term", text: "5 years × 12 = 60 monthly payments, so n = 60." },
+              { title: "Compute the growth factor", text: "(1 + r)^n = 1.00625^60 ≈ 1.45329." },
+              {
+                title: "Plug into the formula",
+                text: "M = 20,000 × 0.00625 × 1.45329 ÷ (1.45329 − 1) = 181.66 ÷ 0.45329 ≈ $400.76.",
+              },
+              { title: "Find the total cost", text: "$400.76 × 60 = $24,045.54 repaid, so total interest is $4,045.54." },
+            ],
+          },
+          {
+            type: "example",
+            title: "$20,000 personal loan at 7.5% APR, 5-year term",
+            rows: [
+              { label: "Monthly payment", value: "$400.76" },
+              { label: "Number of payments", value: "60" },
+              { label: "Total repaid", value: "$24,045.54" },
+              { label: "Total interest", value: "$4,045.54" },
+            ],
+            text: "Check it instantly with our [[loan calculator|/calculators/loan-calculator]], which also builds the full month-by-month schedule.",
+          },
+        ],
+      },
+      {
+        id: "term-length",
+        heading: "How the loan term changes the payment",
+        body: [
+          "A longer [[loan term|/glossary/loan-term]] spreads the principal over more months, so each payment falls — but interest accrues for longer, so the total cost rises. The table shows the same $20,000 at 7.5% over three common terms.",
+          {
+            type: "table",
+            caption: "$20,000 at 7.5% APR — effect of the term",
+            columns: ["Term", "Monthly payment", "Total interest", "Total repaid"],
+            rows: [
+              ["3 years (36 payments)", "$622.12", "$2,396.48", "$22,396.48"],
+              ["5 years (60 payments)", "$400.76", "$4,045.54", "$24,045.54"],
+              ["7 years (84 payments)", "$306.77", "$5,768.30", "$25,768.30"],
+            ],
+            note: "Figures assume a fixed rate, no fees and on-time payments. Rounded to the cent.",
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Pick the shortest term you can comfortably afford",
+            text: "Going from 7 years to 5 years here raises the payment by $94 a month but saves $1,722.76 in interest. If the higher payment is tight, take the longer term and make voluntary [[extra payments|/calculators/extra-payment-calculator]] when you can — most personal loans have no [[prepayment penalty|/glossary/prepayment-penalty]].",
+          },
+        ],
+      },
+      {
+        id: "where-payment-goes",
+        heading: "Where each payment goes",
+        body: [
+          "The payment stays the same, but its split changes every month. Interest is charged on the outstanding balance, so early payments are interest-heavy and later payments are mostly [[principal|/glossary/principal]].",
+          "In the example, the first payment includes $125.00 of interest (20,000 × 0.00625) and $275.76 of principal. By the final payment, interest is under $2.50 and almost the entire $400.76 reduces the balance. Our guide on [[how loan interest works|/guides/how-loan-interest-works]] explains why this front-loading matters for overpayments.",
+        ],
+      },
+      {
+        id: "mistakes",
+        heading: "Common calculation mistakes",
+        body: [
+          {
+            type: "list",
+            items: [
+              "Using the annual rate as r. Always divide by 12 first — using 0.075 instead of 0.00625 inflates the payment roughly tenfold.",
+              "Forgetting the percent-to-decimal step. 7.5% is 0.075, not 7.5.",
+              "Using years for n. A 5-year loan has 60 payments, not 5.",
+              "Comparing on the interest rate alone. Fees change the true cost — compare offers on [[APR|/guides/apr-vs-interest-rate]].",
+              "Ignoring escrow on a mortgage. The formula's result excludes taxes and insurance.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "excel",
+        heading: "Doing it in Excel or Google Sheets",
+        body: [
+          "Spreadsheets have the formula built in. Enter =PMT(7.5%/12, 60, -20000) and the cell returns 400.76. The minus sign on the principal tells the function that the loan is money received and the payments are money paid out.",
+          "For the interest portion of a specific payment, use =IPMT(rate, period, nper, -pv); for the principal portion, =PPMT with the same arguments.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the formula for a monthly loan payment?",
+        a: "M = P × r(1 + r)^n ÷ [(1 + r)^n − 1], where P is the principal, r the monthly interest rate (annual rate ÷ 12) and n the number of monthly payments.",
+      },
+      {
+        q: "How much is a $20,000 loan payment for 5 years?",
+        a: "At 7.5% APR the payment is $400.76 a month, with $4,045.54 of total interest. At other rates, use our [[loan calculator|/calculators/loan-calculator]].",
+      },
+      {
+        q: "Does the formula work for mortgages?",
+        a: "Yes for principal and interest on a fixed-rate mortgage. Add property tax, homeowners insurance and any PMI to get the full monthly housing payment.",
+      },
+      {
+        q: "Why is my first payment mostly interest?",
+        a: "Interest is charged on the outstanding balance, which is highest at the start. As the balance falls, the interest share shrinks and more of each payment goes to principal.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — What is amortization and how could it affect my loan?",
+      "Truth in Lending Act (Regulation Z) — payment schedule and finance charge disclosures",
+      "Microsoft Support — PMT, IPMT and PPMT function documentation",
+    ],
+    calculators: ["loan-calculator", "personal-loan-calculator", "auto-loan-calculator"],
+    related: ["how-loan-interest-works", "apr-vs-interest-rate"],
+    terms: ["amortization", "principal", "loan-term", "installment-loan"],
+  },
+  {
+    slug: "15-vs-30-year-mortgage",
+    title: "15-Year vs 30-Year Mortgage: Which Saves You More?",
+    excerpt:
+      "A side-by-side comparison on a $350,000 loan: payment, total interest, equity after five years — and the hybrid strategy most buyers overlook.",
+    category: "Mortgages",
+    keywords: [
+      "15 year vs 30 year mortgage",
+      "15 or 30 year mortgage",
+      "15 year mortgage savings",
+      "30 year mortgage interest",
+      "mortgage term comparison",
+      "should I get a 15 year mortgage",
+    ],
+    readTime: "8 min",
+    author: "daniel-okafor",
+    reviewer: "elena-marsh",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "On a $350,000 loan, a 15-year mortgage at 6.00% costs $683 more a month than a 30-year at 6.75% — but saves $285,604 in interest.",
+      "15-year loans usually carry a lower rate, so you win twice: faster payoff and cheaper money.",
+      "After five years the 15-year borrower owes $62,533 less, which matters if you sell or refinance.",
+      "A 30-year loan prepaid at the 15-year payment finishes in about 16.3 years and keeps the option to pay less in a tight month.",
+    ],
+    sections: [
+      {
+        id: "comparison",
+        heading: "The numbers side by side",
+        body: [
+          "Lenders typically price 15-year [[fixed-rate|/glossary/fixed-rate]] mortgages below 30-year loans because the lender's money is at risk for half the time. The example below uses an illustrative 0.75-point spread on a $350,000 loan; plug in today's quotes with our [[mortgage calculator|/calculators/mortgage-calculator]].",
+          {
+            type: "table",
+            caption: "$350,000 mortgage — 15-year vs 30-year (principal & interest only)",
+            columns: ["", "15-year at 6.00%", "30-year at 6.75%"],
+            rows: [
+              ["Monthly payment", "$2,953.50", "$2,270.09"],
+              ["Number of payments", "180", "360"],
+              ["Total interest", "$181,629.80", "$467,233.60"],
+              ["Balance after 5 years", "$266,031.85", "$328,564.98"],
+              ["Equity built from payments in 5 years", "$83,968.15", "$21,435.02"],
+            ],
+            note: "Illustrative rates, not a quote. Excludes property tax, insurance and PMI. Rates and terms vary by lender and credit profile.",
+          },
+          "The 15-year payment is $683.41 higher each month, yet the borrower pays $285,603.80 less interest over the life of the loan — more than 80% of the original amount borrowed.",
+        ],
+      },
+      {
+        id: "when-15",
+        heading: "When a 15-year mortgage makes sense",
+        body: [
+          {
+            type: "list",
+            items: [
+              "The higher payment fits comfortably inside the [[28/36 guideline|/guides/how-much-house-can-i-afford]] with room left for savings.",
+              "You already hold three to six months of expenses in an emergency fund.",
+              "You are maximizing retirement contributions and want to own the home outright before retiring.",
+              "You value guaranteed, risk-free savings — every dollar of interest avoided is a certain return equal to the mortgage rate.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "when-30",
+        heading: "When a 30-year mortgage is the better tool",
+        body: [
+          "A 30-year loan is not simply the expensive option — it buys flexibility. The lower required payment makes it easier to qualify, keeps your [[debt-to-income ratio|/guides/debt-to-income-ratio-explained]] lower and leaves cash for emergencies, retirement accounts or higher-interest debt.",
+          {
+            type: "callout",
+            tone: "info",
+            title: "The hybrid strategy",
+            text: "Take the 30-year loan and voluntarily pay the 15-year amount. Paying $2,953.50 on the 30-year loan at 6.75% clears it in 196 months (about 16.3 years) with $228,333 of interest — far closer to the 15-year outcome, while keeping the right to drop back to $2,270 if money gets tight. Confirm your loan has no [[prepayment penalty|/glossary/prepayment-penalty]] first.",
+          },
+          "The trade-off: the 30-year rate is higher, so the hybrid still costs about $46,700 more interest than a true 15-year loan. You are paying for optionality.",
+        ],
+      },
+      {
+        id: "decision",
+        heading: "A quick way to decide",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Get both quotes", text: "Ask lenders for 15- and 30-year rates on the same day, with the same points and fees." },
+              { title: "Stress-test the 15-year payment", text: "Would it still be affordable if one income dropped or a large repair came up?" },
+              { title: "Check your other goals", text: "Emergency fund, retirement match and high-interest debt should come first." },
+              { title: "Choose, or go hybrid", text: "If the 15-year payment is comfortable, take it. If it is merely possible, take the 30-year and prepay." },
+            ],
+          },
+          "Model the prepayment path with our [[extra payment calculator|/calculators/extra-payment-calculator]], and read [[how extra payments shorten your loan|/guides/extra-mortgage-payments-savings]] for the full effect.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much do you save with a 15-year mortgage?",
+        a: "On a $350,000 loan at 6.00% (15-year) versus 6.75% (30-year), the 15-year saves $285,603.80 in interest, while costing $683.41 more per month.",
+      },
+      {
+        q: "Are 15-year mortgage rates lower?",
+        a: "Usually, yes. Shorter terms reduce the lender's interest-rate and default risk, so 15-year fixed rates are typically priced below 30-year fixed rates.",
+      },
+      {
+        q: "Can I pay off a 30-year mortgage in 15 years?",
+        a: "Almost. Paying the 15-year payment on a 30-year loan pays it off in roughly 16 years — slightly longer because the 30-year rate is higher. Check that your loan allows prepayment without penalty.",
+      },
+      {
+        q: "Is it harder to qualify for a 15-year mortgage?",
+        a: "The higher payment raises your debt-to-income ratio, so the same income qualifies for a smaller 15-year loan than a 30-year loan.",
+      },
+    ],
+    sources: [
+      "Freddie Mac — Primary Mortgage Market Survey (15- and 30-year fixed rate series)",
+      "Consumer Financial Protection Bureau — Explore interest rates and loan terms",
+      "Fannie Mae Selling Guide — eligible loan terms",
+    ],
+    calculators: ["mortgage-calculator", "extra-payment-calculator", "loan-comparison-calculator"],
+    related: ["first-time-buyer-mortgage-guide", "extra-mortgage-payments-savings"],
+    terms: ["fixed-rate", "amortization", "equity", "loan-term"],
+  },
+  {
+    slug: "how-much-house-can-i-afford",
+    title: "How Much House Can I Afford? The 28/36 Rule Explained",
+    excerpt:
+      "Turn your income and debts into a realistic price range using the 28/36 rule, with worked examples from $60,000 to $150,000 a year.",
+    category: "Mortgages",
+    keywords: [
+      "how much house can I afford",
+      "28/36 rule",
+      "home affordability",
+      "how much mortgage can I afford",
+      "house affordability by income",
+      "mortgage affordability rule",
+    ],
+    readTime: "8 min",
+    author: "daniel-okafor",
+    reviewer: "priya-raman",
+    published: "2026-11-18",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "The 28/36 rule caps housing at 28% of gross monthly income and all debt payments at 36%.",
+      "On a $90,000 salary with $400 of other debts, the housing budget is $2,100 a month.",
+      "At 6.75% over 30 years, that supports a loan of about $254,000 after $450 a month of tax, insurance and PMI.",
+      "Lenders may approve more than the rule allows — the rule is a comfort limit, not a qualification limit.",
+    ],
+    sections: [
+      {
+        id: "rule",
+        heading: "What the 28/36 rule says",
+        body: [
+          "The 28/36 rule is a long-standing underwriting guideline that splits affordability into two tests, both measured against gross (pre-tax) monthly income:",
+          {
+            type: "list",
+            items: [
+              "**Front-end ratio — 28%:** total housing cost ([[PITI|/glossary/piti]]: principal, interest, property tax, insurance, plus HOA dues and PMI) should not exceed 28% of gross monthly income.",
+              "**Back-end ratio — 36%:** housing plus all other monthly debt payments — car, student loans, card minimums, personal loans — should not exceed 36%. This is your [[debt-to-income ratio|/glossary/debt-to-income]].",
+            ],
+          },
+          "Your housing budget is the **lower** of the two results. Existing debt can shrink it well below 28%.",
+        ],
+      },
+      {
+        id: "calculate",
+        heading: "Calculate your budget in four steps",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Find gross monthly income", text: "Annual salary ÷ 12. Example: $90,000 ÷ 12 = $7,500." },
+              { title: "Apply the 28% front-end cap", text: "$7,500 × 0.28 = $2,100 for all housing costs." },
+              {
+                title: "Apply the 36% back-end cap",
+                text: "$7,500 × 0.36 = $2,700 for all debts. Subtract $400 of existing payments: $2,300 left for housing.",
+              },
+              {
+                title: "Take the lower figure",
+                text: "min($2,100, $2,300) = $2,100. That is the monthly housing budget the rule supports.",
+              },
+            ],
+          },
+          {
+            type: "example",
+            title: "From a $2,100 budget to a loan amount",
+            rows: [
+              { label: "Housing budget (PITI)", value: "$2,100" },
+              { label: "Less tax, insurance & PMI (estimate)", value: "− $450" },
+              { label: "Available for principal & interest", value: "$1,650" },
+              { label: "Loan supported at 6.75%, 30 years", value: "$254,395" },
+              { label: "Price with 10% down", value: "≈ $282,660" },
+            ],
+            text: "Rework the last step with your own rate in our [[home affordability calculator|/calculators/affordability-calculator]].",
+          },
+        ],
+      },
+      {
+        id: "by-income",
+        heading: "Affordability by income",
+        body: [
+          {
+            type: "table",
+            caption: "28/36 budgets at 6.75% fixed over 30 years",
+            columns: ["Annual income", "Other debts / mo", "Housing budget", "Loan supported", "Price at 10% down"],
+            rows: [
+              ["$60,000", "$300", "$1,400", "$146,470", "$162,744"],
+              ["$90,000", "$400", "$2,100", "$254,395", "$282,661"],
+              ["$120,000", "$600", "$2,800", "$339,193", "$376,881"],
+              ["$150,000", "$800", "$3,500", "$447,118", "$496,798"],
+            ],
+            note: "Assumes $450/mo for tax, insurance and PMI up to $90,000 of income and $600/mo above. Illustrative — local taxes and insurance vary widely.",
+          },
+          "Notice the $60,000 row: the back-end test leaves $1,500, but the front-end cap of $1,400 binds first. At higher incomes the front-end cap usually binds unless other debts are large.",
+        ],
+      },
+      {
+        id: "beyond-the-rule",
+        heading: "What the rule leaves out",
+        body: [
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Approval is not affordability",
+            text: "Conventional loans underwritten through Fannie Mae's automated system can allow total DTI up to 50%, and FHA loans often go above 43% with compensating factors. Being approved for that much does not mean the payment leaves room for savings, repairs and childcare.",
+          },
+          {
+            type: "list",
+            items: [
+              "**Down payment and cash reserves.** Less than 20% down usually means [[PMI|/glossary/pmi]]; you also need [[closing costs|/glossary/closing-costs]] of roughly 2–5% of the price.",
+              "**Maintenance.** Budget around 1% of the home's value a year for repairs.",
+              "**Take-home pay.** The rule uses gross income; if you have high taxes or large retirement contributions, aim lower.",
+              "**Rate changes.** A one-point higher rate (7.75% instead of 6.75%) cuts the loan the same $1,650 supports from $254,395 to about $230,314 — roughly 9.5% less.",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much house can I afford on a $90,000 salary?",
+        a: "With $400 of other monthly debts, the 28/36 rule supports $2,100 a month for housing — about a $254,000 loan at 6.75% for 30 years, or a home near $283,000 with 10% down.",
+      },
+      {
+        q: "Is the 28/36 rule based on gross or net income?",
+        a: "Gross (pre-tax) monthly income. If your take-home pay is unusually low relative to gross, use a more conservative target.",
+      },
+      {
+        q: "Can I get approved for more than the 28/36 rule?",
+        a: "Often, yes. Many loan programs allow higher debt-to-income ratios. The rule is a guide to a comfortable payment, not the maximum a lender may approve.",
+      },
+      {
+        q: "Does the 28% include property taxes and insurance?",
+        a: "Yes. The 28% covers the full housing payment: principal, interest, property tax, homeowners insurance, mortgage insurance and HOA dues.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — Debt-to-income ratio and homebuying guidance",
+      "Fannie Mae Selling Guide — B3-6-02, Debt-to-Income Ratios",
+      "HUD Handbook 4000.1 — FHA debt-to-income guidance",
+    ],
+    calculators: ["affordability-calculator", "mortgage-calculator", "debt-to-income-calculator"],
+    related: ["debt-to-income-ratio-explained", "first-time-buyer-mortgage-guide"],
+    terms: ["debt-to-income", "piti", "down-payment", "pmi", "pre-approval"],
+  },
+  {
+    slug: "debt-to-income-ratio-explained",
+    title: "Debt-to-Income Ratio Explained: What Lenders Want to See",
+    excerpt:
+      "How to calculate front-end and back-end DTI, the limits for conventional, FHA and VA loans, and the fastest ways to bring your ratio down.",
+    category: "Credit",
+    keywords: [
+      "debt to income ratio",
+      "how to calculate DTI",
+      "good debt to income ratio",
+      "DTI for mortgage",
+      "front end vs back end DTI",
+      "lower debt to income ratio",
+    ],
+    readTime: "7 min",
+    author: "priya-raman",
+    reviewer: "daniel-okafor",
+    published: "2026-11-17",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "DTI = total monthly debt payments ÷ gross monthly income × 100.",
+      "36% or less is comfortable; many mortgage programs approve up to 43–50% with strong credit or reserves.",
+      "Lenders count minimum required payments, not balances — and not living costs like groceries or utilities.",
+      "Paying off a small installment loan can drop DTI faster than paying down a large balance.",
+    ],
+    sections: [
+      {
+        id: "definition",
+        heading: "What debt-to-income measures",
+        body: [
+          "Your [[debt-to-income ratio|/glossary/debt-to-income]] (DTI) is the share of gross monthly income already committed to debt payments. Lenders use it alongside your [[credit score|/glossary/credit-score]] to judge whether a new payment is sustainable.",
+          {
+            type: "formula",
+            expression: "DTI = (total monthly debt payments ÷ gross monthly income) × 100",
+            legend: [
+              { symbol: "Debt payments", meaning: "Housing payment plus minimum required payments on every loan and card" },
+              { symbol: "Gross income", meaning: "Monthly income before tax and deductions" },
+            ],
+          },
+          "Mortgage lenders look at two versions: **front-end DTI** (housing payment only) and **back-end DTI** (housing plus every other debt). When people say \"DTI\" without qualification, they almost always mean back-end.",
+        ],
+      },
+      {
+        id: "what-counts",
+        heading: "What counts — and what doesn't",
+        body: [
+          {
+            type: "table",
+            caption: "Items included in a DTI calculation",
+            columns: ["Counted", "Not counted"],
+            rows: [
+              ["Mortgage or rent payment (for a new mortgage, the proposed PITI)", "Groceries, utilities, phone"],
+              ["Auto loan and lease payments", "Health and car insurance premiums"],
+              ["Student loan payments (or a calculated amount if deferred)", "Income taxes and payroll deductions"],
+              ["Credit card minimum payments", "Subscriptions and memberships"],
+              ["Personal loans, child support and alimony", "Retirement contributions"],
+            ],
+          },
+        ],
+      },
+      {
+        id: "example",
+        heading: "Worked example",
+        body: [
+          {
+            type: "example",
+            title: "Gross income $6,500 a month",
+            rows: [
+              { label: "Proposed housing payment (PITI)", value: "$1,800" },
+              { label: "Car loan", value: "$420" },
+              { label: "Student loan", value: "$280" },
+              { label: "Credit card minimums", value: "$120" },
+              { label: "Front-end DTI (1,800 ÷ 6,500)", value: "27.7%" },
+              { label: "Back-end DTI (2,620 ÷ 6,500)", value: "40.3%" },
+            ],
+            text: "The front-end ratio is comfortable, but the back-end ratio is above 36%. Paying off the car loan alone would drop it to 33.8%. Try your own numbers in our [[DTI calculator|/calculators/debt-to-income-calculator]].",
+          },
+        ],
+      },
+      {
+        id: "limits",
+        heading: "DTI limits by loan type",
+        body: [
+          {
+            type: "table",
+            caption: "Typical back-end DTI guidelines",
+            columns: ["Loan type", "Typical guideline", "Can go higher?"],
+            rows: [
+              ["[[Conventional|/glossary/conventional-loan]] (manual underwriting)", "36%", "Up to 45% with credit score and reserve requirements"],
+              ["Conventional (Fannie Mae DU)", "Up to 50%", "Set by the automated findings"],
+              ["[[FHA|/glossary/fha-loan]]", "31% front / 43% back", "Often, with compensating factors"],
+              ["[[VA|/glossary/va-loan]]", "41%", "Yes, if residual income is sufficient"],
+              ["Personal loans", "Varies by lender", "Many prefer under 36–40%"],
+            ],
+            note: "Guidelines change and lenders add their own overlays. Confirm current limits with your lender.",
+          },
+        ],
+      },
+      {
+        id: "lower-dti",
+        heading: "How to lower your DTI quickly",
+        body: [
+          {
+            type: "steps",
+            items: [
+              {
+                title: "Eliminate a whole payment",
+                text: "Paying off a small loan removes its full monthly payment from the ratio. Paying down a large balance often barely moves the minimum.",
+              },
+              {
+                title: "Target card balances",
+                text: "Card minimums fall as balances fall, and lower [[utilization|/glossary/credit-utilization]] helps your score at the same time.",
+              },
+              {
+                title: "Avoid new credit before applying",
+                text: "A new car loan months before a mortgage application can push you over a limit.",
+              },
+              {
+                title: "Document all income",
+                text: "Bonuses, overtime and side income with a two-year history can usually be counted — raising the denominator.",
+              },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Consolidation can help — or hurt",
+            text: "Rolling cards into a fixed loan can lower your total required payment, but a long term adds interest. See [[when debt consolidation saves money|/guides/debt-consolidation-loan-guide]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is a good debt-to-income ratio?",
+        a: "36% or lower is generally considered healthy, with housing at 28% or less. Many mortgage programs accept higher ratios when credit and reserves are strong.",
+      },
+      {
+        q: "Is DTI based on gross or net income?",
+        a: "Gross monthly income — what you earn before tax and deductions.",
+      },
+      {
+        q: "Does rent count in debt-to-income?",
+        a: "When you apply for a mortgage, lenders replace your rent with the proposed new housing payment. For other loans, many lenders include your rent.",
+      },
+      {
+        q: "Does DTI affect my credit score?",
+        a: "No. Credit bureaus do not know your income, so DTI is not part of your score. Lenders calculate it separately from your application.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — What is a debt-to-income ratio?",
+      "Fannie Mae Selling Guide — B3-6-02, Debt-to-Income Ratios",
+      "HUD Handbook 4000.1 — FHA underwriting ratios",
+      "VA Lenders Handbook (M26-7) — debt-to-income and residual income",
+    ],
+    calculators: ["debt-to-income-calculator", "affordability-calculator", "debt-consolidation-calculator"],
+    related: ["how-much-house-can-i-afford", "credit-score-and-borrowing-costs"],
+    terms: ["debt-to-income", "credit-utilization", "minimum-payment", "underwriting"],
+  },
+  {
+    slug: "mortgage-refinance-break-even",
+    title: "Should You Refinance? How to Calculate Your Break-Even Point",
+    excerpt:
+      "Divide closing costs by monthly savings — then check the lifetime cost. A worked example on a $300,000 balance shows why both numbers matter.",
+    category: "Mortgages",
+    keywords: [
+      "should I refinance",
+      "refinance break even",
+      "refinance break even calculator",
+      "when to refinance mortgage",
+      "is refinancing worth it",
+      "refinance closing costs",
+    ],
+    readTime: "8 min",
+    author: "daniel-okafor",
+    reviewer: "elena-marsh",
+    published: "2026-11-16",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "Break-even months = total closing costs ÷ monthly payment savings.",
+      "Dropping from 7.25% to 6.25% on $300,000 saves $241 a month on a new 30-year loan — break-even in about 25 months.",
+      "Matching your remaining 28-year term instead saves less per month ($196) but about $28,900 more in lifetime interest.",
+      "Refinance only if you expect to keep the loan well past the break-even date.",
+    ],
+    sections: [
+      {
+        id: "formula",
+        heading: "The break-even formula",
+        body: [
+          "[[Refinancing|/glossary/refinancing]] replaces your mortgage with a new one, usually to get a lower rate. It is not free: [[closing costs|/glossary/closing-costs]] typically run 2–6% of the loan amount. The break-even point tells you how long the lower payment takes to repay those costs.",
+          {
+            type: "formula",
+            expression: "Break-even (months) = closing costs ÷ monthly savings",
+            legend: [
+              { symbol: "Closing costs", meaning: "Lender fees, appraisal, title, recording and any points — paid in cash or rolled into the loan" },
+              { symbol: "Monthly savings", meaning: "Current principal & interest payment − new principal & interest payment" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "example",
+        heading: "Worked example: 7.25% to 6.25%",
+        body: [
+          "You owe $300,000 at 7.25% with 28 years (336 payments) remaining, so your principal-and-interest payment is $2,088.47. A lender offers 6.25% with $6,000 of closing costs (2%).",
+          {
+            type: "table",
+            caption: "Refinancing a $300,000 balance — two new-term choices",
+            columns: ["", "Keep current loan", "New 30-year at 6.25%", "New 28-year at 6.25%"],
+            rows: [
+              ["Monthly payment", "$2,088.47", "$1,847.15", "$1,892.94"],
+              ["Monthly savings", "—", "$241.32", "$195.53"],
+              ["Break-even", "—", "≈ 25 months", "≈ 31 months"],
+              ["Interest still to pay", "$401,726", "$364,975", "$336,028"],
+              ["Lifetime saving after $6,000 costs", "—", "$30,752", "$59,698"],
+            ],
+            note: "Principal and interest only. Assumes closing costs paid in cash and the loan held to maturity.",
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Watch the term reset",
+            text: "The new 30-year loan has the lower payment, but it adds two years of payments. Matching your remaining term — or paying the old payment amount on the new loan — captures far more of the rate cut.",
+          },
+          "Run your own figures in the [[refinancing calculator|/calculators/refinancing-calculator]].",
+        ],
+      },
+      {
+        id: "when-worth-it",
+        heading: "When refinancing is worth it",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**You will stay past break-even.** In the example, selling within two years would leave you roughly where you started.",
+              "**The rate drop is meaningful.** A drop of around one percentage point usually clears costs within two to three years; smaller drops need low closing costs or a long horizon.",
+              "**You remove PMI.** If your home has appreciated to 20%+ [[equity|/glossary/equity]], a refinance can eliminate [[PMI|/glossary/pmi]] — adding to the monthly savings.",
+              "**You switch from an ARM to fixed.** Locking a [[fixed rate|/glossary/fixed-rate]] before an [[adjustable-rate mortgage|/glossary/adjustable-rate-mortgage]] resets can be worth it even with little rate saving.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "checklist",
+        heading: "Refinance checklist",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Get a Loan Estimate from 3+ lenders", text: "Compare APR and Section A–C costs on the standardized form, not just the rate." },
+              { title: "Calculate break-even and lifetime cost", text: "Use both numbers — a fast break-even can still lose money if the term resets." },
+              { title: "Check your prepayment terms", text: "Confirm the current loan has no [[prepayment penalty|/glossary/prepayment-penalty]]." },
+              { title: "Lock the rate", text: "A [[rate lock|/glossary/rate-lock]] protects the quote while the appraisal and underwriting finish." },
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do you calculate the break-even point on a refinance?",
+        a: "Divide total closing costs by the monthly principal-and-interest savings. $6,000 ÷ $241.32 ≈ 25 months.",
+      },
+      {
+        q: "Is it worth refinancing for 1%?",
+        a: "Often, if you will keep the loan beyond the break-even point — typically two to three years for a one-point drop with average closing costs.",
+      },
+      {
+        q: "Should I roll closing costs into the loan?",
+        a: "It avoids paying cash up front, but you pay interest on the costs for the life of the loan and the true break-even takes longer.",
+      },
+      {
+        q: "Does refinancing restart my mortgage?",
+        a: "Yes — it is a new loan with a new term. You can choose a shorter term, or keep paying your old payment amount to avoid extending the payoff date.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — Loan Estimate explainer",
+      "Consumer Financial Protection Bureau — Refinancing your mortgage",
+      "Freddie Mac — Refinance guidance for homeowners",
+    ],
+    calculators: ["refinancing-calculator", "mortgage-calculator", "loan-comparison-calculator"],
+    related: ["15-vs-30-year-mortgage", "apr-vs-interest-rate"],
+    terms: ["refinancing", "closing-costs", "rate-lock", "equity", "discount-points"],
+  },
+  {
+    slug: "extra-mortgage-payments-savings",
+    title: "Extra Mortgage Payments: How Much They Really Save",
+    excerpt:
+      "What $100, $200 or $500 extra a month — or switching to biweekly — does to a $300,000 mortgage, and when prepaying beats investing.",
+    category: "Mortgages",
+    keywords: [
+      "extra mortgage payments",
+      "pay extra on mortgage principal",
+      "how much does extra payment save",
+      "biweekly mortgage payments",
+      "pay off mortgage early",
+      "extra principal payment calculator",
+    ],
+    readTime: "7 min",
+    author: "elena-marsh",
+    reviewer: "daniel-okafor",
+    published: "2026-11-15",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "On a $300,000, 30-year mortgage at 6.5%, an extra $200 a month saves $103,449 of interest and almost 7 years.",
+      "Even $100 a month cuts 4 years off the loan and saves $60,995.",
+      "Biweekly payments work because they add one extra monthly payment per year — not because of any special interest math.",
+      "Extra payments only help if your lender applies them to principal; ask, and check your statement.",
+    ],
+    sections: [
+      {
+        id: "why-it-works",
+        heading: "Why extra payments are so powerful",
+        body: [
+          "Each month's interest is calculated on the outstanding [[principal|/glossary/principal]]. An extra dollar paid today removes that dollar from every future interest calculation for the rest of the loan. Because [[amortization|/glossary/amortization]] front-loads interest, extra payments made early in the term save the most.",
+          "Your required payment does not change — the loan simply reaches zero sooner, and the months you skip at the end are the interest you never pay.",
+        ],
+      },
+      {
+        id: "numbers",
+        heading: "The numbers on a $300,000 mortgage",
+        body: [
+          "Base loan: $300,000, 30 years, 6.5% fixed. Required principal-and-interest payment: $1,896.20. Total interest if you never prepay: $382,633.",
+          {
+            type: "table",
+            caption: "Extra monthly principal on a $300,000, 30-year loan at 6.5%",
+            columns: ["Extra per month", "Paid off in", "Time saved", "Interest saved"],
+            rows: [
+              ["$0", "30 years", "—", "—"],
+              ["$100", "26 years", "4 years", "$60,995"],
+              ["$200", "23 years 1 month", "6 years 11 months", "$103,449"],
+              ["$500", "17 years 6 months", "12 years 6 months", "$179,759"],
+              ["Biweekly (≈ $158)", "24 years 2 months", "5 years 10 months", "$87,256"],
+            ],
+            note: "Extra paid every month from the first payment and applied entirely to principal. Model your own loan with the [[extra payment calculator|/calculators/extra-payment-calculator]].",
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "How biweekly payments really work",
+            text: "Paying half your payment every two weeks means 26 half-payments — 13 full payments — a year instead of 12. That extra payment, about $158 a month spread out, does all the work. You get the same result by adding 1/12 of your payment each month, without signing up for a paid biweekly program.",
+          },
+        ],
+      },
+      {
+        id: "how-to",
+        heading: "How to make extra payments correctly",
+        body: [
+          {
+            type: "steps",
+            items: [
+              {
+                title: "Confirm there is no prepayment penalty",
+                text: "Most modern mortgages allow prepayment freely, but check your note for a [[prepayment penalty|/glossary/prepayment-penalty]] clause.",
+              },
+              {
+                title: "Mark it as principal",
+                text: "Use your [[loan servicer|/glossary/loan-servicer]]'s \"additional principal\" field. Unlabeled extra money may be held or applied to next month's payment instead.",
+              },
+              {
+                title: "Check your next statement",
+                text: "The principal balance should fall by the full extra amount.",
+              },
+              {
+                title: "Automate it",
+                text: "A fixed recurring extra amount is easier to sustain than occasional lump sums — though lump sums like bonuses help too.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "prepay-or-invest",
+        heading: "Prepay the mortgage or invest the money?",
+        body: [
+          "Prepaying earns a guaranteed return equal to your mortgage rate — 6.5% in the example — with no market risk. Whether that beats investing depends on your situation:",
+          {
+            type: "list",
+            items: [
+              "**Do these first:** capture any employer retirement match, build an emergency fund, and clear credit cards and other debt costing more than the mortgage.",
+              "**Prepay when:** your mortgage rate is high, you want lower risk, or you plan to retire debt-free.",
+              "**Invest when:** your mortgage rate is low relative to expected long-run investment returns and you are comfortable with volatility.",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Prepaying reduces flexibility",
+            text: "Money paid into the house is hard to get back out — you would need to sell, refinance or take a [[HELOC|/glossary/heloc]]. Keep your cash reserve before accelerating payments.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much do I save by paying an extra $200 a month on my mortgage?",
+        a: "On a $300,000, 30-year loan at 6.5%, an extra $200 a month saves about $103,449 in interest and pays the loan off 6 years and 11 months early.",
+      },
+      {
+        q: "Is it better to pay extra monthly or once a year?",
+        a: "Monthly saves slightly more because each extra dollar stops accruing interest sooner, but a yearly lump sum of the same total gets you most of the benefit.",
+      },
+      {
+        q: "Do extra payments lower my monthly payment?",
+        a: "No. On a standard fixed-rate mortgage the required payment stays the same; the loan ends sooner. Some lenders offer a recast that lowers the payment after a large lump sum, usually for a fee.",
+      },
+      {
+        q: "Are biweekly mortgage programs worth it?",
+        a: "The savings come from making one extra payment a year. You can get the same effect free by adding 1/12 of a payment each month; avoid programs that charge setup or processing fees.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — Paying extra toward your mortgage",
+      "Consumer Financial Protection Bureau — Prepayment penalties",
+      "LoanWise365 amortization model (month-by-month simulation, interest compounded monthly)",
+    ],
+    calculators: ["extra-payment-calculator", "early-payoff-calculator", "mortgage-calculator"],
+    related: ["15-vs-30-year-mortgage", "how-loan-interest-works"],
+    terms: ["principal", "amortization", "prepayment-penalty", "loan-servicer"],
+  },
+  {
+    slug: "debt-consolidation-loan-guide",
+    title: "Debt Consolidation Loans: When They Actually Save Money",
+    excerpt:
+      "A worked comparison of $15,000 in credit card debt versus an 11.5% consolidation loan with a 5% fee — and the four conditions that decide whether it pays.",
+    category: "Debt",
+    keywords: [
+      "debt consolidation loan",
+      "is debt consolidation a good idea",
+      "consolidate credit card debt",
+      "debt consolidation pros and cons",
+      "personal loan to pay off credit cards",
+      "debt consolidation savings",
+    ],
+    readTime: "8 min",
+    author: "priya-raman",
+    reviewer: "elena-marsh",
+    published: "2026-11-14",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "Consolidation saves money only when the new loan's APR — fees included — is clearly below your current average rate.",
+      "Moving $15,000 of 22% card debt to an 11.5% loan with a 5% fee saves about $1,970 and lowers the payment to $412.",
+      "Keep paying the old $500 a month on the new loan and the saving grows to about $2,847, debt-free in 38 months.",
+      "It fails if the cleared cards are run up again — close the spending gap first.",
+    ],
+    sections: [
+      {
+        id: "how-it-works",
+        heading: "How a consolidation loan works",
+        body: [
+          "[[Debt consolidation|/glossary/debt-consolidation]] replaces several debts with one new loan — usually an [[unsecured personal loan|/glossary/personal-loan]] with a fixed rate, fixed payment and fixed end date. You use the proceeds to pay off the cards, then repay the single loan.",
+          "The appeal is threefold: a lower interest rate, one payment instead of several, and a guaranteed payoff date. Revolving card balances with [[minimum payments|/glossary/minimum-payment]] have none of those.",
+        ],
+      },
+      {
+        id: "example",
+        heading: "Worked example: $15,000 of card debt",
+        body: [
+          {
+            type: "table",
+            caption: "Current credit card balances",
+            columns: ["Card", "Balance", "APR"],
+            rows: [
+              ["Card A", "$6,000", "24%"],
+              ["Card B", "$5,000", "22%"],
+              ["Card C", "$4,000", "19%"],
+              ["Total / weighted average", "$15,000", "22.0%"],
+            ],
+          },
+          "Option 1: keep the cards and pay $500 a month, highest rate first (the [[avalanche method|/guides/debt-snowball-vs-avalanche]]). Option 2: take a 4-year personal loan at 11.5% APR with a 5% [[origination fee|/glossary/origination-fee]], borrowing $15,789 so that $15,000 reaches the cards after the fee.",
+          {
+            type: "table",
+            caption: "Cards vs consolidation loan",
+            columns: ["", "Keep cards ($500/mo)", "Loan, required payment", "Loan, keep paying $500"],
+            rows: [
+              ["Monthly payment", "$500", "$411.93", "$500"],
+              ["Months to debt-free", "44", "48", "38"],
+              ["Interest + fees", "$6,743", "$4,773", "$3,896"],
+              ["Saving vs cards", "—", "$1,970", "$2,847"],
+            ],
+            note: "Card interest compounded monthly at the stated APRs with no new purchases. Loan cost includes the $789 origination fee.",
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Don't let the lower payment slow you down",
+            text: "The loan's required payment is $88 lower than what you were paying. Keeping the payment at $500 is what turns a good deal into a great one — try it in the [[debt consolidation calculator|/calculators/debt-consolidation-calculator]].",
+          },
+        ],
+      },
+      {
+        id: "when-it-works",
+        heading: "Four conditions for consolidation to pay off",
+        body: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "**The APR is meaningfully lower.** Compare the loan's [[APR|/guides/apr-vs-interest-rate]] — which includes the origination fee — with your weighted card rate, not just the headline rate.",
+              "**The term is not too long.** Stretching to 5–7 years can lower the payment while raising total interest above what you pay today.",
+              "**Your credit qualifies you for a good rate.** Rates are heavily [[score|/guides/credit-score-and-borrowing-costs]]-dependent; borrowers with fair credit may be offered rates close to their card APRs.",
+              "**The spending has stopped.** If the cards fill up again, you end up with the loan and new card debt.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "alternatives",
+        heading: "Alternatives to a consolidation loan",
+        body: [
+          {
+            type: "table",
+            caption: "Debt consolidation options compared",
+            columns: ["Option", "Best for", "Watch out for"],
+            rows: [
+              ["Personal loan", "Fixed payoff date, good credit", "Origination fees of 0–10%"],
+              ["[[Balance transfer|/glossary/balance-transfer]] card", "Debt you can clear within the 0% period", "3–5% transfer fee; high rate after the promo"],
+              ["Home equity loan or [[HELOC|/glossary/heloc]]", "Large balances, lowest rates", "Your home becomes [[collateral|/glossary/collateral]]"],
+              ["Nonprofit debt management plan", "Struggling with payments", "Cards are usually closed; small monthly fee"],
+              ["Snowball or avalanche, no new loan", "Rates you can live with", "Requires discipline; no rate reduction"],
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Be careful turning unsecured debt into secured debt",
+            text: "Using home equity can cut the rate sharply, but missing payments on a secured loan can cost you the house. Card debt carries no such risk.",
+          },
+        ],
+      },
+      {
+        id: "steps",
+        heading: "How to consolidate, step by step",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "List every debt", text: "Balance, APR and minimum payment. Calculate your weighted average rate." },
+              {
+                title: "Prequalify with several lenders",
+                text: "Prequalification uses a [[soft inquiry|/glossary/soft-inquiry]] and does not affect your score.",
+              },
+              { title: "Compare APR and total cost", text: "Total of payments plus fees over the full term, against keeping the cards." },
+              { title: "Pay the cards off directly", text: "Many lenders will pay creditors for you — it removes temptation." },
+              {
+                title: "Keep the cards open but unused",
+                text: "Closing old accounts can raise your [[utilization|/glossary/credit-utilization]] and shorten your credit history.",
+              },
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is debt consolidation a good idea?",
+        a: "It is when the new loan's APR, including fees, is clearly lower than your current average rate, the term is not much longer, and you stop adding new debt.",
+      },
+      {
+        q: "Does a debt consolidation loan hurt your credit?",
+        a: "Applying causes a hard inquiry and a small, temporary dip. Paying off card balances usually lowers utilization, which tends to help your score over the following months.",
+      },
+      {
+        q: "How much can I save by consolidating credit card debt?",
+        a: "In our example, moving $15,000 at a 22% average to an 11.5% loan with a 5% fee saves about $1,970 — or $2,847 if you keep paying the old $500 a month.",
+      },
+      {
+        q: "What credit score do I need for a debt consolidation loan?",
+        a: "Requirements vary by lender. The best rates generally go to scores in the good-to-excellent range; lower scores may still qualify but at rates that erase the savings.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — What do I need to know about consolidating my credit card debt?",
+      "Federal Trade Commission — How to get out of debt (consolidation and debt relief options)",
+      "Federal Reserve — G.19 Consumer Credit, interest rates on credit card plans and personal loans",
+    ],
+    calculators: ["debt-consolidation-calculator", "debt-payoff-calculator", "personal-loan-calculator"],
+    related: ["debt-snowball-vs-avalanche", "debt-to-income-ratio-explained"],
+    terms: ["debt-consolidation", "origination-fee", "balance-transfer", "credit-utilization", "personal-loan"],
   },
 ];
 

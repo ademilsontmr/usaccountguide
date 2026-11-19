@@ -3,6 +3,7 @@ import { guides } from "../data/guides";
 import { glossary } from "../data/glossary";
 import { authors } from "../data/site";
 import { getScenarioPaths } from "../data/scenarios";
+import { guidesPageCount } from "../components/guides-listing";
 
 /** All indexable paths — prerendered at build time (scripts/prerender-static.mjs). */
 export function getPrerenderPaths(): string[] {
@@ -18,6 +19,7 @@ export function getPrerenderPaths(): string[] {
     ...categories.map((c) => `/calculators/${c.id}`),
     ...calculators.map((c) => `/calculators/${c.slug}`),
     "/guides",
+    ...Array.from({ length: guidesPageCount - 1 }, (_, i) => `/guides/page/${i + 2}`),
     ...guides.map((g) => `/guides/${g.slug}`),
     "/glossary",
     ...glossary.map((g) => `/glossary/${g.slug}`),

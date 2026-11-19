@@ -14,6 +14,13 @@ export interface Author {
   credentials: string;
   bio: string;
   initials: string;
+  /** Topics for schema.org knowsAbout (subjects, not credentials). */
+  expertise: string[];
+  /**
+   * Public profiles that verify this person (LinkedIn, CFA Institute directory,
+   * licensing register…). Emitted as schema.org sameAs and shown on the profile.
+   */
+  sameAs?: string[];
 }
 
 export const authors: Author[] = [
@@ -24,6 +31,7 @@ export const authors: Author[] = [
     credentials: "CFA, 14 years in consumer credit underwriting",
     bio: "Elena spent a decade building risk and pricing models for retail lenders before joining LoanWise365. She leads our calculator methodology and rate research.",
     initials: "EM",
+    expertise: ["Consumer credit", "Loan pricing", "Credit risk", "Personal loans", "Loan calculators"],
   },
   {
     slug: "daniel-okafor",
@@ -32,6 +40,7 @@ export const authors: Author[] = [
     credentials: "Licensed mortgage adviser, 11 years in residential lending",
     bio: "Daniel advised homebuyers through two rate cycles before moving into research. He reviews all mortgage, refinance and home equity content.",
     initials: "DO",
+    expertise: ["Mortgages", "Refinancing", "Home equity", "Homebuying", "Home insurance"],
   },
   {
     slug: "priya-raman",
@@ -40,8 +49,45 @@ export const authors: Author[] = [
     credentials: "Accredited financial counsellor, former debt charity caseworker",
     bio: "Priya has worked with thousands of households on payoff strategy. She edits our debt, consolidation and credit content for accuracy and practical usefulness.",
     initials: "PR",
+    expertise: ["Debt repayment", "Debt consolidation", "Credit scores", "Student loans", "Household budgeting"],
   },
 ];
+
+/**
+ * Who reviews each calculator category (and its pre-calculated scenarios),
+ * matched to the specialist's field. Unlisted categories fall back to the
+ * head of lending research.
+ */
+const DEFAULT_REVIEWER = "elena-marsh";
+
+export const CALCULATOR_REVIEWER_BY_CATEGORY: Record<string, string> = {
+  loans: "elena-marsh",
+  auto: "elena-marsh",
+  business: "elena-marsh",
+  interest: "elena-marsh",
+  mortgage: "daniel-okafor",
+  debt: "priya-raman",
+  student: "priya-raman",
+};
+
+/** Who reviews each glossary category. */
+export const GLOSSARY_REVIEWER_BY_CATEGORY: Record<string, string> = {
+  "Loan mechanics": "elena-marsh",
+  Fundamentals: "elena-marsh",
+  Rates: "elena-marsh",
+  Fees: "elena-marsh",
+  Mortgage: "daniel-okafor",
+  Insurance: "daniel-okafor",
+  Credit: "priya-raman",
+  Debt: "priya-raman",
+  Legal: "priya-raman",
+};
+
+export const calculatorReviewerSlug = (category: string) =>
+  CALCULATOR_REVIEWER_BY_CATEGORY[category] ?? DEFAULT_REVIEWER;
+
+export const glossaryReviewerSlug = (category: string) =>
+  GLOSSARY_REVIEWER_BY_CATEGORY[category] ?? DEFAULT_REVIEWER;
 
 export const authorBySlug = (slug: string) => authors.find((a) => a.slug === slug);
 

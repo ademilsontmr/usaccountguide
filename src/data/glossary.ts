@@ -1,3 +1,5 @@
+import type { ChangeNote } from "@/components/editorial-byline";
+
 export interface GlossarySection {
   id: string;
   heading: string;
@@ -24,6 +26,8 @@ export interface GlossaryTerm {
   example?: string;
   keyTakeaways: string[];
   faqs: GlossaryFAQ[];
+  /** Optional note describing the latest real update, shown under the byline. */
+  changeNote?: ChangeNote;
 }
 
 const UPDATED = "2026-08-07";

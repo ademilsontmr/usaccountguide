@@ -10,12 +10,15 @@ import {
   absoluteUrl,
   authorPersonSchema,
   breadcrumbSchema,
+  faqPageSchema,
+  fitTitle,
   jsonLdScript,
   NOT_FOUND_SEO,
   organizationRef,
   pageSeo,
 } from "@/lib/seo";
-import { authorBySlug } from "@/data/site";
+import { authorBySlug, calculatorReviewerSlug } from "@/data/site";
+import { calculatorBySlug } from "@/data/calculators";
 
 export const Route = createFileRoute("/scenarios/$slug")({
   loader: ({ params }) => {
@@ -35,11 +38,13 @@ export const Route = createFileRoute("/scenarios/$slug")({
     if (!loaderData) return NOT_FOUND_SEO;
     const path = `/scenarios/${params.slug}`;
     const scenario = scenarioBySlug(params.slug)!;
-    const reviewer = authorBySlug("elena-marsh")!;
+    const reviewer = authorBySlug(
+      calculatorReviewerSlug(calculatorBySlug(loaderData.calculatorSlug)?.category ?? ""),
+    )!;
 
     return {
       ...pageSeo({
-        title: `${loaderData.title} | LoanWise365`,
+        title: fitTitle(`${loaderData.title} | LoanWise365`, loaderData.title),
         description: loaderData.description,
         path,
         keywords: scenario.keywords,
@@ -65,15 +70,7 @@ export const Route = createFileRoute("/scenarios/$slug")({
           ]),
           ...(scenario.faqs.length
             ? [
-                {
-                  "@context": "https://schema.org",
-                  "@type": "FAQPage",
-                  mainEntity: scenario.faqs.map((f) => ({
-                    "@type": "Question",
-                    name: f.q,
-                    acceptedAnswer: { "@type": "Answer", text: f.a.replace(/\[\[[^\]]+\]\]/g, "") },
-                  })),
-                },
+                faqPageSchema(scenario.faqs),
               ]
             : []),
         ]),

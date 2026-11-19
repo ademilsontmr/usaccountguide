@@ -42,13 +42,39 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
-/** Prefer prerendered HTML in ASSETS (no Worker CPU) before invoking SSR. */
+/**
+ * Prefer prerendered HTML in ASSETS (no Worker CPU) before invoking SSR.
+ *
+ * Every indexable route is prerendered into ASSETS, so a GET/HEAD that misses
+ * ASSETS is a genuine not-found. Return the asset layer's 404 response
+ * (public/404.html, status 404) instead of falling through to SSR, which
+ * would render the not-found component with status 200 (soft 404).
+ */
+type AssetsEnv = { ASSETS?: { fetch: (req: Request) => Promise<Response> } };
+
+/**
+ * Nitro's cloudflare-module preset does not forward the Worker env to this
+ * entry's `env` argument; it stores it on `globalThis.__env__` and on
+ * `request.runtime.cloudflare.env`. Check all three.
+ */
+function resolveAssets(request: Request, env: unknown): AssetsEnv["ASSETS"] {
+  const candidates = [
+    env as AssetsEnv | undefined,
+    (globalThis as { __env__?: AssetsEnv }).__env__,
+    (request as Request & { runtime?: { cloudflare?: { env?: AssetsEnv } } }).runtime?.cloudflare?.env,
+  ];
+  return candidates.find((c) => c?.ASSETS)?.ASSETS;
+}
+
 async function tryStaticAsset(request: Request, env: unknown): Promise<Response | null> {
-  const assets = (env as { ASSETS?: { fetch: (req: Request) => Promise<Response> } })?.ASSETS;
+  const assets = resolveAssets(request, env);
   if (!assets) return null;
 
   const response = await assets.fetch(request);
-  return response.status === 404 ? null : response;
+  if (response.status !== 404) return response;
+
+  const isPageRequest = request.method === "GET" || request.method === "HEAD";
+  return isPageRequest ? response : null;
 }
 
 export default {
