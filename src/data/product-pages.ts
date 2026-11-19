@@ -1,44 +1,44 @@
 import { COMPARISON_PICKS } from "@/data/comparison-picks";
 import { comparisonPages } from "@/data/comparisons";
 import type { ComparisonPage, FinancialProduct, ProductPick } from "@/data/product-types";
-import { productById, products } from "@/data/products.generated";
+import { products } from "@/data/products.generated";
 
-/** Only products we actually pick get their own page. */
-export const pagedProducts: FinancialProduct[] = [
-  ...new Set(Object.values(COMPARISON_PICKS).flatMap((list) => list.map((p) => p.productId))),
-]
-  .map((id) => productById(id))
-  .filter((p): p is FinancialProduct => Boolean(p));
+const pickedIds = new Set(Object.values(COMPARISON_PICKS).flatMap((list) => list.map((p) => p.productId)));
 
-/** Short brand from the institution, e.g. "Marcus", "Synchrony", "CIT", "American Express". */
-function brandOf(institution: string) {
-  const consumerBrand = institution.match(/\(([A-Z]\w+)\s+by\s+/)?.[1]; // "(Marcus by Goldman Sachs)", not "(issued by …)"
-  if (consumerBrand) return consumerBrand;
-  return institution
-    .replace(/\s*\(.*\)/, "")
-    .replace(/,?\s*(N\.A\.|SSB)\.?$/i, "")
-    .replace(/\s+(National\s+)?Bank\b.*$/i, "")
-    .replace(/,\s*$/, "")
-    .trim();
-}
+/** Products with a page of their own: anything we pick or have an editorial summary for. */
+export const pagedProducts: FinancialProduct[] = products.filter((p) => pickedIds.has(p.id) || p.editorial);
 
 /**
  * Unambiguous product name for titles and headings: drops parenthetical
  * aliases and prefixes the brand when the product name doesn't include it
  * ("Online Savings Account" → "Marcus Online Savings Account").
  */
-export function displayName(p: Pick<FinancialProduct, "product" | "institution">) {
+export function displayName(p: Pick<FinancialProduct, "product" | "brand">) {
   const name = p.product.replace(/\s*\(.*\)\s*$/, "");
-  const brand = brandOf(p.institution);
-  const words = brand.split(/\s+/).filter((w) => w.length >= 3);
-  return words.some((w) => name.toLowerCase().includes(w.toLowerCase())) ? name : `${brand} ${name}`;
+  const words = p.brand.split(/\s+/).filter((w) => w.length >= 3 && !/^(bank|credit|union|the)$/i.test(w));
+  return words.some((w) => name.toLowerCase().includes(w.toLowerCase())) ? name : `${p.brand} ${name}`;
 }
 
 export const isCardProduct = (p: Pick<FinancialProduct, "type">) => p.type === "credit-card";
 
-/** /best-credit-cards/cards/<id> or /best-banks/accounts/<id> (no trailing slash). */
-export const productPath = (p: Pick<FinancialProduct, "id" | "type">) =>
-  isCardProduct(p) ? `/best-credit-cards/cards/${p.id}` : `/best-banks/accounts/${p.id}`;
+export type ProductKind = "card" | "bank" | "loan";
+
+const LOAN_TYPES: FinancialProduct["type"][] = ["personal-loan", "auto-loan", "mortgage"];
+
+export const productKind = (p: Pick<FinancialProduct, "type">): ProductKind =>
+  isCardProduct(p) ? "card" : LOAN_TYPES.includes(p.type) ? "loan" : "bank";
+
+/** Where each kind of product lives and how we name it. */
+export const KIND = {
+  card: { hub: "best-credit-cards", base: "/best-credit-cards/cards", noun: "card", plural: "credit cards", label: "Best Credit Cards" },
+  bank: { hub: "best-banks", base: "/best-banks/accounts", noun: "account", plural: "bank accounts", label: "Best Banks" },
+  loan: { hub: "best-loans", base: "/best-loans/lenders", noun: "loan", plural: "loans", label: "Best Loans" },
+} as const;
+
+/** /best-credit-cards/cards/<id>, /best-banks/accounts/<id> or /best-loans/lenders/<id> (no trailing slash). */
+export const productPath = (p: Pick<FinancialProduct, "id" | "type">) => `${KIND[productKind(p)].base}/${p.id}`;
+
+export const productsOfKind = (kind: ProductKind) => pagedProducts.filter((p) => productKind(p) === kind);
 
 export const pagedProductById = (id: string) => pagedProducts.find((p) => p.id === id);
 
@@ -67,3 +67,38 @@ export function similarProducts(product: FinancialProduct, limit = 4) {
 }
 
 export const allProducts = products;
+
+/* ------------------------------ Institutions ------------------------------ */
+
+export const brandSlug = (brand: string) =>
+  brand
+    .toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+export interface InstitutionGroup {
+  slug: string;
+  brand: string;
+  accounts: FinancialProduct[];
+  cards: FinancialProduct[];
+  loans: FinancialProduct[];
+}
+
+const GROUP_KEY = { card: "cards", bank: "accounts", loan: "loans" } as const;
+
+/** Brands with at least two covered products get an institution page. */
+export const institutions: InstitutionGroup[] = Object.values(
+  pagedProducts.reduce<Record<string, InstitutionGroup>>((acc, p) => {
+    const slug = brandSlug(p.brand);
+    const group = (acc[slug] ??= { slug, brand: p.brand, accounts: [], cards: [], loans: [] });
+    group[GROUP_KEY[productKind(p)]].push(p);
+    return acc;
+  }, {}),
+)
+  .filter((g) => g.accounts.length + g.cards.length + g.loans.length >= 2)
+  .sort((a, b) => a.brand.localeCompare(b.brand));
+
+export const institutionBySlug = (slug: string) => institutions.find((g) => g.slug === slug);
+
+export const institutionFor = (p: Pick<FinancialProduct, "brand">) => institutionBySlug(brandSlug(p.brand));

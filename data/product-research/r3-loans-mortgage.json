@@ -1,0 +1,1062 @@
+[
+  {
+    "id": "rocket-mortgage",
+    "brand": "Rocket Mortgage",
+    "institution": "Rocket Mortgage, LLC",
+    "product": "Rocket Mortgage home loans",
+    "type": "mortgage",
+    "category": "online",
+    "rate": {
+      "kind": "APR",
+      "value": "30-year fixed: 7.375% rate / 7.678% APR",
+      "conditions": "Sample purchase rate current as of 4:13 PM UTC on November 19, 2026, with 1.875 points ($6,563) on a $350,000 loan. Assumes 80% loan-to-value, single-family primary residence, closing costs paid up front, debt-to-income below 43%, credit score of 740 and an escrow account. Rocket says figures are for estimation only."
+    },
+    "rateTable": [
+      {
+        "label": "30-year fixed (1.875 points, $350k loan)",
+        "value": "7.375% rate / 7.678% APR"
+      },
+      {
+        "label": "30-year FHA (1.75 points, $350k loan)",
+        "value": "6.875% rate / 7.741% APR"
+      },
+      {
+        "label": "30-year VA (2 points, $350k loan)",
+        "value": "6.875% rate / 7.308% APR"
+      },
+      {
+        "label": "30-year jumbo fixed (2 points, $1,100k loan, 70% LTV)",
+        "value": "6.75% rate / 7.001% APR"
+      },
+      {
+        "label": "15-year fixed (2 points, $350k loan)",
+        "value": "6.5% rate / 6.988% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": "Online and app-based application; Rocket Assist chat 24/7; rate estimate in about 3 minutes with no credit impact",
+    "creditRequirement": "Rocket Mortgage states it requires a credit score of 620 for most conventional mortgages and 580 for FHA and VA loans.",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "ONE+ by Rocket Mortgage: buyer puts 1% down and Rocket Mortgage covers an additional 2%"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "VA loans only for veterans, surviving spouses and active-duty military. ONE+ and HomeReady/Home Possible have program eligibility rules.",
+    "otherFees": [],
+    "restrictions": [
+      "Rocket Mortgage states it does not offer USDA loans",
+      "Advertised sample rates include roughly 1.75 - 2 discount points"
+    ],
+    "highlights": [
+      "Publishes sample rates, APRs and points daily for conventional, FHA, VA and jumbo",
+      "Down payment from 3% conventional, 3.5% FHA, 0% VA, 1% with ONE+",
+      "Rate estimate with no credit impact",
+      "Also offers bridge, DSCR and non-QM loans"
+    ],
+    "officialUrl": "https://www.rocketmortgage.com/home-loans",
+    "sourceUrls": [
+      "https://www.rocketmortgage.com/mortgage-rates",
+      "https://www.rocketmortgage.com/home-loans"
+    ],
+    "asOf": "2026-11-19 (rates current as of 4:13 PM UTC on November 19, 2026)",
+    "editorial": {
+      "bestFor": "Best for a fully online mortgage process",
+      "why": "Rocket Mortgage publishes daily sample rates with points and states its credit minimums: 620 for most conventional loans and 580 for FHA and VA. Its ONE+ loan needs 1% down, with Rocket covering another 2%.",
+      "goodFor": "Buyers who want to apply online and need a low down payment or an FHA or VA loan with a lower credit score.",
+      "watchOut": "The sample rates assume a 740 score and about 1.75 to 2 discount points paid at closing, so the no-points rate will be higher. Rocket does not offer USDA loans."
+    },
+    "confidence": "high",
+    "gaps": "Lender/origination fee amounts, ONE+ income limits and states served were not captured; legal entity name taken as Rocket Mortgage, LLC and not re-verified on the pages read. Read via the built-in browser because plain fetch returned 403.",
+    "loanAmount": "Jumbo Smart loans start at $832,751 (lower 48) and $1,249,126 (AK and HI); no overall minimum stated",
+    "loanTerms": "Conventional 30-year and 15-year fixed, ARMs (5, 7 or 10-year fixed period), FHA, VA, Jumbo Smart, HomeReady/Home Possible, ONE+ (1% down), cash-out and rate-and-term refinance, home equity loan, bridge loan, DSCR and non-QM. No USDA.",
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "chase-home-lending",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Chase Home Lending mortgages",
+    "type": "mortgage",
+    "category": "bank",
+    "rate": {
+      "kind": "APR",
+      "value": "30-year fixed conventional: 7.000% rate / 7.211% APR",
+      "conditions": "Sample shown for demonstration purposes: $350,000 loan, 30-year fixed-rate conventional, ZIP code 60629, with 2.096 discount points. Rates as of 10:02 AM ET, November 19th, 2026."
+    },
+    "rateTable": [
+      {
+        "label": "30-year fixed conventional, $350,000 loan, ZIP 60629, 2.096 points",
+        "value": "7.000% rate / 7.211% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "JPMorgan Chase Bank, N.A. Member FDIC; NMLS ID 399798",
+    "access": "Online application; Homebuyer Assistance Finder tool on chase.com; home lending advisors",
+    "creditRequirement": "No minimum score published; Chase describes DreaMaker, FHA and VA loans as having flexible credit score requirements.",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Chase Homebuyer Grant: $2,500 or $5,000 for a primary residence in an eligible census tract, on DreaMaker, Standard Agency, FHA and VA loans; applied first to lower the rate, then to fees, then down payment",
+      "Closing guarantee: on-time closing for eligible products in as soon as three weeks or you get $5,000, if you qualify"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "All home lending products except IRRRL are subject to credit and property approval. DreaMaker has income limits; homebuyer education is required if all occupying borrowers are first-time buyers.",
+    "otherFees": [],
+    "restrictions": [
+      "Homebuyer Grant is limited to eligible census tracts in select areas",
+      "Not all products are available in all states or for all amounts"
+    ],
+    "highlights": [
+      "3% down DreaMaker and Standard Agency loans",
+      "FHA with 3.5% down and VA with as low as 0% down",
+      "$2,500 or $5,000 Homebuyer Grant in eligible areas",
+      "$5,000 on-time closing guarantee on eligible products"
+    ],
+    "officialUrl": "https://www.chase.com/personal/mortgage/mortgage-rates",
+    "sourceUrls": [
+      "https://www.chase.com/personal/mortgage/mortgage-rates",
+      "https://www.chase.com/personal/mortgage/homebuyer-grant"
+    ],
+    "asOf": "2026-11-19 (rates as of 10:02 AM ET, November 19th, 2026)",
+    "editorial": {
+      "bestFor": "Best for grants in eligible neighborhoods",
+      "why": "Chase offers a $2,500 or $5,000 Homebuyer Grant in eligible census tracts, a 3% down DreaMaker mortgage, and a closing guarantee that pays $5,000 if an eligible loan does not close on time.",
+      "goodFor": "Buyers with modest savings purchasing a primary home in an area where the Chase Homebuyer Grant is available.",
+      "watchOut": "The published sample rate includes 2.096 discount points. The grant depends on the property's census tract, DreaMaker has income limits, and the closing guarantee applies only to eligible products and qualifying borrowers."
+    },
+    "confidence": "medium",
+    "gaps": "Only one sample rate (ZIP 60629) was shown; its credit score and down payment assumptions, lender fees, relationship rate discounts, minimum credit scores, jumbo terms and DreaMaker income limits were not found on the pages read.",
+    "loanAmount": null,
+    "loanTerms": "Conventional fixed (Standard Agency, 3% down), DreaMaker (3% down), FHA (3.5% down), VA (as low as 0% down), jumbo. USDA not mentioned.",
+    "originationFee": null,
+    "fundingTime": "On-time closing in as soon as three weeks on eligible products (closing guarantee)"
+  },
+  {
+    "id": "bank-of-america-mortgage",
+    "brand": "Bank of America",
+    "institution": "Bank of America, N.A.",
+    "product": "Bank of America home loans",
+    "type": "mortgage",
+    "category": "bank",
+    "rate": {
+      "kind": "APR",
+      "value": "30-year fixed: 7.500% rate / 7.742% APR",
+      "conditions": "Sample with 0.827 points, based on a $200,000 loan in ZIP code 95464, valid as of 19 Nov 2026 (about 10:22 a.m. ET). Assumes excellent credit, including a credit score of 740 or higher. The rate tool requires a down payment of 5% or more of the purchase price."
+    },
+    "rateTable": [
+      {
+        "label": "30-year fixed (0.827 points)",
+        "value": "7.500% rate / 7.742% APR"
+      },
+      {
+        "label": "20-year fixed (0.604 points)",
+        "value": "7.375% rate / 7.654% APR"
+      },
+      {
+        "label": "15-year fixed (0.859 points)",
+        "value": "6.625% rate / 7.005% APR"
+      },
+      {
+        "label": "10y/6m ARM (0.813 points)",
+        "value": "6.875% rate / 7.024% APR"
+      },
+      {
+        "label": "7y/6m ARM (0.939 points)",
+        "value": "6.500% rate / 6.799% APR"
+      },
+      {
+        "label": "5y/6m ARM (0.975 points)",
+        "value": "6.375% rate / 6.766% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Bank of America, N.A. Member FDIC. Equal Housing Lender; NMLS ID 399802",
+    "access": "Apply online through the Digital Mortgage Experience; track and upload documents in Home Loan Navigator; lending specialists by phone, appointment or at branch locations",
+    "creditRequirement": "No minimum score published; advertised rates assume a credit score of 740 or higher.",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "America's Home Grant: lender credit of up to $7,500 for non-recurring closing costs or to buy down the rate; no repayment",
+      "Down Payment Grant: up to 3% of the purchase price, capped at $10,000, in select markets; first-time homebuyer (no ownership in past three years); no repayment",
+      "Preferred Rewards origination fee reduction: $100 (Member), $300 (Preferred Plus), $600 (Preferred Honors)",
+      "Preferred Rewards Premier tier: 0.375% interest rate reduction with PayPlan enrollment, or 0.125% without"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Credit and collateral are subject to approval. Affordable Loan Solution mortgage is subject to income limits; mortgage insurance is required on the 3% down fixed-rate mortgage. VA loans for eligible military borrowers.",
+    "otherFees": [],
+    "restrictions": [
+      "Down Payment Grant is available in select markets only and not with all mortgage products",
+      "PayPlan rate discount is not available on VA or FHA products",
+      "Origination fee reduction cannot exceed the lender origination fee",
+      "USDA loans are not listed"
+    ],
+    "highlights": [
+      "Up to $7,500 closing cost grant plus up to $10,000 down payment grant in select markets",
+      "3% down Affordable Loan Solution mortgage",
+      "Prequalification in about 5 minutes; most do not impact your credit score",
+      "Publishes rates, APRs and points by ZIP code"
+    ],
+    "officialUrl": "https://www.bankofamerica.com/mortgage/home-mortgage/",
+    "sourceUrls": [
+      "https://www.bankofamerica.com/mortgage/mortgage-rates/",
+      "https://www.bankofamerica.com/mortgage/home-mortgage/",
+      "https://www.bankofamerica.com/mortgage/affordable-housing-programs/"
+    ],
+    "asOf": "2026-11-19 (mortgage rates valid as of 19 Nov 2026)",
+    "editorial": {
+      "bestFor": "Best for stacking closing and down payment grants",
+      "why": "Bank of America lists a closing cost grant of up to $7,500 and a down payment grant of up to $10,000 in select markets, plus origination fee reductions of $100 to $600 for Preferred Rewards members.",
+      "goodFor": "First-time buyers in eligible markets and existing Bank of America customers with Preferred Rewards status.",
+      "watchOut": "The sample rates assume a 740+ score, a $200,000 loan in one ZIP code and include points. The Down Payment Grant is limited to select markets and first-time buyers, and income limits apply to the 3% down mortgage."
+    },
+    "confidence": "high",
+    "gaps": "Lender origination fee amount, minimum credit scores, FHA/VA down payment figures, jumbo terms and the income/market eligibility footnotes for America's Home Grant were not captured. Live rates were read in the built-in browser (rates load dynamically).",
+    "loanAmount": "Rate tool accepts purchase prices of $60,000 - $2.5 million",
+    "loanTerms": "Fixed-rate (30, 20, 15-year), ARMs (10y/6m, 7y/6m, 5y/6m), jumbo, FHA, VA, Affordable Loan Solution (3% down), Doctor Loans, HELOC. No USDA listed.",
+    "originationFee": "Lender origination fee applies; reduced $100 - $600 for Preferred Rewards members",
+    "fundingTime": null
+  },
+  {
+    "id": "wells-fargo-home-mortgage",
+    "brand": "Wells Fargo",
+    "institution": "Wells Fargo Bank, N.A.",
+    "product": "Wells Fargo Home Mortgage",
+    "type": "mortgage",
+    "category": "bank",
+    "rate": {
+      "kind": "APR",
+      "value": "30-year fixed: 7.375% rate / 7.527% APR",
+      "conditions": "Purchase sample based on a home in Austin, TX with a purchase price of $400,000 and a down payment of $80,000; points $2,400. Rates, terms and fees as of 11/19/2026 10:26 AM Eastern. Credit score assumption not shown on the summary page."
+    },
+    "rateTable": [
+      {
+        "label": "30-year fixed rate (points $2,400)",
+        "value": "7.375% rate / 7.527% APR"
+      },
+      {
+        "label": "15-year fixed rate (points $2,400)",
+        "value": "6.625% rate / 6.863% APR"
+      },
+      {
+        "label": "30-year fixed-rate VA (points $3,240)",
+        "value": "6.625% rate / 6.871% APR"
+      },
+      {
+        "label": "7/6-month ARM (points $2,000)",
+        "value": "6.750% rate / 6.824% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Wells Fargo Home Mortgage is a division of Wells Fargo Bank, N.A.; NMLSR ID 399801; Equal Housing Lender",
+    "access": "Online rate estimate and prequalification; mortgage consultants by phone (1-866-290-0462) and through a local consultant locator",
+    "creditRequirement": "No minimum score published; Wells Fargo says FHA and VA guidelines may help borrowers with a lower credit score.",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Homebuyer Access grant: $10,000 toward the down payment in certain areas; no repayment; fixed-rate conventional loans on a primary residence only; income limits vary by location",
+      "Dream. Plan. Home. closing cost credit: up to $5,000 toward one-time closing costs on a primary residence purchase in certain areas; income limits may apply",
+      "Relationship benefits: closing cost credits or interest rate discounts based on new and existing eligible assets with Wells Fargo (not eligible with FHA and VA loans)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Dream. Plan. Home. mortgage is designed for borrowers with income at or below 80% of the area median income where the property is located. Homebuyer Access grant eligibility is confirmed after underwriting.",
+    "otherFees": [],
+    "restrictions": [
+      "Homebuyer Access grant cannot be used with non-conforming, government or adjustable-rate loans, or to buy a Wells Fargo REO property",
+      "Grant and closing cost credit are available in certain areas only",
+      "The grant may be taxable and reported on Form 1099-MISC",
+      "USDA loans are not listed"
+    ],
+    "highlights": [
+      "$10,000 Homebuyer Access down payment grant in eligible areas",
+      "Up to $5,000 Dream. Plan. Home. closing cost credit",
+      "3% down fixed-rate option; FHA from 3.5% down",
+      "Rate estimate that does not affect your credit score"
+    ],
+    "officialUrl": "https://www.wellsfargo.com/mortgage/",
+    "sourceUrls": [
+      "https://www.wellsfargo.com/mortgage/rates/",
+      "https://www.wellsfargo.com/mortgage/loan-programs/",
+      "https://www.wellsfargo.com/mortgage/down-payment-help/"
+    ],
+    "asOf": "2026-11-19 (rates as of 11/19/2026 10:26 AM Eastern)",
+    "editorial": {
+      "bestFor": "Best for a $10,000 down payment grant",
+      "why": "Wells Fargo offers a $10,000 Homebuyer Access grant and a Dream. Plan. Home. closing cost credit of up to $5,000 in certain areas, along with a 3% down fixed-rate mortgage.",
+      "goodFor": "Low- to moderate-income buyers of a primary residence in an area where Wells Fargo's grant programs apply.",
+      "watchOut": "The grant works only with fixed-rate conventional loans in certain areas and may be taxable. The sample rates assume 20% down on a $400,000 Austin, TX home and include points; relationship discounts exclude FHA and VA loans."
+    },
+    "confidence": "high",
+    "gaps": "Minimum credit scores, lender fees, relationship discount amounts, jumbo and VA down payment terms, and the credit score behind the sample rates were not captured. Home equity availability not stated on pages read.",
+    "loanAmount": null,
+    "loanTerms": "Fixed-rate (30 and 15-year), adjustable-rate (7/6-month ARM), jumbo, 3% down fixed-rate (Dream. Plan. Home.), FHA (as low as 3.5% down), VA; purchase, rate-and-term and cash-out refinance. No USDA listed.",
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "navy-federal-mortgage",
+    "brand": "Navy Federal",
+    "institution": "Navy Federal Credit Union",
+    "product": "Navy Federal Credit Union Mortgages",
+    "type": "mortgage",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APR",
+      "value": "30-year conventional fixed: 6.875% rate / 7.049% APR (as low as)",
+      "conditions": "\"As low as\" rates effective 11/19/2026; 0.750 discount points included. Assumes single-family primary residence, 780 FICO and 25% down up to the conforming loan limit. Most loans carry a 1% origination fee. Rates vary by creditworthiness, loan-to-value, occupancy, property type and loan purpose."
+    },
+    "rateTable": [
+      {
+        "label": "VA loan, 30-year (1.000 point)",
+        "value": "6.250% rate / 6.738% APR"
+      },
+      {
+        "label": "VA loan, 15-year (0.750 point; includes 0.25% Veterans Appreciation Month discount)",
+        "value": "5.750% rate / 6.492% APR"
+      },
+      {
+        "label": "Conventional fixed, 30-year (0.750 point)",
+        "value": "6.875% rate / 7.049% APR"
+      },
+      {
+        "label": "Conventional fixed, 15-year (0.250 point)",
+        "value": "6.250% rate / 6.448% APR"
+      },
+      {
+        "label": "Conventional fixed, 30-year jumbo (0.750 point)",
+        "value": "7.125% rate / 7.302% APR"
+      },
+      {
+        "label": "Conventional fixed, 15-year jumbo (0.250 point)",
+        "value": "6.750% rate / 6.951% APR"
+      },
+      {
+        "label": "Homebuyers Choice, 30-year (0.500 point, 0% down)",
+        "value": "7.750% rate / 8.096% APR"
+      },
+      {
+        "label": "Homebuyers Choice, 30-year jumbo (0.500 point)",
+        "value": "8.125% rate / 8.479% APR"
+      },
+      {
+        "label": "Military Choice, 30-year (0.500 point, 0% down)",
+        "value": "7.625% rate / 7.968% APR"
+      },
+      {
+        "label": "Military Choice, 30-year jumbo (0.500 point)",
+        "value": "8.000% rate / 8.351% APR"
+      },
+      {
+        "label": "3/5 ARM, conforming or jumbo (0.250 point)",
+        "value": "5.750% rate / 6.710% APR"
+      },
+      {
+        "label": "5/5 ARM, conforming or jumbo (0.250 point)",
+        "value": "6.000% rate / 6.652% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": "Online application and document tracking through HomeSquad; branches and 24/7 member services by phone",
+    "creditRequirement": "No minimum score published; Navy Federal says loan programs are available for a range of credit profiles. Advertised rates assume 720-780 FICO.",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "$1,000 Rate Match Guarantee on purchase and refinance first mortgages: lock with Navy Federal first, send a competitor Loan Estimate within 3 calendar days; paid if Navy Federal cannot match and you close with the competitor",
+      "No-Refi Rate Drop: on Homebuyers Choice, Military Choice and 15/30-year jumbo fixed loans, pay $250 to lower the rate after 6 consecutive on-time payments if the reduced rate is at least 0.25% lower (not on cash-out refinances)",
+      "0.25% off VA loan rates for eligible servicemembers and veterans on rates locked 11/1/2026 - 11/30/2026",
+      "RealtyPlus cash back up to $9,000 when using a program agent (top amount requires a $3 million+ transaction; not available in Iowa, Alaska or Oklahoma)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Must be a Navy Federal member before applying. Membership is open to the armed forces, the Department of Defense, veterans and their families. Military Choice requires at least one borrower who is active duty, a reservist or a veteran.",
+    "otherFees": [
+      "Homebuyers Choice and Military Choice: 1.75% funding fee, which can be financed or waived for a 0.375% higher rate"
+    ],
+    "restrictions": [
+      "Only one active Choice loan per member",
+      "FHA and USDA loans are not listed among Navy Federal's mortgage products",
+      "Rate Match requires identical loan terms and documents submitted on strict deadlines"
+    ],
+    "highlights": [
+      "Publishes daily rates, points and APRs for every loan type",
+      "0% down options: VA, Homebuyers Choice and Military Choice",
+      "No PMI listed as a feature of its mortgage products",
+      "Prequalification letter available through HomeSquad"
+    ],
+    "officialUrl": "https://www.navyfederal.org/loans-cards/mortgage.html",
+    "sourceUrls": [
+      "https://www.navyfederal.org/loans-cards/mortgage/mortgage-rates.html",
+      "https://www.navyfederal.org/loans-cards/mortgage.html"
+    ],
+    "asOf": "2026-11-19 (rates effective 11/19/2026)",
+    "editorial": {
+      "bestFor": "Best for military families wanting 0% down",
+      "why": "Navy Federal publishes daily rates for VA, conventional and two no-down-payment Choice loans, and backs them with a $1,000 Rate Match Guarantee and a $250 No-Refi Rate Drop on select loans.",
+      "goodFor": "Service members, veterans, DoD personnel and their families who qualify for membership and want low or no down payment.",
+      "watchOut": "Most loans carry a 1% origination fee, and Choice loans add a 1.75% funding fee unless you take a higher rate. Advertised rates include discount points and assume 720-780 FICO. Membership is required."
+    },
+    "confidence": "high",
+    "gaps": "Minimum credit score not published. Conventional loan minimum down payment shown as 5% on the rates page; states served not stated on the pages read. Disclosure wording was summarized, not copied verbatim.",
+    "loanAmount": "Jumbo loans are amounts above $832,750 in most states",
+    "loanTerms": "Conventional fixed (15/30-year, conforming and jumbo), VA, Homebuyers Choice (0% down), Military Choice (0% down), 3/5 and 5/5 ARMs, home equity loans and HELOCs. No FHA or USDA listed.",
+    "originationFee": "1% on most loans; may be waived for a 0.25% higher rate",
+    "fundingTime": null
+  },
+  {
+    "id": "us-bank-mortgage",
+    "brand": "U.S. Bank",
+    "institution": "U.S. Bank National Association",
+    "product": "U.S. Bank mortgage loans",
+    "type": "mortgage",
+    "category": "bank",
+    "rate": {
+      "kind": "APR",
+      "value": "30-year conventional fixed: 7.250% rate / 7.428% APR",
+      "conditions": "Current as of 11/18/2026 with 0.880 points, a $405,000 loan and a down payment of at least 25%. Assumes a FICO Score of 740+ (680+ for FHA loans), a single-family primary residence, a 45-day lock and purchase of up to one discount point."
+    },
+    "rateTable": [
+      {
+        "label": "Conventional fixed 30-year (0.880 points)",
+        "value": "7.250% rate / 7.428% APR"
+      },
+      {
+        "label": "Conventional fixed 20-year (0.690 points)",
+        "value": "6.990% rate / 7.193% APR"
+      },
+      {
+        "label": "Conventional fixed 15-year (0.958 points)",
+        "value": "6.625% rate / 6.918% APR"
+      },
+      {
+        "label": "Conventional fixed 10-year (0.814 points)",
+        "value": "6.750% rate / 7.130% APR"
+      },
+      {
+        "label": "Conforming ARM 10/6 mo (1.130 points)",
+        "value": "7.250% rate / 7.251% APR"
+      },
+      {
+        "label": "Conforming ARM 7/6 mo (0.985 points)",
+        "value": "7.125% rate / 7.075% APR"
+      },
+      {
+        "label": "FHA 30-year ($270,019 loan, 3.5% down, 0.751 points)",
+        "value": "7.250% rate / 8.150% APR"
+      },
+      {
+        "label": "VA 30-year ($383,625 loan, no down payment, 0.687 points)",
+        "value": "7.125% rate / 7.501% APR"
+      },
+      {
+        "label": "Jumbo fixed 30-year ($940,000 loan, 25% down, 0.705 points)",
+        "value": "7.500% rate / 7.662% APR"
+      },
+      {
+        "label": "Jumbo fixed 20-year (0.885 points)",
+        "value": "7.375% rate / 7.607% APR"
+      },
+      {
+        "label": "Jumbo fixed 15-year (0.995 points)",
+        "value": "7.125% rate / 7.429% APR"
+      },
+      {
+        "label": "Jumbo ARM 10/1 yr (0.675 points)",
+        "value": "7.125% rate / 7.321% APR"
+      },
+      {
+        "label": "Jumbo ARM 7/1 yr (0.955 points)",
+        "value": "6.750% rate / 7.167% APR"
+      },
+      {
+        "label": "Jumbo ARM 5/1 yr (0.915 points)",
+        "value": "6.625% rate / 7.173% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Mortgage, home equity and credit products are offered through U.S. Bank National Association. Member FDIC",
+    "access": "Online prequalification and application; phone (888-291-2334); mortgage loan officers in person",
+    "creditRequirement": "U.S. Bank's first-time buyer page cites a mortgage loan \"with a credit score as low as 620\". Access Home Loan requires a FICO score of at least 640 (680 for properties with more than one unit).",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Access Home Loan: down payment assistance of up to $8,000 or 3% of the purchase price (up to $12,500), whichever is greater, plus a lender credit of up to $5,000 at closing",
+      "Prequalification takes about 5 minutes, is free and does not affect your credit"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Access Home Loan: income at or below area median (no income limit in low-to-moderate income census tracts); borrower must currently live in a majority-minority census tract in Chicago, Fresno, Las Vegas, Little Rock, Los Angeles, Milwaukee, Minneapolis, Oakland, Riverside (CA), Sacramento, San Diego or St. Louis; homebuying course required.",
+    "otherFees": [],
+    "restrictions": [
+      "Access Home Loan assistance is a deferred loan due when the property is sold or the first mortgage is refinanced or paid off",
+      "Access Home Loan borrowers must contribute at least $1,000; lender credit is reduced if closing costs are under $5,000",
+      "Not all loan programs are available in all states for all loan amounts"
+    ],
+    "highlights": [
+      "Publishes daily rates, APRs and points for conventional, FHA, VA and jumbo loans",
+      "Access Home Loan with 3% down and up to $12,500 in assistance",
+      "Free 5-minute prequalification with no credit impact",
+      "Also offers HELOCs and home equity loans"
+    ],
+    "officialUrl": "https://www.usbank.com/home-loans/mortgage.html",
+    "sourceUrls": [
+      "https://www.usbank.com/home-loans/mortgage/mortgage-rates.html",
+      "https://www.usbank.com/home-loans/mortgage.html",
+      "https://www.usbank.com/home-loans/mortgage/access-home-loan.html",
+      "https://www.usbank.com/home-loans/mortgage/first-time-home-buyers.html"
+    ],
+    "asOf": "2026-11-19 (checked; rates current as of 11/18/2026)",
+    "editorial": {
+      "bestFor": "Best for transparent rates across loan types",
+      "why": "U.S. Bank posts daily rates, APRs and points for conventional, FHA, VA and jumbo loans, and its Access Home Loan pairs 3% down with up to $12,500 in assistance and a lender credit of up to $5,000.",
+      "goodFor": "Buyers who want to compare many loan types at one bank, and eligible residents of the twelve Access Home Loan markets.",
+      "watchOut": "Posted conventional and jumbo rates assume 740+ FICO and at least 25% down. Access Home Loan assistance is a deferred loan that must be repaid when you sell, refinance or pay off the mortgage."
+    },
+    "confidence": "high",
+    "gaps": "Lender fees, states served, customer closing cost credit and American Dream loan terms were not found on the pages read. Live rate table read in the built-in browser.",
+    "loanAmount": null,
+    "loanTerms": "Conventional fixed (30, 20, 15, 10-year), conforming ARMs (10/6, 7/6), FHA (3.5% down), VA (no down payment), jumbo fixed and jumbo ARMs, Access Home Loan (3% down), HELOC and home equity loans. USDA not listed.",
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "pnc-mortgage",
+    "brand": "PNC",
+    "institution": "PNC Bank, National Association",
+    "product": "PNC Bank mortgages",
+    "type": "mortgage",
+    "category": "bank",
+    "rate": {
+      "kind": "APR",
+      "value": "Personalized quotes only",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "PNC Bank, National Association. Member FDIC; Equal Housing Lender",
+    "access": "Online Preliminary Pre-approval (PNC login or guest); Home Insight Planner and Mortgage Application Status Tracker; mortgage loan officers",
+    "creditRequirement": "No general minimum published; PNC states its FHA loans accept credit scores as low as 600.",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "PNC Grant: up to $5,000 on purchase and limited cash-out refinance when the property is in a targeted low- or moderate-income census tract within PNC's Assessment Area",
+      "Low to Moderate Income Borrower Grant: up to $3,000; income at or below 80% of area median and property in a low- or moderate-income census tract in PNC's Assessment Area",
+      "Low-Income Grant: up to $2,500; income at or below 50% of area median; first-time homebuyers purchasing a primary residence",
+      "PNC Community Loan: 3% down, no private mortgage insurance, as little as $500 from the borrower's own funds"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "All loans are subject to credit approval and property appraisal. Grant eligibility and maximum amounts vary by property location and are determined by a PNC Mortgage Loan Officer.",
+    "otherFees": [],
+    "restrictions": [
+      "Using a grant may limit or preclude other discounts or programs",
+      "Grant amounts may be considered taxable income; PNC issues the appropriate IRS form",
+      "Grants are tied to PNC Bank's Assessment Area"
+    ],
+    "highlights": [
+      "Offers USDA and VA loans with $0 down alongside FHA, jumbo and conventional",
+      "Grants of up to $5,000 usable for points, down payment, closing costs or escrow",
+      "Community Loan with 3% down and no PMI",
+      "Preliminary Pre-approval online without impacting your credit score"
+    ],
+    "officialUrl": "https://www.pnc.com/en/personal-banking/borrowing/home-lending/mortgages.html",
+    "sourceUrls": [
+      "https://www.pnc.com/en/personal-banking/borrowing/home-lending/mortgages.html",
+      "https://www.pnc.com/en/personal-banking/borrowing/home-lending/mortgage-loans/down-payment-assistance.html"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for no-PMI low down payment loans",
+      "why": "PNC's Community Loan needs 3% down with no private mortgage insurance and as little as $500 of the borrower's own funds, and PNC grants of up to $5,000 can go toward points, down payment or closing costs.",
+      "goodFor": "Low- to moderate-income buyers in PNC's service area, and rural or military buyers seeking USDA or VA loans with $0 down.",
+      "watchOut": "Grants depend on property location and income, may be taxable, and can limit other discounts."
+    },
+    "confidence": "medium",
+    "gaps": "Rates not captured (dynamic rate module empty via fetch; browser navigation to pnc.com was denied). Lender fees, states served, jumbo and medical professional loan terms, and minimum credit scores other than FHA were not found.",
+    "loanAmount": null,
+    "loanTerms": "Fixed-rate, adjustable-rate, jumbo, FHA, VA ($0 down), USDA ($0 down), PNC Community Loan (3% down, no PMI), Fannie Mae 97% program, medical professional loans.",
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "veterans-united-home-loans",
+    "brand": "Veterans United",
+    "institution": "Mortgage Research Center, LLC (dba Veterans United Home Loans)",
+    "product": "Veterans United VA home loans",
+    "type": "mortgage",
+    "category": "va-specialist",
+    "rate": {
+      "kind": "APR",
+      "value": "30-year fixed VA purchase: 6.500% rate / 6.972% APR",
+      "conditions": "Rates as of November 19, 2026, valid as of 10:03 AM CST, with 1.8130 points ($5,348.35). Assumes a 720 credit score, $295,000 loan, no down payment, 30-day lock, owner-occupied primary residence, 181 days of active regular service, no service-connected disability and no prior VA loan use. APR includes the VA Funding Fee."
+    },
+    "rateTable": [
+      {
+        "label": "30-year fixed VA purchase (1.8130 points)",
+        "value": "6.500% rate / 6.972% APR"
+      },
+      {
+        "label": "20-year fixed VA purchase (1.8130 points)",
+        "value": "6.500% rate / 7.121% APR"
+      },
+      {
+        "label": "15-year fixed VA purchase (1.5630 points)",
+        "value": "5.875% rate / 6.599% APR"
+      },
+      {
+        "label": "30-year fixed VA jumbo purchase (0.6250 points)",
+        "value": "6.875% rate / 7.243% APR"
+      },
+      {
+        "label": "30-year VA cash-out refinance (0.1250 points)",
+        "value": "7.125% rate / 7.45% APR"
+      },
+      {
+        "label": "30-year VA cash-out jumbo refinance (0.3750 points)",
+        "value": "6.990% rate / 7.337% APR"
+      },
+      {
+        "label": "30-year Streamline (IRRRL) refinance (1.7500 points)",
+        "value": "6.875% rate / 7.192% APR"
+      },
+      {
+        "label": "30-year Streamline (IRRRL) jumbo refinance (1.6250 points)",
+        "value": "6.990% rate / 7.298% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": "Online application and eligibility check; myVeteransUnited app to upload and sign documents and track the loan; headquartered at 1400 Forum Blvd., Columbia, MO",
+    "creditRequirement": "the rate tool offers credit tiers from 620-639 up to 720+.",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "VA loans are for eligible veterans, service members and surviving spouses. Veterans United is a private lender, not a government agency. Licensed in all 50 states.",
+    "otherFees": [],
+    "restrictions": [
+      "First-time buyers may not qualify for jumbo products",
+      "Manufactured homes are excluded from the advertised rates",
+      "Not all loan types are available in every state; Alaska, California and Hawaii may be priced separately for jumbo loans"
+    ],
+    "highlights": [
+      "States it provided more VA home loans by volume than any other lender as of Oct. 2025",
+      "Publishes daily VA purchase, jumbo, cash-out and IRRRL rates with points",
+      "0% down VA purchase loans with no PMI",
+      "Licensed in all 50 states"
+    ],
+    "officialUrl": "https://www.veteransunited.com/",
+    "sourceUrls": [
+      "https://www.veteransunited.com/va-loans/va-mortgage-rates/",
+      "https://www.veteransunited.com/"
+    ],
+    "asOf": "2026-11-19 (rates as of November 19, 2026)",
+    "editorial": {
+      "bestFor": "Best for VA loan specialists",
+      "why": "Veterans United says it provided more VA home loans by volume than any other lender as of Oct. 2025, and it publishes daily VA purchase, jumbo and refinance rates with the points behind them.",
+      "goodFor": "Veterans, service members and surviving spouses who want a VA purchase loan or IRRRL from a lender focused on VA lending.",
+      "watchOut": "Advertised rates assume a 720 score and include up to about 1.8 discount points."
+    },
+    "confidence": "high",
+    "gaps": "Minimum credit score, lender/origination fees and non-VA products (conventional, FHA, USDA) could not be verified; Veterans United's credit-requirement pages returned 404. USAA was not used (page timed out).",
+    "loanAmount": "Sample rates use a $295,000 loan; jumbo is above the conforming limit",
+    "loanTerms": "VA purchase (30, 20, 15-year fixed), VA jumbo, VA cash-out refinance, VA Streamline (IRRRL).",
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "penfed-mortgage",
+    "brand": "PenFed",
+    "institution": "Pentagon Federal Credit Union",
+    "product": "PenFed mortgages",
+    "type": "mortgage",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APR",
+      "value": "30-year conventional fixed: 6.875% rate / 7.053% APR",
+      "conditions": "Rates are updated Monday through Friday at 10:15 a.m. ET (read 11/19/2026). Based on 1.0 discount point, purchase of an existing single-family primary residence, $400,000 loan, 75% loan-to-value, 760 credit score and DTI of 18% or less. Rates quoted require a loan origination fee of 1%, not to exceed $1,995."
+    },
+    "rateTable": [
+      {
+        "label": "Conventional 30-year fixed (1.0 point, $400,000, 75% LTV)",
+        "value": "6.875% rate / 7.053% APR"
+      },
+      {
+        "label": "FHA 30-year fixed (1.125 points, $400,000, 96.5% LTV)",
+        "value": "6.375% rate / 7.287% APR"
+      },
+      {
+        "label": "VA 30-year fixed (1.25 points, $450,000, 95% LTV)",
+        "value": "6.375% rate / 6.688% APR"
+      },
+      {
+        "label": "Jumbo 7/6 ARM (1.25 points, $1,009,000, 70% LTV)",
+        "value": "5.875% rate / 6.386% APR"
+      },
+      {
+        "label": "VA Streamline refinance (IRRRL), 30-year (1.25 points)",
+        "value": "7.0% rate / 7.201% APR"
+      },
+      {
+        "label": "HELOC (variable; Prime 7.00% as of September 21, 2026)",
+        "value": "7.00% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": "Online application and loan portal; mortgage advisors by phone (800-970-7766) Mon-Fri 8 am - 8 pm ET, Sat 9 am - 5 pm ET",
+    "creditRequirement": "No minimum score published; advertised rates assume a 760 credit score.",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Very Important Buyer (VIB): use a PenFed network agent plus a PenFed mortgage and lender fees are waived (no origination, appraisal, credit report or tax service fee; no escrow waiver fee if eligible)",
+      "VIB buyers can refinance within three years of closing with the same fees waived",
+      "Power Buyer certification: full upfront approval and Lock While You Shop",
+      "HELOC: PenFed pays most closing costs"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Credit union: the site refers to borrowers as members; VA loans require VA eligibility.",
+    "otherFees": [
+      "HELOC annual fee of $99 on each account anniversary",
+      "Appraisal fees average $550 to $850 when an appraisal is required"
+    ],
+    "restrictions": [
+      "Published rates assume 760 credit score and DTI of 18% or less",
+      "VIB benefits require using a PenFed network real estate agent",
+      "HELOC borrowers pay city, county or state taxes in FL, LA, MD, MN, NY, TN and VA"
+    ],
+    "highlights": [
+      "Origination fee capped: 1% not to exceed $1,995 (flat $995 on VA; none on VA IRRRL)",
+      "Publishes conventional, FHA, VA and jumbo ARM rates with full assumptions",
+      "As little as 3% down for first-time buyers, 0% with a VA loan",
+      "Lender fees waived through the Very Important Buyer program"
+    ],
+    "officialUrl": "https://www.penfed.org/mortgage",
+    "sourceUrls": [
+      "https://www.penfed.org/mortgage/mortgage-rates",
+      "https://www.penfed.org/mortgage"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for capped origination fees",
+      "why": "PenFed states its quoted rates require an origination fee of 1%, not to exceed $1,995, or a flat $995 on VA loans, and it waives lender fees for buyers who use its network agent program.",
+      "goodFor": "Credit union members with strong credit who want conventional, FHA, VA or jumbo ARM financing with a clear fee cap.",
+      "watchOut": "Published rates assume a 760 score, DTI of 18% or less and 1.0 to 1.25 discount points. The fee waivers require a PenFed network agent, and the only jumbo rate shown is an adjustable-rate loan."
+    },
+    "confidence": "high",
+    "gaps": "Membership eligibility rules, states served, minimum credit score and USDA availability were not shown on the pages read. Rate page shows no explicit date (updated weekdays at 10:15 a.m. ET). Read via the built-in browser because plain fetch timed out. Legal name 'Pentagon Federal Credit Union' was not shown on the pages read.",
+    "loanAmount": "Sample jumbo loan amount $1,009,000; no overall limits stated",
+    "loanTerms": "Conventional fixed, FHA, VA, VA Streamline (IRRRL), jumbo ARM (7/6), refinance, HELOC.",
+    "originationFee": "1%, not to exceed $1,995 (conventional, FHA, jumbo); $995 on VA loans; none on VA IRRRL",
+    "fundingTime": null
+  },
+  {
+    "id": "loandepot-home-loans",
+    "brand": "loanDepot",
+    "institution": "loanDepot.com, LLC",
+    "product": "loanDepot home loans",
+    "type": "mortgage",
+    "category": "online",
+    "rate": {
+      "kind": "APR",
+      "value": "Personalized quotes only",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": "Online application; licensed lending officers by phone ((888) 337-6888); branch locator on the site",
+    "creditRequirement": "No minimum stated; loanDepot says requirements vary by loan program and borrower profile.",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Lifetime Guarantee: no lender fee on a future refinance of a loanDepot loan on the same property, using a Lifetime Guarantee certificate (not redeemable within 12 months of issue; not transferable)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Licensed in all 50 states plus the District of Columbia (NMLS #174457). VA loans for eligible service members, veterans and surviving spouses.",
+    "otherFees": [],
+    "restrictions": [
+      "Lifetime Guarantee excludes purchases, home equity loans and renovation loans",
+      "Home equity loan (HELoan) is not available in all states"
+    ],
+    "highlights": [
+      "Licensed in all 50 states and DC",
+      "Conventional from 5% down, FHA 3.5%, VA 0%, jumbo 10% - 20%",
+      "Offers renovation loans, HELOCs and home equity loans",
+      "Lifetime Guarantee waives lender fees on a future refinance"
+    ],
+    "officialUrl": "https://www.loandepot.com/home-loans",
+    "sourceUrls": [
+      "https://www.loandepot.com/home-loans",
+      "https://www.loandepot.com/licensing"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for repeat refinancers",
+      "why": "loanDepot's Lifetime Guarantee removes the lender fee on a future refinance of a loanDepot loan on the same property, and the company is licensed in all 50 states and DC.",
+      "goodFor": "Borrowers nationwide who expect to refinance later, or who want renovation or home equity options from the same lender.",
+      "watchOut": "loanDepot publishes no sample rates, so you need a personal quote; its disclosures say APR may include up to 3 points. The Lifetime Guarantee cannot be used within 12 months and excludes purchases."
+    },
+    "confidence": "medium",
+    "gaps": "No rates, lender fee amounts or minimum credit scores published on the pages read; branch count and USDA availability not verified.",
+    "loanAmount": null,
+    "loanTerms": "Conventional fixed (10, 15, 20, 30-year) and ARMs, FHA (3.5% down), VA (0% down), jumbo (10% - 20% down), renovation loans, rate-and-term and cash-out refinance, HELOC, home equity loan.",
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "better-mortgage",
+    "brand": "Better",
+    "institution": "Better Mortgage Corporation",
+    "product": "Better Mortgage home loans",
+    "type": "mortgage",
+    "category": "online",
+    "rate": {
+      "kind": "APR",
+      "value": "30-year fixed: 6.874% rate / 7.162% APR",
+      "conditions": "Estimated rate current as of Nov 19, 2026 (about 11:22 a.m. ET) with 2.41 points ($8,443), shown for the site's default ZIP code 37501. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
+    },
+    "rateTable": [
+      {
+        "label": "30-year fixed (2.41 points, $8,443)",
+        "value": "6.874% rate / 7.162% APR"
+      },
+      {
+        "label": "30-year fixed FHA (2.34 points, $8,202)",
+        "value": "6.375% rate / 7.449% APR"
+      },
+      {
+        "label": "20-year fixed (2.21 points, $7,740)",
+        "value": "6.500% rate / 6.845% APR"
+      },
+      {
+        "label": "15-year fixed (2.05 points, $7,162)",
+        "value": "6.125% rate / 6.524% APR"
+      },
+      {
+        "label": "10-year fixed (2.14 points, $7,497)",
+        "value": "6.125% rate / 6.711% APR"
+      },
+      {
+        "label": "10/6m ARM (2.01 points, $7,046)",
+        "value": "6.875% rate / 7.040% APR"
+      },
+      {
+        "label": "7/6m ARM (2.19 points, $7,660)",
+        "value": "6.500% rate / 6.820% APR"
+      },
+      {
+        "label": "5/6m ARM (2.04 points, $7,137)",
+        "value": "6.625% rate / 6.871% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": "Online only; personalized quote in as little as 3 minutes with no impact to your credit score; phone 415-523-8837",
+    "creditRequirement": "published rates assume a credit score of 760 or higher.",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Rate match offer: \"Have another rate? Let us match it\""
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Products not available in all states. VA loans require VA eligibility.",
+    "otherFees": [],
+    "restrictions": [
+      "Published rates include about 2 to 2.4 discount points",
+      "Products are not available in all states",
+      "USDA purchase loans are not listed"
+    ],
+    "highlights": [
+      "Publishes rates, APRs and point costs for fixed, FHA and ARM loans",
+      "Quote in as little as 3 minutes with no credit impact",
+      "Offers HELOCs, home equity loans and cash-out refinance",
+      "Also offers VA loans"
+    ],
+    "officialUrl": "https://better.com/mortgage-rates",
+    "sourceUrls": [
+      "https://better.com/mortgage-rates",
+      "https://better.com/",
+      "https://better.com/faq"
+    ],
+    "asOf": "2026-11-19 (rates current as of Nov 19)",
+    "editorial": {
+      "bestFor": "Best for fast online rate quotes",
+      "why": "Better shows rates, APRs and the dollar cost of points for eight loan types and offers a personalized quote in as little as 3 minutes with no impact to your credit score.",
+      "goodFor": "Buyers comfortable with an online-only lender who have strong credit and a 20% down payment.",
+      "watchOut": "The published rates assume a 760+ score, 20% down and roughly 2 to 2.4 points paid at closing. Products are not available in all states, and the rate-match terms are not spelled out."
+    },
+    "confidence": "medium",
+    "gaps": "Lender/origination fee policy, NMLS number, minimum credit score and down payment, jumbo availability, state list and Better Price Guarantee terms were not shown on the pages read. Live rates read in the built-in browser.",
+    "loanAmount": null,
+    "loanTerms": "Conventional fixed (30, 20, 15, 10-year), ARMs (10/6m, 7/6m, 5/6m), FHA, VA, cash-out refinance, HELOC, home equity loans.",
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "ally-home-loans",
+    "brand": "Ally",
+    "institution": "Ally Bank",
+    "product": "Ally Home mortgage (discontinued)",
+    "type": "mortgage",
+    "category": "online",
+    "rate": {
+      "kind": "APR",
+      "value": "Personalized quotes only",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Ally Bank, Member FDIC; Equal Housing Lender, NMLS #181005",
+    "access": "No new applications. Existing loans are paid and managed through Cenlar, per Ally's page.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Closed to new applicants.",
+    "otherFees": [],
+    "restrictions": [
+      "Ally's home loans page states: \"We discontinued our home loan products.\""
+    ],
+    "highlights": [
+      "Existing Ally home loan customers are directed to Cenlar for payments and loan management"
+    ],
+    "officialUrl": "https://www.ally.com/home-loans/mortgage/",
+    "sourceUrls": [
+      "https://www.ally.com/home-loans/mortgage/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "No longer available to new borrowers",
+      "why": "Ally states it has discontinued its home loan products, so it is not an option for a new purchase or refinance.",
+      "goodFor": "Only relevant to existing Ally home loan customers, who now manage their loan through Cenlar.",
+      "watchOut": "Ally no longer takes mortgage applications. Existing borrowers are directed to Cenlar for payments and loan management."
+    },
+    "confidence": "low",
+    "gaps": "Product discontinued; Ally's page lists no loan types, rates, fees or the discontinuation date.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  }
+]

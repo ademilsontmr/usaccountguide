@@ -1,501 +1,501 @@
 [
- {
-  "id": "chase-sapphire-preferred",
-  "institution": "Chase",
-  "product": "Chase Sapphire Preferred Card",
-  "type": "credit-card",
-  "category": "travel",
-  "rate": {
-   "kind": "APR",
-   "value": "19.49%–27.74% variable",
-   "conditions": "Purchase and balance transfer APR, based on creditworthiness; cash advance APR 28.74%; penalty APR up to 29.99%. Prime rate 7.00% as of 9/22/2026."
+  {
+    "id": "chase-sapphire-preferred",
+    "institution": "Chase",
+    "product": "Chase Sapphire Preferred Card",
+    "type": "credit-card",
+    "category": "travel",
+    "rate": {
+      "kind": "APR",
+      "value": "19.49%–27.74% variable",
+      "conditions": "Purchase and balance transfer APR, based on creditworthiness; cash advance APR 28.74%; penalty APR up to 29.99%. Prime rate 7.00% as of 9/22/2026."
+    },
+    "introApr": null,
+    "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
+    "annualFee": "$95",
+    "monthlyFee": null,
+    "minimumDeposit": null,
+    "foreignTransactionFee": "None",
+    "rewards": "Chase Ultimate Rewards points: 5x on Chase Travel purchases; 3x on dining; 3x on gas stations, EV charging and vacation homes at top brands; 3x on top streaming services and online grocery (exclusions apply); 2x on all other travel; 1x on all other purchases.",
+    "welcomeBonus": "75,000 points after $5,000 in purchases in the first 3 months from account opening",
+    "perks": [
+      "$100 annual Chase Travel hotel credit (hotel purchases through Chase Travel)",
+      "Global Entry, TSA PreCheck or NEXUS application fee credit up to $120 once every four years",
+      "Complimentary DoorDash DashPass (stated value $120 for 12 months) plus $10 monthly DoorDash promo",
+      "Complimentary Apple TV for a year (stated value $180; activate by 12/31/2026)"
+    ],
+    "creditRequirement": null,
+    "eligibility": "Card is unavailable if you currently have this card open. The new cardmember bonus may not be available if you previously held this card or received a new cardmember bonus for this card. Chase may also consider the number of cards you have opened and closed.",
+    "otherFees": [
+      "Late payment fee up to $40",
+      "Returned payment fee up to $40",
+      "Cash advance fee: either $10 or 5% of each transaction, whichever is greater"
+    ],
+    "restrictions": [
+      "5x travel rate applies only to bookings through Chase Travel",
+      "Hotel credit only for hotel purchases made through Chase Travel",
+      "Several partner perks (Apple TV, DashPass, Lyft, Peloton) are time-limited promotions with activation deadlines"
+    ],
+    "highlights": [
+      "$95 annual fee with no foreign transaction fees",
+      "Points transfer to 14 named airline and hotel partners (incl. United, Southwest, Air Canada Aeroplan, World of Hyatt, Marriott Bonvoy)",
+      "3x on dining, gas/EV charging, streaming and online grocery"
+    ],
+    "officialUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+    "sourceUrls": [
+      "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65358.html"
+    ],
+    "asOf": "Pricing & terms accurate as of 9/22/2026; card page checked 2026-11-19",
+    "confidence": "high",
+    "gaps": "Transfer partners: card page names 10 airline and 4 hotel partners (14 total); no total count stated by Chase. Authorized user fee not listed on pricing page (none shown)."
   },
-  "introApr": null,
-  "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
-  "annualFee": "$95",
-  "monthlyFee": null,
-  "minimumDeposit": null,
-  "foreignTransactionFee": "None",
-  "rewards": "Chase Ultimate Rewards points: 5x on Chase Travel purchases; 3x on dining; 3x on gas stations, EV charging and vacation homes at top brands; 3x on top streaming services and online grocery (exclusions apply); 2x on all other travel; 1x on all other purchases.",
-  "welcomeBonus": "75,000 points after $5,000 in purchases in the first 3 months from account opening",
-  "perks": [
-   "$100 annual Chase Travel hotel credit (hotel purchases through Chase Travel)",
-   "Global Entry, TSA PreCheck or NEXUS application fee credit up to $120 once every four years",
-   "Complimentary DoorDash DashPass (stated value $120 for 12 months) plus $10 monthly DoorDash promo",
-   "Complimentary Apple TV for a year (stated value $180; activate by 12/31/2026)"
-  ],
-  "creditRequirement": null,
-  "eligibility": "Card is unavailable if you currently have this card open. The new cardmember bonus may not be available if you previously held this card or received a new cardmember bonus for this card. Chase may also consider the number of cards you have opened and closed.",
-  "otherFees": [
-   "Late payment fee up to $40",
-   "Returned payment fee up to $40",
-   "Cash advance fee: either $10 or 5% of each transaction, whichever is greater"
-  ],
-  "restrictions": [
-   "5x travel rate applies only to bookings through Chase Travel",
-   "Hotel credit only for hotel purchases made through Chase Travel",
-   "Several partner perks (Apple TV, DashPass, Lyft, Peloton) are time-limited promotions with activation deadlines"
-  ],
-  "highlights": [
-   "$95 annual fee with no foreign transaction fees",
-   "Points transfer to 14 named airline and hotel partners (incl. United, Southwest, Air Canada Aeroplan, World of Hyatt, Marriott Bonvoy)",
-   "3x on dining, gas/EV charging, streaming and online grocery"
-  ],
-  "officialUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
-  "sourceUrls": [
-   "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
-   "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65358.html"
-  ],
-  "asOf": "Pricing & terms accurate as of 9/22/2026; card page checked 2026-11-19",
-  "confidence": "high",
-  "gaps": "Transfer partners: card page names 10 airline and 4 hotel partners (14 total); no total count stated by Chase. Authorized user fee not listed on pricing page (none shown)."
- },
- {
-  "id": "chase-sapphire-reserve",
-  "institution": "Chase",
-  "product": "Chase Sapphire Reserve",
-  "type": "credit-card",
-  "category": "travel",
-  "rate": {
-   "kind": "APR",
-   "value": "19.74%–28.24% variable",
-   "conditions": "Purchase and balance transfer APR, based on creditworthiness; cash advance APR 28.74%; penalty APR up to 29.99%."
+  {
+    "id": "chase-sapphire-reserve",
+    "institution": "Chase",
+    "product": "Chase Sapphire Reserve",
+    "type": "credit-card",
+    "category": "travel",
+    "rate": {
+      "kind": "APR",
+      "value": "19.74%–28.24% variable",
+      "conditions": "Purchase and balance transfer APR, based on creditworthiness; cash advance APR 28.74%; penalty APR up to 29.99%."
+    },
+    "introApr": null,
+    "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
+    "annualFee": "$795",
+    "monthlyFee": null,
+    "minimumDeposit": null,
+    "foreignTransactionFee": "None",
+    "rewards": "Chase Ultimate Rewards points: 8x on all purchases through Chase Travel (including The Edit); 4x on flights booked direct; 4x on hotels booked direct; 3x on dining worldwide; 1x on all other purchases.",
+    "welcomeBonus": "100,000 points after $6,000 in purchases in the first 3 months from account opening (Chase states this is a $2,000 value for select flights and hotels through Chase Travel)",
+    "perks": [
+      "$300 annual travel credit",
+      "Up to $500 in credits for prepaid stays with The Edit ($250 per prepaid booking)",
+      "$300 dining credit (OpenTable / Sapphire Reserve Exclusive Tables), $300 StubHub credits, $120 Lyft credits, $120 Peloton credits, $324 Apple TV+/Apple Music value, $120 DashPass",
+      "Lounge access: Priority Pass and Chase Sapphire Lounges (stated $850+ value); Global Entry/TSA PreCheck/NEXUS credit up to $120 every four years"
+    ],
+    "creditRequirement": null,
+    "eligibility": "Card is unavailable if you currently have this card open. The new cardmember bonus may not be available if you previously held this card or received a new cardmember bonus for this card. Chase may also consider the number of cards you have opened and closed.",
+    "otherFees": [
+      "$195 annual fee for each authorized user",
+      "Late payment fee up to $40",
+      "Returned payment fee up to $40",
+      "Cash advance fee: either $10 or 5% of each transaction, whichever is greater"
+    ],
+    "restrictions": [
+      "8x rate only on purchases through Chase Travel",
+      "The Edit credit applies only to prepaid bookings ($250 per booking)",
+      "Many credits are partner-specific and require activation; some (e.g., IHG Platinum status) run through 12/31/2027",
+      "Additional status and credits require $75,000 annual spend"
+    ],
+    "highlights": [
+      "Chase states $3,000+ in annual value from travel and lifestyle benefits",
+      "8x on Chase Travel and 4x on flights/hotels booked direct",
+      "Points transfer to airline and hotel loyalty programs",
+      "No foreign transaction fees"
+    ],
+    "officialUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+    "sourceUrls": [
+      "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC64842.html"
+    ],
+    "asOf": "Pricing & terms accurate as of 9/22/2026; card page checked 2026-11-19",
+    "confidence": "high",
+    "gaps": "Reserve page does not name transfer partners or give a count (only 'leading airline and hotel loyalty programs'); credit dollar values are as marketed on the page and many are capped per period."
   },
-  "introApr": null,
-  "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
-  "annualFee": "$795",
-  "monthlyFee": null,
-  "minimumDeposit": null,
-  "foreignTransactionFee": "None",
-  "rewards": "Chase Ultimate Rewards points: 8x on all purchases through Chase Travel (including The Edit); 4x on flights booked direct; 4x on hotels booked direct; 3x on dining worldwide; 1x on all other purchases.",
-  "welcomeBonus": "100,000 points after $6,000 in purchases in the first 3 months from account opening (Chase states this is a $2,000 value for select flights and hotels through Chase Travel)",
-  "perks": [
-   "$300 annual travel credit",
-   "Up to $500 in credits for prepaid stays with The Edit ($250 per prepaid booking)",
-   "$300 dining credit (OpenTable / Sapphire Reserve Exclusive Tables), $300 StubHub credits, $120 Lyft credits, $120 Peloton credits, $324 Apple TV+/Apple Music value, $120 DashPass",
-   "Lounge access: Priority Pass and Chase Sapphire Lounges (stated $850+ value); Global Entry/TSA PreCheck/NEXUS credit up to $120 every four years"
-  ],
-  "creditRequirement": null,
-  "eligibility": "Card is unavailable if you currently have this card open. The new cardmember bonus may not be available if you previously held this card or received a new cardmember bonus for this card. Chase may also consider the number of cards you have opened and closed.",
-  "otherFees": [
-   "$195 annual fee for each authorized user",
-   "Late payment fee up to $40",
-   "Returned payment fee up to $40",
-   "Cash advance fee: either $10 or 5% of each transaction, whichever is greater"
-  ],
-  "restrictions": [
-   "8x rate only on purchases through Chase Travel",
-   "The Edit credit applies only to prepaid bookings ($250 per booking)",
-   "Many credits are partner-specific and require activation; some (e.g., IHG Platinum status) run through 12/31/2027",
-   "Additional status and credits require $75,000 annual spend"
-  ],
-  "highlights": [
-   "Chase states $3,000+ in annual value from travel and lifestyle benefits",
-   "8x on Chase Travel and 4x on flights/hotels booked direct",
-   "Points transfer to airline and hotel loyalty programs",
-   "No foreign transaction fees"
-  ],
-  "officialUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
-  "sourceUrls": [
-   "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
-   "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC64842.html"
-  ],
-  "asOf": "Pricing & terms accurate as of 9/22/2026; card page checked 2026-11-19",
-  "confidence": "high",
-  "gaps": "Reserve page does not name transfer partners or give a count (only 'leading airline and hotel loyalty programs'); credit dollar values are as marketed on the page and many are capped per period."
- },
- {
-  "id": "capital-one-venture",
-  "institution": "Capital One",
-  "product": "Capital One Venture Rewards",
-  "type": "credit-card",
-  "category": "travel",
-  "rate": {
-   "kind": "APR",
-   "value": "19.74%, 24.74% or 28.74% variable",
-   "conditions": "Purchase and transfer APR based on creditworthiness (Prime + 12.74%, 17.74% or 21.74%); cash advance APR 28.74%."
+  {
+    "id": "capital-one-venture",
+    "institution": "Capital One",
+    "product": "Capital One Venture Rewards",
+    "type": "credit-card",
+    "category": "travel",
+    "rate": {
+      "kind": "APR",
+      "value": "19.74%, 24.74% or 28.74% variable",
+      "conditions": "Purchase and transfer APR based on creditworthiness (Prime + 12.74%, 17.74% or 21.74%); cash advance APR 28.74%."
+    },
+    "introApr": null,
+    "balanceTransferFee": "None for balances transferred at the Transfer APR; 4% of each transferred balance posting at a promotional APR Capital One may offer",
+    "annualFee": "$95",
+    "monthlyFee": null,
+    "minimumDeposit": null,
+    "foreignTransactionFee": "None",
+    "rewards": "Capital One miles: unlimited 2X miles on every purchase; 5X miles on hotels, vacation rentals and rental cars booked through Capital One Travel; 5X miles on Capital One Entertainment purchases.",
+    "welcomeBonus": "Limited-time: 75,000 bonus miles after $4,000 in purchases within the first 3 months from account opening, plus $300 to use on hotel and vacation rental bookings through Capital One Travel in the first cardholder year",
+    "perks": [
+      "$300 Capital One Travel credit for hotel/vacation rental bookings in first cardholder year (part of the limited-time offer)",
+      "$50 experience credit per Lifestyle Collection stay",
+      "Up to $120 credit for Global Entry or TSA PreCheck",
+      "Hertz Five Star status"
+    ],
+    "creditRequirement": "Excellent credit (as labeled by Capital One)",
+    "eligibility": "Not eligible for the bonus if you have received a new cardmember bonus for the Capital One Venture card or the Capital One Venture X card in the past 48 months. Offer may not be available if you navigate away from the page.",
+    "otherFees": [
+      "Late payment penalty fee up to $40",
+      "Cash advance fee: either $5 or 5% of each cash advance, whichever is greater"
+    ],
+    "restrictions": [
+      "5X rate only on Capital One Travel bookings (hotels, vacation rentals, rental cars) and Capital One Entertainment",
+      "$300 travel credit only in first cardholder year and only for Capital One Travel hotel/vacation rental bookings"
+    ],
+    "highlights": [
+      "Flat 2X miles on every purchase",
+      "Miles transfer to 15+ travel loyalty programs",
+      "No foreign transaction fees",
+      "Miles don't expire for the life of the account"
+    ],
+    "officialUrl": "https://www.capitalone.com/credit-cards/venture/",
+    "sourceUrls": [
+      "https://www.capitalone.com/credit-cards/venture/",
+      "Capital One Application Terms ('Important disclosures' modal on https://www.capitalone.com/credit-cards/venture/)"
+    ],
+    "asOf": "checked 2026-11-19",
+    "confidence": "high",
+    "gaps": "Application terms disclosure has no 'as of' date. Authorized user fee not stated."
   },
-  "introApr": null,
-  "balanceTransferFee": "None for balances transferred at the Transfer APR; 4% of each transferred balance posting at a promotional APR Capital One may offer",
-  "annualFee": "$95",
-  "monthlyFee": null,
-  "minimumDeposit": null,
-  "foreignTransactionFee": "None",
-  "rewards": "Capital One miles: unlimited 2X miles on every purchase; 5X miles on hotels, vacation rentals and rental cars booked through Capital One Travel; 5X miles on Capital One Entertainment purchases.",
-  "welcomeBonus": "Limited-time: 75,000 bonus miles after $4,000 in purchases within the first 3 months from account opening, plus $300 to use on hotel and vacation rental bookings through Capital One Travel in the first cardholder year",
-  "perks": [
-   "$300 Capital One Travel credit for hotel/vacation rental bookings in first cardholder year (part of the limited-time offer)",
-   "$50 experience credit per Lifestyle Collection stay",
-   "Up to $120 credit for Global Entry or TSA PreCheck",
-   "Hertz Five Star status"
-  ],
-  "creditRequirement": "Excellent credit (as labeled by Capital One)",
-  "eligibility": "Not eligible for the bonus if you have received a new cardmember bonus for the Capital One Venture card or the Capital One Venture X card in the past 48 months. Offer may not be available if you navigate away from the page.",
-  "otherFees": [
-   "Late payment penalty fee up to $40",
-   "Cash advance fee: either $5 or 5% of each cash advance, whichever is greater"
-  ],
-  "restrictions": [
-   "5X rate only on Capital One Travel bookings (hotels, vacation rentals, rental cars) and Capital One Entertainment",
-   "$300 travel credit only in first cardholder year and only for Capital One Travel hotel/vacation rental bookings"
-  ],
-  "highlights": [
-   "Flat 2X miles on every purchase",
-   "Miles transfer to 15+ travel loyalty programs",
-   "No foreign transaction fees",
-   "Miles don't expire for the life of the account"
-  ],
-  "officialUrl": "https://www.capitalone.com/credit-cards/venture/",
-  "sourceUrls": [
-   "https://www.capitalone.com/credit-cards/venture/",
-   "Capital One Application Terms ('Important disclosures' modal on https://www.capitalone.com/credit-cards/venture/)"
-  ],
-  "asOf": "checked 2026-11-19",
-  "confidence": "high",
-  "gaps": "Application terms disclosure has no 'as of' date. Authorized user fee not stated."
- },
- {
-  "id": "capital-one-venture-x",
-  "institution": "Capital One",
-  "product": "Capital One Venture X Rewards",
-  "type": "credit-card",
-  "category": "travel",
-  "rate": {
-   "kind": "APR",
-   "value": "19.74%, 24.74% or 28.74% variable",
-   "conditions": "Purchase and transfer APR based on creditworthiness; cash advance APR 28.74%."
+  {
+    "id": "capital-one-venture-x",
+    "institution": "Capital One",
+    "product": "Capital One Venture X Rewards",
+    "type": "credit-card",
+    "category": "travel",
+    "rate": {
+      "kind": "APR",
+      "value": "19.74%, 24.74% or 28.74% variable",
+      "conditions": "Purchase and transfer APR based on creditworthiness; cash advance APR 28.74%."
+    },
+    "introApr": null,
+    "balanceTransferFee": "None for balances transferred at the Transfer APR; 4% of each transferred balance posting at a promotional APR Capital One may offer",
+    "annualFee": "$395",
+    "monthlyFee": null,
+    "minimumDeposit": null,
+    "foreignTransactionFee": "None",
+    "rewards": "Capital One miles: 10X on hotels and rental cars booked through Capital One Travel; 5X on flights and vacation rentals booked through Capital One Travel; 5X on Capital One Entertainment purchases; 2X on all other purchases.",
+    "welcomeBonus": "75,000 bonus miles after $4,000 in purchases within the first 3 months from account opening",
+    "perks": [
+      "$300 annual Capital One Travel credit (hotels, flights, vacation rentals and more via Capital One Travel)",
+      "10,000 bonus miles every year starting at first anniversary (stated as equal to $100 toward travel)",
+      "Up to $120 Global Entry or TSA PreCheck credit",
+      "Capital One Lounges and 1,300+ Priority Pass lounges (enrollment required); Premier/Lifestyle Collection experience credits ($100/$50)"
+    ],
+    "creditRequirement": "Excellent credit (as labeled by Capital One)",
+    "eligibility": "Existing or previous cardmembers are not eligible for this product if they have received a new cardmember bonus for this product in the past 48 months. Offer may not be available if you navigate away from the page.",
+    "otherFees": [
+      "Late payment penalty fee up to $40",
+      "Cash advance fee: either $5 or 5% of each cash advance, whichever is greater"
+    ],
+    "restrictions": [
+      "$300 travel credit only for purchases through Capital One Travel; expires each account anniversary",
+      "Lounge access depends on space availability; page states lounge access applies to primary cardholders",
+      "Enhanced 10X/5X rates only on Capital One Travel bookings"
+    ],
+    "highlights": [
+      "$300 travel credit plus 10,000 anniversary miles can offset much of the $395 fee",
+      "Miles transfer to 15+ travel loyalty programs",
+      "Lounge access including Priority Pass",
+      "2X miles on everyday purchases"
+    ],
+    "officialUrl": "https://www.capitalone.com/credit-cards/venture-x/",
+    "sourceUrls": [
+      "https://www.capitalone.com/credit-cards/venture-x/",
+      "Capital One Application Terms ('View important rates and disclosures' modal on https://www.capitalone.com/credit-cards/venture-x/)"
+    ],
+    "asOf": "checked 2026-11-19",
+    "confidence": "high",
+    "gaps": "No 'as of' date on disclosures. Authorized user fee not stated as a dollar amount (page says some benefits may require additional fees)."
   },
-  "introApr": null,
-  "balanceTransferFee": "None for balances transferred at the Transfer APR; 4% of each transferred balance posting at a promotional APR Capital One may offer",
-  "annualFee": "$395",
-  "monthlyFee": null,
-  "minimumDeposit": null,
-  "foreignTransactionFee": "None",
-  "rewards": "Capital One miles: 10X on hotels and rental cars booked through Capital One Travel; 5X on flights and vacation rentals booked through Capital One Travel; 5X on Capital One Entertainment purchases; 2X on all other purchases.",
-  "welcomeBonus": "75,000 bonus miles after $4,000 in purchases within the first 3 months from account opening",
-  "perks": [
-   "$300 annual Capital One Travel credit (hotels, flights, vacation rentals and more via Capital One Travel)",
-   "10,000 bonus miles every year starting at first anniversary (stated as equal to $100 toward travel)",
-   "Up to $120 Global Entry or TSA PreCheck credit",
-   "Capital One Lounges and 1,300+ Priority Pass lounges (enrollment required); Premier/Lifestyle Collection experience credits ($100/$50)"
-  ],
-  "creditRequirement": "Excellent credit (as labeled by Capital One)",
-  "eligibility": "Existing or previous cardmembers are not eligible for this product if they have received a new cardmember bonus for this product in the past 48 months. Offer may not be available if you navigate away from the page.",
-  "otherFees": [
-   "Late payment penalty fee up to $40",
-   "Cash advance fee: either $5 or 5% of each cash advance, whichever is greater"
-  ],
-  "restrictions": [
-   "$300 travel credit only for purchases through Capital One Travel; expires each account anniversary",
-   "Lounge access depends on space availability; page states lounge access applies to primary cardholders",
-   "Enhanced 10X/5X rates only on Capital One Travel bookings"
-  ],
-  "highlights": [
-   "$300 travel credit plus 10,000 anniversary miles can offset much of the $395 fee",
-   "Miles transfer to 15+ travel loyalty programs",
-   "Lounge access including Priority Pass",
-   "2X miles on everyday purchases"
-  ],
-  "officialUrl": "https://www.capitalone.com/credit-cards/venture-x/",
-  "sourceUrls": [
-   "https://www.capitalone.com/credit-cards/venture-x/",
-   "Capital One Application Terms ('View important rates and disclosures' modal on https://www.capitalone.com/credit-cards/venture-x/)"
-  ],
-  "asOf": "checked 2026-11-19",
-  "confidence": "high",
-  "gaps": "No 'as of' date on disclosures. Authorized user fee not stated as a dollar amount (page says some benefits may require additional fees)."
- },
- {
-  "id": "capital-one-ventureone",
-  "institution": "Capital One",
-  "product": "Capital One VentureOne Rewards",
-  "type": "credit-card",
-  "category": "travel",
-  "rate": {
-   "kind": "APR",
-   "value": "18.74%, 24.74% or 28.74% variable",
-   "conditions": "After intro period; based on creditworthiness; cash advance APR 28.74%."
+  {
+    "id": "capital-one-ventureone",
+    "institution": "Capital One",
+    "product": "Capital One VentureOne Rewards",
+    "type": "credit-card",
+    "category": "travel",
+    "rate": {
+      "kind": "APR",
+      "value": "18.74%, 24.74% or 28.74% variable",
+      "conditions": "After intro period; based on creditworthiness; cash advance APR 28.74%."
+    },
+    "introApr": "0% intro APR for the first 15 months on purchases and balance transfers",
+    "balanceTransferFee": "Intro fee of 3% on balances transferred during the first 15 months; after that, 4% on balances posting at a promotional APR; none at the Purchase APR after the first 15 months",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "minimumDeposit": null,
+    "foreignTransactionFee": "None",
+    "rewards": "Capital One miles: unlimited 1.25X miles on every purchase; 5X miles on hotels, vacation rentals and rental cars booked through Capital One Travel; 5X miles on Capital One Entertainment purchases.",
+    "welcomeBonus": "20,000 bonus miles after spending $500 on purchases within the first 3 months of account opening",
+    "perks": [
+      "No annual fee",
+      "No foreign transaction fees",
+      "Miles don't expire for the life of the account"
+    ],
+    "creditRequirement": "Excellent credit (as labeled by Capital One)",
+    "eligibility": "Not eligible for this product if you have received a new cardmember bonus for the Capital One VentureOne, Venture, or Venture X card in the past 48 months.",
+    "otherFees": [
+      "Late payment penalty fee up to $40",
+      "Cash advance fee: either $5 or 5% of each cash advance, whichever is greater"
+    ],
+    "restrictions": [
+      "5X rate only on Capital One Travel bookings and Capital One Entertainment",
+      "Travel-purchase reimbursements must be redeemed within 90 days of the purchase posting"
+    ],
+    "highlights": [
+      "$0 annual fee with no foreign transaction fees",
+      "0% intro APR for 15 months on purchases and balance transfers",
+      "Low $500 spend requirement for bonus"
+    ],
+    "officialUrl": "https://www.capitalone.com/credit-cards/ventureone/",
+    "sourceUrls": [
+      "https://www.capitalone.com/credit-cards/ventureone/",
+      "Capital One Application Terms (disclosure modal on https://www.capitalone.com/credit-cards/ventureone/)"
+    ],
+    "asOf": "checked 2026-11-19",
+    "confidence": "high",
+    "gaps": "Card page does not mention transfer partners; not confirmed for this card. No 'as of' date on disclosures."
   },
-  "introApr": "0% intro APR for the first 15 months on purchases and balance transfers",
-  "balanceTransferFee": "Intro fee of 3% on balances transferred during the first 15 months; after that, 4% on balances posting at a promotional APR; none at the Purchase APR after the first 15 months",
-  "annualFee": "$0",
-  "monthlyFee": null,
-  "minimumDeposit": null,
-  "foreignTransactionFee": "None",
-  "rewards": "Capital One miles: unlimited 1.25X miles on every purchase; 5X miles on hotels, vacation rentals and rental cars booked through Capital One Travel; 5X miles on Capital One Entertainment purchases.",
-  "welcomeBonus": "20,000 bonus miles after spending $500 on purchases within the first 3 months of account opening",
-  "perks": [
-   "No annual fee",
-   "No foreign transaction fees",
-   "Miles don't expire for the life of the account"
-  ],
-  "creditRequirement": "Excellent credit (as labeled by Capital One)",
-  "eligibility": "Not eligible for this product if you have received a new cardmember bonus for the Capital One VentureOne, Venture, or Venture X card in the past 48 months.",
-  "otherFees": [
-   "Late payment penalty fee up to $40",
-   "Cash advance fee: either $5 or 5% of each cash advance, whichever is greater"
-  ],
-  "restrictions": [
-   "5X rate only on Capital One Travel bookings and Capital One Entertainment",
-   "Travel-purchase reimbursements must be redeemed within 90 days of the purchase posting"
-  ],
-  "highlights": [
-   "$0 annual fee with no foreign transaction fees",
-   "0% intro APR for 15 months on purchases and balance transfers",
-   "Low $500 spend requirement for bonus"
-  ],
-  "officialUrl": "https://www.capitalone.com/credit-cards/ventureone/",
-  "sourceUrls": [
-   "https://www.capitalone.com/credit-cards/ventureone/",
-   "Capital One Application Terms (disclosure modal on https://www.capitalone.com/credit-cards/ventureone/)"
-  ],
-  "asOf": "checked 2026-11-19",
-  "confidence": "high",
-  "gaps": "Card page does not mention transfer partners; not confirmed for this card. No 'as of' date on disclosures."
- },
- {
-  "id": "amex-gold",
-  "institution": "American Express",
-  "product": "American Express Gold Card",
-  "type": "credit-card",
-  "category": "travel",
-  "rate": {
-   "kind": "APR",
-   "value": "19.74% to 28.74% variable (Pay Over Time APR)",
-   "conditions": "Charge card with Pay Over Time feature; APR based on creditworthiness; cash advance APR 28.99%; penalty APR 29.99%. Plan fee up to 1.33% monthly for Plan It purchases."
+  {
+    "id": "amex-gold",
+    "institution": "American Express",
+    "product": "American Express Gold Card",
+    "type": "credit-card",
+    "category": "travel",
+    "rate": {
+      "kind": "APR",
+      "value": "19.74% to 28.74% variable (Pay Over Time APR)",
+      "conditions": "Charge card with Pay Over Time feature; APR based on creditworthiness; cash advance APR 28.99%; penalty APR 29.99%. Plan fee up to 1.33% monthly for Plan It purchases."
+    },
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "$325",
+    "monthlyFee": null,
+    "minimumDeposit": null,
+    "foreignTransactionFee": "None",
+    "rewards": "Membership Rewards points: 4X at restaurants worldwide (up to $50,000 per calendar year, then 1X); 4X at U.S. supermarkets (up to $25,000 per calendar year, then 1X); 5X on prepaid hotels booked through AmexTravel.com or Amex Travel App; 3X on flights booked directly with airlines or via AmexTravel.com; 2X on prepaid car rentals via AmexTravel.com and cruises booked through AmexTravel.com; 1X on other eligible purchases.",
+    "welcomeBonus": "Personalized: 'as high as' 100,000 Membership Rewards points after $8,000 in purchases within the first 6 months of Card Membership; welcome offers vary and you find out your offer amount after applying",
+    "perks": [
+      "$120 Dining Credit (up to $10 monthly at Grubhub, Five Guys, The Cheesecake Factory, Buffalo Wild Wings, Wonder; enrollment required)",
+      "$120 Uber Cash ($10 monthly, U.S.)",
+      "Up to $100 Resy credit per calendar year ($50 semi-annually; enrollment required)",
+      "Up to $84 Dunkin' credit ($7 monthly; enrollment required)"
+    ],
+    "creditRequirement": null,
+    "eligibility": "You may not be eligible for a welcome offer if you have or have had this Card, the Premier Rewards Gold Card, the Platinum Card, the Platinum Card Exclusively for Charles Schwab or Morgan Stanley, or previous versions of these Cards. Also may not be eligible based on history with balance transfers, history as an Amex Card Member, number of cards opened and closed, and other factors.",
+    "otherFees": [
+      "Additional Cards: $0 for first 5; $35 each for the sixth or more",
+      "Late payment fee up to $40",
+      "Returned payment fee up to $40",
+      "Cash advance fee: either $10 or 5% of each cash advance, whichever is greater"
+    ],
+    "restrictions": [
+      "4X dining capped at $50K/yr and 4X supermarket capped at $25K/yr",
+      "Monthly credits are use-it-or-lose-it and require enrollment for several",
+      "Welcome offer amount not known until after applying"
+    ],
+    "highlights": [
+      "4X on restaurants and U.S. supermarkets",
+      "No foreign transaction fees",
+      "Membership Rewards points transfer to 20 airline and hotel partners (per Amex page)"
+    ],
+    "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+    "sourceUrls": [
+      "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+      "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/gold-card/25330-10-0/#FeeTable"
+    ],
+    "asOf": "checked 2026-11-19",
+    "confidence": "high",
+    "gaps": "Welcome offer is personalized ('as high as 100,000'); actual offer varies by applicant. Rates & Fees page shows no 'as of' date."
   },
-  "introApr": null,
-  "balanceTransferFee": null,
-  "annualFee": "$325",
-  "monthlyFee": null,
-  "minimumDeposit": null,
-  "foreignTransactionFee": "None",
-  "rewards": "Membership Rewards points: 4X at restaurants worldwide (up to $50,000 per calendar year, then 1X); 4X at U.S. supermarkets (up to $25,000 per calendar year, then 1X); 5X on prepaid hotels booked through AmexTravel.com or Amex Travel App; 3X on flights booked directly with airlines or via AmexTravel.com; 2X on prepaid car rentals via AmexTravel.com and cruises booked through AmexTravel.com; 1X on other eligible purchases.",
-  "welcomeBonus": "Personalized: 'as high as' 100,000 Membership Rewards points after $8,000 in purchases within the first 6 months of Card Membership; welcome offers vary and you find out your offer amount after applying",
-  "perks": [
-   "$120 Dining Credit (up to $10 monthly at Grubhub, Five Guys, The Cheesecake Factory, Buffalo Wild Wings, Wonder; enrollment required)",
-   "$120 Uber Cash ($10 monthly, U.S.)",
-   "Up to $100 Resy credit per calendar year ($50 semi-annually; enrollment required)",
-   "Up to $84 Dunkin' credit ($7 monthly; enrollment required)"
-  ],
-  "creditRequirement": null,
-  "eligibility": "You may not be eligible for a welcome offer if you have or have had this Card, the Premier Rewards Gold Card, the Platinum Card, the Platinum Card Exclusively for Charles Schwab or Morgan Stanley, or previous versions of these Cards. Also may not be eligible based on history with balance transfers, history as an Amex Card Member, number of cards opened and closed, and other factors.",
-  "otherFees": [
-   "Additional Cards: $0 for first 5; $35 each for the sixth or more",
-   "Late payment fee up to $40",
-   "Returned payment fee up to $40",
-   "Cash advance fee: either $10 or 5% of each cash advance, whichever is greater"
-  ],
-  "restrictions": [
-   "4X dining capped at $50K/yr and 4X supermarket capped at $25K/yr",
-   "Monthly credits are use-it-or-lose-it and require enrollment for several",
-   "Welcome offer amount not known until after applying"
-  ],
-  "highlights": [
-   "4X on restaurants and U.S. supermarkets",
-   "No foreign transaction fees",
-   "Membership Rewards points transfer to 20 airline and hotel partners (per Amex page)"
-  ],
-  "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
-  "sourceUrls": [
-   "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
-   "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/gold-card/25330-10-0/#FeeTable"
-  ],
-  "asOf": "checked 2026-11-19",
-  "confidence": "high",
-  "gaps": "Welcome offer is personalized ('as high as 100,000'); actual offer varies by applicant. Rates & Fees page shows no 'as of' date."
- },
- {
-  "id": "amex-platinum",
-  "institution": "American Express",
-  "product": "The Platinum Card from American Express",
-  "type": "credit-card",
-  "category": "travel",
-  "rate": {
-   "kind": "APR",
-   "value": "19.74% to 28.74% variable (Pay Over Time APR)",
-   "conditions": "Charge card with Pay Over Time feature; APR based on creditworthiness; cash advance APR 28.99%; penalty APR 29.99%."
+  {
+    "id": "amex-platinum",
+    "institution": "American Express",
+    "product": "The Platinum Card from American Express",
+    "type": "credit-card",
+    "category": "travel",
+    "rate": {
+      "kind": "APR",
+      "value": "19.74% to 28.74% variable (Pay Over Time APR)",
+      "conditions": "Charge card with Pay Over Time feature; APR based on creditworthiness; cash advance APR 28.99%; penalty APR 29.99%."
+    },
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "$895",
+    "monthlyFee": null,
+    "minimumDeposit": null,
+    "foreignTransactionFee": "None",
+    "rewards": "Membership Rewards points: 5X on flights booked directly with airlines or through American Express Travel (up to $500,000 per calendar year); 5X on prepaid hotels booked on American Express Travel; 1X on other purchases.",
+    "welcomeBonus": "Personalized: 'as high as' 175,000 Membership Rewards points after $12,000 in purchases within the first 6 months of Card Membership; welcome offers vary and you find out your offer amount after applying",
+    "perks": [
+      "$600 Hotel Credit (up to $300 semi-annually on prepaid Fine Hotels + Resorts or The Hotel Collection bookings via Amex Travel; FHR requires 2-night minimum from 1/1/2027)",
+      "$200 Uber Cash ($15 monthly + $20 in December) and $120 Uber One credit",
+      "$200 Airline Fee Credit (one selected airline); $219 CLEAR+ credit; $400 Resy credit ($100 quarterly); $300 Digital Entertainment credit ($25 monthly); $300 lululemon credit; $155 Walmart+ credit; $200 Oura Ring credit",
+      "Global Lounge Collection: 1,550+ lounges incl. Centurion, Priority Pass, 10 Delta Sky Club visits (stated $850+ annual value)"
+    ],
+    "creditRequirement": null,
+    "eligibility": "You may not be eligible for a welcome offer if you have or have had this Card, the Platinum Card Exclusively for Charles Schwab, the Platinum Card Exclusively for Morgan Stanley, or previous versions of these Cards. Also may not be eligible based on history with balance transfers, history as an Amex Card Member, number of cards opened and closed, and other factors.",
+    "otherFees": [
+      "Additional Platinum Card: $195 annual fee each; no annual fee for Companion Platinum Cards",
+      "Late payment fee up to $40",
+      "Returned payment fee up to $40",
+      "Cash advance fee: either $10 or 5% of each cash advance, whichever is greater"
+    ],
+    "restrictions": [
+      "Most credits are monthly/quarterly/semi-annual, merchant-specific, and many require enrollment",
+      "5X flights capped at $500,000 per calendar year",
+      "Welcome offer amount not known until after applying"
+    ],
+    "highlights": [
+      "Amex states $3,500+ in annual value",
+      "Largest lounge network claim: 1,550+ lounges (as of 08/2026)",
+      "5X on flights and prepaid Amex Travel hotels",
+      "No foreign transaction fees"
+    ],
+    "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+    "sourceUrls": [
+      "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+      "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/platinum-card/25330-10-0/#FeeTable"
+    ],
+    "asOf": "checked 2026-11-19",
+    "confidence": "high",
+    "gaps": "Welcome offer personalized ('as high as 175,000'; pre-qualification banner lists 100,000, 125,000 or 150,000 offers). Platinum page did not state transfer partner count (Gold page states Membership Rewards transfers to 20 partners)."
   },
-  "introApr": null,
-  "balanceTransferFee": null,
-  "annualFee": "$895",
-  "monthlyFee": null,
-  "minimumDeposit": null,
-  "foreignTransactionFee": "None",
-  "rewards": "Membership Rewards points: 5X on flights booked directly with airlines or through American Express Travel (up to $500,000 per calendar year); 5X on prepaid hotels booked on American Express Travel; 1X on other purchases.",
-  "welcomeBonus": "Personalized: 'as high as' 175,000 Membership Rewards points after $12,000 in purchases within the first 6 months of Card Membership; welcome offers vary and you find out your offer amount after applying",
-  "perks": [
-   "$600 Hotel Credit (up to $300 semi-annually on prepaid Fine Hotels + Resorts or The Hotel Collection bookings via Amex Travel; FHR requires 2-night minimum from 1/1/2027)",
-   "$200 Uber Cash ($15 monthly + $20 in December) and $120 Uber One credit",
-   "$200 Airline Fee Credit (one selected airline); $219 CLEAR+ credit; $400 Resy credit ($100 quarterly); $300 Digital Entertainment credit ($25 monthly); $300 lululemon credit; $155 Walmart+ credit; $200 Oura Ring credit",
-   "Global Lounge Collection: 1,550+ lounges incl. Centurion, Priority Pass, 10 Delta Sky Club visits (stated $850+ annual value)"
-  ],
-  "creditRequirement": null,
-  "eligibility": "You may not be eligible for a welcome offer if you have or have had this Card, the Platinum Card Exclusively for Charles Schwab, the Platinum Card Exclusively for Morgan Stanley, or previous versions of these Cards. Also may not be eligible based on history with balance transfers, history as an Amex Card Member, number of cards opened and closed, and other factors.",
-  "otherFees": [
-   "Additional Platinum Card: $195 annual fee each; no annual fee for Companion Platinum Cards",
-   "Late payment fee up to $40",
-   "Returned payment fee up to $40",
-   "Cash advance fee: either $10 or 5% of each cash advance, whichever is greater"
-  ],
-  "restrictions": [
-   "Most credits are monthly/quarterly/semi-annual, merchant-specific, and many require enrollment",
-   "5X flights capped at $500,000 per calendar year",
-   "Welcome offer amount not known until after applying"
-  ],
-  "highlights": [
-   "Amex states $3,500+ in annual value",
-   "Largest lounge network claim: 1,550+ lounges (as of 08/2026)",
-   "5X on flights and prepaid Amex Travel hotels",
-   "No foreign transaction fees"
-  ],
-  "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
-  "sourceUrls": [
-   "https://www.americanexpress.com/us/credit-cards/card/platinum/",
-   "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/platinum-card/25330-10-0/#FeeTable"
-  ],
-  "asOf": "checked 2026-11-19",
-  "confidence": "high",
-  "gaps": "Welcome offer personalized ('as high as 175,000'; pre-qualification banner lists 100,000, 125,000 or 150,000 offers). Platinum page did not state transfer partner count (Gold page states Membership Rewards transfers to 20 partners)."
- },
- {
-  "id": "citi-strata-premier",
-  "institution": "Citi",
-  "product": "Citi Strata Premier Card",
-  "type": "credit-card",
-  "category": "travel",
-  "rate": {
-   "kind": "APR",
-   "value": "20.24%–28.24% variable",
-   "conditions": "Purchases and balance transfers, based on creditworthiness; cash advance APR 29.49%; penalty APR up to 29.99%; minimum interest charge $0.50."
+  {
+    "id": "citi-strata-premier",
+    "institution": "Citi",
+    "product": "Citi Strata Premier Card",
+    "type": "credit-card",
+    "category": "travel",
+    "rate": {
+      "kind": "APR",
+      "value": "20.24%–28.24% variable",
+      "conditions": "Purchases and balance transfers, based on creditworthiness; cash advance APR 29.49%; penalty APR up to 29.99%; minimum interest charge $0.50."
+    },
+    "introApr": null,
+    "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
+    "annualFee": "$95",
+    "monthlyFee": null,
+    "minimumDeposit": null,
+    "foreignTransactionFee": "None",
+    "rewards": "Citi ThankYou points: 10x on hotels, car rentals and attractions booked on cititravel.com; 3x on air travel and other hotel purchases; 3x at restaurants; 3x at supermarkets; 3x at gas and EV charging stations; 1x on all other purchases.",
+    "welcomeBonus": null,
+    "perks": [
+      "$100 Annual Hotel Benefit: once per calendar year, $100 off a single hotel stay of $500+ (excl. taxes/fees) booked through cititravel.com",
+      "Travel protections (trip cancellation/interruption, trip delay, lost/damaged luggage, car rental coverage)",
+      "No authorized user fee"
+    ],
+    "creditRequirement": null,
+    "eligibility": "New account bonus offer is not available if you currently have or previously had a Citi Strata Premier or Citi Premier account. You also may not be eligible based on your history of opening, closing and using credit cards.",
+    "otherFees": [
+      "Cash advance fee: either $10 or 5% of each cash advance, whichever is greater",
+      "No authorized user fee"
+    ],
+    "restrictions": [
+      "10x only on cititravel.com bookings",
+      "Hotel benefit requires a single stay of $500+ booked via Citi Travel"
+    ],
+    "highlights": [
+      "$95 annual fee with 3x on air, hotels, dining, supermarkets and gas/EV",
+      "Points transfer to airline/hotel partners incl. American Airlines, JetBlue, Virgin Atlantic, Cathay, EVA Air, Choice",
+      "No foreign transaction fees"
+    ],
+    "officialUrl": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+    "sourceUrls": [
+      "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+      "https://www.citi.com/credit-cards/citi-strata-premier-credit-card/additional-information"
+    ],
+    "asOf": "checked 2026-11-19",
+    "confidence": "medium",
+    "gaps": "Welcome bonus amounts (points, spend, months) render blank on Citi's page in both fetch and live browser, so no bonus recorded. Late fee not stated on page. Transfer partner total count not stated ('and others')."
   },
-  "introApr": null,
-  "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
-  "annualFee": "$95",
-  "monthlyFee": null,
-  "minimumDeposit": null,
-  "foreignTransactionFee": "None",
-  "rewards": "Citi ThankYou points: 10x on hotels, car rentals and attractions booked on cititravel.com; 3x on air travel and other hotel purchases; 3x at restaurants; 3x at supermarkets; 3x at gas and EV charging stations; 1x on all other purchases.",
-  "welcomeBonus": null,
-  "perks": [
-   "$100 Annual Hotel Benefit: once per calendar year, $100 off a single hotel stay of $500+ (excl. taxes/fees) booked through cititravel.com",
-   "Travel protections (trip cancellation/interruption, trip delay, lost/damaged luggage, car rental coverage)",
-   "No authorized user fee"
-  ],
-  "creditRequirement": null,
-  "eligibility": "New account bonus offer is not available if you currently have or previously had a Citi Strata Premier or Citi Premier account. You also may not be eligible based on your history of opening, closing and using credit cards.",
-  "otherFees": [
-   "Cash advance fee: either $10 or 5% of each cash advance, whichever is greater",
-   "No authorized user fee"
-  ],
-  "restrictions": [
-   "10x only on cititravel.com bookings",
-   "Hotel benefit requires a single stay of $500+ booked via Citi Travel"
-  ],
-  "highlights": [
-   "$95 annual fee with 3x on air, hotels, dining, supermarkets and gas/EV",
-   "Points transfer to airline/hotel partners incl. American Airlines, JetBlue, Virgin Atlantic, Cathay, EVA Air, Choice",
-   "No foreign transaction fees"
-  ],
-  "officialUrl": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
-  "sourceUrls": [
-   "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
-   "https://www.citi.com/credit-cards/citi-strata-premier-credit-card/additional-information"
-  ],
-  "asOf": "checked 2026-11-19",
-  "confidence": "medium",
-  "gaps": "Welcome bonus amounts (points, spend, months) render blank on Citi's page in both fetch and live browser, so no bonus recorded. Late fee not stated on page. Transfer partner total count not stated ('and others')."
- },
- {
-  "id": "bofa-travel-rewards",
-  "institution": "Bank of America",
-  "product": "Bank of America Travel Rewards credit card",
-  "type": "credit-card",
-  "category": "travel",
-  "rate": {
-   "kind": "APR",
-   "value": "17.74% to 27.74% variable",
-   "conditions": "After intro period; based on creditworthiness. Cash advance APR 20.74% to 28.74%."
+  {
+    "id": "bofa-travel-rewards",
+    "institution": "Bank of America",
+    "product": "Bank of America Travel Rewards credit card",
+    "type": "credit-card",
+    "category": "travel",
+    "rate": {
+      "kind": "APR",
+      "value": "17.74% to 27.74% variable",
+      "conditions": "After intro period; based on creditworthiness. Cash advance APR 20.74% to 28.74%."
+    },
+    "introApr": "0% intro APR for the first 15 billing cycles (statement closing dates) on purchases and on balance transfers made within 60 days of account opening",
+    "balanceTransferFee": "3% intro fee for transfers within the first 60 days; 5% after",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "minimumDeposit": null,
+    "foreignTransactionFee": "None",
+    "rewards": "Unlimited 1.5 points per $1 on all purchases; points redeemable as statement credit toward travel and dining purchases (1 point = $0.01); points don't expire while account is open.",
+    "welcomeBonus": "25,000 online bonus points after at least $1,000 in purchases in the first 90 days of account opening (redeemable for a $250 statement credit toward travel and dining)",
+    "perks": [
+      "BofA Rewards program: rewards bonus on every credit card purchase for eligible Bank of America customers",
+      "No annual fee and no foreign transaction fees",
+      "No blackout dates on travel redemptions"
+    ],
+    "creditRequirement": null,
+    "eligibility": "Online offer; may not be available elsewhere if you leave the page. BofA Rewards bonus subject to program eligibility and enrollment.",
+    "otherFees": [
+      "Late payment fee up to $41",
+      "Cash advance fee: 5% of each transaction"
+    ],
+    "restrictions": [
+      "Travel/dining statement-credit redemptions cover qualifying purchases within the prior 12 months (most recent 2,500)",
+      "Intro BT APR applies only to transfers made within 60 days"
+    ],
+    "highlights": [
+      "$0 annual fee, no foreign transaction fees",
+      "0% intro APR for 15 billing cycles",
+      "Flat 1.5 points per $1"
+    ],
+    "officialUrl": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+    "sourceUrls": [
+      "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+      "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079333&productoffercode=75&locale=en_US"
+    ],
+    "asOf": "checked 2026-11-19",
+    "confidence": "high",
+    "gaps": "An earlier text-only fetch of the card page showed 17.49%–27.49%; the live page and terms showed 17.74%–27.74% (recorded). Exact BofA Rewards boost percentage not stated on card page. No transfer partners."
   },
-  "introApr": "0% intro APR for the first 15 billing cycles (statement closing dates) on purchases and on balance transfers made within 60 days of account opening",
-  "balanceTransferFee": "3% intro fee for transfers within the first 60 days; 5% after",
-  "annualFee": "$0",
-  "monthlyFee": null,
-  "minimumDeposit": null,
-  "foreignTransactionFee": "None",
-  "rewards": "Unlimited 1.5 points per $1 on all purchases; points redeemable as statement credit toward travel and dining purchases (1 point = $0.01); points don't expire while account is open.",
-  "welcomeBonus": "25,000 online bonus points after at least $1,000 in purchases in the first 90 days of account opening (redeemable for a $250 statement credit toward travel and dining)",
-  "perks": [
-   "BofA Rewards program: rewards bonus on every credit card purchase for eligible Bank of America customers",
-   "No annual fee and no foreign transaction fees",
-   "No blackout dates on travel redemptions"
-  ],
-  "creditRequirement": null,
-  "eligibility": "Online offer; may not be available elsewhere if you leave the page. BofA Rewards bonus subject to program eligibility and enrollment.",
-  "otherFees": [
-   "Late payment fee up to $41",
-   "Cash advance fee: 5% of each transaction"
-  ],
-  "restrictions": [
-   "Travel/dining statement-credit redemptions cover qualifying purchases within the prior 12 months (most recent 2,500)",
-   "Intro BT APR applies only to transfers made within 60 days"
-  ],
-  "highlights": [
-   "$0 annual fee, no foreign transaction fees",
-   "0% intro APR for 15 billing cycles",
-   "Flat 1.5 points per $1"
-  ],
-  "officialUrl": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
-  "sourceUrls": [
-   "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
-   "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079333&productoffercode=75&locale=en_US"
-  ],
-  "asOf": "checked 2026-11-19",
-  "confidence": "high",
-  "gaps": "An earlier text-only fetch of the card page showed 17.49%–27.49%; the live page and terms showed 17.74%–27.74% (recorded). Exact BofA Rewards boost percentage not stated on card page. No transfer partners."
- },
- {
-  "id": "wells-fargo-autograph",
-  "institution": "Wells Fargo",
-  "product": "Wells Fargo Autograph Card",
-  "type": "credit-card",
-  "category": "travel",
-  "rate": {
-   "kind": "APR",
-   "value": "18.74%, 24.74% or 28.74% variable",
-   "conditions": "After 12-month intro period on purchases."
-  },
-  "introApr": "0% intro APR for 12 months from account opening on purchases",
-  "balanceTransferFee": null,
-  "annualFee": "$0",
-  "monthlyFee": null,
-  "minimumDeposit": null,
-  "foreignTransactionFee": "None",
-  "rewards": "Wells Fargo Rewards points: 3X on restaurants, travel, gas & transit, popular streaming services and phone plans; 1X on other purchases; no limit on points.",
-  "welcomeBonus": "20,000 bonus points after $1,000 in net purchases within the first 3 months (Wells Fargo values this at $200 cash redemption)",
-  "perks": [
-   "Cell phone protection up to $600 per claim ($25 deductible, max 2 claims per 12 months) when bill paid with the card",
-   "Visa Signature Concierge and Visa Signature Luxury Hotel Collection",
-   "Points can be transferred to select travel loyalty programs"
-  ],
-  "creditRequirement": null,
-  "eligibility": "May not qualify for the bonus or intro APR if you opened a Wells Fargo consumer credit card in the last 4 months, or have/opened this card product within the last 48 months (even if closed with $0 balance).",
-  "otherFees": [],
-  "restrictions": [
-   "Bonus excludes cash-like transactions, balance transfers, fees/interest and gambling",
-   "Points valued at $0.01 each for cash redemption"
-  ],
-  "highlights": [
-   "$0 annual fee with 3X across six everyday categories",
-   "No foreign transaction fees",
-   "Cell phone protection up to $600"
-  ],
-  "officialUrl": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
-  "sourceUrls": [
-   "https://creditcards.wellsfargo.com/autograph-visa-credit-card/"
-  ],
-  "asOf": "checked 2026-11-19",
-  "confidence": "medium",
-  "gaps": "Wells Fargo 'Important Credit Terms' page returned an error ('cannot process your request') in both fetch and live browser, so balance transfer APR/fee, late fee and cash advance terms are not confirmed (null/empty). Transfer partners not named or counted on the card page."
- }
+  {
+    "id": "wells-fargo-autograph",
+    "institution": "Wells Fargo",
+    "product": "Wells Fargo Autograph Card",
+    "type": "credit-card",
+    "category": "travel",
+    "rate": {
+      "kind": "APR",
+      "value": "18.74%, 24.74% or 28.74% variable",
+      "conditions": "After 12-month intro period on purchases."
+    },
+    "introApr": "0% intro APR for 12 months from account opening on purchases",
+    "balanceTransferFee": null,
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "minimumDeposit": null,
+    "foreignTransactionFee": "None",
+    "rewards": "Wells Fargo Rewards points: 3X on restaurants, travel, gas & transit, popular streaming services and phone plans; 1X on other purchases; no limit on points.",
+    "welcomeBonus": "20,000 bonus points after $1,000 in net purchases within the first 3 months (Wells Fargo values this at $200 cash redemption)",
+    "perks": [
+      "Cell phone protection up to $600 per claim ($25 deductible, max 2 claims per 12 months) when bill paid with the card",
+      "Visa Signature Concierge and Visa Signature Luxury Hotel Collection",
+      "Points can be transferred to select travel loyalty programs"
+    ],
+    "creditRequirement": null,
+    "eligibility": "May not qualify for the bonus or intro APR if you opened a Wells Fargo consumer credit card in the last 4 months, or have/opened this card product within the last 48 months (even if closed with $0 balance).",
+    "otherFees": [],
+    "restrictions": [
+      "Bonus excludes cash-like transactions, balance transfers, fees/interest and gambling",
+      "Points valued at $0.01 each for cash redemption"
+    ],
+    "highlights": [
+      "$0 annual fee with 3X across six everyday categories",
+      "No foreign transaction fees",
+      "Cell phone protection up to $600"
+    ],
+    "officialUrl": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
+    "sourceUrls": [
+      "https://creditcards.wellsfargo.com/autograph-visa-credit-card/"
+    ],
+    "asOf": "checked 2026-11-19",
+    "confidence": "medium",
+    "gaps": "Wells Fargo 'Important Credit Terms' page returned an error ('cannot process your request') in both fetch and live browser, so balance transfer APR/fee, late fee and cash advance terms are not confirmed (null/empty). Transfer partners not named or counted on the card page."
+  }
 ]

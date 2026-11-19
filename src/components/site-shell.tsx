@@ -1,19 +1,13 @@
 import { Link } from "@tanstack/react-router";
-import { Menu, TrendingUp } from "lucide-react";
+import { ChevronDown, Menu, TrendingUp } from "lucide-react";
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { categories } from "@/data/calculators";
+import { NAV } from "@/data/nav-menu";
 import { site } from "@/data/site";
 
-const nav = [
-  { to: "/calculators", label: "Calculators" },
-  { to: "/best-banks", label: "Best Banks" },
-  { to: "/best-credit-cards", label: "Best Credit Cards" },
-  { to: "/guides", label: "Guides" },
-  { to: "/glossary", label: "Glossary" },
-  { to: "/about", label: "About" },
-];
+const nav = NAV;
 
 export function SiteShell({ children }: { children: ReactNode }) {
   return (
@@ -32,35 +26,68 @@ export function SiteShell({ children }: { children: ReactNode }) {
             </span>
             <span className="font-display text-lg tracking-tight">{site.name}</span>
           </Link>
-          <nav aria-label="Primary" className="hidden items-center gap-1 md:flex">
+          <nav aria-label="Primary" className="hidden items-center lg:flex">
             {nav.map((n) => (
-              <Link
-                key={n.to}
-                to={n.to}
-                className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
-                activeProps={{ className: "text-foreground" }}
-              >
-                {n.label}
-              </Link>
+              <div key={n.to} className="group relative">
+                <Link
+                  to={n.to}
+                  className="flex items-center gap-1 rounded-md px-2.5 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+                  activeProps={{ className: "text-foreground" }}
+                >
+                  {n.label}
+                  {n.menu ? <ChevronDown className="size-3.5" aria-hidden="true" /> : null}
+                </Link>
+                {n.menu ? (
+                  <div className="invisible absolute left-0 top-full z-50 w-64 pt-1 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                    <ul className="rounded-xl border border-border bg-background p-2 shadow-lift">
+                      {n.menu.map((m) => (
+                        <li key={m.href}>
+                          <a href={m.href} className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-accent hover:text-accent-foreground">
+                            {m.label}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
+              </div>
             ))}
           </nav>
           <div className="flex items-center gap-2">
-            <Button asChild size="sm" className="hidden md:inline-flex">
+            <Button asChild size="sm" className="hidden lg:inline-flex">
               <Link to="/calculators/loan-calculator">Calculate now</Link>
             </Button>
             <Sheet>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className="min-h-11 min-w-11 md:hidden" aria-label="Open menu">
+                <Button variant="ghost" size="icon" className="min-h-11 min-w-11 lg:hidden" aria-label="Open menu">
                   <Menu className="size-5" />
                 </Button>
               </SheetTrigger>
-              <SheetContent side="right" className="w-72">
+              <SheetContent side="right" className="w-72 overflow-y-auto">
                 <nav aria-label="Mobile" className="mt-10 grid gap-1">
-                  {nav.map((n) => (
-                    <Link key={n.to} to={n.to} className="rounded-md px-3 py-3 text-base font-medium hover:bg-accent">
-                      {n.label}
-                    </Link>
-                  ))}
+                  {nav.map((n) =>
+                    n.menu ? (
+                      <details key={n.to} className="group/m">
+                        <summary className="flex cursor-pointer list-none items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent">
+                          {n.label}
+                          <ChevronDown className="size-4 transition-transform group-open/m:rotate-180" aria-hidden="true" />
+                        </summary>
+                        <ul className="mb-2 ml-3 grid border-l border-border pl-2">
+                          {n.menu.map((m) => (
+                            <li key={m.href}>
+                              <a href={m.href} className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-accent">
+                                {m.label}
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      </details>
+                    ) : (
+                      <Link key={n.to} to={n.to} className="rounded-md px-3 py-3 text-base font-medium hover:bg-accent">
+                        {n.label}
+                      </Link>
+                    ),
+                  )}
                 </nav>
               </SheetContent>
             </Sheet>
@@ -101,6 +128,10 @@ export function SiteShell({ children }: { children: ReactNode }) {
               <li><Link to="/scenarios" className="hover:text-foreground">Payment scenarios</Link></li>
               <li><Link to="/best-banks/" className="hover:text-foreground">Best banks</Link></li>
               <li><Link to="/best-credit-cards/" className="hover:text-foreground">Best credit cards</Link></li>
+              <li><a href="/best-loans/" className="hover:text-foreground">Best loans</a></li>
+              <li><a href="/best-credit-cards/cards/" className="hover:text-foreground">All credit cards</a></li>
+              <li><a href="/best-banks/accounts/" className="hover:text-foreground">All bank accounts</a></li>
+              <li><a href="/institutions/" className="hover:text-foreground">Banks & issuers</a></li>
               <li><Link to="/glossary" className="hover:text-foreground">Glossary</Link></li>
               <li><Link to="/authors" className="hover:text-foreground">Our experts</Link></li>
             </ul>

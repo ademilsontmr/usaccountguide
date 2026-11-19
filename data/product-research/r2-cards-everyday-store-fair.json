@@ -1,0 +1,862 @@
+[
+  {
+    "id": "capital-one-savor-cash-rewards",
+    "brand": "Capital One",
+    "institution": "Capital One, N.A.",
+    "product": "Capital One Savor Cash Rewards Credit Card",
+    "type": "credit-card",
+    "category": "cash-back",
+    "rate": {
+      "kind": "APR",
+      "value": "18.74% - 28.74% variable APR",
+      "conditions": "Applies after the 12-month 0% intro APR period"
+    },
+    "rateTable": [],
+    "introApr": "0% intro APR for 12 months on purchases and balance transfers",
+    "balanceTransferFee": null,
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": "Excellent credit (issuer's label on product page)",
+    "rewards": "Unlimited 3% cash back at grocery stores, on dining, entertainment and popular streaming services; 1% on all other purchases; 8% on Capital One Entertainment purchases; 5% on hotels, vacation rentals and rental cars booked through Capital One Travel",
+    "welcomeBonus": "One-time $200 cash bonus once you spend $500 on purchases within the first 3 months from account opening",
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "Grocery category excludes superstores such as Walmart and Target",
+      "Entertainment category excludes golf courses, collegiate sporting events and non-industry merchants such as cable, digital streaming and membership services"
+    ],
+    "highlights": [
+      "$0 annual fee",
+      "Unlimited 3% cash back on groceries, dining, entertainment and streaming",
+      "No foreign transaction fees",
+      "$200 bonus after $500 spend in 3 months"
+    ],
+    "officialUrl": "https://www.capitalone.com/credit-cards/savor/",
+    "sourceUrls": [
+      "https://www.capitalone.com/credit-cards/savor/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for dining, grocery and entertainment spending",
+      "why": "It earns unlimited 3% cash back at grocery stores and on dining, entertainment and popular streaming services with a $0 annual fee and no foreign transaction fees.",
+      "goodFor": "People who spend heavily on food and entertainment and want a no-annual-fee cash back card.",
+      "watchOut": "Superstores such as Walmart and Target do not count as grocery stores. After the 12-month intro period the APR is 18.74% - 28.74% variable, and a balance transfer fee applies."
+    },
+    "confidence": "medium",
+    "gaps": "Balance transfer fee amount, cash advance and late fees not verified: the rates-and-fees disclosure opens in a script modal and template placeholders were not rendered. Issuer legal name not shown in captured text."
+  },
+  {
+    "id": "us-bank-cash-plus-visa-signature",
+    "brand": "U.S. Bank",
+    "institution": "U.S. Bank National Association",
+    "product": "U.S. Bank Cash+ Visa Signature Card",
+    "type": "credit-card",
+    "category": "cash-back",
+    "rate": {
+      "kind": "APR",
+      "value": "17.99% - 28.24% variable APR",
+      "conditions": "Applies after the 0% introductory APR for the first 15 billing cycles"
+    },
+    "rateTable": [],
+    "introApr": "0% introductory APR on purchases and balance transfers for the first 15 billing cycles; balance transfers must be made within 60 days of account opening",
+    "balanceTransferFee": "5% of each transfer amount, $5 minimum",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "5% cash back on the first $2,000 in combined eligible purchases each quarter in two categories you choose (1% after); 2% in one everyday category you choose (gas stations/EV charging, grocery stores or restaurants); 1% on all other eligible purchases; 5% on prepaid air, hotel and car reservations booked in the Travel Center",
+    "welcomeBonus": "$200 rewards bonus after you spend $1,000 in eligible purchases within the first 90 days of account opening",
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "Categories must be chosen each quarter; otherwise all eligible purchases earn 1%",
+      "Discount stores, supercenters and wholesale clubs earn only 1% for grocery and gas purchases",
+      "Cash rewards expire at the end of the calendar month 36 months after the billing cycle in which they were earned",
+      "Welcome bonus not available to existing or previous Cash Rewards accounts"
+    ],
+    "highlights": [
+      "$0 annual fee",
+      "5% cash back in two chosen categories, up to $2,000 combined per quarter",
+      "0% intro APR for 15 billing cycles on purchases and balance transfers",
+      "$200 bonus after $1,000 spend in 90 days"
+    ],
+    "officialUrl": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+    "sourceUrls": [
+      "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for choosing your own 5% categories",
+      "why": "Cardholders pick two categories that earn 5% cash back on the first $2,000 in combined purchases each quarter, plus one 2% everyday category, with a $0 annual fee.",
+      "goodFor": "Organized spenders willing to select categories every quarter to earn higher cash back.",
+      "watchOut": "You must choose categories each quarter or everything earns 1%. The 5% rate stops at $2,000 combined per quarter, and rewards expire after 36 months."
+    },
+    "confidence": "medium",
+    "gaps": "Foreign transaction fee, cash advance and late fees not shown on the product page and not verified. Page says U.S. Bank cards are generally for good-to-excellent credit but states no requirement for this card. Welcome offer is described as limited time with no end date."
+  },
+  {
+    "id": "us-bank-altitude-connect-visa-signature",
+    "brand": "U.S. Bank",
+    "institution": "U.S. Bank National Association",
+    "product": "U.S. Bank Altitude Connect Visa Signature Card",
+    "type": "credit-card",
+    "category": "travel",
+    "rate": {
+      "kind": "APR",
+      "value": "17.74% - 27.74% variable APR",
+      "conditions": "Applies after the 0% intro APR for the first 15 billing cycles"
+    },
+    "rateTable": [],
+    "introApr": "0% intro APR on purchases and balance transfers for the first 15 billing cycles; balance transfers must be made within 60 days of account opening",
+    "balanceTransferFee": "5% of each transfer amount, $5 minimum",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "5X points on prepaid hotels and car rentals booked in the Travel Center; 4X points on travel; 4X points at gas stations and EV charging stations on the first $1,000 each quarter; 2X points on dining, streaming services and grocery stores; 1X point on all other eligible purchases",
+    "welcomeBonus": "20,000 points after you spend $1,000 in Net Purchases in the first 90 days of account opening (1 point = $.01 per issuer calculator)",
+    "perks": [
+      "Priority Pass airport lounge membership (12-month membership, enrollment required)",
+      "Statement credit for a Global Entry or TSA PreCheck application fee",
+      "Trip cancellation/interruption and trip delay protections when the trip is paid with the card"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "4X gas/EV rate limited to the first $1,000 each quarter",
+      "Discount stores, supercenters and wholesale clubs earn only the base rate in gas and grocery categories",
+      "Points expire after 12 consecutive statement cycles with no reward, purchase or balance activity",
+      "Welcome bonus not available to cardmembers who received it in the last five years"
+    ],
+    "highlights": [
+      "$0 annual fee",
+      "4X points on travel",
+      "No foreign transaction fees",
+      "0% intro APR for 15 billing cycles"
+    ],
+    "officialUrl": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+    "sourceUrls": [
+      "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for no-annual-fee travel points",
+      "why": "It earns 4X points on travel and 4X at gas stations on the first $1,000 each quarter with a $0 annual fee and no foreign transaction fees.",
+      "goodFor": "Travelers and drivers who want travel rewards and a Global Entry or TSA PreCheck credit without an annual fee.",
+      "watchOut": "The 4X gas rate is capped at $1,000 per quarter. Points expire after 12 statement cycles without account activity, and balance transfers cost 5% ($5 minimum)."
+    },
+    "confidence": "medium",
+    "gaps": "Number of included Priority Pass lounge visits, cash advance and late fees not verified. No credit requirement stated for this card specifically."
+  },
+  {
+    "id": "citi-strata-card",
+    "brand": "Citi",
+    "institution": "Citibank, N.A.",
+    "product": "Citi Strata Card",
+    "type": "credit-card",
+    "category": "travel",
+    "rate": {
+      "kind": "APR",
+      "value": "18.74% to 28.74% variable APR",
+      "conditions": "Based on creditworthiness, after the 0% introductory APR for 15 months; accurate based on a 7.0% Prime Rate"
+    },
+    "rateTable": [
+      {
+        "label": "Cash advance APR",
+        "value": "29.99%"
+      },
+      {
+        "label": "Penalty APR",
+        "value": "Up to 29.99%"
+      }
+    ],
+    "introApr": "0% introductory APR for 15 months from date of account opening on purchases, and on balance transfers completed within 4 months of account opening",
+    "balanceTransferFee": "Either $5 or 3% of each transfer, whichever is greater, for transfers made within 4 months of account opening; after that, either $5 or 5%, whichever is greater",
+    "annualFee": "None",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "3% of each purchase transaction in U.S. dollars",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "ThankYou Points: 5x on hotels, car rentals and attractions booked on cititravel.com; 3x at supermarkets; 3x at gas and EV charging stations and select transit; 3x on one eligible self-select category (fitness clubs, select streaming services, live entertainment, cosmetic stores/barber shops/hair salons, or pet supply stores); 2x at restaurants; 1x on all other purchases",
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "New accounts only; at least 18 years of age (21 in Puerto Rico); U.S. residents",
+    "otherFees": [
+      "Cash advance fee: either $10 or 5% of each cash advance, whichever is greater",
+      "Late payment: up to $41",
+      "Returned payment: up to $41",
+      "Citi Flex Pay plan fee: monthly fee of up to 1.72% of each transaction moved to a plan",
+      "Minimum interest charge: $0.50"
+    ],
+    "restrictions": [
+      "New account bonus not available if you currently have or previously had a Citi Strata or Citi Strata Student account",
+      "Citi may end the introductory APR and apply the Penalty APR after a late payment",
+      "Self-select category can be changed once per calendar quarter"
+    ],
+    "highlights": [
+      "No annual fee",
+      "3x points at supermarkets, gas/EV stations and one self-select category",
+      "0% intro APR for 15 months on purchases and balance transfers"
+    ],
+    "officialUrl": "https://www.citi.com/credit-cards/citi-strata-credit-card",
+    "sourceUrls": [
+      "https://www.citi.com/credit-cards/citi-strata-credit-card",
+      "https://online.citi.com/US/nga/cards/displayterms?app=UNSOL&HKOP=694a2bccaa4fab7c7710d9d9f1f36fbac5552a971559393761b722e87102c50f"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for no-annual-fee everyday points",
+      "why": "It has no annual fee and earns 3x points at supermarkets, gas and EV charging stations, select transit and one category you choose, plus a 0% introductory APR for 15 months.",
+      "goodFor": "Households that want bonus points on groceries and gas and can use a self-selected category.",
+      "watchOut": "It charges a 3% foreign transaction fee. A late payment can end the introductory APR and trigger a penalty APR of up to 29.99%."
+    },
+    "confidence": "medium",
+    "gaps": "Welcome bonus exists ('Earn bonus points') but the point amount, spend requirement and time window did not render on the page or in the terms, so welcomeBonus is null. Terms URL carries an offer-specific token that may change."
+  },
+  {
+    "id": "paypal-cashback-mastercard",
+    "brand": "PayPal",
+    "institution": "Synchrony Bank",
+    "product": "PayPal Cashback Mastercard",
+    "type": "credit-card",
+    "category": "cash-back",
+    "rate": {
+      "kind": "APR",
+      "value": "18.74%, 30.49% or 33.49% variable APR",
+      "conditions": "Account Type 1, 2 or 3, based on creditworthiness and other factors; issuer states a limited number of applicants are expected to receive Account Types 1 and 2; will not exceed 35.99%"
+    },
+    "rateTable": [
+      {
+        "label": "Account Type 1",
+        "value": "18.74% APR"
+      },
+      {
+        "label": "Account Type 2",
+        "value": "30.49% APR"
+      },
+      {
+        "label": "Account Type 3",
+        "value": "33.49% APR"
+      },
+      {
+        "label": "Cash advance APR",
+        "value": "33.49%"
+      },
+      {
+        "label": "Penalty APR",
+        "value": "34.49%"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "None",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "3% of each transaction",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "Unlimited 3% cash back when you check out with PayPal and 1.5% on all other purchases everywhere Mastercard is accepted; no rotating categories",
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Subject to credit approval; must be at least 18 years old and reside in the U.S. or its territories. Application is made through PayPal; no impact to credit score if declined.",
+    "otherFees": [
+      "Cash advance fee: either $10.00 or 5% of each cash advance, whichever is greater",
+      "Late payment: up to $40.00",
+      "Returned payment: up to $41.00",
+      "Paper statement fee: $1.99 per month",
+      "Minimum interest charge: $2.00"
+    ],
+    "restrictions": [
+      "3% rate applies only when checking out with PayPal and choosing the card",
+      "Penalty APR of 34.49% may apply after a late payment and may remain in effect indefinitely"
+    ],
+    "highlights": [
+      "No annual fee",
+      "Unlimited 3% cash back at PayPal checkout",
+      "1.5% cash back on all other purchases",
+      "Up to 6 authorized users"
+    ],
+    "officialUrl": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
+    "sourceUrls": [
+      "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
+      "https://www.synchronybankterms.com/gecrbterms/html/PayPalCashbackApplyTerms_combo.htm"
+    ],
+    "asOf": "October 1, 2026 (rates and fees table); page checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for frequent PayPal checkout users",
+      "why": "It earns unlimited 3% cash back when you check out with PayPal and 1.5% on all other purchases, with no annual fee and no rotating categories.",
+      "goodFor": "Online shoppers who already pay with PayPal at many merchants.",
+      "watchOut": "The APR is 18.74%, 30.49% or 33.49%, and the issuer expects a limited number of applicants to get the two lower rates. It charges a 3% foreign transaction fee and a $1.99 monthly paper statement fee."
+    },
+    "confidence": "high",
+    "gaps": "No welcome bonus shown on the product page. Whether a PayPal account is required is implied by the application flow but not captured as an explicit statement."
+  },
+  {
+    "id": "bilt-blue-card",
+    "brand": "Bilt",
+    "institution": "Column N.A.",
+    "product": "Bilt Blue Card",
+    "type": "credit-card",
+    "category": "cash-back",
+    "rate": {
+      "kind": "APR",
+      "value": "26.99% to 34.99% variable APR",
+      "conditions": "Based on creditworthiness and other factors; Prime Rate index 7.00% as of 11/01/2026; maximum APR 35.99%"
+    },
+    "rateTable": [
+      {
+        "label": "Balance transfer APR",
+        "value": "26.99% to 34.99%"
+      },
+      {
+        "label": "Cash advance APR",
+        "value": "31.99% to 34.99%"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": "Either $5 or 5% of the amount of each balance transfer, whichever is greater",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "Bilt Points: up to 4X at Bilt partner restaurants; 3X on hotels booked on the Bilt Travel Portal; 3X on Lyft (after linking accounts); 2X on flights booked on the Bilt Travel Portal; 1X on other travel and other everyday purchases; up to 1.25X on rent and mortgage payments, based on everyday card spend as a share of the housing payment each billing cycle (25% = 0.5X, 50% = 0.75X, 75% = 1X, 100% or more = 1.25X; below 25% earns 250 points)",
+    "welcomeBonus": "$100 in Bilt Cash",
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": "Issuer states it may report account information to credit bureaus",
+    "eligibility": "Must be at least 18 (21 in Puerto Rico) and reside in a state where the program is offered; subject to approval by Column N.A.",
+    "otherFees": [
+      "Cash advance fee: either $5 or 5% of each cash advance, whichever is greater",
+      "Late payment: up to $41",
+      "Returned payment: up to $41",
+      "Authorized user: $0 per year",
+      "Minimum interest charge: $1.00"
+    ],
+    "restrictions": [
+      "Housing points depend on non-housing card spend each billing cycle",
+      "Bilt Cash expires 12 months after it is earned"
+    ],
+    "highlights": [
+      "$0 annual fee",
+      "Earns points on rent and mortgage payments with no transaction fee through Bilt",
+      "No foreign transaction fees",
+      "World Elite Mastercard"
+    ],
+    "officialUrl": "https://www.bilt.com/card/blue",
+    "sourceUrls": [
+      "https://www.bilt.com/card",
+      "https://www.bilt.com/card/blue",
+      "https://legal.cardless.com/schumer/bilt/rates_and_fees.pdf"
+    ],
+    "asOf": "11/01/2026 (rates and fees disclosure); page checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for earning points on housing payments",
+      "why": "It has a $0 annual fee and earns up to 1.25X points on rent and mortgage payments with no transaction fee through Bilt, plus no foreign transaction fees.",
+      "goodFor": "Renters and homeowners who also put everyday spending on the card.",
+      "watchOut": "Housing points scale with everyday spend: spending under 25% of the housing payment earns only 250 points. The purchase APR is 26.99% to 34.99%."
+    },
+    "confidence": "high",
+    "gaps": "The former 'Bilt Mastercard' (Wells Fargo) is no longer the product: the 2026 lineup is three cards issued by Column N.A. and serviced by Cardless Inc. Recorded the no-annual-fee Bilt Blue Card. Others: Bilt Obsidian Card ($95 annual fee, $50 per authorized user; 3X dining or grocery, $200 Bilt Cash welcome, $100 annual Bilt Travel hotel credit) and Bilt Palladium Card ($495 annual fee, $95 per authorized user; 2X everyday purchases, $300 Bilt Cash plus 50,000 points and Gold Status after $4,000 in non-housing purchases in 90 days, $400 hotel credit, $200 Bilt Cash annually, Priority Pass). All three share the same 26.99% to 34.99% APR. Bilt Cash terms and partner-restaurant multiplier conditions were not reviewed."
+  },
+  {
+    "id": "prime-visa",
+    "brand": "Amazon",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Prime Visa",
+    "type": "credit-card",
+    "category": "store",
+    "rate": {
+      "kind": "APR",
+      "value": "18.99%–27.74% variable APR",
+      "conditions": "Based on creditworthiness and other factors; Prime Rate 7.00% as of 9/22/2026"
+    },
+    "rateTable": [
+      {
+        "label": "Balance transfer APR",
+        "value": "18.99% to 27.74%"
+      },
+      {
+        "label": "Cash advance APR",
+        "value": "28.74%"
+      },
+      {
+        "label": "Penalty APR",
+        "value": "Up to 29.99%"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": "Either $5 or 4% of the amount of each transfer, whichever is greater",
+    "annualFee": "$0 (card has no annual fee; an eligible Prime membership is needed for the 5% rate)",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "Unlimited 5% back at Amazon.com, Audible.com, Whole Foods Market and on Chase Travel purchases with an eligible Prime membership; unlimited 2% back at gas stations, restaurants and on local transit and commuting (including rideshare); unlimited 1% back on all other purchases. Eligible Prime cardmembers earn 10% back or more on a rotating selection of Amazon.com items (limited-time offers).",
+    "welcomeBonus": "Prime members get a $200 Amazon Gift Card instantly loaded into the Amazon account's Gift Card Balance on approval (limited-time offer; page also displays $150)",
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Eligible Amazon Prime membership required for Prime Visa rewards rates and the Prime gift card offer",
+    "otherFees": [
+      "Cash advance fee: either $5 or 4% of each transaction, whichever is greater",
+      "Late payment: up to $39",
+      "Return payment: up to $39"
+    ],
+    "restrictions": [
+      "Without an eligible Prime membership the Amazon.com, Audible.com and Whole Foods Market rate is 3% back",
+      "Gift card offer only for new cardmembers who do not currently have an Amazon Visa or Prime Visa"
+    ],
+    "highlights": [
+      "No annual fee",
+      "Unlimited 5% back at Amazon.com and Whole Foods Market with Prime",
+      "No foreign transaction fees",
+      "Gift card loaded on approval"
+    ],
+    "officialUrl": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+    "sourceUrls": [
+      "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC59341.html"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for Amazon Prime members",
+      "why": "It earns unlimited 5% back at Amazon.com, Audible.com, Whole Foods Market and Chase Travel with an eligible Prime membership, and charges no annual fee or foreign transaction fees.",
+      "goodFor": "Prime members who shop regularly at Amazon and Whole Foods Market.",
+      "watchOut": "The 5% rate requires an eligible Prime membership, which is paid separately; without it the rate is 3%. No introductory APR is listed."
+    },
+    "confidence": "high",
+    "gaps": "Gift card amount is shown as both $150 and $200 on the Chase page (one appears to be a struck-through prior amount); body text says $200, limited time. Current Prime membership price not captured. Amazon.com's own card page returned an error and was not read."
+  },
+  {
+    "id": "costco-anywhere-visa-by-citi",
+    "brand": "Costco",
+    "institution": "Citibank, N.A.",
+    "product": "Costco Anywhere Visa Card by Citi",
+    "type": "credit-card",
+    "category": "store",
+    "rate": {
+      "kind": "APR",
+      "value": "18.99% to 27.49% variable APR",
+      "conditions": "Based on creditworthiness; accurate based on a 7.0% Prime Rate"
+    },
+    "rateTable": [
+      {
+        "label": "Balance transfer APR (transfers within 2 months of opening)",
+        "value": "18.99% to 27.49%"
+      },
+      {
+        "label": "Cash advance APR",
+        "value": "28.99%"
+      },
+      {
+        "label": "Penalty APR",
+        "value": "Up to 29.99%"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
+    "annualFee": "No annual fee for this credit card with your paid Costco Membership",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "5% cash back on gas at Costco and 4% on other eligible gas and EV charging, on the first $7,000 combined per year, then 1%; 3% on restaurants and eligible travel, including Costco Travel; 2% on all other purchases from Costco and Costco.com; 1% on all other purchases",
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Must have a current Costco membership in your name; new accounts only; at least 18 years of age (21 in Puerto Rico); U.S. residents",
+    "otherFees": [
+      "Cash advance fee: either $10 or 5% of each cash advance, whichever is greater",
+      "Late payment: up to $41",
+      "Returned payment: up to $41",
+      "Citi Flex Pay plan fee: monthly fee of up to 1.72%",
+      "Minimum interest charge: $0.50",
+      "Costco membership fee (separate): currently $65 per year for Gold Star and Business members, plus an additional $65 per year for Executive members"
+    ],
+    "restrictions": [
+      "Cash back is issued once a year as a reward certificate after the February billing statement closes, redeemable at U.S. Costco warehouses by December 31",
+      "Citi may cancel the card and rewards participation if Costco membership is not maintained",
+      "Each authorized user must also have a Costco membership in their name",
+      "Costco membership fee auto-renews on the card once activated unless changed",
+      "Penalty APR may apply indefinitely after a late or returned payment"
+    ],
+    "highlights": [
+      "No annual fee with paid Costco membership",
+      "5% on Costco gas and 4% on other eligible gas and EV charging, up to $7,000 per year",
+      "3% on restaurants and eligible travel",
+      "No foreign transaction fees"
+    ],
+    "officialUrl": "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card",
+    "sourceUrls": [
+      "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card",
+      "https://online.citi.com/US/nga/cards/displayterms?app=UNSOL&HKOP=ff482def0edca8c2a95edc6cbf1c3246f07e5c1ab1868aa4e1c07c3775d5f45d"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for Costco members who buy gas",
+      "why": "It earns 5% on gas at Costco and 4% on other eligible gas and EV charging on the first $7,000 per year, 3% on restaurants and eligible travel, and has no foreign transaction fee.",
+      "goodFor": "Costco members who want one card for warehouse shopping, fuel, dining and travel.",
+      "watchOut": "A paid Costco membership is required. Cash back arrives once a year as a certificate redeemable at Costco, and the gas rates drop to 1% after $7,000 per year."
+    },
+    "confidence": "high",
+    "gaps": "No welcome bonus or introductory APR is listed. Terms URL carries an offer-specific token that may change."
+  },
+  {
+    "id": "apple-card",
+    "brand": "Apple",
+    "institution": "Goldman Sachs Bank USA, Salt Lake City Branch",
+    "product": "Apple Card",
+    "type": "credit-card",
+    "category": "store",
+    "rate": {
+      "kind": "APR",
+      "value": "17.74% to 27.99% variable APR",
+      "conditions": "Based on creditworthiness; rates as of October 1, 2026"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "None",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "Daily Cash: 3% on purchases at Apple and at select merchants (such as Nike, Uber, Walgreens and Hertz) when using Apple Pay; 2% on other purchases made with Apple Pay; 1% on purchases made with the physical titanium card",
+    "welcomeBonus": null,
+    "perks": [
+      "Apple Card Monthly Installments on eligible Apple products, with 3% Daily Cash paid up front",
+      "Apple Card Family account sharing"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Subject to credit approval; available only to qualifying applicants in the United States; requires a compatible iPhone or iPad. Applying shows an offer without affecting your credit score; accepting results in a hard inquiry.",
+    "otherFees": [
+      "No late fees or over-the-limit fees stated; late or missed payments result in additional interest"
+    ],
+    "restrictions": [
+      "2% and 3% rates require paying with Apple Pay",
+      "Must be added to Wallet on a compatible iPhone or iPad to use all features"
+    ],
+    "highlights": [
+      "No annual, foreign transaction, late or over-the-limit fees",
+      "3% Daily Cash at Apple and select merchants with Apple Pay",
+      "2% Daily Cash on other Apple Pay purchases"
+    ],
+    "officialUrl": "https://www.apple.com/apple-card/",
+    "sourceUrls": [
+      "https://www.apple.com/apple-card/"
+    ],
+    "asOf": "October 1, 2026 (APR date shown); page checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for iPhone users who pay with Apple Pay",
+      "why": "It has no annual, foreign transaction or late fees and pays 3% Daily Cash at Apple and select merchants and 2% on other Apple Pay purchases.",
+      "goodFor": "iPhone owners who use Apple Pay for most purchases and buy Apple products.",
+      "watchOut": "Purchases with the physical card earn only 1%. A compatible iPhone or iPad is needed, and late payments still add interest."
+    },
+    "confidence": "high",
+    "gaps": "Apple's page still names Goldman Sachs Bank USA as issuer on the date checked; a planned transition of the program to another issuer has been reported but is not reflected on the official page and was not verified. No welcome bonus listed. Detailed eligibility requirements are on Apple's support site and were not read."
+  },
+  {
+    "id": "target-circle-card-credit",
+    "brand": "Target",
+    "institution": "TD Bank USA, N.A.",
+    "product": "Target Circle Card (credit)",
+    "type": "credit-card",
+    "category": "store",
+    "rate": {
+      "kind": "APR",
+      "value": "28.20% variable APR",
+      "conditions": "From Target's mail-in credit application disclosure F9100 (R01/2026); varies with the Prime Rate; current rate may differ"
+    },
+    "rateTable": [
+      {
+        "label": "Target Mastercard cash advance APR (R01/2026 disclosure)",
+        "value": "29.40%"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "None",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "5% off at checkout every day at Target in store and online, including on top of Target Circle deals, at in-store Starbucks and on specialty gift cards. Target Mastercard only: 2% on dining and gas and 1% everywhere else outside Target.",
+    "welcomeBonus": "$50 in Target Circle Rewards when you spend $50 or more on qualifying purchases within 60 days of approval (in-store and online applications; not mail-in applications)",
+    "perks": [
+      "Extended return period on eligible items"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Subject to credit approval",
+    "otherFees": [
+      "Late payment: up to $41",
+      "Returned payment: up to $30",
+      "Minimum interest charge: $1.00",
+      "Target Mastercard cash advance fee: either $10 or 3% of each cash advance, whichever is greater"
+    ],
+    "restrictions": [
+      "Applicants apply for either the Target Credit Card (store-only) or Target Mastercard; the bank decides which card you receive",
+      "5% discount exclusions include alcohol, Target GiftCards, prepaid and third-party gift cards, CVS pharmacy and clinic, and Target Optical",
+      "Welcome rewards expire after one year without earning or redeeming"
+    ],
+    "highlights": [
+      "No annual fee",
+      "5% off Target purchases at checkout",
+      "$50 in Target Circle Rewards after a $50 qualifying spend in 60 days"
+    ],
+    "officialUrl": "https://www.target.com/circlecard",
+    "sourceUrls": [
+      "https://www.target.com/circlecard",
+      "https://www.target.com/c/redcard-target-credit-card-rates-fees/-/N-4tgiz?stof=true",
+      "https://digitalcontent.target.com/vault/1769580000/CLOUD_d7063cdc-709f-4802-a0ed-65ebf66fc34d.pdf"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for regular Target shoppers",
+      "why": "It takes 5% off Target purchases at checkout in store and online and has no annual fee.",
+      "goodFor": "Shoppers who buy at Target often and pay the balance in full each month.",
+      "watchOut": "The disclosed purchase APR is 28.20% variable. The bank decides whether you receive the store-only card or the Mastercard, and some purchases are excluded from the 5% discount."
+    },
+    "confidence": "medium",
+    "gaps": "APR comes from the January 2026 mail-in application disclosure PDF (values extracted from an unlabeled text layer: 28.20% purchases for both cards, 29.40% cash advances); Target's live rates-and-fees page was unavailable in the browser and showed no numbers when fetched, so the current APR may differ. Foreign transaction fee for the Target Mastercard not verified. Welcome offer has no stated end date."
+  },
+  {
+    "id": "capital-one-quicksilverone",
+    "brand": "Capital One",
+    "institution": "Capital One, N.A.",
+    "product": "Capital One QuicksilverOne Cash Rewards Credit Card",
+    "type": "credit-card",
+    "category": "fair-credit",
+    "rate": {
+      "kind": "APR",
+      "value": "29.24% variable APR",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "$39",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": "Fair credit (issuer's label on product page)",
+    "rewards": "Unlimited 1.5% cash back on every purchase, every day",
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": "Automatically considered for a higher credit line in as little as 6 months",
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [
+      "Unlimited 1.5% cash back on every purchase",
+      "Offered for fair credit",
+      "Automatic credit line review in as little as 6 months",
+      "No foreign transaction fees"
+    ],
+    "officialUrl": "https://www.capitalone.com/credit-cards/quicksilverone/",
+    "sourceUrls": [
+      "https://www.capitalone.com/credit-cards/quicksilverone/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for flat cash back with fair credit",
+      "why": "It earns unlimited 1.5% cash back on every purchase and is labeled by the issuer for fair credit, with automatic credit line reviews in as little as 6 months.",
+      "goodFor": "People with fair credit who want simple cash back rewards while building their credit line.",
+      "watchOut": "It has a $39 annual fee and a 29.24% variable APR. No welcome bonus or introductory APR is shown."
+    },
+    "confidence": "medium",
+    "gaps": "Balance transfer fee amount, cash advance and late fees not verified (disclosure opens in a script modal; template placeholders not rendered). No welcome bonus or intro APR shown. Issuer legal name not shown in captured text."
+  },
+  {
+    "id": "mission-lane-green-line-visa",
+    "brand": "Mission Lane",
+    "institution": "Transportation Alliance Bank, Inc. dba TAB Bank, or WebBank",
+    "product": "Mission Lane Green Line Visa",
+    "type": "credit-card",
+    "category": "fair-credit",
+    "rate": null,
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": "Best for fair-to-good credit (issuer's label)",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Free access to your TransUnion credit score in the Mission Lane app",
+      "Visa Zero Liability Policy"
+    ],
+    "graduation": "Reviewed automatically for a higher credit line in as few as 7 months",
+    "reportsToBureaus": "Reports to all three major credit bureaus every month",
+    "eligibility": "Prequalification form uses a soft credit inquiry; a hard inquiry occurs only if you accept the offer and are approved. Card terms are shown after prequalifying.",
+    "otherFees": [
+      "No security deposit",
+      "No activation fee",
+      "No over-the-limit fee"
+    ],
+    "restrictions": [
+      "APR and annual fee are disclosed only in the prequalified offer",
+      "Starting credit limit typically between $300 and $2,000"
+    ],
+    "highlights": [
+      "No security deposit",
+      "Starting credit line up to $2,000",
+      "Prequalification with a soft credit inquiry",
+      "Automatic credit line review in as few as 7 months"
+    ],
+    "officialUrl": "https://www.missionlane.com/credit-cards/green-line-visa",
+    "sourceUrls": [
+      "https://www.missionlane.com/",
+      "https://www.missionlane.com/credit-cards/green-line-visa",
+      "https://www.missionlane.com/legal/cardholder-agreements"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for unsecured credit building with prequalification",
+      "why": "It needs no security deposit, reports to all three major credit bureaus monthly and reviews accounts for a higher credit line in as few as 7 months.",
+      "goodFor": "People with fair-to-good credit who want to check approval odds with a soft inquiry first.",
+      "watchOut": "The APR and any annual fee are not published; they appear only in your prequalified offer. Starting limits typically run from $300 to $2,000."
+    },
+    "confidence": "low",
+    "gaps": "RENAMED/RESTRUCTURED: Mission Lane no longer markets a single 'Mission Lane Visa Credit Card'; the site lists Gold Line Visa (3% gas/travel/dining, 1% other, $0 annual fee, good credit), Silver Line Visa (1.5% on all purchases, $0 annual fee, good credit), Green Line Visa (fair-to-good credit) and Secured Visa. Recorded Green Line as the fair-credit product. APR, annual fee, foreign transaction fee and late fees are not published on the product page; cardholder agreement documents could not be opened. /credit-card URL now returns 404."
+  },
+  {
+    "id": "credit-one-platinum-visa-rebuilding-credit",
+    "brand": "Credit One Bank",
+    "institution": "Credit One Bank, N.A.",
+    "product": "Credit One Bank Platinum Visa for Rebuilding Credit",
+    "type": "credit-card",
+    "category": "fair-credit",
+    "rate": null,
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [],
+    "officialUrl": "https://www.creditonebank.com/credit-cards/platinum-visa-for-rebuilding-credit",
+    "sourceUrls": [
+      "https://www.creditonebank.com/credit-cards/platinum-visa-for-rebuilding-credit"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Unverified: issuer site blocked automated access",
+      "why": "Credit One Bank lists this card for people rebuilding credit, but its rates, fees and rewards could not be confirmed from the official page in this session.",
+      "goodFor": "Consumers rebuilding credit; confirm all terms on the issuer's site first.",
+      "watchOut": "APR, annual fee and reward terms were not verified. Check the issuer's current terms before relying on any figure."
+    },
+    "confidence": "low",
+    "gaps": "creditonebank.com returned HTTP 403 Access Denied to both the fetch tool and the built-in browser (whole domain, including the cardholder agreement PDF), so no field was verified on an official page. Search-result snippets of the issuer's pages (NOT verified, do not publish without checking) suggested: 29.74% variable purchase APR, annual fee $75 first year then $99 billed at $8.25 per month, 1% cash back on eligible gas, grocery, internet, cable, satellite TV and mobile phone service purchases. Product page appears in search results, so the card seems to still be offered under this name."
+  }
+]

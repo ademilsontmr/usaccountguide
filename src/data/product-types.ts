@@ -7,12 +7,22 @@ import type { GuideContent } from "@/data/guides";
  */
 export interface FinancialProduct {
   id: string;
+  /** Short consumer brand used for names and institution pages, e.g. "Chase". */
+  brand: string;
   institution: string;
   product: string;
-  type: "savings" | "checking" | "credit-card";
-  /** cash-back | travel | secured | starter | student (cards only). */
+  type: "savings" | "checking" | "money-market" | "cd" | "credit-card" | "personal-loan" | "auto-loan" | "mortgage";
+  /** Cards: cash-back, travel, airline, hotel, balance-transfer, business, secured, starter, student, store, fair-credit. Accounts: online, traditional, credit-union, fintech, student, teen. */
   category: string | null;
   rate: { kind: "APY" | "APR"; value: string; conditions: string | null };
+  /** Rate tiers or CD terms, e.g. [{ label: "12-month", value: "4.00% APY" }]. */
+  rateTable: { label: string; value: string }[];
+  earlyWithdrawalPenalty: string | null;
+  /** Loans only. */
+  loanAmount: string | null;
+  loanTerms: string | null;
+  originationFee: string | null;
+  fundingTime: string | null;
   introApr: string | null;
   balanceTransferFee: string | null;
   annualFee: string | null;
@@ -37,6 +47,8 @@ export interface FinancialProduct {
   officialUrl: string;
   sourceUrls: string[];
   asOf: string;
+  /** Default editorial summary, used where a comparison page has no custom pick text. */
+  editorial: Omit<ProductPick, "productId"> | null;
 }
 
 /** Our editorial pick of a product for one comparison page. */
@@ -52,7 +64,7 @@ export interface ProductPick {
   watchOut: string;
 }
 
-export type ComparisonHub = "best-banks" | "best-credit-cards";
+export type ComparisonHub = "best-banks" | "best-credit-cards" | "best-loans";
 
 export interface ComparisonPage {
   hub: ComparisonHub;

@@ -1,0 +1,1068 @@
+[
+  {
+    "id": "chime-checking-account",
+    "brand": "Chime",
+    "institution": "Chime Financial, Inc. (banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A.)",
+    "product": "Chime Checking Account",
+    "type": "checking",
+    "category": "fintech",
+    "rate": {
+      "kind": "APY",
+      "conditions": null,
+      "value": "No interest"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly service fees, no minimum balance fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "No minimum opening deposit required",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "No overdraft fees. SpotMe: fee-free overdraft up to $200 on debit card purchases and cash withdrawals for eligible members; limits start at up to $20 and may later rise to $200 or more based on account history, direct deposits and spending. Requires $200 or more in qualifying direct deposits to the Chime Checking Account each month and an activated Chime debit card. SpotMe does not cover non-card transactions (ACH transfers, Pay Anyone transfers, Chime Checkbook).",
+    "foreignTransactionFee": null,
+    "insurance": "Chime is a financial technology company, not an FDIC-insured bank. Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC. Deposits insured up to the standard maximum deposit insurance amount of $250,000 through the partner banks.",
+    "access": "Mobile app; over 47,000 fee-free ATMs (Allpoint and Visa Plus Alliance ATMs in the Allpoint network, FCTI ATMs in 7-Eleven locations); cash deposits at over 92,000 retail locations (free at Walgreens and Duane Reade; other retailers may charge a fee); no branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Get paid up to 2 days early with direct deposit (funds generally made available the day the payment file is received)",
+      "Free debit card replacement"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Age 18 or older; U.S. citizen or resident of one of the 50 states; email address and valid home address required.",
+    "otherFees": [
+      "Out-of-network ATM withdrawal: $2.50 per withdrawal (ATM operator may charge its own fee)",
+      "Over-the-counter (OTC) cash withdrawal: $2.50 per withdrawal",
+      "Instant Transfer of Funds Out: 1.75% of the amount transferred",
+      "Cash deposit fees may apply at retailers other than Walgreens and Duane Reade"
+    ],
+    "restrictions": [
+      "Cash deposit limits: up to 3 deposits and $1,000 every 24 hours, up to $10,000 per month",
+      "SpotMe limit is set by Chime and can change at any time",
+      "Checking account itself pays no interest"
+    ],
+    "highlights": [
+      "No monthly fees and no minimum opening deposit",
+      "Fee-free overdraft up to $200 with SpotMe for eligible members",
+      "Over 47,000 fee-free ATMs",
+      "Free cash deposits at Walgreens and Duane Reade"
+    ],
+    "officialUrl": "https://www.chime.com/checking-account/",
+    "sourceUrls": [
+      "https://www.chime.com/checking-account/",
+      "https://www.chime.com/spotme/",
+      "https://www.chime.com/fees/",
+      "https://www.chime.com/policies/bancorp/deposit-account-agreement/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for fee-free overdraft with direct deposit",
+      "why": "Chime charges no monthly or overdraft fees and requires no opening deposit. Members with $200 or more in monthly qualifying direct deposits can overdraw up to $200 fee-free through SpotMe.",
+      "goodFor": "People who receive direct deposit and want a no-fee mobile account with a large fee-free ATM network.",
+      "watchOut": "Chime is not a bank; deposits are held at partner banks. SpotMe starts at up to $20, and out-of-network ATM and over-the-counter withdrawals cost $2.50 each."
+    },
+    "confidence": "high",
+    "gaps": "Foreign transaction fee is not stated on the pages or fee schedule read (fee schedule lists only OTC, out-of-network ATM and instant transfer fees). Deposit Account Agreement labeled Rev. 09/2026."
+  },
+  {
+    "id": "current-account",
+    "brand": "Current",
+    "institution": "Finco Services, Inc. dba Current (banking services provided by Cross River Bank)",
+    "product": "Current Account (spending account)",
+    "type": "checking",
+    "category": "fintech",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": "The spending balance itself has no stated rate. Savings Pods 'Boost' bonus: 4.00% or 0.25% annually on up to $2,000 per Savings Pod (up to $6,000 total); 4.00% requires at least one Eligible Payroll Deposit of $200 or more over a 35-day period; remaining balance earns 0.00%. Variable."
+    },
+    "rateTable": [
+      {
+        "label": "Savings Pods Boost with Eligible Payroll Deposit of $200+ (up to $2,000 per pod, $6,000 total)",
+        "value": "4.00%"
+      },
+      {
+        "label": "Savings Pods Boost without qualifying payroll deposit",
+        "value": "0.25%"
+      },
+      {
+        "label": "Savings Pod balances above the cap",
+        "value": "0.00%"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "No minimum balance fees; no minimum opening deposit stated",
+    "minimumBalanceForRate": "$0.01 in a Savings Pod to earn Boost",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "Fee-Free Overdraft (also called Overdrive): optional, opt-in; no interest or fees. Requires age 18+, an account in good standing and one Eligible Payroll Deposit of at least $200 over the preceding 35-day period. The limit is set by Current at its sole discretion and may change; no dollar limit is published in the terms. Negative balances must be repaid within 60 days. Not available to Teen Accountholders.",
+    "foreignTransactionFee": "3% of the full transaction amount (minimum $0.50)",
+    "insurance": "Current is a financial technology company, not an FDIC-insured bank. Banking services provided by Cross River Bank, Member FDIC. FDIC insurance up to $250,000 on a pass-through basis through Cross River Bank when certain conditions are met.",
+    "access": "Mobile app; over 40,000 fee-free in-network Allpoint ATMs; in-store cash deposits at retailers such as CVS, Walgreens and McDonald's; no branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Paycheck up to 2 days faster with direct deposit",
+      "Points on eligible purchases (requires Eligible Payroll Deposit of $200+ over 35 days and/or a Current Max subscription)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Fee-Free Overdraft requires age 18 or older.",
+    "otherFees": [
+      "Out-of-network ATM fee: $2.50 per transaction per current.com (the Build Card disclosure PDF lists $3.50 at non-Allpoint ATMs)",
+      "Cash deposit fee: $3.50 per deposit",
+      "Late payment fees may apply on the Build Card"
+    ],
+    "restrictions": [
+      "Overdraft limit is discretionary and not published",
+      "Boost rate applies only up to $2,000 per Savings Pod",
+      "Mobile check deposits, cash deposits and P2P transfers do not count as Eligible Payroll Deposits"
+    ],
+    "highlights": [
+      "No minimum balance fees",
+      "Fee-free overdraft for members with qualifying payroll deposits",
+      "Over 40,000 fee-free Allpoint ATMs",
+      "Up to 4.00% bonus on Savings Pods with qualifying payroll deposit"
+    ],
+    "officialUrl": "https://current.com/",
+    "sourceUrls": [
+      "https://current.com/",
+      "https://current.com/spend/",
+      "https://cdn.current.com/agreements/current_fee-free_overdraft_terms_11_03_2026.pdf",
+      "https://cdn.current.com/agreements/rate-fees-information_12_08_2026.pdf"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for savings bonus tied to payroll deposit",
+      "why": "Current pairs a spending account with Savings Pods that earn a 4.00% bonus on up to $6,000 total when a $200 or larger payroll deposit arrives, plus fee-free overdraft and access to over 40,000 Allpoint ATMs.",
+      "goodFor": "Workers paid by direct deposit who want mobile-only banking with a savings bonus on smaller balances.",
+      "watchOut": "Current is not a bank. Cash deposits cost $3.50 each, foreign transactions cost 3%, and the overdraft limit is set at Current's discretion with no published amount."
+    },
+    "confidence": "medium",
+    "gaps": "Monthly fee amount is not explicitly stated on the pages read (site says 'no minimum balance fees' and 'no annual fees'). Overdraft dollar limit not published in the terms dated November 3, 2026. Out-of-network ATM fee shown as $2.50 on current.com but $3.50 in the Build Card rate/fee PDF. Legal entity name not shown on the pages read. Boost rate disclosure says effective August 1, 2023. Minimum age to open not verified."
+  },
+  {
+    "id": "varo-bank-account",
+    "brand": "Varo",
+    "institution": "Varo Bank, N.A.",
+    "product": "Varo Bank Account",
+    "type": "checking",
+    "category": "fintech",
+    "rate": {
+      "kind": "APY",
+      "conditions": null,
+      "value": "No interest"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly fees; no minimum balance, maintenance, overdraft or account fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "No overdraft fees. Transactions are declined when there are not sufficient funds. Separate Varo Advance cash advances of $20 to $250 initially carry fees of $1.60 to $100 based on amount and are subject to qualification.",
+    "foreignTransactionFee": null,
+    "insurance": "Varo Bank, N.A., Member FDIC. Money is FDIC-insured up to $250,000 directly with Varo.",
+    "access": "Mobile app; over 40,000 fee-free U.S. Allpoint ATMs; free cash deposits at over 7,000 stand-alone CVS locations ($20 to $500 per transaction); no branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Get paid up to 2 days early with direct deposit from employer and government payers",
+      "Cashback on select brands/retailers, up to $750 per calendar month"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [
+      "Out-of-network and international ATM withdrawals: $3.50 per transaction (third-party ATM fees may also apply)",
+      "Over-the-counter cash withdrawal: $2.50 per transaction",
+      "Cash deposits at other participating retailers: retailer may charge up to $5.95 per transaction",
+      "Instant transfer to a debit card at another bank: 1.75% of the transfer amount"
+    ],
+    "restrictions": [
+      "CVS cash deposits limited to $20-$500 per transaction; excludes CVS inside hospitals, military bases and Target",
+      "Mobile deposit access and limits depend on account age and activity"
+    ],
+    "highlights": [
+      "Chartered bank with direct FDIC insurance",
+      "No monthly, minimum balance or overdraft fees",
+      "Free cash deposits at stand-alone CVS locations",
+      "Over 40,000 fee-free Allpoint ATMs"
+    ],
+    "officialUrl": "https://www.varomoney.com/bank-account/",
+    "sourceUrls": [
+      "https://www.varomoney.com/bank-account/",
+      "https://www.varomoney.com/privacy-legal/fees/",
+      "https://www.varomoney.com/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for a fee-free account at a chartered bank",
+      "why": "Varo holds its own bank charter, so deposits are FDIC-insured directly with Varo up to $250,000. The account has no monthly or overdraft fees and allows free cash deposits at stand-alone CVS stores.",
+      "goodFor": "People who want app-based banking with direct FDIC membership and free in-network ATM access.",
+      "watchOut": "Out-of-network and international ATM withdrawals cost $3.50 each. Purchases that exceed the balance are declined, and cash deposits outside CVS can cost up to $5.95."
+    },
+    "confidence": "high",
+    "gaps": "Minimum opening deposit, foreign transaction fee and minimum age are not stated on the pages read. Fees page marked updated September 2026."
+  },
+  {
+    "id": "wealthfront-cash-account",
+    "brand": "Wealthfront",
+    "institution": "Wealthfront Brokerage LLC (not a bank; deposits swept to program banks)",
+    "product": "Wealthfront Cash Account",
+    "type": "checking",
+    "category": "fintech",
+    "rate": {
+      "kind": "APY",
+      "value": "3.55% base APY",
+      "conditions": "Base APY is provided by program banks and is variable. Page advertises 'Earn up to 4.45% APY': +0.65% APY for 3 months on up to $150,000 for new clients who fund a Cash Account, and +0.25% APY for clients who invest and deposit monthly (monthly direct deposit of $1,000 or recurring deposits of $2,500 into any account)."
+    },
+    "rateTable": [
+      {
+        "label": "Base APY (all balances)",
+        "value": "3.55% APY"
+      },
+      {
+        "label": "New-client boost, 3 months, up to $150,000",
+        "value": "+0.65% APY"
+      },
+      {
+        "label": "Ongoing boost for clients who invest and deposit monthly",
+        "value": "+0.25% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (zero account fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Wealthfront is not a bank. Cash Account deposits are swept to up to 32 program banks, each with its own federally insured $250,000 limit: up to $8M in FDIC insurance eligibility through program banks (up to $16M for joint accounts).",
+    "access": "App and web; debit card; 19,000+ free ATMs nationwide; 2 out-of-network U.S. ATM fees reimbursed per month (up to $7.50 each); account and routing numbers for bill pay; mobile check deposit; no branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Free instant withdrawals to external accounts in the RTP or FedNow networks",
+      "Free wire transfers to title and escrow companies and to your own accounts elsewhere",
+      "Joint Cash Accounts available"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "Brokerage cash account, not a bank checking account",
+      "Boosts are temporary or conditional; base rate applies after the first 3 months",
+      "No cash deposit option described on the official pages"
+    ],
+    "highlights": [
+      "3.55% base APY as of 11/13/2026 with zero account fees",
+      "Up to $8M FDIC insurance eligibility through program banks",
+      "Debit card, routing number and mobile check deposit",
+      "Two out-of-network ATM fees reimbursed per month"
+    ],
+    "officialUrl": "https://www.wealthfront.com/cash",
+    "sourceUrls": [
+      "https://www.wealthfront.com/cash",
+      "https://www.wealthfront.com/cash/features"
+    ],
+    "asOf": "11/13/2026 (base APY date shown on page); checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for high yield with checking features",
+      "why": "The Cash Account pays a 3.55% base APY as of 11/13/2026 with zero account fees, while offering a debit card, routing number and up to $8M in FDIC insurance eligibility through program banks.",
+      "goodFor": "Savers who want one account for yield and everyday payments and do not need to deposit cash.",
+      "watchOut": "Wealthfront is not a bank; funds are swept to program banks. The advertised 4.45% depends on a 3-month new-client boost and a monthly deposit and investing requirement."
+    },
+    "confidence": "medium",
+    "gaps": "Minimum to open, ATM network name, debit card issuer, early direct deposit terms, overdraft handling, foreign transaction fee and eligibility were not stated on the pages read. A comparison table on the page cites rates as of September 18, 2026, different from the 11/13/2026 base-APY date. Legal entity inferred from 'clients of Wealthfront Brokerage' wording."
+  },
+  {
+    "id": "axos-checking",
+    "brand": "Axos Bank",
+    "institution": "Axos Bank",
+    "product": "Axos Checking",
+    "type": "checking",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "Up to 1.00% APY",
+      "conditions": "Promotional rate: 1.00% APY when the account receives monthly qualifying direct deposits of at least $1 in total; base rate 0.00% APY. Accurate as of 11/19/2026; promotional terms subject to change or removal without notice."
+    },
+    "rateTable": [
+      {
+        "label": "With monthly qualifying direct deposits of at least $1",
+        "value": "1.00% APY"
+      },
+      {
+        "label": "Base rate",
+        "value": "0.00% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly maintenance, balance, opening or overdraft fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": "No minimum balance; requires qualifying direct deposits of at least $1 per month",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "No overdraft fees",
+    "foreignTransactionFee": null,
+    "insurance": "FDIC insured through Axos Bank, up to $250K (up to $500K with a joint account).",
+    "access": "Online and mobile; 95,000+ ATMs nationwide with unlimited domestic ATM fee reimbursements; no branch required.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Early payday: get paid up to 2 days early (subject to payer support and timing)",
+      "Unlimited domestic ATM fee reimbursements"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "1.00% APY is promotional and requires monthly qualifying direct deposit"
+    ],
+    "highlights": [
+      "Up to 1.00% APY with $1 in monthly qualifying direct deposits",
+      "No monthly maintenance or overdraft fees",
+      "Unlimited domestic ATM fee reimbursements",
+      "Paycheck up to 2 days early"
+    ],
+    "officialUrl": "https://www.axosbank.com/personal/bank/checking-accounts/axos-checking",
+    "sourceUrls": [
+      "https://www.axosbank.com/personal/bank/checking-accounts",
+      "https://www.axosbank.com/personal/bank/checking-accounts/axos-checking"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best for unlimited domestic ATM fee refunds",
+      "why": "Axos Checking has no monthly maintenance or overdraft fees, reimburses domestic ATM fees without a cap, and pays a promotional 1.00% APY when at least $1 in qualifying direct deposits arrives each month.",
+      "goodFor": "Online-banking users who use many different ATMs and can route a direct deposit to the account.",
+      "watchOut": "The 1.00% APY is promotional and can change or end without notice; without qualifying direct deposit the base rate is 0.00% APY."
+    },
+    "confidence": "high",
+    "gaps": "Added because it is the current Axos checking product replacing the requested legacy names. Minimum opening deposit (site says only 'many of our online checking accounts have no minimum opening deposit'), foreign transaction fee, NSF fee and cash deposit options not stated. Axos also sells Axos ONE (checking + savings bundle; checking up to 0.51% APY, ATM reimbursement up to $10), not captured as a separate record."
+  },
+  {
+    "id": "axos-rewards-checking",
+    "brand": "Axos Bank",
+    "institution": "Axos Bank",
+    "product": "Axos Bank Rewards Checking",
+    "type": "checking",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "conditions": null,
+      "value": "No interest"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "FDIC insured through Axos Bank (bank-level statement; product not currently listed).",
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "Not listed on Axos Bank's current checking lineup; appears closed to new applicants"
+    ],
+    "highlights": [],
+    "officialUrl": "https://www.axosbank.com/personal/bank/checking-accounts",
+    "sourceUrls": [
+      "https://www.axosbank.com/personal/bank/checking-accounts",
+      "https://www.axosbank.com/personal/bank/checking-accounts/axos-checking",
+      "https://www.axosbank.com/personal/bank/checking-accounts/rewards-checking",
+      "https://www.axosbank.com/personal/bank/checking-accounts/essential-checking"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Legacy account no longer listed by Axos",
+      "why": "Axos Bank's checking page on 2026-11-19 lists only Axos Checking, Axos ONE and First Checking; this product name does not appear and its former URL now shows the Axos Checking and Axos ONE lineup.",
+      "goodFor": "Existing account holders checking their legacy terms; new applicants should look at Axos Checking instead.",
+      "watchOut": "No current rates or fees could be verified from Axos for this product. Do not publish legacy APY tiers without confirming them with Axos Bank."
+    },
+    "confidence": "low",
+    "gaps": "Product appears discontinued for new customers: not listed on axosbank.com checking page on 2026-11-19 (current lineup is Axos Checking, Axos ONE, First Checking). A third-party source (Finder) reports Axos discontinued Essential, Rewards, Golden and CashBack Checking as of April 2026; Axos's own site does not state this explicitly. No official terms available, all product fields null. See the separate 'axos-checking' record for the current product."
+  },
+  {
+    "id": "axos-essential-checking",
+    "brand": "Axos Bank",
+    "institution": "Axos Bank",
+    "product": "Axos Bank Essential Checking",
+    "type": "checking",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "conditions": null,
+      "value": "No interest"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "FDIC insured through Axos Bank (bank-level statement; product not currently listed).",
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "Not listed on Axos Bank's current checking lineup; appears closed to new applicants"
+    ],
+    "highlights": [],
+    "officialUrl": "https://www.axosbank.com/personal/bank/checking-accounts",
+    "sourceUrls": [
+      "https://www.axosbank.com/personal/bank/checking-accounts",
+      "https://www.axosbank.com/personal/bank/checking-accounts/axos-checking",
+      "https://www.axosbank.com/personal/bank/checking-accounts/rewards-checking",
+      "https://www.axosbank.com/personal/bank/checking-accounts/essential-checking"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Legacy account no longer listed by Axos",
+      "why": "Axos Bank's checking page on 2026-11-19 lists only Axos Checking, Axos ONE and First Checking; this product name does not appear and its former URL now shows the Axos Checking and Axos ONE lineup.",
+      "goodFor": "Existing account holders checking their legacy terms; new applicants should look at Axos Checking instead.",
+      "watchOut": "No current rates or fees could be verified from Axos for this product. Do not publish legacy APY tiers without confirming them with Axos Bank."
+    },
+    "confidence": "low",
+    "gaps": "Product appears discontinued for new customers: not listed on axosbank.com checking page on 2026-11-19 (current lineup is Axos Checking, Axos ONE, First Checking). A third-party source (Finder) reports Axos discontinued Essential, Rewards, Golden and CashBack Checking as of April 2026; Axos's own site does not state this explicitly. No official terms available, all product fields null. See the separate 'axos-checking' record for the current product."
+  },
+  {
+    "id": "quontic-high-interest-checking",
+    "brand": "Quontic",
+    "institution": "Quontic Bank",
+    "product": "High Interest Checking",
+    "type": "checking",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "conditions": null,
+      "value": "No interest"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [],
+    "officialUrl": "https://www.quontic.com/banking/high-interest-checking/",
+    "sourceUrls": [
+      "https://www.quontic.com/banking/high-interest-checking/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Not verified: official site blocked",
+      "why": "No facts could be captured from Quontic's official site in this session, so no claim is made about this account.",
+      "goodFor": "Not determined; terms unverified.",
+      "watchOut": "APY tiers, debit-transaction requirements, fees and minimum deposit must be read from quontic.com before this product is published."
+    },
+    "confidence": "low",
+    "gaps": "Official site returned HTTP 403 / a bot-verification page to both automated fetch and the built-in browser on 2026-11-19, so no rate, fee or term could be read from an official source this session. All product fields left null; must be verified manually before publishing. Institution name and product name are as given in the task, not confirmed on the site; current availability unconfirmed."
+  },
+  {
+    "id": "lendingclub-levelup-checking",
+    "brand": "LendingClub",
+    "institution": "LendingClub Bank, N.A.",
+    "product": "LevelUp Checking",
+    "type": "checking",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "conditions": null,
+      "value": "No interest"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [],
+    "officialUrl": "https://www.lendingclub.com/personal-checking/levelup-checking",
+    "sourceUrls": [
+      "https://www.lendingclub.com/personal-checking/levelup-checking"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Not verified: official site blocked",
+      "why": "No facts could be captured from LendingClub's official site in this session, so no claim is made about this account.",
+      "goodFor": "Not determined; terms unverified.",
+      "watchOut": "APY, cash back rates, direct deposit conditions, ATM rebates and fees must be read from lendingclub.com before this product is published."
+    },
+    "confidence": "low",
+    "gaps": "Official site returned HTTP 403 / a bot-verification page to both automated fetch and the built-in browser on 2026-11-19, so no rate, fee or term could be read from an official source this session. All product fields left null; must be verified manually before publishing. (lendingclub.com returned 403 to fetch, and navigation was denied in the browser pane.) Product name, the rename from Rewards Checking, URL and legal name are as given in the task/assumed, not confirmed on the site."
+  },
+  {
+    "id": "nbkc-everything-account",
+    "brand": "nbkc bank",
+    "institution": "nbkc bank",
+    "product": "Everything Account",
+    "type": "checking",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "conditions": null,
+      "value": "No interest"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [],
+    "officialUrl": "https://www.nbkc.com/personal/everything-account",
+    "sourceUrls": [
+      "https://www.nbkc.com/personal/everything-account"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Not verified: official site blocked",
+      "why": "No facts could be captured from nbkc bank's official site in this session, so no claim is made about this account.",
+      "goodFor": "Not determined; terms unverified.",
+      "watchOut": "APY, fees, ATM reimbursement and overdraft terms must be read from nbkc.com before this product is published."
+    },
+    "confidence": "low",
+    "gaps": "Official site returned HTTP 403 / a bot-verification page to both automated fetch and the built-in browser on 2026-11-19, so no rate, fee or term could be read from an official source this session. All product fields left null; must be verified manually before publishing. Product name and URL are as given in the task/assumed; current availability unconfirmed."
+  },
+  {
+    "id": "discover-cashback-debit",
+    "brand": "Discover",
+    "institution": "Discover Bank (merged into Capital One on May 18, 2025)",
+    "product": "Discover Cashback Debit",
+    "type": "checking",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "conditions": null,
+      "value": "No interest"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Capital One states that Capital One or Discover Bank deposit accounts opened on or after May 18, 2025 are counted together with other Capital One deposit accounts for FDIC coverage.",
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "Discover's checking page now redirects to Capital One 360 Checking; the product appears closed to new applicants"
+    ],
+    "highlights": [],
+    "officialUrl": "https://www.discover.com/online-banking/checking-account/",
+    "sourceUrls": [
+      "https://www.discover.com/online-banking/checking-account/",
+      "https://www.discover.com/online-banking/",
+      "https://www.capitalone.com/bank/checking-accounts/online-checking-account/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Legacy account; new applicants sent to Capital One",
+      "why": "Discover merged into Capital One on May 18, 2025. On 2026-11-19 Discover's checking-account page redirected to Capital One's 360 Checking page, and no Cashback Debit terms were shown to new customers.",
+      "goodFor": "Existing Cashback Debit holders, who are told to keep managing accounts on the Discover website and app.",
+      "watchOut": "Current cash back rate, caps and fees could not be verified on an official page. Do not present this account as open to new applicants."
+    },
+    "confidence": "low",
+    "gaps": "Appears closed to new applicants: discover.com/online-banking/checking-account/ returns a 301 redirect to Capital One 360 Checking (with a 'DISCOVER' banner parameter). Discover's banking page says 'On May 18, 2025, Discover merged into Capital One' and tells existing customers to keep using the Discover site/app, but does not explicitly say applications are closed; third-party sources report applications stopped in early 2026. No current cash back rate, fee, ATM or overdraft terms could be verified officially, so those fields are null."
+  },
+  {
+    "id": "chase-college-checking",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Chase College Checking",
+    "type": "checking",
+    "category": "student",
+    "rate": {
+      "kind": "APY",
+      "value": "Does not earn interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 while in school (five years maximum); then $0 or $15 after graduation",
+    "monthlyFeeWaiver": "$0 up to the expected graduation date provided at account opening (five years maximum), OR any ONE per statement period: $500+ in qualifying electronic deposits; $1,500+ average ending day balance; or a linked qualifying primary checking account.",
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "JPMorgan Chase Bank, N.A. Member FDIC",
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "No Monthly Service Fee on a Chase Savings account linked to this account for Overdraft Protection"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "For students 17-24 years old at account opening enrolled in college or a vocational, technical or trade school; proof of student status may be required. Listed by Chase as an account no longer for sale.",
+    "otherFees": [],
+    "restrictions": [
+      "No longer for sale: listed in Chase's 'Additional Disclosure for Personal Accounts No Longer For Sale' effective 11/15/2026",
+      "Zelle, cash, checks, wires and interest do not count as qualifying electronic deposits"
+    ],
+    "highlights": [
+      "$0 monthly fee while in school, up to five years (existing accounts)"
+    ],
+    "officialUrl": "https://www.chase.com/content/dam/chase-ux/documents/personal/checking/notforsale-consumer-absf.pdf",
+    "sourceUrls": [
+      "https://www.chase.com/content/dam/chase-ux/documents/personal/checking/notforsale-consumer-absf.pdf",
+      "https://personal.chase.com/personal/checking",
+      "https://www.chase.com/personal/offers/college-checking",
+      "https://media.chase.com/news/chase-accelerates-support-for-the-next-generation-with-modern-banking-solutions"
+    ],
+    "asOf": "Effective 11/15/2026 (disclosure date); checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Legacy student account, no longer for sale",
+      "why": "Chase now lists College Checking among accounts no longer for sale. Existing accounts pay $0 while in school for up to five years, then $15 unless a waiver is met.",
+      "goodFor": "Existing Chase College Checking customers reviewing what happens after graduation.",
+      "watchOut": "Not open to new customers; Chase's college offer page now redirects to Chase Secure Banking. After graduation the fee is $15 unless you have $500 in qualifying electronic deposits or a $1,500 average balance."
+    },
+    "confidence": "low",
+    "gaps": "Discontinued for new customers: appears in Chase's 'Personal Accounts No Longer For Sale' disclosure (effective 11/15/2026), is absent from Chase's checking lineup page, and chase.com/personal/offers/college-checking redirects to a Chase Secure Banking offer. Overdraft, ATM fee and minimum deposit terms for the legacy account were not captured. See 'chase-secure-banking-young-adult' for the current replacement."
+  },
+  {
+    "id": "chase-secure-banking-young-adult",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Chase Secure Banking (ages 17-24 fee waiver)",
+    "type": "checking",
+    "category": "student",
+    "rate": {
+      "kind": "APY",
+      "conditions": null,
+      "value": "No interest"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$4.95 or $0",
+    "monthlyFeeWaiver": "$0 with ONE of: $250+ in qualifying electronic deposits each statement period, or an account owner who is 17-24 years old. New and converted accounts are not charged for at least the first two statement periods.",
+    "minimumDeposit": "No minimum deposit to open",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "No overdraft fees with a Chase Secure Banking account",
+    "foreignTransactionFee": null,
+    "insurance": "JPMorgan Chase Bank, N.A. Member FDIC",
+    "access": "5,000 branches and 14,000 ATMs; Chase Mobile app; no paper checks. Fees may be charged by Chase and the ATM owner for non-Chase ATMs.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": "Get $175 as a new Chase banking customer: open a new Chase Secure Banking account and complete at least 10 qualifying transactions within 60 days of coupon enrollment. Offer expires 01/27/2027.",
+    "perks": [
+      "Eligible direct deposits up to two business days early",
+      "No fees to cash checks"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Monthly fee waived for any account owner age 17-24 (no student status required). 17-year-olds must open at a Chase branch.",
+    "otherFees": [
+      "Non-Chase ATM fees may be charged by both Chase and the ATM owner (amount not captured)"
+    ],
+    "restrictions": [
+      "Paper checks not available",
+      "Zelle, cash, checks, wires and interest do not count as qualifying electronic deposits",
+      "Bonus not available to existing Chase checking customers or those who closed an account within 90 days"
+    ],
+    "highlights": [
+      "$0 monthly fee for account owners ages 17-24",
+      "No overdraft fees",
+      "No minimum deposit to open",
+      "Direct deposits up to two business days early"
+    ],
+    "officialUrl": "https://personal.chase.com/personal/secure-banking",
+    "sourceUrls": [
+      "https://personal.chase.com/personal/secure-banking",
+      "https://personal.chase.com/personal/checking",
+      "https://account.chase.com/consumer/banking/studentLPchampion",
+      "https://media.chase.com/news/chase-accelerates-support-for-the-next-generation-with-modern-banking-solutions"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for young adults wanting branch access",
+      "why": "Chase waives the $4.95 monthly fee for any account owner age 17 to 24, student or not. The account has no overdraft fees, no minimum deposit and access to 5,000 branches and 14,000 ATMs.",
+      "goodFor": "People ages 17 to 24 who want a big-bank account with branches and no overdraft fees.",
+      "watchOut": "No paper checks. After age 24 the $4.95 fee applies unless you receive $250 in qualifying electronic deposits per statement period. Non-Chase ATM use can cost fees."
+    },
+    "confidence": "medium",
+    "gaps": "Not in the requested list: added as the account Chase now offers 17-24 year-olds in place of College Checking (Chase press release dated May 5, 2026 says the fee waiver was expanded to all customers ages 17-24). Non-Chase ATM fee amount not captured. Two different bonus amounts appear on Chase pages ($175 expiring 01/27/2027 on the offer page; $100 with a stale 04/30/2022 date on the product page)."
+  },
+  {
+    "id": "chase-high-school-checking",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Chase High School Checking",
+    "type": "checking",
+    "category": "teen",
+    "rate": {
+      "kind": "APY",
+      "conditions": null,
+      "value": "No interest"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 Monthly Service Fee",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "No overdraft fees. Standard Overdraft Practice and Chase Debit Card Coverage are not available.",
+    "foreignTransactionFee": null,
+    "insurance": "JPMorgan Chase Bank, N.A. Member FDIC",
+    "access": "More than 14,000 ATMs and 5,000 branches; Chase Mobile app; debit card.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": "After the teen turns 19, the account converts to a Chase Total Checking account.",
+    "reportsToBureaus": null,
+    "eligibility": "Teens ages 13-17 at account opening. A parent or guardian must be a co-owner and have a qualifying Chase checking account linked to the teen's account. Must be opened in a branch with both the parent/guardian and student present.",
+    "otherFees": [],
+    "restrictions": [
+      "Branch-only account opening",
+      "Parent/guardian co-owner with a linked qualifying Chase checking account required (Chase College Checking does not qualify as the linked account)"
+    ],
+    "highlights": [
+      "$0 monthly service fee",
+      "No overdraft fees",
+      "Parent co-owned with access to 14,000+ Chase ATMs"
+    ],
+    "officialUrl": "https://www.chase.com/personal/checking/high-school-checking",
+    "sourceUrls": [
+      "https://www.chase.com/personal/checking/high-school-checking",
+      "https://personal.chase.com/personal/checking"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for teens whose parents bank at Chase",
+      "why": "Chase High School Checking has a $0 monthly service fee and no overdraft fees for teens ages 13 to 17, co-owned by a parent with a linked Chase checking account.",
+      "goodFor": "Families already at Chase who want a teen account with branch and ATM access.",
+      "watchOut": "Must be opened in a branch with parent and teen present, and the parent needs a qualifying Chase checking account. It converts to Chase Total Checking after age 19."
+    },
+    "confidence": "high",
+    "gaps": "Minimum opening deposit and non-Chase ATM fee amount are not stated on the product page (it refers to the Additional Banking Services and Fees document)."
+  },
+  {
+    "id": "capital-one-money-teen-checking",
+    "brand": "Capital One",
+    "institution": "Capital One, N.A.",
+    "product": "MONEY Teen Checking",
+    "type": "checking",
+    "category": "teen",
+    "rate": {
+      "kind": "APY",
+      "value": "0.10% APY",
+      "conditions": "Applies to all account balances. Variable; advertised rate effective as of 11/19/2026."
+    },
+    "rateTable": [
+      {
+        "label": "All balances",
+        "value": "0.10% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly or maintenance fees, even after the teen turns 18)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "No minimum deposit to open, keep or use the account",
+    "minimumBalanceForRate": "None",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "No overdraft fee listed. Capital One may refuse a withdrawal or transfer when the Available Balance is not enough; any overdraft must be covered immediately with a deposit.",
+    "foreignTransactionFee": null,
+    "insurance": "Capital One, N.A., Member FDIC. Account balance insured up to the FDIC's allowable limits.",
+    "access": "70,000 fee-free Capital One and partner ATMs (Allpoint, MoneyPass and Capital One branded); Capital One Mobile app with mobile check deposit; free Add Cash in Store at participating retailers (age 13+); teen debit card.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Zelle for youths 13 and older with the adult's consent (up to $500 per day)",
+      "Parental controls and joint ownership"
+    ],
+    "graduation": "At 18 the teen can choose to open a 360 Checking account and transfer the balance; otherwise the MONEY Teen Checking account stays open with no fees.",
+    "reportsToBureaus": null,
+    "eligibility": "Kids as young as 6 can be joint account holders with a parent or legal guardian (required joint owner if the child is 12 or younger). Only one parent or legal guardian can open the account, and only one MONEY Teen Checking account is allowed per teen. Parent does not need a Capital One account stated; parents do not receive a debit card.",
+    "otherFees": [
+      "Cashier's check purchased at a Capital One location: $10.00",
+      "Out-of-network ATM owners may charge a fee (Capital One does not)"
+    ],
+    "restrictions": [
+      "Under 18: $500 per day limit on card purchases and withdrawals",
+      "Add Cash in Store, mobile payments and Zelle require age 13+"
+    ],
+    "highlights": [
+      "No monthly fees or minimums",
+      "Earns 0.10% APY on all balances",
+      "Available from age 6 with a parent joint owner",
+      "70,000 fee-free ATMs"
+    ],
+    "officialUrl": "https://www.capitalone.com/bank/checking-accounts/teen-checking-account/",
+    "sourceUrls": [
+      "https://www.capitalone.com/bank/checking-accounts/teen-checking-account/",
+      "https://www.capitalone.com/bank/disclosures/checking-accounts/teen-checking-account/"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best for kids under 13",
+      "why": "MONEY Teen Checking can be opened for children as young as 6 with a parent joint owner, charges no monthly fees, requires no minimum deposit and pays 0.10% APY on all balances.",
+      "goodFor": "Parents who want a no-fee joint account with a debit card for a child or teen.",
+      "watchOut": "Youths under 18 are limited to $500 per day in card purchases and withdrawals, and several features, including Zelle and cash deposits in stores, require age 13."
+    },
+    "confidence": "high",
+    "gaps": "APY read from the rendered page in the browser pane (static fetch showed 'NaN'). Foreign/cross-border transaction fee amount and an explicit overdraft-fee statement were not found in the disclosure text read."
+  },
+  {
+    "id": "bofa-advantage-safebalance-under-25",
+    "brand": "Bank of America",
+    "institution": "Bank of America, N.A.",
+    "product": "Bank of America Advantage SafeBalance Banking (student / under 25 terms)",
+    "type": "checking",
+    "category": "student",
+    "rate": {
+      "kind": "APY",
+      "conditions": null,
+      "value": "No interest"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$4.95 each month",
+    "monthlyFeeWaiver": "Waived each statement cycle when ONE applies: an account owner is under the age of 25 (fiduciary accounts do not qualify); OR a minimum daily balance of $500 or more; OR an owner is enrolled in BofA Rewards at the Preferred Plus tier or higher.",
+    "minimumDeposit": "$25 or more",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "No overdraft item fees. Account is set to Decline All (cannot be changed): transactions are declined or returned unpaid when they exceed the available balance. The balance can still go negative in limited cases (e.g., a tip added after authorization) without an overdraft fee.",
+    "foreignTransactionFee": null,
+    "insurance": "Bank of America, N.A. Member FDIC",
+    "access": "Bank of America financial centers and ATMs (no ATM fee); debit card; Online and Mobile Banking; Zelle; no paper checks.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Teens ages 16+ may apply as sole owner; teens under 16 may open with a parent co-owner at a financial center. Monthly fee waiver applies while an owner is under 25 (no student enrollment required).",
+    "otherFees": [
+      "Non-Bank of America ATM in the U.S.: $2.50 plus any operator fee (rising to $3.00 effective February 19, 2027)",
+      "Non-Bank of America ATM outside the U.S.: $5.00 plus any operator fee",
+      "Stop payment: $30.00 (waived for debit card or Bill Pay transactions)",
+      "Cashier's check: $15.00",
+      "Domestic wire: $15.00 incoming, $30.00 outgoing",
+      "Rush card replacement: $15.00",
+      "Non-Bank of America teller withdrawal: greater of $5.00 or 3% of the amount (maximum $10.00)"
+    ],
+    "restrictions": [
+      "Cannot write paper checks; any check written is returned unpaid",
+      "Adding an under-25 owner to an existing account may take 3 business days before the waiver applies",
+      "Fee waiver ends at age 25 unless another waiver is met"
+    ],
+    "highlights": [
+      "No monthly maintenance fee for owners under 25",
+      "No overdraft item fees",
+      "Teens 16+ can be sole owner",
+      "$25 minimum opening deposit"
+    ],
+    "officialUrl": "https://info.bankofamerica.com/en/student-banking/banking-accounts.html",
+    "sourceUrls": [
+      "https://info.bankofamerica.com/en/student-banking",
+      "https://info.bankofamerica.com/en/student-banking/banking-accounts.html",
+      "https://www.bankofamerica.com/salesservices/deposits/resources/safebalance-clarity-statement/"
+    ],
+    "asOf": "11/2026 (Clarity Statement 'current as of' date); checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for under-25s who want no overdraft fees",
+      "why": "The $4.95 monthly fee is waived while an account owner is under 25, and the account declines transactions rather than charging overdraft item fees. Teens 16 and older can open it as sole owner.",
+      "goodFor": "Students and young adults under 25 who want a checkless big-bank account with branch access.",
+      "watchOut": "No paper checks. Non-Bank of America ATMs cost $2.50 in the U.S., rising to $3.00 on February 19, 2027. From age 25 the fee applies without a $500 daily balance or qualifying rewards tier."
+    },
+    "confidence": "high",
+    "gaps": "International (foreign) transaction fee on debit purchases, ATM count and early direct deposit are not stated in the Clarity Statement or student pages read. The main bankofamerica.com product page requires a ZIP code and could not be read by fetch."
+  },
+  {
+    "id": "us-bank-smartly-checking-student",
+    "brand": "U.S. Bank",
+    "institution": "U.S. Bank National Association",
+    "product": "U.S. Bank Smartly Checking (young adult / student terms)",
+    "type": "checking",
+    "category": "student",
+    "rate": {
+      "kind": "APY",
+      "value": "0.001% APY",
+      "conditions": "0.001% APY on balances of $0-$24,999.99 and 0.005% APY on $25,000.00 or more, as shown on the product page; variable, shown effective as of 11/24/2025."
+    },
+    "rateTable": [
+      {
+        "label": "Balance $0-$24,999.99",
+        "value": "0.001% APY"
+      },
+      {
+        "label": "Balance $25,000.00 or more",
+        "value": "0.005% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$12",
+    "monthlyFeeWaiver": "Always waived for account owners ages 13-24 (Youth 13-17 and Young Adult 18-24 customer groups). Otherwise waived for the first 2 statement periods, then with one of: combined monthly direct deposits of $1,500+; average account balance of $1,500+; U.S. Bank Smartly Visa Signature Card; eligible small business checking; qualifying Smart Rewards tier; or age 65+/military groups.",
+    "minimumDeposit": "$25",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "Overdraft Paid Fee $36.00 per item of $5.01 or more, maximum three per day; no fee when the end-of-day Available Balance is overdrawn $50.00 or less. Overdraft Fee Forgiven: fees waived if the Available Balance is $0 or more at 11 p.m. ET on the review day with qualifying deposits. Overdraft Protection Transfer Fees are waived on Smartly Checking.",
+    "foreignTransactionFee": "International Processing Fee: 3% of transaction (U.S. dollars or international currency)",
+    "insurance": "Deposit products are offered by U.S. Bank National Association. Member FDIC.",
+    "access": "U.S. Bank branches; 4,000+ no-fee U.S. Bank ATMs; MoneyPass surcharge-free ATM network (a Non-U.S. Bank ATM Transaction Fee may still apply); mobile and online banking; mobile check deposit; Zelle.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "ATM transaction fees waived on the first four Non-U.S. Bank ATM transactions per statement period for ages 13-24",
+      "Wire transfer fees waived for the first two incoming wires per statement period (ages 18-24)",
+      "Complimentary Greenlight account when an eligible U.S. Bank checking account is the funding source"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Student page targets young adults and students ages 18-24. Ages 13-17 must open jointly with an adult, online or at a branch.",
+    "otherFees": [
+      "Non-U.S. Bank ATM transaction (international or domestic): $3.00, plus any ATM owner surcharge",
+      "Debit card cash advance fee: $2.00",
+      "Overdraft Protection Transfer Fee from a linked credit account: $12.50 (waived on Smartly Checking)"
+    ],
+    "restrictions": [
+      "There is no separately named U.S. Bank Student Checking; students use U.S. Bank Smartly Checking with age-based benefits",
+      "Age-based fee waiver ends after age 24",
+      "Mobile check deposits generally do not qualify for Overdraft Fee Forgiven"
+    ],
+    "highlights": [
+      "$12 monthly fee always waived for ages 13-24",
+      "First four non-U.S. Bank ATM transaction fees waived per statement period",
+      "No overdraft fee when overdrawn $50 or less",
+      "$25 minimum opening deposit"
+    ],
+    "officialUrl": "https://www.usbank.com/bank-accounts/checking-accounts/student-checking-account.html",
+    "sourceUrls": [
+      "https://www.usbank.com/bank-accounts/checking-accounts/student-checking-account.html",
+      "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
+      "https://www.usbank.com/dam/documents/pdf/deposits/consumer-pricing-information/deposit-products.pdf"
+    ],
+    "asOf": "Consumer Pricing Information effective August 10, 2026; checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for students wanting branches and ATM waivers",
+      "why": "U.S. Bank waives the $12 monthly fee on Smartly Checking for account owners ages 13 to 24 and waives its own fee on the first four non-U.S. Bank ATM transactions each statement period.",
+      "goodFor": "Students and young adults who live near U.S. Bank branches and want a full-service checking account.",
+      "watchOut": "Overdraft Paid Fees are $36.00 per item, up to three per day, when overdrawn more than $50. The age-based waiver ends after 24, and international transactions carry a 3% processing fee."
+    },
+    "confidence": "high",
+    "gaps": "U.S. Bank no longer markets a product named 'Student Checking'; the student URL promotes U.S. Bank Smartly Checking. Product page shows APYs 'effective as of 11/24/2025' with two tiers, while the August 10, 2026 pricing guide lists five interest tiers without rates, so the interest rate should be re-confirmed. Early direct deposit is not mentioned. Product availability is limited to U.S. Bank's service area (not verified here)."
+  }
+]

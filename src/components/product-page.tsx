@@ -1,11 +1,12 @@
 import { Link } from "@tanstack/react-router";
+import { Check, Minus } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
 import { EditorialByline } from "@/components/editorial-byline";
 import { ComparisonLink } from "@/components/comparison-page";
 import { EditorialDisclosure, ProductCard } from "@/components/product-comparison";
 import { RichText } from "@/components/rich-text";
 import type { FinancialProduct } from "@/data/product-types";
-import { displayName, featuredIn, isCardProduct, productPath, similarProducts } from "@/data/product-pages";
+import { KIND, displayName, featuredIn, institutionFor, isCardProduct, productKind, productPath, similarProducts } from "@/data/product-pages";
 import { PRODUCTS_CHECKED } from "@/data/products.generated";
 import { authorBySlug } from "@/data/site";
 import {
@@ -22,12 +23,32 @@ import {
 const TEAM = {
   card: { author: "priya-raman", reviewer: "elena-marsh", hub: "best-credit-cards", label: "Best Credit Cards" },
   bank: { author: "elena-marsh", reviewer: "priya-raman", hub: "best-banks", label: "Best Banks" },
+  loan: { author: "elena-marsh", reviewer: "daniel-okafor", hub: "best-loans", label: "Best Loans" },
 } as const;
 
 const UPDATED = "2026-11-19";
 
 function productFaqs(p: FinancialProduct) {
   const card = isCardProduct(p);
+  if (productKind(p) === "loan") {
+    return [
+      {
+        q: `What APR does ${displayName(p)} charge?`,
+        a: `${p.institution} lists ${p.rate.value}${p.rate.conditions ? ` (${p.rate.conditions})` : ""}, as of ${p.asOf}. Your rate depends on your credit, term and loan details — confirm on the official page.`,
+      },
+      {
+        q: `How much can I borrow with ${displayName(p)}?`,
+        a: `Loan amount: ${p.loanAmount ?? "not stated by the lender"}. Terms: ${p.loanTerms ?? "not stated by the lender"}.`,
+      },
+      {
+        q: `Does ${displayName(p)} charge an origination fee?`,
+        a: `Origination fee: ${p.originationFee ?? "not stated by the lender"}.`,
+      },
+      ...(p.creditRequirement
+        ? [{ q: `What credit do you need for ${displayName(p)}?`, a: `${p.institution} states: ${p.creditRequirement}.` }]
+        : []),
+    ];
+  }
   return [
     {
       q: card ? `What is the APR on the ${displayName(p)}?` : `What is the APY on the ${displayName(p)}?`,
@@ -47,7 +68,9 @@ function productFaqs(p: FinancialProduct) {
 
 export function productHead(p: FinancialProduct) {
   const card = isCardProduct(p);
-  const team = card ? TEAM.card : TEAM.bank;
+  const kind = productKind(p);
+  const loan = kind === "loan";
+  const team = TEAM[kind];
   const path = productPath(p);
   const name = displayName(p);
   const title = fitTitle(
@@ -57,7 +80,11 @@ export function productHead(p: FinancialProduct) {
     name,
   );
   const description = `${displayName(p)}: ${p.rate.kind} ${p.rate.value}, ${
-    card ? `annual fee ${p.annualFee ?? "not stated"}` : `monthly fee ${p.monthlyFee ?? "not stated"}`
+    loan
+      ? `amounts ${p.loanAmount ?? "not stated"}`
+      : card
+        ? `annual fee ${p.annualFee ?? "not stated"}`
+        : `monthly fee ${p.monthlyFee ?? "not stated"}`
   }. Conditions, fees, eligibility and who it suits.`.slice(0, 158);
   const reviewer = authorBySlug(team.reviewer);
   return {
@@ -80,7 +107,7 @@ export function productHead(p: FinancialProduct) {
           ...(reviewer ? { reviewedBy: authorPersonSchema(reviewer) } : {}),
           publisher: organizationRef,
           about: {
-            "@type": card ? "CreditCard" : "BankAccount",
+            "@type": loan ? "LoanOrCredit" : card ? "CreditCard" : "BankAccount",
             name: p.product,
             provider: { "@type": "BankOrCreditUnion", name: p.institution },
             url: p.officialUrl,
@@ -99,9 +126,14 @@ export function productHead(p: FinancialProduct) {
 
 export function ProductPageView({ product }: { product: FinancialProduct }) {
   const card = isCardProduct(product);
-  const team = card ? TEAM.card : TEAM.bank;
+  const kind = productKind(product);
+  const loan = kind === "loan";
+  const team = TEAM[kind];
+  const pros = product.highlights.slice(0, 6);
+  const cons = product.restrictions.slice(0, 5);
   const features = featuredIn(product.id);
-  const primary = features[0]?.pick;
+  const primary = features[0]?.pick ?? (product.editorial ? { productId: product.id, ...product.editorial } : undefined);
+  const institution = institutionFor(product);
   const similar = similarProducts(product);
   const faqs = productFaqs(product);
 
@@ -117,10 +149,22 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
             {team.label}
           </ComparisonLink>
           <span className="px-2">/</span>
+          <a href={`${KIND[kind].base}/`} className="hover:text-foreground">
+            All {KIND[kind].plural}
+          </a>
+          <span className="px-2">/</span>
           <span className="text-foreground">{displayName(product)}</span>
         </nav>
 
-        <p className="mt-4 text-sm font-medium text-accent-foreground">{product.institution}</p>
+        <p className="mt-4 text-sm font-medium text-accent-foreground">
+          {institution ? (
+            <a href={`/institutions/${institution.slug}/`} className="hover:underline">
+              {product.institution}
+            </a>
+          ) : (
+            product.institution
+          )}
+        </p>
         <h1 className="mt-1 text-4xl">{displayName(product)}</h1>
         {primary ? (
           <p className="mt-3 text-lg text-muted-foreground">
@@ -131,10 +175,16 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
         <dl className="mt-6 grid gap-3 sm:grid-cols-3">
           {[
             [product.rate.kind, product.rate.value],
-            card ? ["Annual fee", product.annualFee ?? "Not stated"] : ["Monthly fee", product.monthlyFee ?? "Not stated"],
-            card
-              ? ["Foreign transaction fee", product.foreignTransactionFee ?? "Not stated"]
-              : ["Minimum deposit", product.minimumDeposit ?? "Not stated"],
+            loan
+              ? ["Loan amount", product.loanAmount ?? "Not stated"]
+              : card
+                ? ["Annual fee", product.annualFee ?? "Not stated"]
+                : ["Monthly fee", product.monthlyFee ?? "Not stated"],
+            loan
+              ? ["Origination fee", product.originationFee ?? "Not stated"]
+              : card
+                ? ["Foreign transaction fee", product.foreignTransactionFee ?? "Not stated"]
+                : ["Minimum deposit", product.minimumDeposit ?? "Not stated"],
           ].map(([k, v]) => (
             <div key={k} className="rounded-xl border border-border p-4">
               <dt className="text-xs text-muted-foreground">{k}</dt>
@@ -150,6 +200,41 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
           <div className="mt-8">
             <ProductCard pick={primary} product={product} variant="page" />
           </div>
+        ) : null}
+
+        {pros.length || cons.length ? (
+          <section className="mt-10" aria-labelledby="pros-cons">
+            <h2 id="pros-cons" className="font-display text-2xl">
+              Pros and cons
+            </h2>
+            <div className="mt-4 grid gap-4 md:grid-cols-2">
+              <div className="rounded-xl border border-border p-5">
+                <h3 className="text-sm font-semibold uppercase tracking-wide text-accent-foreground">Pros</h3>
+                <ul className="mt-2 grid gap-2 text-sm">
+                  {pros.map((x) => (
+                    <li key={x} className="flex gap-2">
+                      <Check className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
+                      <span>{x}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="rounded-xl border border-border p-5">
+                <h3 className="text-sm font-semibold uppercase tracking-wide text-foreground">Cons</h3>
+                <ul className="mt-2 grid gap-2 text-sm">
+                  {(cons.length ? cons : primary ? [primary.watchOut] : []).map((x) => (
+                    <li key={x} className="flex gap-2">
+                      <Minus className="mt-0.5 size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+                      <span>{x}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+            <p className="mt-2 text-xs text-muted-foreground">
+              Based only on terms {product.institution} publishes; not a rating and not a recommendation to apply.
+            </p>
+          </section>
         ) : null}
 
         {features.length ? (
@@ -194,7 +279,7 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
         {similar.length ? (
           <section className="mt-10" aria-labelledby="similar">
             <h2 id="similar" className="font-display text-2xl">
-              Compare with similar {card ? "cards" : "accounts"}
+              Compare with similar {KIND[kind].noun}s
             </h2>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2">
               {similar.map((s) => (

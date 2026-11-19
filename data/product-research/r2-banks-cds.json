@@ -1,0 +1,1238 @@
+[
+  {
+    "id": "marcus-high-yield-cd",
+    "brand": "Marcus",
+    "institution": "Goldman Sachs Bank USA",
+    "product": "Marcus High-Yield CD",
+    "type": "cd",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "4.50% APY (12-month)",
+      "conditions": "Fixed rate; $500 minimum to open and to earn stated APY. APY may change before the CD is opened and funded. Maximum balance limits apply."
+    },
+    "rateTable": [
+      {
+        "label": "6-month",
+        "value": "4.00% APY"
+      },
+      {
+        "label": "9-month",
+        "value": "4.30% APY"
+      },
+      {
+        "label": "12-month",
+        "value": "4.50% APY"
+      },
+      {
+        "label": "18-month",
+        "value": "4.60% APY"
+      },
+      {
+        "label": "2-year",
+        "value": "4.60% APY"
+      },
+      {
+        "label": "3-year",
+        "value": "4.60% APY"
+      },
+      {
+        "label": "4-year",
+        "value": "4.60% APY"
+      },
+      {
+        "label": "5-year",
+        "value": "4.60% APY"
+      },
+      {
+        "label": "6-year",
+        "value": "4.60% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$500",
+    "minimumBalanceForRate": "$500",
+    "earlyWithdrawalPenalty": "Terms of 1 year or less: 90 days interest on the original principal balance. More than 1 year to 5 years: 180 days interest. More than 5 years: 270 days interest. Calculated at the interest rate in effect for the CD.",
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Goldman Sachs Bank USA, Salt Lake City Branch. Member FDIC.",
+    "access": "Online and Marcus app; no branches. Contact center 24/7.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "10-Day CD Rate Guarantee: if the rate for the selected term rises within 10 days of opening (funded with at least $500), the higher rate applies automatically",
+      "30-day funding window: additional deposits allowed within 30 days of account opening",
+      "Online CD Maturity Center to set maturity instructions up to one year before maturity"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "No deposits after the 30-day initial funding period",
+      "10-day grace period after maturity; if no action is taken the CD automatically renews for another term",
+      "Cannot convert to a No-Penalty CD or Rate Bump CD at maturity (must close and open a new CD)",
+      "Maximum balance limits apply"
+    ],
+    "highlights": [
+      "Nine terms from 6 months to 6 years",
+      "10-Day CD Rate Guarantee",
+      "$500 minimum deposit",
+      "18-month through 6-year terms all pay 4.60% APY"
+    ],
+    "officialUrl": "https://www.marcus.com/us/en/savings/high-yield-cds",
+    "sourceUrls": [
+      "https://www.marcus.com/us/en/savings/high-yield-cds",
+      "https://www.marcus.com/us/en/savings/cd-info-guide"
+    ],
+    "asOf": "November 19, 2026",
+    "editorial": {
+      "bestFor": "Best for a wide range of terms",
+      "why": "Nine terms from 6 months to 6 years, with 4.50% APY at 12 months and 4.60% APY from 18 months up. A 10-day guarantee gives the higher rate if the term's rate rises after opening.",
+      "goodFor": "Savers with at least $500 who want a fixed rate and may add funds during the first 30 days.",
+      "watchOut": "Early withdrawal costs 90, 180 or 270 days of interest on the original principal, depending on term. The CD renews automatically if you do nothing within the 10-day grace period."
+    },
+    "confidence": "high",
+    "gaps": "Specific maximum balance limit not stated on the pages read. Official pages block automated fetching; read in the browser pane."
+  },
+  {
+    "id": "marcus-no-penalty-cd",
+    "brand": "Marcus",
+    "institution": "Goldman Sachs Bank USA",
+    "product": "Marcus No-Penalty CD",
+    "type": "cd",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "3.80% APY (13-month)",
+      "conditions": "Closest term to 1 year is 13-month at 3.80% APY; the 11-month term pays 4.00% APY. Fixed rate; $500 minimum to earn stated APY. APY may change before the CD is opened and funded."
+    },
+    "rateTable": [
+      {
+        "label": "7-month No-Penalty CD",
+        "value": "3.75% APY"
+      },
+      {
+        "label": "11-month No-Penalty CD",
+        "value": "4.00% APY"
+      },
+      {
+        "label": "13-month No-Penalty CD",
+        "value": "3.80% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$500",
+    "minimumBalanceForRate": "$500",
+    "earlyWithdrawalPenalty": "None. Full balance, including interest earned, can be withdrawn without penalty beginning 7 days after funding. Must withdraw the full balance (no partial withdrawals).",
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Goldman Sachs Bank USA, Salt Lake City Branch. Member FDIC.",
+    "access": "Online and Marcus app; no branches. Contact center 24/7.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "10-Day CD Rate Guarantee",
+      "Keep all interest earned even with early withdrawal"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "No withdrawals during the first 6 days after funding",
+      "Must withdraw the full balance; partial withdrawals not allowed",
+      "Cannot add money once the minimum balance is reached",
+      "Maximum balance limits apply"
+    ],
+    "highlights": [
+      "$0 early withdrawal penalty starting 7 days after funding",
+      "Three terms: 7, 11 and 13 months",
+      "10-Day CD Rate Guarantee",
+      "$500 minimum deposit"
+    ],
+    "officialUrl": "https://www.marcus.com/us/en/savings/no-penalty-cds",
+    "sourceUrls": [
+      "https://www.marcus.com/us/en/savings/no-penalty-cds",
+      "https://www.marcus.com/us/en/savings/cd-info-guide"
+    ],
+    "asOf": "November 19, 2026",
+    "editorial": {
+      "bestFor": "Best for penalty-free access with term choice",
+      "why": "Three no-penalty terms (7, 11 and 13 months) at 3.75% to 4.00% APY. The full balance and interest can be withdrawn without penalty starting 7 days after funding.",
+      "goodFor": "Savers who want a fixed rate but may need the whole balance back before maturity.",
+      "watchOut": "Withdrawals must be for the full balance, and none are allowed in the first 6 days. You cannot add money after the initial funding. $500 minimum."
+    },
+    "confidence": "high",
+    "gaps": "Grace period and renewal wording at maturity were read for Marcus CDs generally (10-day grace, automatic renewal), not separately for the No-Penalty CD."
+  },
+  {
+    "id": "ally-high-yield-cd",
+    "brand": "Ally",
+    "institution": "Ally Bank",
+    "product": "Ally Bank High Yield Certificate of Deposit (CD)",
+    "type": "cd",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "4.50% APY (12-month)",
+      "conditions": "Fixed for the term; subject to change upon renewal. No minimum deposit to open. APY is based on the opening deposit amount."
+    },
+    "rateTable": [
+      {
+        "label": "3-month",
+        "value": "2.90% APY"
+      },
+      {
+        "label": "6-month",
+        "value": "4.00% APY"
+      },
+      {
+        "label": "9-month",
+        "value": "4.15% APY"
+      },
+      {
+        "label": "12-month",
+        "value": "4.50% APY"
+      },
+      {
+        "label": "18-month",
+        "value": "4.50% APY"
+      },
+      {
+        "label": "3-year",
+        "value": "4.25% APY"
+      },
+      {
+        "label": "5-year",
+        "value": "4.50% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly maintenance fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$0 (no minimum deposit to open)",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": "Days' loss of interest by term: less than 3 months: 30 days; 3-24 months: 60 days; 25-36 months: 90 days; 37-48 months: 120 days; 49 months or longer: 150 days. Partial withdrawals aren't allowed.",
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Ally Bank, Member FDIC. Deposits insured by the FDIC up to the maximum allowed by law.",
+    "access": "Online and Ally Mobile app; no branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Ally Ten Day Best Rate Guarantee",
+      "Loyalty Reward on renewal (currently 0.05%) when renewing into any Ally CD",
+      "Interest compounded daily"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "Partial withdrawals not allowed",
+      "No additional deposits until maturity",
+      "10-day grace period starting on the maturity date; CD then automatically renews into the same term"
+    ],
+    "highlights": [
+      "No minimum deposit",
+      "Early withdrawal penalty of 60 days of interest on terms of 3 to 24 months",
+      "Ten Day Best Rate Guarantee",
+      "0.05% Loyalty Reward on renewal (current amount)"
+    ],
+    "officialUrl": "https://www.ally.com/bank/high-yield-cd/",
+    "sourceUrls": [
+      "https://www.ally.com/bank/high-yield-cd/",
+      "https://www.ally.com/bank/cd-rates/"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best for low early-withdrawal penalties",
+      "why": "No minimum deposit and 4.50% APY on the 12-month, 18-month and 5-year terms. The early withdrawal penalty is 60 days of interest on terms of 3 to 24 months and 150 days on terms of 49 months or longer.",
+      "goodFor": "Savers of any balance who want a fixed rate with a comparatively small penalty for leaving early.",
+      "watchOut": "The 3-month term pays 2.90% APY. Partial withdrawals are not allowed and you cannot add funds until maturity. The CD renews automatically after the 10-day grace period."
+    },
+    "confidence": "high",
+    "gaps": "Exact mechanics of the Ten Day Best Rate Guarantee were not spelled out on the pages read. Rates were read term by term from the product page selector in the browser; an automated fetch of the cd-rates summary page showed only a single 'High Yield CD 2.9%' figure, which matches the 3-month term."
+  },
+  {
+    "id": "ally-no-penalty-cd",
+    "brand": "Ally",
+    "institution": "Ally Bank",
+    "product": "Ally Bank No-Penalty Certificate of Deposit (CD)",
+    "type": "cd",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "2.90% APY (11-month)",
+      "conditions": "Only an 11-month term is offered. Fixed for the term; subject to change upon renewal. No minimum deposit to open."
+    },
+    "rateTable": [
+      {
+        "label": "11-month No Penalty CD",
+        "value": "2.90% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly maintenance fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$0 (no minimum deposit to open)",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": "None. Full balance and interest can be withdrawn any time after the first 6 days following the date the account was funded.",
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Ally Bank, Member FDIC. Deposits insured by the FDIC up to the maximum allowed by law.",
+    "access": "Online and Ally Mobile app; no branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Ally Ten Day Best Rate Guarantee",
+      "Loyalty Reward on renewal (currently 0.05%)",
+      "Interest compounded daily"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "No withdrawals during the first 6 days after funding",
+      "Withdrawal is of the full balance",
+      "Automatic renewal at maturity"
+    ],
+    "highlights": [
+      "No early withdrawal penalty after the first 6 days",
+      "No minimum deposit",
+      "No monthly maintenance fees"
+    ],
+    "officialUrl": "https://www.ally.com/bank/no-penalty-cd/",
+    "sourceUrls": [
+      "https://www.ally.com/bank/no-penalty-cd/",
+      "https://www.ally.com/bank/cd-rates/"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best no-penalty CD with no minimum",
+      "why": "An 11-month CD with no minimum deposit that lets you withdraw the full balance and interest without penalty any time after the first 6 days following funding.",
+      "goodFor": "Savers with small balances who want a fixed rate and an exit without penalty.",
+      "watchOut": "At 2.90% APY it pays less than Ally's 6- to 12-month High Yield CDs (4.00% to 4.50% APY). Only one term is offered and withdrawals are of the full balance."
+    },
+    "confidence": "high",
+    "gaps": "Grace period for this product not read separately (Ally states a 10-day grace period for its CDs on the High Yield CD page)."
+  },
+  {
+    "id": "capital-one-360-cd",
+    "brand": "Capital One",
+    "institution": "Capital One, N.A.",
+    "product": "360 CD",
+    "type": "cd",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "4.45% APY (12-month)",
+      "conditions": "Rate is fixed upon opening and stays fixed until maturity. No minimum deposit. APY applies to the entire balance."
+    },
+    "rateTable": [
+      {
+        "label": "6-month",
+        "value": "3.30% APY"
+      },
+      {
+        "label": "9-month",
+        "value": "3.75% APY"
+      },
+      {
+        "label": "12-month",
+        "value": "4.45% APY"
+      },
+      {
+        "label": "18-month",
+        "value": "3.60% APY"
+      },
+      {
+        "label": "24-month",
+        "value": "3.50% APY"
+      },
+      {
+        "label": "30-month",
+        "value": "3.50% APY"
+      },
+      {
+        "label": "36-month",
+        "value": "3.50% APY"
+      },
+      {
+        "label": "48-month",
+        "value": "3.50% APY"
+      },
+      {
+        "label": "60-month",
+        "value": "3.60% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly cycle service charge)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$0 (no minimum balance required to open or maintain)",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": "Terms of 12 months or less: 3 months of interest. Terms longer than 12 months: 6 months of interest. Partial withdrawals are not allowed during the term. Penalty also applies to withdrawals made after the 10-day grace period.",
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Capital One, N.A., Member FDIC. FDIC-insured up to allowable limits.",
+    "access": "Online and Capital One Mobile app; Capital One branches and Cafes (Cafes do not provide the same services as branches).",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Interest can be paid out monthly, annually or at end of term",
+      "Interest accrues daily, compounds and credits monthly"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "Partial withdrawals not allowed during the term",
+      "10-day grace period after maturity; if no option is chosen the CD renews for the same term at the rate in effect on the maturity date",
+      "Capital One and Discover deposit accounts opened on or after May 18, 2025 are combined for FDIC coverage"
+    ],
+    "highlights": [
+      "No minimum deposit",
+      "Nine terms from 6 to 60 months",
+      "4.45% APY on the 12-month term",
+      "Flexible interest payout options"
+    ],
+    "officialUrl": "https://www.capitalone.com/bank/cds/online-cds/",
+    "sourceUrls": [
+      "https://www.capitalone.com/bank/cds/online-cds/"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best for a no-minimum 12-month CD",
+      "why": "The 12-month term pays 4.45% APY with no minimum deposit and no monthly fee. Nine terms run from 6 to 60 months, and interest can be paid out monthly, annually or at maturity.",
+      "goodFor": "Savers focused on a one-year term who want to start with any amount.",
+      "watchOut": "Terms other than 12 months pay 3.30% to 3.75% APY. Early withdrawal costs 3 months of interest (terms up to 12 months) or 6 months (longer terms); partial withdrawals are not allowed."
+    },
+    "confidence": "high",
+    "gaps": "Early withdrawal penalty and maturity details were read from the page FAQ via automated fetch; the linked 360 CD account disclosures were not opened separately."
+  },
+  {
+    "id": "synchrony-cd",
+    "brand": "Synchrony",
+    "institution": "Synchrony Bank",
+    "product": "Synchrony Bank Certificate of Deposit (CD)",
+    "type": "cd",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "4.40% APY (12-month)",
+      "conditions": "Fixed rate; no minimum deposit. Offers apply to personal non-IRA accounts only. APYs subject to change at any time without notice."
+    },
+    "rateTable": [
+      {
+        "label": "3-month",
+        "value": "0.25% APY"
+      },
+      {
+        "label": "6-month",
+        "value": "4.20% APY"
+      },
+      {
+        "label": "9-month",
+        "value": "4.30% APY"
+      },
+      {
+        "label": "11-month No-Penalty CD",
+        "value": "0.25% APY"
+      },
+      {
+        "label": "12-month",
+        "value": "4.40% APY"
+      },
+      {
+        "label": "13-month",
+        "value": "4.40% APY"
+      },
+      {
+        "label": "14-month",
+        "value": "4.40% APY"
+      },
+      {
+        "label": "15-month",
+        "value": "4.60% APY"
+      },
+      {
+        "label": "16-month",
+        "value": "4.40% APY"
+      },
+      {
+        "label": "18-month",
+        "value": "4.50% APY"
+      },
+      {
+        "label": "19-month",
+        "value": "4.50% APY"
+      },
+      {
+        "label": "24-month",
+        "value": "4.70% APY"
+      },
+      {
+        "label": "24-month Bump-Up CD",
+        "value": "3.30% APY"
+      },
+      {
+        "label": "36-month",
+        "value": "4.75% APY"
+      },
+      {
+        "label": "48-month",
+        "value": "4.75% APY"
+      },
+      {
+        "label": "60-month",
+        "value": "4.80% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$0 (no minimum deposit)",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": "Terms of 12 months or less: 90 days of simple interest at the current rate. More than 12 months but less than 48 months: 180 days of simple interest. 48 months or more: 365 days of simple interest. Assessed on withdrawals of principal before maturity; interest paid during the current term can be withdrawn without penalty. No-Penalty CD: no withdrawals in the first 6 days after funding; after that only withdrawal of the entire balance is allowed.",
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Synchrony Bank, Member FDIC. Insured up to $250,000 per depositor, per insured bank, for each ownership category.",
+    "access": "Online and mobile app; no branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Bump-Up CD (24-month): one rate increase may be requested during the term if the Bump-Up CD rate rises",
+      "No-Penalty CD (11-month) available"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "No additional deposits during the term; allowed during the 10-day grace period after maturity",
+      "If the CD rolls over at maturity it earns the rate in effect at that time for that CD type",
+      "Published rates apply to personal non-IRA accounts only"
+    ],
+    "highlights": [
+      "No minimum deposit",
+      "Sixteen published terms from 3 to 60 months",
+      "4.80% APY on the 60-month term",
+      "Interest can be withdrawn without penalty"
+    ],
+    "officialUrl": "https://www.synchrony.com/banking/products/cd",
+    "sourceUrls": [
+      "https://www.synchrony.com/banking/products/cd",
+      "https://www.synchrony.com/banking/products/ratesandterms"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best for many term choices, no minimum",
+      "why": "No minimum deposit and standard terms from 3 to 60 months, with 4.40% APY at 12 months, 4.60% at 15 months and 4.80% at 60 months. Interest paid during the term can be withdrawn without penalty.",
+      "goodFor": "Savers who want to match an unusual term length, including 13-, 14-, 15-, 16- and 19-month options.",
+      "watchOut": "The 3-month CD and the 11-month No-Penalty CD pay 0.25% APY, and the 24-month Bump-Up CD pays 3.30%. Early withdrawal of principal costs 90, 180 or 365 days of simple interest."
+    },
+    "confidence": "high",
+    "gaps": "A rate-guarantee window at opening is not mentioned on the pages read. Automatic renewal is implied ('if your CD rolls over') but the full renewal rules in the Account Agreement PDF were not read. No-Penalty CD is listed inside this object's rateTable rather than as a separate object because it has no separate product page and pays 0.25% APY."
+  },
+  {
+    "id": "barclays-online-cd",
+    "brand": "Barclays",
+    "institution": "Barclays Bank Delaware",
+    "product": "Barclays Online CD",
+    "type": "cd",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "4.50% APY (12-month)",
+      "conditions": "Fixed rate. No minimum opening balance or deposit. Rates may change at any time without prior notice before the account is opened."
+    },
+    "rateTable": [
+      {
+        "label": "6-month",
+        "value": "4.00% APY"
+      },
+      {
+        "label": "9-month",
+        "value": "4.00% APY"
+      },
+      {
+        "label": "12-month",
+        "value": "4.50% APY"
+      },
+      {
+        "label": "18-month",
+        "value": "4.50% APY"
+      },
+      {
+        "label": "24-month",
+        "value": "4.75% APY"
+      },
+      {
+        "label": "36-month",
+        "value": "4.50% APY"
+      },
+      {
+        "label": "48-month",
+        "value": "4.50% APY"
+      },
+      {
+        "label": "60-month",
+        "value": "4.75% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly maintenance fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$0 (no minimum opening balance or deposit required)",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": "Terms of 24 months or less: 90 days simple interest on the amount withdrawn subject to penalty. Terms of more than 24 months: 180 days simple interest. If the penalty is greater than interest earned or paid, the difference is deducted from principal.",
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Barclays Bank Delaware, Member FDIC. Deposits insured by the FDIC up to the maximum allowed by law.",
+    "access": "Online and mobile app; no branches. Phone support 8 am-8 pm ET, seven days a week.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Interest compounded daily and credited monthly",
+      "Monthly interest disbursements available"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "Funding must occur within 14 days of account opening to maintain the account",
+      "14-day grace period beginning on the maturity date; withdrawal requests during the grace period must be made in writing or by phone",
+      "Automatically renews at the rate and APY in effect on the maturity date unless you choose otherwise"
+    ],
+    "highlights": [
+      "No minimum deposit",
+      "4.75% APY on 24-month and 60-month terms",
+      "90-day interest penalty on terms up to 24 months",
+      "14-day grace period at maturity"
+    ],
+    "officialUrl": "https://banking.us.barclays/online-cds.html",
+    "sourceUrls": [
+      "https://banking.us.barclays/online-cds.html",
+      "https://banking.us.barclays/"
+    ],
+    "asOf": "10/07/2026",
+    "editorial": {
+      "bestFor": "Best for a 24-month CD with small penalty",
+      "why": "The 24-month term pays 4.75% APY with no minimum deposit, and the early withdrawal penalty on terms of 24 months or less is 90 days of simple interest. The grace period at maturity is 14 days.",
+      "goodFor": "Savers with any balance looking at one- to two-year terms.",
+      "watchOut": "The account must be funded within 14 days of opening. Terms over 24 months carry a 180-day interest penalty, which can be taken from principal if it exceeds interest earned."
+    },
+    "confidence": "high",
+    "gaps": "The site moved from banking.barclaysus.com to banking.us.barclays (old URL redirects to the new home page). Rates page is dated 10/07/2026. No rate-guarantee window stated."
+  },
+  {
+    "id": "bread-savings-cd",
+    "brand": "Bread Savings",
+    "institution": null,
+    "product": "Bread Savings Certificates of Deposit",
+    "type": "cd",
+    "category": "online",
+    "rate": null,
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [],
+    "officialUrl": "https://savings.breadfinancial.com/products/certificates-of-deposit",
+    "sourceUrls": [],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Not verified",
+      "why": "Rates, terms and fees could not be read from the official site during this check, so no facts are reported for this product.",
+      "goodFor": "Not assessed.",
+      "watchOut": "All figures must be confirmed on the official Bread Savings site before publishing."
+    },
+    "confidence": "low",
+    "gaps": "Could not verify anything. breadfinancial.com, savings.breadfinancial.com, opensavings.breadfinancial.com and breadsavings.com all failed DNS resolution in automated fetch and the browser pane refused/failed navigation on 2026-11-19. All rate, minimum deposit, penalty, grace period, insurance and issuer fields are null. The officialUrl is the address returned by a web search and was not opened. Do not publish without a manual check."
+  },
+  {
+    "id": "cit-bank-term-cd",
+    "brand": "CIT Bank",
+    "institution": "CIT Bank, a division of First-Citizens Bank & Trust Company",
+    "product": "CIT Bank Term CDs",
+    "type": "cd",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "4.00% APY (1-year)",
+      "conditions": "Fixed rate; $1,000 minimum opening deposit."
+    },
+    "rateTable": [
+      {
+        "label": "6-month",
+        "value": "3.75% APY"
+      },
+      {
+        "label": "1-year",
+        "value": "4.00% APY"
+      },
+      {
+        "label": "13-month",
+        "value": "3.25% APY"
+      },
+      {
+        "label": "18-month",
+        "value": "2.75% APY"
+      },
+      {
+        "label": "2-year",
+        "value": "0.40% APY"
+      },
+      {
+        "label": "3-year",
+        "value": "0.40% APY"
+      },
+      {
+        "label": "4-year",
+        "value": "0.50% APY"
+      },
+      {
+        "label": "5-year",
+        "value": "0.50% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no account opening or maintenance fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$1,000",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": "Terms up to 1 year: 3 months' simple interest on the amount withdrawn. More than 1 year up to 3 years: 6 months' simple interest. More than 3 years: 12 months' simple interest.",
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "First-Citizens Bank & Trust Company, Member FDIC; insured up to $250,000 per depositor, for each account ownership category. Deposits at CIT Bank and other First Citizens divisions are combined, not separately insured.",
+    "access": "Online banking and CIT Bank mobile app; no CIT Bank branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Daily compounding interest",
+      "Beneficiaries can be managed online or in the app"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "10-calendar-day grace period beginning on the maturity date",
+      "Automatically renews for the same term at the rate then in effect, except the 13-month CD renews as a 1-Year Term CD and the 18-month CD renews as a 2-Year Term CD",
+      "Jumbo CDs ($100,000+) are a separate product; RampUp CDs are not available for new accounts"
+    ],
+    "highlights": [
+      "4.00% APY on the 1-year term",
+      "3.75% APY on the 6-month term",
+      "No opening or maintenance fees",
+      "Daily compounding"
+    ],
+    "officialUrl": "https://www.cit.com/cit-bank/bank/cds/term-cds",
+    "sourceUrls": [
+      "https://www.cit.com/cit-bank/bank/cds/term-cds",
+      "https://www.cit.com/cit-bank/bank/cds",
+      "https://www.cit.com/cit-bank/resources/faqs",
+      "https://www.cit.com/cit-bank/resources/products-and-rates"
+    ],
+    "asOf": "July 1, 2026",
+    "editorial": {
+      "bestFor": "Best for short terms only",
+      "why": "The 6-month and 1-year terms pay 3.75% and 4.00% APY with daily compounding and no opening or maintenance fees. A 10-day grace period applies at maturity.",
+      "goodFor": "Savers with at least $1,000 who want a 6-month or 1-year CD.",
+      "watchOut": "Terms of 2 to 5 years pay only 0.40% to 0.50% APY. The 13-month and 18-month CDs renew into 1-year and 2-year CDs. Early withdrawal costs 3, 6 or 12 months of simple interest."
+    },
+    "confidence": "medium",
+    "gaps": "The official page states APYs are 'accurate as of July 1, 2026', more than four months before the check date (2026-11-19); the figures are what the live page displayed. Old URL /cit-bank/cds/term-cds now lives at /cit-bank/bank/cds/term-cds. No rate-guarantee window stated."
+  },
+  {
+    "id": "cit-bank-no-penalty-cd",
+    "brand": "CIT Bank",
+    "institution": "CIT Bank, a division of First-Citizens Bank & Trust Company",
+    "product": "CIT Bank No-Penalty, 11-Month CD",
+    "type": "cd",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "3.90% APY (11-month)",
+      "conditions": "Fixed rate; $1,000 minimum opening deposit. Only an 11-month term is offered."
+    },
+    "rateTable": [
+      {
+        "label": "11-month No-Penalty CD",
+        "value": "3.90% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no opening or maintenance fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$1,000",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": "None. Total balance and interest earned can be withdrawn without penalty beginning 7 days after funds have been received. No withdrawals are permitted during the first 6 days following the receipt of funds.",
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "First-Citizens Bank & Trust Company, Member FDIC; insured up to $250,000 per depositor, for each account ownership category. Deposits at CIT Bank and other First Citizens divisions are combined, not separately insured.",
+    "access": "Online banking and CIT Bank mobile app; no CIT Bank branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Daily compounding interest"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "No withdrawals during the first 6 days after funding",
+      "Penalty-free withdrawal is of the total balance",
+      "10-calendar-day grace period at maturity; CIT Bank CDs renew automatically for the same term at the rate then in effect"
+    ],
+    "highlights": [
+      "No penalty for withdrawing the full balance after 7 days",
+      "3.90% APY fixed for 11 months",
+      "No opening or maintenance fees"
+    ],
+    "officialUrl": "https://www.cit.com/cit-bank/bank/cds/no-penalty-cd",
+    "sourceUrls": [
+      "https://www.cit.com/cit-bank/bank/cds/no-penalty-cd",
+      "https://www.cit.com/cit-bank/resources/faqs"
+    ],
+    "asOf": "July 1, 2026",
+    "editorial": {
+      "bestFor": "Best for a higher-rate no-penalty CD",
+      "why": "An 11-month CD at 3.90% APY that allows withdrawal of the total balance and interest without penalty beginning 7 days after funding. No opening or maintenance fees.",
+      "goodFor": "Savers with at least $1,000 who want a fixed rate with a penalty-free exit.",
+      "watchOut": "$1,000 minimum deposit. No withdrawals in the first 6 days, and the penalty-free withdrawal is of the total balance. The page's APY is dated July 1, 2026."
+    },
+    "confidence": "medium",
+    "gaps": "The official page states the APY is 'accurate as of July 1, 2026', more than four months before the check date (2026-11-19). Renewal and grace-period rules taken from CIT Bank's general CD FAQs."
+  },
+  {
+    "id": "american-express-cd",
+    "brand": "American Express",
+    "institution": "American Express National Bank",
+    "product": "American Express Certificate of Deposit (CD)",
+    "type": "cd",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "3.75% APY (12-month)",
+      "conditions": "Fixed rate: the higher of the rate at application submission or the rate offered when the CD is funded. No minimum balance. Highest advertised APY is 4.50% on the 10-, 22- and 60-month terms."
+    },
+    "rateTable": [
+      {
+        "label": "10-month",
+        "value": "4.50% APY"
+      },
+      {
+        "label": "11-month",
+        "value": "3.75% APY"
+      },
+      {
+        "label": "12-month",
+        "value": "3.75% APY"
+      },
+      {
+        "label": "14-month",
+        "value": "3.75% APY"
+      },
+      {
+        "label": "18-month",
+        "value": "3.75% APY"
+      },
+      {
+        "label": "22-month",
+        "value": "4.50% APY"
+      },
+      {
+        "label": "24-month",
+        "value": "3.75% APY"
+      },
+      {
+        "label": "36-month",
+        "value": "3.75% APY"
+      },
+      {
+        "label": "48-month",
+        "value": "3.75% APY"
+      },
+      {
+        "label": "60-month",
+        "value": "4.50% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$0 (no minimum balance required to open)",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": "Term under 12 months: 90 days' interest. 12 months to under 48 months: 270 days' interest. 48 months to under 60 months: 365 days' interest. 60 months or more: 540 days' interest. Partial withdrawals are not allowed; if the penalty exceeds interest earned, the difference is taken from principal.",
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Accounts offered by American Express National Bank. Member FDIC.",
+    "access": "Online; 24/7 customer support. No branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Rate lock: you receive the higher of the rate at application or the rate when the CD is funded",
+      "Interest compounded daily and credited monthly; interest payout available"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "CD must be funded within 60 calendar days of application approval or is subject to closure",
+      "No additional deposits after opening, except during the grace period",
+      "Partial withdrawals not allowed",
+      "10-calendar-day grace period after maturity; CD renews automatically unless you opt out or the term is no longer offered"
+    ],
+    "highlights": [
+      "No minimum balance and no monthly fees",
+      "4.50% APY on 10-, 22- and 60-month terms",
+      "Higher of application-date or funding-date rate",
+      "24/7 customer support"
+    ],
+    "officialUrl": "https://www.americanexpress.com/en-us/banking/online-savings/cd-account/",
+    "sourceUrls": [
+      "https://www.americanexpress.com/en-us/banking/online-savings/cd-account/"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best for a rate lock before funding",
+      "why": "No minimum balance, and the fixed rate is the higher of the rate at application or at funding. The 10-, 22- and 60-month terms pay 4.50% APY; the other seven terms pay 3.75%.",
+      "goodFor": "Savers who want a no-minimum CD and may take time to fund, since funding can occur within 60 days.",
+      "watchOut": "Penalties are steep: 270 days' interest on terms of 12 to under 48 months and 540 days on 60 months, and they can reduce principal. The 12-month term pays 3.75% APY."
+    },
+    "confidence": "high",
+    "gaps": "Penalty schedule and renewal rules were read from the product page via automated fetch; the Consumer Deposit Account Agreement and Savings Schedules were not opened separately. Product page URL redirects from /cd/ to /cd-account/."
+  },
+  {
+    "id": "discover-cd",
+    "brand": "Discover",
+    "institution": "Discover Bank (now part of Capital One)",
+    "product": "Discover Certificate of Deposit",
+    "type": "cd",
+    "category": "online",
+    "rate": null,
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "discover.com/online-banking/cd/ permanently redirects (HTTP 301) to Capital One's 360 CD page",
+      "Capital One states that CDs moved from Discover on or after January 18, 2026 that have not renewed follow the account disclosures provided when the accounts were moved"
+    ],
+    "highlights": [],
+    "officialUrl": "https://www.discover.com/online-banking/cd/",
+    "sourceUrls": [
+      "https://www.discover.com/online-banking/cd/",
+      "https://www.capitalone.com/bank/cds/online-cds/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "No longer offered separately",
+      "why": "Discover's CD page now redirects to the Capital One 360 CD page, so new CDs are opened as Capital One 360 CDs.",
+      "goodFor": "Existing Discover CD holders checking where their account now sits.",
+      "watchOut": "No Discover-branded CD rates are published. Capital One says CDs moved from Discover on or after January 18, 2026 follow the disclosures provided at the move until they renew."
+    },
+    "confidence": "low",
+    "gaps": "Discontinued as a separate product: the Discover CD page 301-redirects to capitalone.com/bank/cds/online-cds/. No Discover-specific rates, minimums or penalties are published; see the capital-one-360-cd object for what new customers are offered. Legacy Discover CD terms were not available to verify."
+  },
+  {
+    "id": "navy-federal-standard-certificate",
+    "brand": "Navy Federal",
+    "institution": "Navy Federal Credit Union",
+    "product": "Standard Certificate",
+    "type": "cd",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APY",
+      "value": "4.05% APY (12-month)",
+      "conditions": "$1,000 minimum tier. $20,000 minimum tier: 4.05% APY; $100,000 minimum tier: 4.10% APY. Dividends compounded daily, credited monthly. Offering rates may change."
+    },
+    "rateTable": [
+      {
+        "label": "3-month ($1K / $20K / $100K minimum)",
+        "value": "1.50% / 1.50% / 1.55% APY"
+      },
+      {
+        "label": "12-month ($1K / $20K / $100K minimum)",
+        "value": "4.05% / 4.05% / 4.10% APY"
+      },
+      {
+        "label": "18-month ($1K / $20K / $100K minimum)",
+        "value": "3.55% / 3.55% / 3.60% APY"
+      },
+      {
+        "label": "24-month ($1K / $20K / $100K minimum)",
+        "value": "3.66% / 3.66% / 3.70% APY"
+      },
+      {
+        "label": "3-year ($1K / $20K / $100K minimum)",
+        "value": "3.75% / 3.75% / 3.80% APY"
+      },
+      {
+        "label": "5-year ($1K / $20K / $100K minimum)",
+        "value": "3.85% / 3.85% / 3.90% APY"
+      },
+      {
+        "label": "7-year ($1K / $20K / $100K minimum)",
+        "value": "3.85% / 3.85% / 3.90% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$1,000 (no maximum purchase amount)",
+    "minimumBalanceForRate": "$1,000; higher APY tier at $100,000",
+    "earlyWithdrawalPenalty": "Term of 1 year or less: the lesser of 90 days of dividends on the amount withdrawn or all dividends earned on that amount since issuance or renewal. More than 1 year and less than 5 years: same rule with 180 days. 5 years or more: same rule with 365 days. If a withdrawal drops the balance below the minimum, the certificate is closed and the penalty applies to the entire principal. Withdrawals within the first 6 days of a new (not renewed) certificate incur a 7-day dividend penalty.",
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Navy Federal is insured by NCUA.",
+    "access": "Online, mobile app, branches, phone (24/7 member services).",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Three balance tiers ($1K, $20K, $100K)",
+      "Dividends compounded daily, credited monthly"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Membership required. Open to Active Duty, retired and veteran servicemembers of all branches; immediate and household family members of eligible servicemembers; Department of Defense civilian personnel and related government employees and contractors; youth under 18 who are children or grandchildren of members.",
+    "otherFees": [],
+    "restrictions": [
+      "Single deposit (no additional deposits on Standard Certificates)",
+      "21-day grace period after maturity in which adjustments may be made without penalty",
+      "Automatically renewed as specified in the maturity notice unless you instruct otherwise; maturity notice sent at least 20 days before maturity"
+    ],
+    "highlights": [
+      "Terms from 3 months to 7 years",
+      "4.05% APY on the 12-month term at $1,000",
+      "21-day grace period after maturity",
+      "No maximum purchase amount"
+    ],
+    "officialUrl": "https://www.navyfederal.org/checking-savings/savings/certificates/certificate-accounts.html",
+    "sourceUrls": [
+      "https://www.navyfederal.org/checking-savings/savings/certificates/certificate-accounts.html",
+      "https://www.navyfederal.org/checking-savings/savings/savings-resources/certificate-rates.html",
+      "https://www.navyfederal.org/checking-savings/savings/faqs.html",
+      "https://www.navyfederal.org/makingcents/savings-budgeting/certificate-maturing-know-your-options.html",
+      "https://www.navyfederal.org/membership/eligibility.html"
+    ],
+    "asOf": "Nov 19, 2026",
+    "editorial": {
+      "bestFor": "Best for military families wanting long terms",
+      "why": "Terms run from 3 months to 7 years, with 4.05% APY on the 12-month term at a $1,000 minimum. The grace period after maturity is 21 days.",
+      "goodFor": "Servicemembers, veterans, DoD civilians and their families who want a federally insured certificate.",
+      "watchOut": "Membership is required. The 3-month term pays 1.50% APY. Early withdrawal forfeits up to 90, 180 or 365 days of dividends by term, and dropping below the minimum closes the certificate."
+    },
+    "confidence": "high",
+    "gaps": "Only the seven terms shown in the official rate tables are listed; the page says terms range '3 Months to 7 Years' but publishes no other terms. Dividend rates (as opposed to APY) not shown for Standard Certificates. EasyStart and Special EasyStart certificates are separate products and not included."
+  },
+  {
+    "id": "alliant-certificate",
+    "brand": "Alliant",
+    "institution": "Alliant Credit Union",
+    "product": "Alliant Certificate (Regular and Jumbo Share Certificates)",
+    "type": "cd",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APY",
+      "value": "4.30% APY (12-month)",
+      "conditions": "Regular certificate, $1,000 to $74,999.99. Jumbo ($75,000+): 4.35% APY. Not locked into a rate until the certificate is opened or renewed; rates may change daily."
+    },
+    "rateTable": [
+      {
+        "label": "3-month",
+        "value": "3.10% APY"
+      },
+      {
+        "label": "3-month jumbo ($75,000+)",
+        "value": "3.10% APY"
+      },
+      {
+        "label": "6-month",
+        "value": "3.60% APY"
+      },
+      {
+        "label": "6-month jumbo ($75,000+)",
+        "value": "3.60% APY"
+      },
+      {
+        "label": "12-month",
+        "value": "4.30% APY"
+      },
+      {
+        "label": "12-month jumbo ($75,000+)",
+        "value": "4.35% APY"
+      },
+      {
+        "label": "18-month",
+        "value": "3.60% APY"
+      },
+      {
+        "label": "18-month jumbo ($75,000+)",
+        "value": "3.65% APY"
+      },
+      {
+        "label": "24-month",
+        "value": "3.60% APY"
+      },
+      {
+        "label": "24-month jumbo ($75,000+)",
+        "value": "3.70% APY"
+      },
+      {
+        "label": "36-month",
+        "value": "3.60% APY"
+      },
+      {
+        "label": "36-month jumbo ($75,000+)",
+        "value": "3.70% APY"
+      },
+      {
+        "label": "48-month",
+        "value": "3.65% APY"
+      },
+      {
+        "label": "48-month jumbo ($75,000+)",
+        "value": "3.70% APY"
+      },
+      {
+        "label": "60-month",
+        "value": "3.65% APY"
+      },
+      {
+        "label": "60-month jumbo ($75,000+)",
+        "value": "3.70% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$1,000 (Regular); $75,000 (Jumbo)",
+    "minimumBalanceForRate": "$1,000; $75,000 for Jumbo rates",
+    "earlyWithdrawalPenalty": "Days of dividends lost by term: 17 months or less: number of days the certificate is open, up to 90 days. 18-23 months: up to 120 days. 24-48 or 60 months: up to 180 days. During the 7-day grace period for new certificates: 7 days (no dividends are earned). The penalty is applied from the principal balance. No penalty for monthly dividend withdrawals.",
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Federally insured by NCUA, up to $250,000.",
+    "access": "Fully online credit union: online banking and mobile app; no branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Jumbo rates for $75,000 or more",
+      "Monthly dividend withdrawals without penalty (reduces earnings)",
+      "Dividends compound monthly"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Membership required. Alliant states anyone can apply to be a member: join through your employer, another member, or through the Alliant Credit Union Foundation.",
+    "otherFees": [],
+    "restrictions": [
+      "No additional money can be added after opening",
+      "Type or term cannot be changed until maturity",
+      "Defaults to automatic renewal into a certificate of the same type and term; the renewal option can be changed any time during the term",
+      "A Jumbo Certificate that falls below $75,000 converts to a Regular Certificate, which may pay a lower rate"
+    ],
+    "highlights": [
+      "4.30% APY on the 12-month term",
+      "Terms from 3 to 60 months",
+      "Penalty capped at 90 to 180 days of dividends",
+      "Jumbo tier at $75,000"
+    ],
+    "officialUrl": "https://www.alliantcreditunion.org/bank/credit-union-certificate",
+    "sourceUrls": [
+      "https://www.alliantcreditunion.org/bank/credit-union-certificate",
+      "https://www.alliantcreditunion.org/membership"
+    ],
+    "asOf": "10/08/2026",
+    "editorial": {
+      "bestFor": "Best credit union CD open to anyone",
+      "why": "Pays 4.30% APY on the 12-month term with a $1,000 minimum, and membership is open through an employer, another member or the Alliant Credit Union Foundation. Early withdrawal penalties are capped at 90 to 180 days of dividends.",
+      "goodFor": "Savers without a military or employer tie who want an NCUA-insured certificate.",
+      "watchOut": "Terms other than 12 months pay 3.10% to 3.70% APY. You cannot add money after opening, and the certificate renews automatically into the same term by default."
+    },
+    "confidence": "high",
+    "gaps": "Grace period after maturity is not stated on the pages read. APYs are dated to the 10/08/2026 dividend declaration date. Membership fee/details of the Foundation route not read on the current page."
+  }
+]

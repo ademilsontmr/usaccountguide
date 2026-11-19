@@ -1,5 +1,8 @@
 import type { ComparisonHub, ComparisonPage, ProductPick } from "@/data/product-types";
 import { COMPARISON_PICKS } from "@/data/comparison-picks";
+import { moreComparisonPages } from "@/data/comparisons-more";
+import { loanComparisonPages } from "@/data/comparisons-loans";
+import { COMPARISON_EXTRAS } from "@/data/comparison-extras";
 
 const PUBLISHED = "2026-11-19";
 const UPDATED = "2026-11-19";
@@ -9,7 +12,7 @@ const picks = (key: string): ProductPick[] => COMPARISON_PICKS[key] ?? [];
 const BANK_TEAM = { author: "elena-marsh", reviewer: "priya-raman" };
 const CARD_TEAM = { author: "priya-raman", reviewer: "elena-marsh" };
 
-export const comparisonPages: ComparisonPage[] = [
+const basePages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "",
@@ -747,6 +750,17 @@ export const comparisonPages: ComparisonPage[] = [
     ],
   },
 ];
+
+/** Base pages with the deeper sections and FAQs from comparison-extras appended. */
+/** Research-dependent pages are published only once they have at least three products to compare. */
+const readyLoanPages = loanComparisonPages.filter((page) => page.picks.length >= 3);
+
+export const comparisonPages: ComparisonPage[] = [...basePages, ...moreComparisonPages, ...readyLoanPages].map((page) => {
+  const extra = COMPARISON_EXTRAS[`${page.hub}/${page.slug}`];
+  return extra
+    ? { ...page, sections: [...page.sections, ...extra.sections], faqs: [...page.faqs, ...extra.faqs] }
+    : page;
+});
 
 export const comparisonPath = (p: { hub: ComparisonHub; slug: string }) => (p.slug ? `/${p.hub}/${p.slug}` : `/${p.hub}`);
 

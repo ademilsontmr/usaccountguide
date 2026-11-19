@@ -1,0 +1,732 @@
+[
+  {
+    "id": "delta-skymiles-gold-amex",
+    "brand": "American Express",
+    "institution": "American Express National Bank",
+    "product": "Delta SkyMiles Gold American Express Card",
+    "type": "credit-card",
+    "category": "airline",
+    "rate": {
+      "kind": "APR",
+      "value": "19.74% to 28.74% variable APR on purchases",
+      "conditions": "Variable with Prime Rate, based on creditworthiness; accurate as of 11/19/26. Cash advance APR 28.99%."
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "$0 introductory annual fee for the first year, then $150",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "2X miles at restaurants (incl. takeout and delivery in the U.S.), at U.S. supermarkets and on purchases made directly with Delta; 1X on other purchases.",
+    "welcomeBonus": "As high as 80,000 bonus miles after you spend $2,000 in purchases within the first 6 months of Card Membership. Apply to find out your offer; welcome offers vary and you may not be eligible for an offer.",
+    "perks": [
+      "First checked bag free on Delta flights for up to nine people on the same reservation; Delta-marketed and operated flights only",
+      "$200 Delta Flight Credit after $10,000 in eligible purchases in a calendar year (one per year; expires one year from issuance)",
+      "TakeOff 15: 15% off Award Travel on Delta flights booked on delta.com or the Fly Delta app (not partner-operated flights or taxes and fees)",
+      "Up to $100 per year in statement credits on prepaid Delta Stays bookings on delta.com",
+      "Up to $10 per month ($120 per year) in U.S. rideshare statement credits with select providers, after first Card renewal; enrollment required"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Welcome offer not available to applicants who have or have had this Card, the Delta SkyMiles Platinum or Reserve American Express Card, or previous versions; American Express may also consider credit history and number of cards opened and closed.",
+    "otherFees": [
+      "Late payment: up to $40",
+      "Returned payment: up to $40",
+      "Cash advance: $10 or 5%, whichever is greater"
+    ],
+    "restrictions": [
+      "Welcome offer amount is disclosed only after applying",
+      "Checked bag benefit excludes codeshare flights and Additional Card Members",
+      "Rideshare credit starts only after first renewal"
+    ],
+    "highlights": [
+      "$0 intro annual fee in year one",
+      "First checked bag free on Delta flights",
+      "15% off Delta award travel",
+      "No foreign transaction fee"
+    ],
+    "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+    "sourceUrls": [
+      "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+      "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/delta-skymiles-gold-american-express-card/25330-10-0"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for occasional Delta flyers checking bags",
+      "why": "Offers a first checked bag free on Delta flights, 15% off Delta award travel and 2X miles on Delta, restaurants and U.S. supermarkets, with a $0 introductory annual fee in the first year.",
+      "goodFor": "Travelers who fly Delta a few times a year and usually check a bag.",
+      "watchOut": "The annual fee is $150 after the first year. The welcome offer is 'as high as' 80,000 miles and the exact amount is shown only after applying; past Delta Gold, Platinum or Reserve cardholders are not eligible."
+    },
+    "confidence": "high",
+    "gaps": "Terms page text for the second-checked-bag benefit was not readable; benefit taken from the product page. Issuer legal name not captured from the page."
+  },
+  {
+    "id": "chase-united-explorer",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "United Explorer Card",
+    "type": "credit-card",
+    "category": "airline",
+    "rate": {
+      "kind": "APR",
+      "value": "19.99%–28.49% variable APR",
+      "conditions": "Prime Rate plus 12.99% to 21.49%, maximum 29.99%; rates as of 9/22/2026 per Pricing & Terms."
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
+    "annualFee": "$0 intro annual fee for the first year, then $150",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "9x total miles on eligible United flights (6x as a MileagePlus member plus 3x from the card); 3x on other eligible United purchases; 2x on hotel stays booked directly with the hotel; 2x on dining including eligible delivery; 1x on all other purchases.",
+    "welcomeBonus": "Earn up to 80,000 bonus miles: 70,000 bonus miles after you spend $3,000 on purchases in the first 3 months your account is open, plus 10,000 miles after adding an authorized user within the first 3 months.",
+    "perks": [
+      "First checked bag free for the primary cardmember and one companion on the same reservation (ticket must be bought with the card; United and United Express flights)",
+      "Two one-time United Club passes per year",
+      "Group 2 priority boarding",
+      "Global Entry, TSA PreCheck or NEXUS fee credit up to $120 every four years",
+      "25% back as a statement credit on United inflight and United Club premium drink purchases",
+      "Up to $100 United Hotels credit per year ($50 each on first and second prepaid stays)",
+      "Up to $60 rideshare credit per year (up to $5 per month; enrollment required)",
+      "Up to $120 Instacart credit per year ($10 monthly with Instacart+ membership) through 12/31/2027",
+      "Up to $100 JSX statement credit per year",
+      "10,000-mile award flight discount after $20,000 in purchases per calendar year",
+      "1 Premier Qualifying Point per $20 in purchases, up to 1,000 PQP per calendar year"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Bonus not available to current cardmembers of this card or previous cardmembers who received a new cardmember bonus for this card within the last 24 months.",
+    "otherFees": [],
+    "restrictions": [
+      "Free checked bag requires buying the ticket with the card",
+      "If the account is open less than 6 months, United and Chase may deduct the bonus miles",
+      "Most credits require specific booking channels or enrollment"
+    ],
+    "highlights": [
+      "$0 intro annual fee in year one",
+      "Free first checked bag for cardmember and one companion",
+      "Two United Club passes per year",
+      "No foreign transaction fee"
+    ],
+    "officialUrl": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+    "sourceUrls": [
+      "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63218.html"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for regular United flyers",
+      "why": "Pairs a free first checked bag for the cardmember and one companion with two United Club passes a year, Group 2 boarding and a $0 intro annual fee in the first year.",
+      "goodFor": "People who fly United several times a year and want bag and boarding perks.",
+      "watchOut": "The annual fee is $150 after year one. Many credits are split into small monthly or per-stay amounts and need enrollment or specific booking channels. The bonus excludes anyone who got this card's bonus in the last 24 months."
+    },
+    "confidence": "high",
+    "gaps": "The page describes the $100 United travel credit two different ways; conditions not reconciled. Issuer legal name not captured from the page."
+  },
+  {
+    "id": "chase-southwest-rapid-rewards-plus",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Southwest Rapid Rewards Plus Credit Card",
+    "type": "credit-card",
+    "category": "airline",
+    "rate": {
+      "kind": "APR",
+      "value": "19.49%–27.99% variable APR",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "$99",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "2X points on Southwest purchases; 2X at gas stations and grocery stores on the first $5,000 in combined purchases per anniversary year; 1X on all other purchases.",
+    "welcomeBonus": "80,000 bonus points after you spend $1,000 on purchases in the first 3 months from account opening (limited-time offer, no end date shown).",
+    "perks": [
+      "3,000 anniversary points each year",
+      "First checked bag free for the cardmember and up to 8 passengers on the same reservation",
+      "Standard seat selection within 48 hours of departure when available",
+      "Group 5 boarding",
+      "One 10% promo code per anniversary year (base fare only, not Basic fares)",
+      "25% back on inflight drinks and WiFi",
+      "Lost luggage reimbursement up to $3,000 per covered traveler, baggage delay coverage, extended warranty and purchase protection"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Bonus not available to current Southwest Rapid Rewards Credit Cardmembers or former cardmembers who received a new cardmember bonus within the past 24 months (does not apply to Southwest Business or Employee cards).",
+    "otherFees": [],
+    "restrictions": [
+      "Annual fee is charged on the first statement; no first-year waiver",
+      "2X on gas and groceries is capped at $5,000 per anniversary year",
+      "Checked bag benefit not valid on partner-carrier flights; authorized users excluded"
+    ],
+    "highlights": [
+      "First checked bag free for up to 9 travelers on a reservation",
+      "3,000 anniversary points",
+      "No foreign transaction fee"
+    ],
+    "officialUrl": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+    "sourceUrls": [
+      "https://creditcards.chase.com/travel-credit-cards/southwest/plus"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for lower-fee Southwest perks",
+      "why": "For a $99 annual fee it includes a first checked bag free for the cardmember and up to 8 passengers on the same reservation, 3,000 anniversary points and no foreign transaction fee.",
+      "goodFor": "Southwest flyers who check bags and want the lowest-fee card in the family.",
+      "watchOut": "Boarding is Group 5 and seat selection opens only within 48 hours of departure. The bonus is unavailable to current Southwest personal cardmembers or those who received a bonus in the past 24 months."
+    },
+    "confidence": "high",
+    "gaps": "Balance transfer fee not shown on the product page (Pricing & Terms not opened). APR range read from the product page, where the surrounding formula text rendered garbled; confirm against Chase Pricing & Terms. Issuer legal name not captured from the page."
+  },
+  {
+    "id": "citi-aadvantage-platinum-select",
+    "brand": "Citi",
+    "institution": "Citibank, N.A.",
+    "product": "Citi / AAdvantage Platinum Select World Elite Mastercard",
+    "type": "credit-card",
+    "category": "airline",
+    "rate": {
+      "kind": "APR",
+      "value": "19.74%–29.74% variable APR",
+      "conditions": "Based on creditworthiness; applies to purchases and balance transfers. Cash advance APR 29.99%; penalty APR up to 29.99%."
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
+    "annualFee": "$99, waived for the first 12 months",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "2 AAdvantage miles per $1 on eligible American Airlines purchases, at restaurants (including takeout) and at gas stations; 1 mile per $1 on all other purchases. 1 Loyalty Point per eligible mile earned from purchases.",
+    "welcomeBonus": "50,000 American Airlines AAdvantage bonus miles after $2,500 in purchases within the first 3 months of account opening. Offers may vary by channel.",
+    "perks": [
+      "First checked bag free on domestic American Airlines itineraries for you and up to 4 companions on the same reservation",
+      "Preferred boarding on American Airlines flights for you and up to 4 companions",
+      "25% savings on inflight food and beverage purchases on American Airlines flights",
+      "$125 American Airlines flight discount after spending $20,000 or more in a cardmembership year and renewing the card",
+      "Up to $30 in statement credits per eligible completed Turo rental, up to $180 per year (card must be linked to Turo account)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "New account bonus not available if you received a new account bonus for a Citi / AAdvantage Platinum Select account in the past 48 months, or converted another Citi card that earned a new account bonus in the last 48 months into this account. U.S. residents only (excluding Puerto Rico and U.S. Virgin Islands) per AA page.",
+    "otherFees": [
+      "Cash advance: either $10 or 5%, whichever is greater",
+      "Minimum interest charge: $0.50"
+    ],
+    "restrictions": [
+      "Free checked bag applies to domestic American Airlines itineraries only",
+      "Flight discount requires $20,000 in spend and card renewal"
+    ],
+    "highlights": [
+      "Annual fee waived for the first 12 months",
+      "First checked bag free on domestic AA itineraries for up to 5 travelers",
+      "No foreign transaction fee"
+    ],
+    "officialUrl": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
+    "sourceUrls": [
+      "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
+      "https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/",
+      "https://citi.com/credit-cards/credit-card-miles/aadvantage-platinum-select-benefits",
+      "https://www.citi.com/credit-cards/compare/view-all-credit-cards"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for domestic American Airlines flyers",
+      "why": "Gives a first checked bag free on domestic American Airlines itineraries for the cardholder and up to 4 companions, preferred boarding and 2 miles per $1 on American, restaurants and gas, with the $99 fee waived for 12 months.",
+      "goodFor": "Travelers who fly American within the U.S. and check bags.",
+      "watchOut": "The free bag covers domestic itineraries only. The $125 flight discount needs $20,000 in yearly spend plus renewal. No bonus if you received one on this card in the past 48 months."
+    },
+    "confidence": "medium",
+    "gaps": "Citi's own product page rendered with the bonus amount, spend, APR and fee figures blank in this session; those numbers come from American Airlines' official card page (creditcards.aa.com), and the $99 fee was also confirmed on Citi's card listing. The welcome offer may differ on citi.com."
+  },
+  {
+    "id": "atmos-rewards-ascent-visa-signature",
+    "brand": "Bank of America",
+    "institution": "Bank of America, N.A.",
+    "product": "Atmos Rewards Ascent Visa Signature Card",
+    "type": "credit-card",
+    "category": "airline",
+    "rate": {
+      "kind": "APR",
+      "value": "19.49% - 27.49% variable APR",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": "5% of each transaction",
+    "annualFee": "$95",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "3 points per $1 on eligible Alaska Airlines and Hawaiian Airlines purchases; 2 points per $1 on eligible gas, EV charging, cable, streaming and local transit (including rideshare); 1 point per $1 on all other purchases.",
+    "welcomeBonus": null,
+    "perks": [
+      "Annual $99 Companion Fare (plus taxes and fees from $23) each account anniversary after $6,000 or more in purchases in the prior anniversary year",
+      "Free checked bag and preferred boarding for you and up to 6 guests on the same reservation when you pay for an Alaska or Hawaiian flight with the card",
+      "20% back on Alaska and Hawaiian inflight purchases",
+      "$100 off an annual Alaska Lounge+ membership purchased with the card",
+      "10% rewards bonus on points earned for eligible Bank of America account holders"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "Annual Companion Fare requires $6,000 in purchases in the prior anniversary year",
+      "Checked bag and boarding benefits require paying for the flight with the card",
+      "Offer may not be available elsewhere if you leave the page"
+    ],
+    "highlights": [
+      "$99 Companion Fare each year after $6,000 in spend",
+      "Free checked bag for you and up to 6 guests",
+      "3 points per $1 on Alaska and Hawaiian purchases"
+    ],
+    "officialUrl": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/",
+    "sourceUrls": [
+      "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for Alaska and Hawaiian Airlines flyers",
+      "why": "Earns 3 points per $1 on Alaska and Hawaiian purchases and offers a $99 Companion Fare each anniversary after $6,000 in spending, plus a free checked bag for the cardholder and up to 6 guests.",
+      "goodFor": "West Coast and Hawaii travelers who fly Alaska or Hawaiian with a companion.",
+      "watchOut": "The annual Companion Fare needs $6,000 in purchases the prior year and still costs $99 plus taxes and fees from $23. Bag and boarding perks apply only when the flight is paid with the card."
+    },
+    "confidence": "medium",
+    "gaps": "Formerly the Alaska Airlines Visa Signature card; now branded Atmos Rewards Ascent. Welcome offer differed between two loads of the Bank of America page (70,000 pts/$2,500 vs 50,000 pts/$1,500). Foreign transaction fee, bonus eligibility rules and issuer legal name not stated on the page; the terms link returned 404 and alaskaair.com blocked automated access (HTTP 406)."
+  },
+  {
+    "id": "barclays-jetblue-plus",
+    "brand": "Barclays",
+    "institution": "Barclays Bank Delaware",
+    "product": "JetBlue Plus Card",
+    "type": "credit-card",
+    "category": "airline",
+    "rate": {
+      "kind": "APR",
+      "value": "19.74% to 29.74% variable APR",
+      "conditions": "Based on creditworthiness, tied to the Prime Rate. Cash advance APR 29.99%."
+    },
+    "rateTable": [],
+    "introApr": "0% on balance transfers for the first 12 billing cycles after each transfer that posts within 45 days of account opening; then 19.74% to 29.74% variable. No intro APR on purchases.",
+    "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
+    "annualFee": "$99",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "0%",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "6X points on eligible JetBlue purchases; 2X at restaurants and eligible grocery stores; 1X on all other purchases.",
+    "welcomeBonus": "60,000 bonus points after spending $1,000 on purchases and paying the annual fee in full, both within the first 90 days.",
+    "perks": [
+      "First checked bag free for the primary cardmember and up to 3 companions on the same itinerary when paying with the card (JetBlue-operated flights)",
+      "5,000 bonus points each year after account anniversary",
+      "50% savings on eligible inflight purchases on JetBlue-operated flights",
+      "10% of points back after redeeming for and flying a JetBlue-operated award flight",
+      "$100 statement credit once per year after buying a JetBlue Vacations package of $100 or more with the card",
+      "Earn toward Mosaic status with purchases"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Bonus can be earned only once; you may not be eligible if you currently have or previously had an account in this program.",
+    "otherFees": [
+      "Cash advance: 5% (minimum $10)"
+    ],
+    "restrictions": [
+      "Bonus requires paying the annual fee in full within 90 days",
+      "Checked bag benefit excludes codeshare and partner-airline flights",
+      "Intro APR applies only to balance transfers posting within 45 days of account opening"
+    ],
+    "highlights": [
+      "6X points on JetBlue purchases",
+      "5,000 anniversary points",
+      "First checked bag free for up to 4 travelers",
+      "0% foreign transaction fee"
+    ],
+    "officialUrl": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
+    "sourceUrls": [
+      "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for frequent JetBlue flyers",
+      "why": "Earns 6X points on JetBlue purchases and adds a first checked bag free for the cardmember and up to 3 companions, 5,000 anniversary points and 10% of points back on award flights.",
+      "goodFor": "East Coast travelers who fly JetBlue often and redeem TrueBlue points.",
+      "watchOut": "The $99 annual fee applies from year one, and the bonus requires paying it in full within 90 days. Balance transfers carry a fee of $5 or 5%, whichever is greater."
+    },
+    "confidence": "high",
+    "gaps": "Issuer legal name not captured from the page."
+  },
+  {
+    "id": "chase-marriott-bonvoy-boundless",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Marriott Bonvoy Boundless Credit Card",
+    "type": "credit-card",
+    "category": "hotel",
+    "rate": {
+      "kind": "APR",
+      "value": "19.49%–27.99% variable APR",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "$95",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "6X points per $1 at participating Marriott Bonvoy hotels; 3X on the first $6,000 in combined annual purchases at gas stations, grocery stores and dining; 2X on all other purchases.",
+    "welcomeBonus": "3 Free Night Awards after you spend $3,000 on purchases in the first 3 months from account opening; each valid for one night at a property with a redemption level up to 50,000 points.",
+    "perks": [
+      "Anniversary Free Night Award every year, valid for one night at a redemption level up to 35,000 points; expires after 12 months",
+      "Automatic Silver Elite status",
+      "15 Elite Night Credits each calendar year, plus 1 Elite Night Credit per $5,000 spent",
+      "Gold Elite status after $35,000 in purchases in a calendar year",
+      "Up to $100 in airline statement credits (two $50 credits, each tied to $250 in direct airline purchases) under a special offer through 6/30/2027",
+      "Baggage delay, lost luggage, trip delay and purchase protection coverage"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Bonus not available if you currently hold, or received a new cardmember bonus in the last 24 months on, certain Chase Marriott cards (including Boundless and Bold). Also unavailable if you hold or held certain Marriott American Express cards within the last 30 days, applied for one within 90 days, or received a bonus or upgrade on one within 24 months.",
+    "otherFees": [],
+    "restrictions": [
+      "Anniversary free night capped at 35,000 points; resort fees may apply",
+      "3X categories capped at $6,000 combined per year",
+      "If the account is open less than 6 months, Marriott and Chase may deduct the Free Night Awards"
+    ],
+    "highlights": [
+      "Anniversary free night worth up to 35,000 points",
+      "Automatic Silver Elite status and 15 Elite Night Credits",
+      "No foreign transaction fee"
+    ],
+    "officialUrl": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+    "sourceUrls": [
+      "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for an annual Marriott free night",
+      "why": "For a $95 annual fee it provides a yearly Free Night Award at properties up to 35,000 points, automatic Silver Elite status and 15 Elite Night Credits, and earns 6X points at Marriott Bonvoy hotels.",
+      "goodFor": "Travelers who stay at Marriott properties at least once or twice a year.",
+      "watchOut": "The anniversary night is capped at 35,000 points and expires after 12 months. Bonus eligibility is restricted by both Chase and American Express Marriott card history."
+    },
+    "confidence": "high",
+    "gaps": "Balance transfer fee not shown on the product page (Pricing & Terms not opened). APR range read from the product page, where the surrounding formula text rendered garbled; confirm against Chase Pricing & Terms. Issuer legal name not captured from the page."
+  },
+  {
+    "id": "amex-hilton-honors",
+    "brand": "American Express",
+    "institution": "American Express National Bank",
+    "product": "Hilton Honors American Express Card",
+    "type": "credit-card",
+    "category": "hotel",
+    "rate": {
+      "kind": "APR",
+      "value": "19.74% to 28.74% variable APR on purchases",
+      "conditions": "Variable with Prime Rate, based on creditworthiness; accurate as of 11/19/26."
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "$0 (No Annual Fee)",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "7X points on eligible purchases made directly with hotels and resorts in the Hilton portfolio; 5X at U.S. restaurants (including takeout and delivery), U.S. supermarkets and U.S. gas stations; 3X on other eligible purchases.",
+    "welcomeBonus": "Limited Time Offer: 70,000 Hilton Honors Bonus Points + a Free Night Reward after you spend $2,000 in purchases in the first 6 months of Card Membership. Offer ends 1/13/2027.",
+    "perks": [
+      "Complimentary Hilton Honors Silver status (Basic Card Member only)",
+      "Upgrade to Hilton Honors Gold status after $20,000 or more in eligible purchases in a calendar year",
+      "Welcome Free Night Reward valid for one standard room night at most Hilton properties; expires 12 months after issuance"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Welcome offer not available to applicants who have or have had this Card or previous versions; American Express may also deem applicants ineligible based on factors such as their history with the company.",
+    "otherFees": [
+      "Late payment: up to $40"
+    ],
+    "restrictions": [
+      "Bonus categories for dining, supermarkets and gas apply to U.S. merchants only",
+      "Free Night Reward excludes some properties and must be redeemed by phone"
+    ],
+    "highlights": [
+      "No annual fee",
+      "No foreign transaction fee",
+      "Complimentary Hilton Honors Silver status",
+      "7X points at Hilton properties"
+    ],
+    "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+    "sourceUrls": [
+      "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+      "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/hilton-honors-credit-card/25330-10-0"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for no-annual-fee Hilton rewards",
+      "why": "Charges no annual fee and no foreign transaction fee while earning 7X points at Hilton properties and 5X at U.S. restaurants, supermarkets and gas stations, with complimentary Silver status.",
+      "goodFor": "Occasional Hilton guests who want hotel points without paying an annual fee.",
+      "watchOut": "Silver is Hilton's entry elite tier; Gold requires $20,000 in calendar-year spending. The current welcome offer ends 1/13/2027 and excludes anyone who has had this card before."
+    },
+    "confidence": "high",
+    "gaps": "Issuer legal name not captured from the page."
+  },
+  {
+    "id": "amex-hilton-honors-surpass",
+    "brand": "American Express",
+    "institution": "American Express National Bank",
+    "product": "Hilton Honors American Express Surpass Card",
+    "type": "credit-card",
+    "category": "hotel",
+    "rate": {
+      "kind": "APR",
+      "value": "19.74% to 28.74% variable APR on purchases",
+      "conditions": "Variable with Prime Rate, based on creditworthiness; accurate as of 11/19/26."
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "$150",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "12X points on eligible purchases made directly with hotels and resorts in the Hilton portfolio; 6X at U.S. restaurants, U.S. supermarkets and U.S. gas stations; 4X on U.S. online retail purchases; 3X on other eligible purchases.",
+    "welcomeBonus": "Limited Time Offer: 130,000 Hilton Honors Bonus Points + a Free Night Reward after you spend $3,000 in purchases in the first 6 months of Card Membership. Offer ends 1/13/2027.",
+    "perks": [
+      "Complimentary Hilton Honors Gold status (Basic Card Member only)",
+      "Up to $50 in statement credits each quarter (up to $200 per year) for purchases made directly with Hilton portfolio properties",
+      "Free Night Reward after $15,000 in eligible purchases in a calendar year",
+      "Upgrade to Hilton Honors Diamond status through the end of the next calendar year after $40,000 in eligible purchases in a calendar year",
+      "Complimentary National Car Rental Emerald Club Executive status (enrollment required)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Welcome offer not available to applicants who have or have had this Card, the Hilton Honors American Express Ascend Card or previous versions; American Express may also consider factors such as balance transfer history and number of cards opened and closed.",
+    "otherFees": [
+      "Late payment: up to $40"
+    ],
+    "restrictions": [
+      "Hilton credit is split into $50 per quarter and excludes third-party bookings",
+      "Free Night Reward requires $15,000 in calendar-year spending",
+      "No first-year annual fee waiver"
+    ],
+    "highlights": [
+      "Complimentary Hilton Honors Gold status",
+      "Up to $200 per year in Hilton statement credits",
+      "12X points at Hilton properties",
+      "No foreign transaction fee"
+    ],
+    "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+    "sourceUrls": [
+      "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+      "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/hilton-honors-surpass-credit-card/25330-10-0"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for Hilton Gold status",
+      "why": "Includes complimentary Hilton Honors Gold status, up to $200 a year in Hilton statement credits and 12X points at Hilton properties for a $150 annual fee.",
+      "goodFor": "Travelers who stay at Hilton properties several times a year.",
+      "watchOut": "The $200 credit comes as up to $50 per quarter on direct Hilton purchases. The Free Night Reward needs $15,000 in calendar-year spending. The current welcome offer ends 1/13/2027."
+    },
+    "confidence": "high",
+    "gaps": "Issuer legal name not captured from the page."
+  },
+  {
+    "id": "chase-world-of-hyatt",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "World of Hyatt Credit Card",
+    "type": "credit-card",
+    "category": "hotel",
+    "rate": {
+      "kind": "APR",
+      "value": "19.49%–27.99% variable APR",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "$95",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "4 bonus points per $1 at participating Hyatt hotels and on World of Hyatt Experiences (up to 9 total with World of Hyatt member base points); 2 points per $1 at restaurants, on airline tickets bought directly from airlines, local transit and commuting, and fitness club and gym memberships; 1 point per $1 on all other purchases.",
+    "welcomeBonus": "4 free nights at any Category 1-4 Hyatt hotel after you spend $5,000 on purchases in the first 3 months from account opening (limited-time offer, no end date shown). Free Night Awards are valid for 12 months from issuance.",
+    "perks": [
+      "One free night at a Category 1-4 Hyatt hotel each year after the cardmember anniversary",
+      "An extra Category 1-4 free night after $15,000 in purchases in a calendar year",
+      "World of Hyatt Discoverist status for the primary cardmember",
+      "5 tier-qualifying night credits per calendar year, plus 2 more for every $5,000 in purchases",
+      "Trip cancellation/interruption, baggage delay, lost luggage and purchase protection coverage"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Bonus not available to current cardmembers of this card or former cardmembers who received this card's new cardmember bonus in the past 24 months.",
+    "otherFees": [],
+    "restrictions": [
+      "Free nights limited to Category 1-4 hotels; Miraval, Hyatt Zilara and Hyatt Ziva excluded",
+      "Authorized users do not receive status, tier-qualifying nights or free nights",
+      "If the account is closed within 6 months, Hyatt and Chase may deduct the free night awards"
+    ],
+    "highlights": [
+      "Annual Category 1-4 free night",
+      "Discoverist status and 5 tier-qualifying nights each year",
+      "No foreign transaction fee"
+    ],
+    "officialUrl": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+    "sourceUrls": [
+      "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for Hyatt loyalists",
+      "why": "For $95 a year it gives a Category 1-4 free night each anniversary, Discoverist status and 5 tier-qualifying nights, with a second free night available after $15,000 in calendar-year spending.",
+      "goodFor": "Travelers who stay at Hyatt hotels and are working toward higher elite status.",
+      "watchOut": "Free nights are capped at Category 1-4 and exclude Miraval, Hyatt Zilara and Hyatt Ziva. The bonus requires $5,000 in spending in 3 months."
+    },
+    "confidence": "high",
+    "gaps": "Balance transfer fee not shown on the product page (Pricing & Terms not opened). APR range read from the product page, where the surrounding formula text rendered garbled; confirm against Chase Pricing & Terms. Issuer legal name not captured from the page."
+  },
+  {
+    "id": "chase-ihg-one-rewards-premier",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "IHG One Rewards Premier Credit Card",
+    "type": "credit-card",
+    "category": "hotel",
+    "rate": {
+      "kind": "APR",
+      "value": "19.49%–27.99% variable APR",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "$150",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "10X points on purchases at IHG hotels; 5X on flights booked directly with airlines, car rental agencies, dining, grocery stores and gas stations (5X on other travel through December 31, 2026); 3X on all other purchases.",
+    "welcomeBonus": "140,000 bonus points after you spend $3,000 on purchases in the first 3 months from account opening, plus 10,000 points after adding an authorized user within the first 3 months.",
+    "perks": [
+      "Anniversary Free Night each year at hotels with a redemption value of 50,000 points or less (points can be added for higher-priced hotels); must be used within 12 months",
+      "Automatic IHG One Rewards Gold Elite status",
+      "Fourth night free on reward stays of 4 or more consecutive nights",
+      "After $15,000 in annual spend: Platinum Elite status, 5 Elite Night Credits and 15,000 bonus points",
+      "Diamond Elite status after $40,000 in annual spend",
+      "$25 Food & Beverage Rewards voucher each quarter (up to $100 per year) at participating IHG hotels",
+      "$100 airline statement credit per calendar year after at least $250 in flights booked directly with the airline, through 12/31/27",
+      "Global Entry, TSA PreCheck or NEXUS fee credit up to $120 every four years",
+      "Up to $50 per year in United TravelBank cash (registration required)",
+      "15 Elite Night Credits each year"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Bonus not available to current personal IHG One Rewards cardmembers or former cardmembers who received a new cardmember bonus on any personal IHG One Rewards card within the past 24 months.",
+    "otherFees": [],
+    "restrictions": [
+      "Anniversary night capped at 50,000 points unless you add points",
+      "Fourth night free applies to reward nights only, not paid or Points & Cash stays",
+      "Food & Beverage vouchers expire at quarter end"
+    ],
+    "highlights": [
+      "Anniversary free night up to 50,000 points",
+      "Automatic Gold Elite status",
+      "Fourth reward night free",
+      "No foreign transaction fee"
+    ],
+    "officialUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+    "sourceUrls": [
+      "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for IHG stays and reward nights",
+      "why": "Combines an anniversary free night at hotels up to 50,000 points, automatic Gold Elite status and a fourth night free on reward stays, and earns 10X points at IHG hotels.",
+      "goodFor": "Travelers who stay at IHG brands and redeem points for multi-night trips.",
+      "watchOut": "The annual fee is $150 with no first-year waiver shown. Several credits come in small quarterly or semiannual pieces, and the 5X rate on other travel ends December 31, 2026."
+    },
+    "confidence": "high",
+    "gaps": "Balance transfer fee not shown on the product page (Pricing & Terms not opened). Issuer legal name not captured from the page."
+  }
+]

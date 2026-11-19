@@ -1,4 +1,6 @@
 import type { ProductPick } from "@/data/product-types";
+import type { FinancialProduct } from "@/data/product-types";
+import { productById, products } from "@/data/products.generated";
 
 /**
  * Editorial picks per comparison page, keyed by hub ("best-banks",
@@ -12,6 +14,36 @@ const p = (productId: string, bestFor: string, why: string, goodFor: string, wat
   goodFor,
   watchOut,
 });
+
+/**
+ * Pick built from the product's own researched editorial summary. Returns
+ * null (and is filtered out) if the product is missing or has no summary.
+ */
+const auto = (productId: string, bestFor?: string): ProductPick | null => {
+  const e = productById(productId)?.editorial;
+  return e ? { productId, ...e, ...(bestFor ? { bestFor } : {}) } : null;
+};
+
+const list = (...items: (ProductPick | null)[]): ProductPick[] => items.filter((x): x is ProductPick => Boolean(x));
+
+/**
+ * Picks built from every product matching a filter, in research order, with
+ * products that publish a rate listed first.
+ */
+const where = (test: (p: FinancialProduct) => boolean): ProductPick[] =>
+  list(
+    ...products
+      .filter(test)
+      .sort((a, b) => Number(b.rate.value !== "Not stated") - Number(a.rate.value !== "Not stated"))
+      .map((p) => auto(p.id)),
+  );
+
+const mentions = (p: FinancialProduct, word: RegExp) =>
+  word.test(p.category ?? "") || p.rateTable.some((r) => word.test(r.label));
+
+const personalLoans = where((p) => p.type === "personal-loan");
+const autoLoans = where((p) => p.type === "auto-loan");
+const mortgages = where((p) => p.type === "mortgage");
 
 /* ----------------------------- Bank accounts ----------------------------- */
 
@@ -326,14 +358,35 @@ const discoverStudent = p(
 export const COMPARISON_PICKS: Record<string, ProductPick[]> = {
   "best-banks": [synchrony, ally, c1Checking, chase, schwab, marcus],
   "online-banks": [ally, synchrony, marcus, sofiSavings, allySpending, varo],
-  "high-yield-savings-accounts": [synchrony, cit, marcus, sofiSavings, varo, ally, c1Savings, amexSavings, barclays],
+  "high-yield-savings-accounts": [
+    synchrony, cit, marcus, sofiSavings, varo, ally, c1Savings, amexSavings, barclays,
+    ...list(auto("everbank-performance-savings"), auto("openbank-high-yield-savings"), auto("axos-one-savings"), auto("ufb-direct-portfolio-savings"), auto("citizens-access-savings")),
+  ],
   "checking-accounts": [c1Checking, allySpending, schwab, chase, citiAccess, pnc, wells, sofiChecking],
   "no-monthly-fee-banks": [c1Checking, allySpending, schwab, sofiChecking, ally, synchrony],
   "online-vs-traditional-banks": [allySpending, c1Checking, chase],
   "best-credit-cards": [activeCash, csp, bcp, flex, ventureX, platinumSecured],
   "cash-back": [activeCash, doubleCash, cfu, flex, bcp, bce, discover, quicksilver, customizedCash],
-  travel: [csp, venture, ventureX, gold, strata, csr, platinum, autograph, bofaTravel, ventureOne],
+  travel: [csp, venture, ventureX, gold, strata, csr, platinum, autograph, bofaTravel, ventureOne, ...list(auto("us-bank-altitude-connect-visa-signature"), auto("citi-strata-card"))],
   "no-annual-fee": [activeCash, cfu, flex, bce, quicksilver, autograph, bofaTravel, ventureOne],
   secured: [platinumSecured, quicksilverSecured, chime],
+  "cd-rates": list(...["marcus-high-yield-cd", "ally-high-yield-cd", "barclays-online-cd", "capital-one-360-cd", "synchrony-cd", "alliant-certificate", "navy-federal-standard-certificate", "cit-bank-term-cd", "american-express-cd", "marcus-no-penalty-cd", "cit-bank-no-penalty-cd", "ally-no-penalty-cd"].map((id) => auto(id))),
+  "money-market-accounts": list(...["sallie-mae-money-market", "ally-money-market", "cit-bank-money-market"].map((id) => auto(id))),
+  "banking-apps": list(...["chime-checking-account", "varo-bank-account", "current-account", "wealthfront-cash-account"].map((id) => auto(id))),
+  "student-checking-accounts": list(...["chase-secure-banking-young-adult", "bofa-advantage-safebalance-under-25", "us-bank-smartly-checking-student", "chase-high-school-checking", "capital-one-money-teen-checking"].map((id) => auto(id))),
+  "balance-transfer": list(...["wells-fargo-reflect-card", "citi-diamond-preferred-card", "chase-slate-card", "citi-simplicity-card", "us-bank-shield-visa-card", "bankamericard-credit-card", "discover-it-balance-transfer", "navy-federal-platinum-card"].map((id) => auto(id))),
+  airline: list(...["delta-skymiles-gold-amex", "chase-united-explorer", "citi-aadvantage-platinum-select", "chase-southwest-rapid-rewards-plus", "atmos-rewards-ascent-visa-signature", "barclays-jetblue-plus"].map((id) => auto(id))),
+  hotel: list(...["chase-marriott-bonvoy-boundless", "amex-hilton-honors", "amex-hilton-honors-surpass", "chase-world-of-hyatt", "chase-ihg-one-rewards-premier"].map((id) => auto(id))),
+  business: list(...["chase-ink-business-unlimited", "chase-ink-business-cash", "chase-ink-business-preferred", "amex-blue-business-plus", "amex-blue-business-cash", "amex-business-gold", "capital-one-spark-cash-plus", "capital-one-spark-cash-select", "bofa-business-advantage-unlimited-cash-rewards", "us-bank-triple-cash-rewards-business", "wells-fargo-signify-business-cash"].map((id) => auto(id))),
+  "everyday-spending": list(...["prime-visa", "costco-anywhere-visa-by-citi", "apple-card", "target-circle-card-credit", "paypal-cashback-mastercard", "capital-one-savor-cash-rewards", "us-bank-cash-plus-visa-signature", "bilt-blue-card"].map((id) => auto(id))),
+  "best-loans": [...personalLoans.slice(0, 3), ...autoLoans.slice(0, 3), ...mortgages.slice(0, 3)],
+  "personal-loans": personalLoans,
+  "auto-loans": autoLoans,
+  "used-car-loans": where((p) => p.type === "auto-loan" && mentions(p, /used/i)),
+  "auto-loan-refinance": where((p) => p.type === "auto-loan" && mentions(p, /refinanc/i)),
+  "mortgage-lenders": mortgages,
+  "credit-unions": where((p) => p.category === "credit-union" && (p.type === "checking" || p.type === "savings")),
+  "small-business-banks": where((p) => p.category === "business" && p.type !== "credit-card"),
+  "banks-for-foreigners": where((p) => p.category === "newcomer"),
   "first-credit-card": [c1Platinum, savorStudent, quicksilverStudent, discoverStudent, platinumSecured, chime],
 };

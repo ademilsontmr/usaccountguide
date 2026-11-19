@@ -1,0 +1,862 @@
+[
+  {
+    "id": "chase-ink-business-unlimited",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Ink Business Unlimited Credit Card",
+    "type": "credit-card",
+    "category": "business",
+    "rate": {
+      "kind": "APR",
+      "value": "16.99% to 24.99% variable",
+      "conditions": "After 0% intro APR on purchases for the first 12 months. Based on creditworthiness; varies with Prime Rate (7.00% as of 9/22/2026). Cash advance APR 28.74%; default APR up to 29.99%."
+    },
+    "rateTable": [
+      {
+        "label": "Intro purchase APR (first 12 months)",
+        "value": "0%"
+      },
+      {
+        "label": "Purchase APR after intro",
+        "value": "16.99% to 24.99% variable"
+      },
+      {
+        "label": "Balance transfer APR",
+        "value": "16.99% to 24.99% variable"
+      },
+      {
+        "label": "Cash advance APR",
+        "value": "28.74% variable"
+      }
+    ],
+    "introApr": "0% intro APR for 12 months from account opening on purchases (no intro APR on balance transfers)",
+    "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater (account may not be eligible for balance transfers)",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "3% of the amount of each transaction in U.S. dollars",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "Unlimited 1.5% cash back on every purchase; 5% total cash back on Lyft rides through 09/30/2027. Earned as Chase Ultimate Rewards points ($1 cash back = 100 points); no minimum to redeem.",
+    "welcomeBonus": "$750 bonus cash back after you spend $6,000 on purchases in the first 3 months from account opening",
+    "perks": [
+      "Employee cards at no additional cost, with individual spending limits",
+      "Primary auto rental collision damage waiver when renting for business purposes",
+      "Purchase protection: 120 days, up to $10,000 per item",
+      "Extended warranty protection: one additional year on eligible warranties of three years or less",
+      "Complimentary 3-month Instacart+ membership (activate by 12/31/2027; then auto-renews at $99/year unless canceled)",
+      "Chase Pay Over Time on eligible purchases of $100 or more (fixed monthly fee; access not guaranteed)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Applicant agrees to be personally responsible, individually and jointly with the company, for all balances (Chase Pricing & Terms). New cardmember bonus may not be available if you have ever had this card or any Chase for Business card without an annual fee.",
+    "otherFees": [
+      "Cash advance: either $15 or 5% of each transaction, whichever is greater",
+      "Late payment: $40",
+      "Return payment: $40",
+      "Chase Pay Over Time fee: up to 1.72% monthly of the plan amount after the intro period"
+    ],
+    "restrictions": [
+      "Intro APR ends and default APR applies if a minimum payment is missed",
+      "3% foreign transaction fee"
+    ],
+    "highlights": [
+      "$0 annual fee",
+      "Unlimited 1.5% cash back on every purchase",
+      "0% intro APR on purchases for 12 months",
+      "$750 bonus after $6,000 spend in 3 months"
+    ],
+    "officialUrl": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+    "sourceUrls": [
+      "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63749.html"
+    ],
+    "asOf": "9/22/2026 (pricing & terms); offer checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for flat-rate cash back, no fee",
+      "why": "Earns unlimited 1.5% cash back on every purchase with a $0 annual fee, plus a 0% intro APR on purchases for 12 months and a $750 bonus after $6,000 in purchases in 3 months.",
+      "goodFor": "Owners who want one simple rate on all business spending without tracking categories.",
+      "watchOut": "A 3% foreign transaction fee applies. After the intro period the APR is 16.99% to 24.99% variable, and the applicant is personally responsible for balances."
+    },
+    "confidence": "high",
+    "gaps": "Credit requirement not stated by Chase. Credit bureau reporting not stated on pages reviewed."
+  },
+  {
+    "id": "chase-ink-business-cash",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Ink Business Cash Credit Card",
+    "type": "credit-card",
+    "category": "business",
+    "rate": {
+      "kind": "APR",
+      "value": "16.99% to 24.99% variable",
+      "conditions": "After 0% intro APR on purchases for the first 12 months. Based on creditworthiness; varies with Prime Rate."
+    },
+    "rateTable": [
+      {
+        "label": "Intro purchase APR (first 12 months)",
+        "value": "0%"
+      },
+      {
+        "label": "Purchase APR after intro",
+        "value": "16.99% to 24.99% variable"
+      }
+    ],
+    "introApr": "0% intro APR for 12 months from account opening on purchases",
+    "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "3% of the amount of each transaction in U.S. dollars",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "5% cash back on the first $25,000 spent in combined purchases at office supply stores and on internet, cable and phone services each account anniversary year; 2% cash back on the first $25,000 spent in combined purchases at gas stations and restaurants each account anniversary year; 1% cash back on all other purchases; 5% total on Lyft rides through 09/30/2027. Earned as Chase Ultimate Rewards points ($1 = 100 points).",
+    "welcomeBonus": "$750 bonus cash back after you spend $6,000 on purchases in the first 3 months from account opening",
+    "perks": [
+      "Employee cards at no additional cost, with individual spending limits",
+      "Primary auto rental collision damage waiver when renting for business purposes",
+      "Purchase protection: 120 days, up to $10,000 per item",
+      "Extended warranty protection: one additional year on eligible warranties of three years or less",
+      "Complimentary 3-month Instacart+ membership (activate by 12/31/2027; then auto-renews at $99/year unless canceled)",
+      "Chase Pay Over Time on eligible purchases of $100 or more (access not guaranteed)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Applicant agrees to be personally responsible, individually and jointly with the company, for all balances (Chase Pricing & Terms). New cardmember bonus may not be available if you have ever had this card or any Chase for Business card without an annual fee.",
+    "otherFees": [
+      "Cash advance: either $15 or 5% of each transaction, whichever is greater",
+      "Late payment: $40",
+      "Return payment: $40"
+    ],
+    "restrictions": [
+      "5% and 2% categories are each capped at $25,000 in combined purchases per account anniversary year, then 1%",
+      "3% foreign transaction fee"
+    ],
+    "highlights": [
+      "$0 annual fee",
+      "5% cash back at office supply stores and on internet, cable and phone (first $25,000 per year)",
+      "2% at gas stations and restaurants (first $25,000 per year)",
+      "0% intro APR on purchases for 12 months"
+    ],
+    "officialUrl": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+    "sourceUrls": [
+      "https://creditcards.chase.com/business-credit-cards/ink/cash",
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63827.html"
+    ],
+    "asOf": "9/22/2026 (pricing & terms); offer checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for office supply and telecom spending",
+      "why": "Pays 5% cash back at office supply stores and on internet, cable and phone services, and 2% at gas stations and restaurants, each on the first $25,000 per anniversary year, with a $0 annual fee.",
+      "goodFor": "Small businesses whose largest bills are office supplies, internet, cable, phone, gas and dining.",
+      "watchOut": "Bonus categories are capped at $25,000 in combined purchases per year, then earn 1%. A 3% foreign transaction fee applies, and the APR after the intro period is 16.99% to 24.99% variable."
+    },
+    "confidence": "high",
+    "gaps": "Credit requirement not stated by Chase. Credit bureau reporting not stated on pages reviewed."
+  },
+  {
+    "id": "chase-ink-business-preferred",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Ink Business Preferred Credit Card",
+    "type": "credit-card",
+    "category": "business",
+    "rate": {
+      "kind": "APR",
+      "value": "17.99% to 28.74% variable",
+      "conditions": "Based on creditworthiness; varies with Prime Rate. No intro APR."
+    },
+    "rateTable": [
+      {
+        "label": "Purchase APR",
+        "value": "17.99% to 28.74% variable"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
+    "annualFee": "$95",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "3X points per $1 on the first $150,000 spent in combined purchases each account anniversary year on shipping, advertising with social media sites and search engines, internet, cable and phone services, and travel; 1X point per $1 on all other purchases; 5X total points on Lyft rides through 09/30/2027. Points are Chase Ultimate Rewards and can be transferred to travel partners.",
+    "welcomeBonus": "100,000 bonus points after you spend $8,000 on purchases in the first 3 months from account opening",
+    "perks": [
+      "Employee cards at no additional cost",
+      "Trip cancellation/trip interruption insurance (up to $10,000 per trip, per issuer page)",
+      "Cell phone protection up to $1,000 per claim",
+      "Primary auto rental collision damage waiver when renting for business purposes",
+      "Purchase protection: 120 days, up to $10,000 per item",
+      "Extended warranty protection: one additional year",
+      "Complimentary DashPass for at least 12 months when activated by 12/31/2027"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Applicant agrees to be personally responsible, individually and jointly with the company, for all balances (Chase Pricing & Terms). New cardmember bonus may not be available if you have ever had this card.",
+    "otherFees": [
+      "Cash advance: either $15 or 5% of each transaction, whichever is greater",
+      "Late payment: $40",
+      "Return payment: $40"
+    ],
+    "restrictions": [
+      "3X categories capped at $150,000 in combined purchases per account anniversary year, then 1X",
+      "No intro APR",
+      "Issuer page notes Ultimate Rewards transfers to World of Hyatt at 4:3 starting October 1, 2026"
+    ],
+    "highlights": [
+      "100,000 bonus points after $8,000 spend in 3 months",
+      "3X points on shipping, online advertising, internet/cable/phone and travel (first $150,000 per year)",
+      "No foreign transaction fees",
+      "Cell phone protection and trip cancellation/interruption insurance"
+    ],
+    "officialUrl": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+    "sourceUrls": [
+      "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65943.html"
+    ],
+    "asOf": "9/22/2026 (pricing & terms); offer checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for travel and advertising points",
+      "why": "Earns 3X points on the first $150,000 per year in shipping, online advertising, internet, cable, phone and travel purchases, with no foreign transaction fees and a 100,000-point bonus after $8,000 in purchases in 3 months.",
+      "goodFor": "Businesses that spend heavily on advertising, shipping or travel and want transferable points.",
+      "watchOut": "The annual fee is $95 and there is no intro APR; the APR is 17.99% to 28.74% variable. 3X earning stops at $150,000 in combined category purchases per year."
+    },
+    "confidence": "high",
+    "gaps": "Exact benefit limits (trip insurance, cell phone deductible) taken from marketing page summary only; credit requirement not stated."
+  },
+  {
+    "id": "amex-blue-business-plus",
+    "brand": "American Express",
+    "institution": "American Express National Bank",
+    "product": "The Blue Business Plus Credit Card from American Express",
+    "type": "credit-card",
+    "category": "business",
+    "rate": {
+      "kind": "APR",
+      "value": "16.99% - 28.74% variable",
+      "conditions": "After 0% introductory APR on purchases for 12 months from account opening. 16.99% (Prime + 9.99%) to 28.74% (Prime + 21.74%) based on creditworthiness. Penalty APR 29.99%. Variable APRs accurate as of 11/19/2026."
+    },
+    "rateTable": [
+      {
+        "label": "Intro purchase APR (first 12 months)",
+        "value": "0%"
+      },
+      {
+        "label": "Purchase APR after intro",
+        "value": "16.99% - 28.74% variable"
+      },
+      {
+        "label": "Penalty APR",
+        "value": "29.99% variable"
+      }
+    ],
+    "introApr": "0% introductory APR on purchases for 12 months from the date of account opening",
+    "balanceTransferFee": "If eligible, either $5 or 3% of the amount of each transfer, whichever is greater",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "2.7% of each transaction after conversion to US dollars",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "2X Membership Rewards points on the first $50,000 of eligible purchases per calendar year; 1X points on purchases thereafter",
+    "welcomeBonus": "As high as 50,000 Membership Rewards points after you spend $5,000 in purchases within the first 3 months of Card Membership. Welcome offers vary and you may not be eligible for an offer; the exact amount is shown after you apply and before you accept the Card.",
+    "perks": [
+      "Expanded Buying Power: option to spend above your credit limit (not unlimited)",
+      "Amex Offers",
+      "Up to 99 Employee Cards with optional spending limits"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Applicant (Authorizing Officer) agrees to be jointly and severally liable with the Company for all charges; US residents 18 or over; business use only. Welcome and intro APR offers may be unavailable if you have or have had this Card, or based on your history with American Express.",
+    "otherFees": [
+      "Late payment: up to $39",
+      "Returned payment: up to $39"
+    ],
+    "restrictions": [
+      "2X rate applies only to the first $50,000 in purchases per calendar year",
+      "2.7% foreign transaction fee",
+      "Welcome offer amount varies by applicant and may be less than 50,000 points"
+    ],
+    "highlights": [
+      "$0 annual fee",
+      "2X Membership Rewards points on the first $50,000 in purchases each calendar year",
+      "0% intro APR on purchases for 12 months"
+    ],
+    "officialUrl": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+    "sourceUrls": [
+      "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+      "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/bluebusinessplus-credit-card/45094-9-0?key=tncBody&rwdFlag=rwd"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best for no-fee Membership Rewards points",
+      "why": "Earns 2X Membership Rewards points on the first $50,000 in purchases each calendar year with a $0 annual fee and a 0% intro APR on purchases for 12 months.",
+      "goodFor": "Smaller businesses spending under $50,000 a year that want flexible points without an annual fee.",
+      "watchOut": "Purchases above $50,000 per calendar year earn 1X. A 2.7% foreign transaction fee applies, and the welcome offer is 'as high as' 50,000 points, so your amount may be lower."
+    },
+    "confidence": "high",
+    "gaps": "Employee card fee not explicitly stated in the Rates & Fees/terms reviewed (set to not captured). Credit requirement not stated."
+  },
+  {
+    "id": "amex-blue-business-cash",
+    "brand": "American Express",
+    "institution": "American Express National Bank",
+    "product": "The American Express Blue Business Cash Card",
+    "type": "credit-card",
+    "category": "business",
+    "rate": {
+      "kind": "APR",
+      "value": "16.99% - 28.74% variable",
+      "conditions": "After 0% introductory APR on purchases for 12 months from account opening. 16.99% (Prime + 9.99%) to 28.74% (Prime + 21.74%) based on creditworthiness. Variable APRs accurate as of 11/19/2026."
+    },
+    "rateTable": [
+      {
+        "label": "Intro purchase APR (first 12 months)",
+        "value": "0%"
+      },
+      {
+        "label": "Purchase APR after intro",
+        "value": "16.99% - 28.74% variable"
+      }
+    ],
+    "introApr": "0% introductory APR on purchases for 12 months from the date of account opening",
+    "balanceTransferFee": "If eligible, either $5 or 3% of the amount of each transfer, whichever is greater",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "2.7% of each transaction after conversion to US dollars",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "2% cash back on the first $50,000 of eligible purchases per calendar year; 1% cash back on purchases thereafter. Cash back earned is automatically credited to your statement.",
+    "welcomeBonus": "As high as a $500 statement credit after you spend $5,000 in purchases within the first 3 months of Card Membership. Welcome offers vary and you may not be eligible for an offer; the exact amount is shown after you apply and before you accept the Card.",
+    "perks": [
+      "Expanded Buying Power: option to spend above your credit limit (not unlimited)",
+      "Cash back automatically credited to your statement",
+      "Up to 99 Employee Cards with optional spending limits"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Applicant (Authorizing Officer) agrees to be jointly and severally liable with the Company for all charges; US residents 18 or over; business use only. Welcome and intro APR offers may be unavailable if you have or have had this Card, or based on your history with American Express.",
+    "otherFees": [
+      "Late payment: up to $39",
+      "Returned payment: up to $39"
+    ],
+    "restrictions": [
+      "2% rate applies only to the first $50,000 in purchases per calendar year",
+      "2.7% foreign transaction fee",
+      "Welcome offer amount varies by applicant and may be less than $500"
+    ],
+    "highlights": [
+      "$0 annual fee",
+      "2% cash back on the first $50,000 in purchases each calendar year",
+      "0% intro APR on purchases for 12 months",
+      "Cash back credited automatically"
+    ],
+    "officialUrl": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+    "sourceUrls": [
+      "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+      "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/bluebusinesscash-credit-card/45094-9-0?key=tncBody&rwdFlag=rwd"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best for automatic 2% cash back",
+      "why": "Pays 2% cash back on the first $50,000 in purchases each calendar year, credited automatically to the statement, with a $0 annual fee and a 0% intro APR on purchases for 12 months.",
+      "goodFor": "Businesses with up to $50,000 in yearly card spending that prefer cash back over points.",
+      "watchOut": "After $50,000 in a calendar year the rate drops to 1%. A 2.7% foreign transaction fee applies, and the welcome offer is 'as high as' $500, so yours may be lower."
+    },
+    "confidence": "high",
+    "gaps": "Employee card fee not explicitly stated in the terms reviewed. Credit requirement not stated. Old product URL (…/american-express-blue-business-cash-credit-card-amex/) now returns 404; current URL recorded."
+  },
+  {
+    "id": "amex-business-gold",
+    "brand": "American Express",
+    "institution": "American Express National Bank",
+    "product": "American Express Business Gold Card",
+    "type": "credit-card",
+    "category": "business",
+    "rate": {
+      "kind": "APR",
+      "value": "17.99% to 28.74% variable (Pay Over Time)",
+      "conditions": "Charge card with No Preset Spending Limit. Eligible charges can be added to a Pay Over Time balance up to your Pay Over Time Limit at 17.99% (Prime + 10.99%) to 28.74% (Prime + 21.74%); other charges are due in full each month. Penalty APR 29.99%. Accurate as of 11/19/2026."
+    },
+    "rateTable": [
+      {
+        "label": "Pay Over Time APR",
+        "value": "17.99% to 28.74% variable"
+      },
+      {
+        "label": "Penalty APR",
+        "value": "29.99% variable"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "$375",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "4X Membership Rewards points in the 2 categories (of 6) where the account spends the most each billing period, on the first $150,000 in combined purchases each calendar year (then 1X). Categories: U.S. online, TV and radio advertising; U.S. electronic goods retailers and software/cloud providers; U.S. restaurants including takeout and delivery; U.S. gas stations; transit (trains, taxis, rideshare, tolls, parking, buses, subways); monthly wireless telephone service from U.S. providers. 3X on flights and prepaid hotels booked on AmexTravel.com; 1X on other eligible purchases.",
+    "welcomeBonus": "As high as 200,000 Membership Rewards points after you spend $15,000 in purchases within the first 3 months of Card Membership. Welcome offers vary and you may not be eligible for an offer; the exact amount is shown after you apply and before you accept the Card.",
+    "perks": [
+      "$240 Flexible Business Credit: up to $20 in statement credits each month for eligible U.S. purchases at Grubhub, office supply stores and UPS.com shipments (enrollment required)",
+      "Up to $300 back per calendar year on U.S. ChatGPT Business subscription purchases (enrollment required)",
+      "Up to $150 back each calendar year on U.S. Squarespace purchases (enrollment required)",
+      "Walmart+ credit: up to $12.95 plus applicable taxes back each month on a monthly Walmart+ membership",
+      "No Preset Spending Limit",
+      "Pay Over Time option on eligible charges",
+      "Employee Business Gold Cards $95 each per terms; no-annual-fee Employee Business Expense Cards also available; up to 99 Employee Cards"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Applicant (Authorizing Officer) agrees to be jointly and severally liable with the Company for all charges; US residents 18 or over; business use only. Welcome offer may be unavailable if you have or have had this Card or previous versions, or based on your history with American Express.",
+    "otherFees": [
+      "Employee Business Gold Card annual fee: $95 for the first five Cards and $95 for each Card thereafter (as stated in terms)",
+      "Late payment: $39 or 2.99% of any past due Pay In Full amount, whichever is greater",
+      "Returned payment: up to $39"
+    ],
+    "restrictions": [
+      "4X capped at $150,000 in combined purchases per calendar year, then 1X",
+      "Most statement credits require enrollment",
+      "Charges not added to Pay Over Time must be paid in full each month",
+      "Welcome offer amount varies by applicant and may be less than 200,000 points"
+    ],
+    "highlights": [
+      "4X points in your top 2 of 6 spending categories each billing period (first $150,000 per year)",
+      "No foreign transaction fees",
+      "Statement credits the issuer values at up to $845 annually",
+      "No Preset Spending Limit"
+    ],
+    "officialUrl": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+    "sourceUrls": [
+      "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+      "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best for adaptive 4X bonus categories",
+      "why": "Automatically earns 4X points in the two of six eligible categories where the business spends most each billing period, up to $150,000 per calendar year, with no foreign transaction fees and several enrollment-based statement credits.",
+      "goodFor": "Businesses with heavy spending on advertising, software, restaurants, gas, transit or wireless service.",
+      "watchOut": "The annual fee is $375 and Employee Business Gold Cards are $95 each. It is a charge card: amounts outside Pay Over Time are due in full monthly. Most credits require enrollment."
+    },
+    "confidence": "high",
+    "gaps": "Welcome offer is variable ('as high as'); credit requirement not stated."
+  },
+  {
+    "id": "capital-one-spark-cash-plus",
+    "brand": "Capital One",
+    "institution": "Capital One, N.A.",
+    "product": "Capital One Spark Cash Plus",
+    "type": "credit-card",
+    "category": "business",
+    "rate": {
+      "kind": "APR",
+      "value": "25.99% variable (Pay Over Time purchases)",
+      "conditions": "Card is designed to be paid in full each month; eligible purchases up to your Pay Over Time Limit may be carried with interest at the Pay Over Time Purchase APR, which varies with the Prime Rate. The Pay in Full balance is due each month."
+    },
+    "rateTable": [
+      {
+        "label": "APR for Pay Over Time purchases",
+        "value": "25.99% variable"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": "$150 (refunded as a $150 statement credit each year you spend at least $150,000 in net purchases by your membership anniversary date)",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": "Excellent credit (Capital One credit level label)",
+    "rewards": "Unlimited 2% cash back on every purchase; unlimited 5% cash back on hotels, vacation rentals and rental cars booked through Capital One Business Travel. Rewards do not expire for the life of the account.",
+    "welcomeBonus": "$2,000 cash bonus when you spend $30,000 in the first 3 months; plus an additional $2,000 cash bonus for every $500,000 spent during the first year (can be earned multiple times in the first year)",
+    "perks": [
+      "Free employee cards with spend limits",
+      "$0 fraud liability",
+      "Virtual card numbers",
+      "Extended warranty on eligible purchases",
+      "Roadside assistance",
+      "Capital One Business Travel access",
+      "Year-end summaries and account managers"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Subject to credit approval; Capital One labels the card for Excellent credit. Pre-approval check available with no impact to personal credit score.",
+    "otherFees": [
+      "Late payment: 2.99% of the unpaid portion of your minimum payment",
+      "Cash advance: either $5 or 5% of the amount of each cash advance, whichever is greater"
+    ],
+    "restrictions": [
+      "Designed to be paid in full; only amounts within the Pay Over Time Limit may be carried, with interest",
+      "Annual fee credit requires $150,000 in net purchases per year",
+      "Welcome bonus requires $30,000 spend in 3 months"
+    ],
+    "highlights": [
+      "Unlimited 2% cash back on every purchase",
+      "$2,000 cash bonus after $30,000 spend in the first 3 months",
+      "No foreign transaction fees",
+      "Free employee cards"
+    ],
+    "officialUrl": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+    "sourceUrls": [
+      "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for high spenders wanting 2% back",
+      "why": "Earns unlimited 2% cash back on every purchase with no foreign transaction fees, plus a $2,000 cash bonus after $30,000 in spending in the first 3 months and free employee cards.",
+      "goodFor": "Established businesses with excellent credit and large monthly expenses they can pay in full.",
+      "watchOut": "The annual fee is $150, credited back only after $150,000 in yearly net purchases. The card is designed to be paid in full; Pay Over Time balances accrue 25.99% variable APR, and late payments incur a 2.99% fee."
+    },
+    "confidence": "high",
+    "gaps": "Rates and fees read from the issuer's on-page disclosure modal (rendered in an iframe); no 'accurate as of' date visible. Personal guarantee and bureau reporting language not captured."
+  },
+  {
+    "id": "capital-one-spark-cash-select",
+    "brand": "Capital One",
+    "institution": "Capital One, N.A.",
+    "product": "Capital One Spark 1.5% Cash Select",
+    "type": "credit-card",
+    "category": "business",
+    "rate": {
+      "kind": "APR",
+      "value": "16.99% - 26.99% variable",
+      "conditions": "After 0% intro APR on purchases for 9 months; based on creditworthiness."
+    },
+    "rateTable": [
+      {
+        "label": "Intro purchase APR (9 months)",
+        "value": "0%"
+      },
+      {
+        "label": "Purchase APR after intro",
+        "value": "16.99% - 26.99% variable"
+      }
+    ],
+    "introApr": "0% intro APR on purchases for 9 months",
+    "balanceTransferFee": null,
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": "Excellent credit (Capital One credit level label)",
+    "rewards": "Unlimited 1.5% cash back on every purchase; unlimited 5% cash back on hotels and rental cars booked through Capital One Business Travel. Rewards do not expire for the life of the account.",
+    "welcomeBonus": "$750 cash bonus once you spend $6,000 on purchases within the first 3 months from account opening",
+    "perks": [
+      "Free employee cards with spend limits",
+      "$0 fraud liability",
+      "Virtual card numbers",
+      "Extended warranty on eligible purchases",
+      "Roadside assistance",
+      "Capital One Business Travel access",
+      "Year-end summaries; downloadable purchase records (Quicken, QuickBooks, Excel)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Subject to credit approval; Capital One labels this offer for Excellent credit. Bonus may not be available to existing or previous Capital One Business cardholders.",
+    "otherFees": [],
+    "restrictions": [
+      "Intro APR lasts 9 months, shorter than the 12 months on some competing cards",
+      "Bonus may not apply to existing or previous Capital One Business cardholders"
+    ],
+    "highlights": [
+      "$0 annual fee",
+      "Unlimited 1.5% cash back on every purchase",
+      "No foreign transaction fees",
+      "$750 cash bonus after $6,000 spend in 3 months"
+    ],
+    "officialUrl": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+    "sourceUrls": [
+      "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for no-fee cash back abroad",
+      "why": "Combines a $0 annual fee and unlimited 1.5% cash back with no foreign transaction fees, a 0% intro APR on purchases for 9 months and a $750 cash bonus after $6,000 in purchases in 3 months.",
+      "goodFor": "Owners with excellent credit who want simple flat-rate cash back and make some international purchases.",
+      "watchOut": "Capital One labels this card for excellent credit. The intro APR lasts 9 months, then 16.99% - 26.99% variable. The bonus may not apply to existing or previous Capital One Business cardholders."
+    },
+    "confidence": "medium",
+    "gaps": "Read from the product page only (via fetch); full rates-and-fees disclosure (late fee, cash advance fee, balance transfer terms) not opened. Personal guarantee/bureau reporting not captured."
+  },
+  {
+    "id": "us-bank-triple-cash-rewards-business",
+    "brand": "U.S. Bank",
+    "institution": "U.S. Bank National Association",
+    "product": "U.S. Bank Triple Cash Rewards Visa Business Card",
+    "type": "credit-card",
+    "category": "business",
+    "rate": {
+      "kind": "APR",
+      "value": "17.49% - 26.49% variable",
+      "conditions": "After 0% intro APR on purchases and balance transfers for the first 12 billing cycles."
+    },
+    "rateTable": [
+      {
+        "label": "Intro APR, purchases and balance transfers (first 12 billing cycles)",
+        "value": "0%"
+      },
+      {
+        "label": "APR after intro",
+        "value": "17.49% - 26.49% variable"
+      }
+    ],
+    "introApr": "0% intro APR on purchases and balance transfers for the first 12 billing cycles (balance transfers must be made within 30 days of account opening; not valid on cash advances)",
+    "balanceTransferFee": "5% of each transfer amount, $5 minimum",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "3% cash back on eligible purchases at gas and EV charging stations (transactions of $200 or less), office supply stores, cell phone service providers and restaurants; 1% cash back on all other eligible purchases; 5% cash back on prepaid hotels and car rentals booked directly in the Travel Center. No limit on total cash back earned.",
+    "welcomeBonus": "$750 cash back after you spend $6,000 in eligible net purchases on the Account Owner's card within the first 180 days of account opening",
+    "perks": [
+      "$100 annual statement credit for recurring software subscription expenses such as FreshBooks or QuickBooks (after 11 consecutive months of eligible purchases)",
+      "Free employee cards",
+      "U.S. Bank ExtendPay Plans: pay off eligible purchases in fixed monthly payments for a fixed monthly fee"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Business applicants; subject to credit approval. Bonus spending must be on the Account Owner's card (employee card purchases do not count).",
+    "otherFees": [],
+    "restrictions": [
+      "Gas/EV charging transactions over $200 earn 1%",
+      "3% categories exclude discount stores/supercenters and wholesale clubs",
+      "Intro rate ends early if you pay late, a payment is returned, or the account goes over limit",
+      "Software credit requires 11 consecutive months of eligible subscription purchases"
+    ],
+    "highlights": [
+      "$0 annual fee",
+      "3% cash back at gas/EV charging stations, office supply stores, cell phone providers and restaurants with no total cap",
+      "0% intro APR on purchases and balance transfers for 12 billing cycles",
+      "$750 cash back after $6,000 spend in 180 days"
+    ],
+    "officialUrl": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
+    "sourceUrls": [
+      "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for 0% APR on balance transfers",
+      "why": "Offers a 0% intro APR on both purchases and balance transfers for 12 billing cycles, 3% cash back in four everyday business categories with no total cap, and a $0 annual fee.",
+      "goodFor": "Businesses with regular gas, restaurant, office supply and cell phone bills that also want to finance purchases.",
+      "watchOut": "Balance transfers cost 5% ($5 minimum) and must be made within 30 days. Gas or EV charging transactions over $200 earn only 1%. The APR after the intro period is 17.49% - 26.49% variable."
+    },
+    "confidence": "medium",
+    "gaps": "Foreign transaction fee, late fees and personal-guarantee language are in the application terms, which were not opened (would require entering the application flow); foreignTransactionFee left null. No rates-as-of date on page."
+  },
+  {
+    "id": "bofa-business-advantage-unlimited-cash-rewards",
+    "brand": "Bank of America",
+    "institution": "Bank of America, N.A.",
+    "product": "Business Advantage Unlimited Cash Rewards",
+    "type": "credit-card",
+    "category": "business",
+    "rate": {
+      "kind": "APR",
+      "value": "16.99% to 26.99% variable",
+      "conditions": "After 0% introductory APR on purchases for the first 7 billing cycles. Based on personal or business creditworthiness; varies with Prime Rate (index 7.0% as of 10/31/2026). Cash advance APR 27.99%. No penalty APR."
+    },
+    "rateTable": [
+      {
+        "label": "Intro purchase APR (first 7 billing cycles)",
+        "value": "0%"
+      },
+      {
+        "label": "Purchase and balance transfer APR",
+        "value": "16.99% to 26.99% variable"
+      },
+      {
+        "label": "Cash advance APR",
+        "value": "27.99% variable"
+      }
+    ],
+    "introApr": "0% Introductory APR on purchases for the first 7 billing cycles (not on balance transfers)",
+    "balanceTransferFee": "5% of the amount of each transaction",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "3% of the U.S. dollar amount of each transaction made in a foreign currency",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "Unlimited 1.5% cash back on all purchases, no annual cap; rewards don't expire while the account is open. Preferred Rewards for Business members earn 25% to 75% more: 1.87% (Gold), 2.25% (Platinum), 2.62% (Platinum Honors).",
+    "welcomeBonus": "$500 online cash rewards bonus after you make at least $5,000 in net purchases within 90 days of account opening (online offer; one bonus per company)",
+    "perks": [
+      "Employee cards at no additional cost",
+      "Preferred Rewards for Business boost of up to 75% (requires a Bank of America business checking account and qualifying balances of $20,000 / $50,000 / $100,000)",
+      "Travel accident insurance and auto rental coverage (per issuer page)",
+      "Free Dun & Bradstreet business credit score access in Business Advantage 360",
+      "Redeem as statement credit, deposit to eligible Bank of America account, or mailed check"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Must be at least 18 and an Owner/Authorized Officer of the business; subject to credit approval. Online bonus offer may not be available by phone or in a financial center.",
+    "otherFees": [
+      "Cash advance: 5% of the amount of each transaction",
+      "Late payment: $0 if balance is $100 or less; $29 if $100.01 - $1,000; $39 if $1,000.01 - $5,000; $49 if greater than $5,000"
+    ],
+    "restrictions": [
+      "Intro APR is 7 billing cycles and applies to purchases only",
+      "3% international transaction fee",
+      "Higher reward tiers require Preferred Rewards for Business enrollment and combined balances of at least $20,000"
+    ],
+    "highlights": [
+      "$0 annual fee",
+      "Unlimited 1.5% cash back, up to 2.62% with Preferred Rewards for Business Platinum Honors",
+      "$500 bonus after $5,000 spend in 90 days",
+      "No penalty APR"
+    ],
+    "officialUrl": "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards",
+    "sourceUrls": [
+      "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards",
+      "https://www.bankofamerica.com/smallbusiness/credit-cards/terms-and-conditions/?campaignid=4078727&productoffercode=7B&locale=en_US"
+    ],
+    "asOf": "11/2026 (terms and conditions)",
+    "editorial": {
+      "bestFor": "Best for Bank of America business customers",
+      "why": "Earns unlimited 1.5% cash back with a $0 annual fee, rising to as much as 2.62% for Preferred Rewards for Business Platinum Honors members, plus a $500 bonus after $5,000 in purchases within 90 days.",
+      "goodFor": "Businesses that keep sizable deposits with Bank of America and can qualify for Preferred Rewards for Business.",
+      "watchOut": "The 0% intro APR covers only 7 billing cycles and purchases. A 3% international transaction fee applies, and the top 2.62% rate requires $100,000 in qualifying combined balances."
+    },
+    "confidence": "high",
+    "gaps": "Personal guarantee language and credit requirement not captured. Old bankofamerica.com product URL redirects to business.bankofamerica.com."
+  },
+  {
+    "id": "wells-fargo-signify-business-cash",
+    "brand": "Wells Fargo",
+    "institution": "Wells Fargo Bank, N.A.",
+    "product": "Wells Fargo Signify Business Cash Card",
+    "type": "credit-card",
+    "category": "business",
+    "rate": {
+      "kind": "APR",
+      "value": "16.99% to 24.99% variable",
+      "conditions": "After 0% introductory APR on purchases for 12 months from account opening. Based on your creditworthiness and that of your business; varies with U.S. Prime Rate (7.00% as of 11/19/2026). Cash advance APR 29.74%. Maximum APR 29.99%."
+    },
+    "rateTable": [
+      {
+        "label": "Intro purchase APR (12 months)",
+        "value": "0%"
+      },
+      {
+        "label": "Purchase APR after intro",
+        "value": "16.99% to 24.99% variable"
+      },
+      {
+        "label": "Cash advance / overdraft protection advance APR",
+        "value": "29.74% variable"
+      }
+    ],
+    "introApr": "0% introductory APR on purchases for 12 months from date of account opening",
+    "balanceTransferFee": null,
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "3% of each transaction converted to U.S. dollars",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "Unlimited 2% cash rewards on purchases for your business, with no caps or spending categories; rewards don't expire while the account is open",
+    "welcomeBonus": "$500 cash rewards bonus when you spend $5,000 in purchases for your business in the first 3 months",
+    "perks": [
+      "Employee cards at no additional cost, with spending limits and alerts",
+      "Priority Pass membership (lounge visit fees apply)",
+      "Mastercard ID Theft Protection (enrollment required)",
+      "Mastercard Business Assistant",
+      "MasterRental rental car coverage",
+      "Common carrier travel accident insurance (per issuer page)",
+      "Zero Liability protection"
+    ],
+    "graduation": null,
+    "reportsToBureaus": "A consumer report on the Account Guarantor is obtained from consumer reporting agencies, and reporting on the business entity from the Small Business Financial Exchange (as stated in credit terms)",
+    "eligibility": "Subject to credit qualification. Account Guarantors are responsible for all debts on the account, including employee card transactions. Applicants provide personal (SSN or ITIN) and business information, plus information on anyone owning 25% or more. A company can hold only one Signify Business Cash card.",
+    "otherFees": [
+      "Cash advance: either $10 or 5% of the amount of each advance, whichever is greater",
+      "Late payment: up to $40 (lesser of the minimum payment or $29; $40 for a subsequent event within six billing cycles)",
+      "Minimum interest charge: $1.00"
+    ],
+    "restrictions": [
+      "3% foreign currency conversion/foreign transaction fee",
+      "One Signify Business Cash card per company; product switching not available",
+      "Offers may vary by marketing channel"
+    ],
+    "highlights": [
+      "Unlimited 2% cash rewards with no caps or categories",
+      "$0 annual fee",
+      "0% intro APR on purchases for 12 months",
+      "$500 bonus after $5,000 spend in 3 months"
+    ],
+    "officialUrl": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card/",
+    "sourceUrls": [
+      "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card/?sub_channel=WEB&vendor_code=WF",
+      "https://www.wellsfargo.com/biz/business-credit/credit-cards/signify-business-cash-credit-card-terms-conditions/"
+    ],
+    "asOf": "September 2026 (credit terms); offer checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for uncapped 2% with no fee",
+      "why": "Pays unlimited 2% cash rewards on business purchases with no caps or categories and a $0 annual fee, plus a 0% intro APR on purchases for 12 months and a $500 bonus after $5,000 in purchases in 3 months.",
+      "goodFor": "Businesses that want a flat 2% on all spending without an annual fee or spending cap.",
+      "watchOut": "A 3% foreign transaction fee applies. After the intro period the APR is 16.99% to 24.99% variable, and Account Guarantors are responsible for all debts on the account."
+    },
+    "confidence": "high",
+    "gaps": "Balance transfer terms not listed in credit terms. The terms page only loads when reached with the product page's query parameters; bare URL shows an error. Credit requirement not stated."
+  }
+]

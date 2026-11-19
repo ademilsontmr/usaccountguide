@@ -1,0 +1,384 @@
+[
+  {
+    "id": "bank-of-america-advantage-banking-newcomer",
+    "brand": "Bank of America",
+    "institution": "Bank of America, N.A.",
+    "product": "Advantage Banking for Non-U.S. Citizens",
+    "type": "checking",
+    "category": "newcomer",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Bank of America, N.A. Member FDIC",
+    "access": "Account opening for non-U.S. citizens is by in-person appointment at a financial center. Interpretation available in over 206 languages through Language Line Services; certified bilingual associates in some centers (such as Spanish, Mandarin and Portuguese).",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "For non-U.S. citizens with a physical address where they reside. \"Bank of America does not require a SSN to open a bank account in the U.S.\" Two unexpired IDs are required. Primary ID examples: foreign passport (with or without a U.S. visa), U.S. permanent resident card with photo, employment authorization ID with photo. Secondary ID examples: foreign driver's license with photo, U.S. driver's license, debit or major credit card with a Visa or Mastercard logo, major retail credit card, U.S. Department of State Diplomat ID, Mexican voter registration card with photo. Address: non-resident aliens need a physical foreign address and a U.S. mailing address; resident aliens need a physical U.S. address. Tax ID if applicable: a Foreign Tax Identification Number, or a U.S. SSN or ITIN. Citizens of countries subject to U.S. sanctions must provide proof of U.S. residency. Process: \"Set an appointment to meet with an associate at a financial center.\" The bank's application FAQ adds that U.S. visa holders currently living in the U.S. may open an account in person at a financial center and must provide both permanent (foreign) and local addresses, as well as an ITIN.",
+    "otherFees": [],
+    "restrictions": [
+      "In-person appointment at a financial center required for non-U.S. citizens",
+      "The page does not say the account can be opened before arriving in the U.S.",
+      "Extra proof of U.S. residency for citizens of sanctioned countries"
+    ],
+    "highlights": [
+      "States that an SSN is not required to open an account",
+      "Foreign passport accepted as primary ID, with or without a U.S. visa",
+      "Foreign tax ID accepted where a tax ID applies",
+      "Interpretation in over 206 languages"
+    ],
+    "officialUrl": "https://info.bankofamerica.com/en/international/professional-bank-account",
+    "sourceUrls": [
+      "https://info.bankofamerica.com/en/international/professional-bank-account",
+      "https://www.bankofamerica.com/deposits/applying-for-accounts-faqs/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for opening with a foreign passport",
+      "why": "Bank of America states it does not require an SSN, accepts a foreign passport as primary ID with or without a U.S. visa, and accepts a foreign tax ID number where a tax ID applies.",
+      "goodFor": "International professionals and students already in the U.S. who can visit a financial center with two unexpired IDs.",
+      "watchOut": "Opening requires an in-person appointment. Non-resident aliens need both a foreign address and a U.S. mailing address, and the bank's application FAQ says visa holders must provide an ITIN, which differs from the international page."
+    },
+    "confidence": "medium",
+    "gaps": "Monthly fee, waiver, minimum opening deposit and overdraft terms for Advantage Banking settings were not captured (the product page requires a ZIP code). The international page and the application FAQ differ on whether an ITIN is required. Opening before arrival is not addressed.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "chase-total-checking-newcomer",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Chase Total Checking for Non-U.S. Citizens",
+    "type": "checking",
+    "category": "newcomer",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$15",
+    "monthlyFeeWaiver": "$0 with one of these each statement period: $500+ in qualifying electronic deposits; $1,500+ balance at the beginning of each day; $5,000+ average beginning day balance in this account or combined with linked qualifying personal deposits or qualifying investments; or linking to a qualifying primary checking account.",
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "\"No overdraft fee if you're overdrawn by $50 or less at the end of the business day.\"",
+    "foreignTransactionFee": null,
+    "insurance": "JPMorgan Chase Bank, N.A. Member FDIC; deposits covered up to $250,000 per depositor",
+    "access": "More than 14,000 ATMs and 5,000 branches; Chase Mobile app and online banking.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Chase's Acceptable Forms of Identification sheet (© 2024) says to bring a primary and a secondary ID, original and unexpired. For non-U.S. citizens without a Green Card: \"Primary or Secondary ID must contain a U.S. address\"; primary ID is a Matrícula Consular Card, passport with photo, or U.S. Employment Authorization Card with photo; secondary ID can be an additional primary ID, bank statement under 60 days old, U.S. driver's license or state ID with photo, DS-2019, employer ID with photo, employer pay stub/pay check/letter with name and address, foreign national ID, other U.S. federal/state ID, student ID with photo, I-20, or utility bill with name and address under 60 days. Chase recommends having a U.S. address and a valid phone number before opening. International students should bring proof of student status to a branch. Additional requirements may apply for customers from OFAC-sanctioned countries. Chase's education article says non-residents without an SSN can apply for an ITIN, which \"may be used as a substitute for an SSN\" if the bank requires one.",
+    "otherFees": [],
+    "restrictions": [
+      "Primary or secondary ID must contain a U.S. address for non-citizens without a Green Card",
+      "Documents must be originals; copies and screenshots are not accepted",
+      "ID requirements are subject to change; Chase says to contact the local branch",
+      "Chase's pages do not address opening from outside the U.S."
+    ],
+    "highlights": [
+      "Passport or Matrícula Consular Card accepted as primary ID",
+      "Published ID list specifically for non-citizens without a Green Card",
+      "More than 14,000 ATMs and 5,000 branches",
+      "No overdraft fee if overdrawn by $50 or less at day's end"
+    ],
+    "officialUrl": "https://www.chase.com/personal/checking/total-checking",
+    "sourceUrls": [
+      "https://www.chase.com/personal/checking/total-checking",
+      "https://www.chase.com/content/dam/chase-ux/documents/personal/checking/acceptable-forms-of-identification.pdf",
+      "https://www.chase.com/personal/banking/education/basics/us-bank-account-for-non-residents"
+    ],
+    "asOf": "2026-11-19 (checked); ID sheet © 2024",
+    "editorial": {
+      "bestFor": "Best for a clear published ID list",
+      "why": "Chase publishes an ID list for non-citizens without a Green Card: a passport, Matrícula Consular Card or U.S. Employment Authorization Card as primary ID, plus a secondary ID such as a utility bill or I-20.",
+      "goodFor": "Newcomers who already have a U.S. address and can visit one of Chase's 5,000 branches with original documents.",
+      "watchOut": "One of the two IDs must show a U.S. address. The $15 monthly fee applies unless you meet a waiver such as $500 in qualifying electronic deposits. Chase does not say whether an SSN or ITIN is required in every case."
+    },
+    "confidence": "medium",
+    "gaps": "Chase does not state definitively whether an account can be opened with no SSN or ITIN, whether non-citizens must open in a branch, or whether opening before arrival is possible. Minimum opening deposit and overdraft fee amount not stated on the product page. The ID sheet is dated 2024.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "wells-fargo-everyday-checking-newcomer",
+    "brand": "Wells Fargo",
+    "institution": "Wells Fargo Bank, N.A.",
+    "product": "Everyday Checking for Non-U.S. Citizens",
+    "type": "checking",
+    "category": "newcomer",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$15",
+    "monthlyFeeWaiver": "Avoid the fee with one of these each fee period: $1,500 minimum daily balance; $500 or more in total qualifying electronic deposits; primary account owner is 17 - 24 years old; $5,000 or more in qualifying deposit balances, investment balances, or both; or a qualifying monthly non-civilian military direct deposit with the Worldwide Military Banking program.",
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "\"Additional fees may apply for services such as overdraft\"; amounts are in the Consumer Account Fee and Information Schedule.",
+    "foreignTransactionFee": null,
+    "insurance": "FDIC-insured up to the maximum applicable limit (Wells Fargo Bank, N.A. Member FDIC)",
+    "access": "Wells Fargo branches and ATMs; Wells Fargo ATMs $0 per withdrawal; non-Wells Fargo ATMs in the U.S. $3 per withdrawal; online and mobile banking.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Online: must be 18 or older and know your Social Security Number (SSN) or Individual Taxpayer Identification Number (ITIN), with a physical U.S. address and your own mobile phone number. Branch: SSN or ITIN and two forms of ID (a primary and a secondary). Non-U.S. citizens without a U.S. taxpayer identification number \"must provide a government issued ID that provides evidence of nationality or residence.\" Primary IDs include: state driver's license or ID card, passport, permanent resident card, employment authorization card, Border Crossing Card, consular card from Colombia, Guatemala or Mexico, El Salvador DUI card, Canadian driver's license or ID card issued in English (Quebec-issued IDs not accepted). Secondary IDs include: any primary ID, ATM/credit/debit card, employee ID, student ID, or ID from a recognized business, educational institution or government agency, domestic or foreign. \"Proof of address is required\"; a separate document in your name such as a utility bill or lease may be required.",
+    "otherFees": [
+      "Non-Wells Fargo ATMs in the U.S.: $3 per withdrawal"
+    ],
+    "restrictions": [
+      "Online applications require an SSN or ITIN and a physical U.S. address",
+      "Applicants without a U.S. taxpayer ID must apply at a branch with a government ID showing nationality or residence",
+      "Proof of address is required"
+    ],
+    "highlights": [
+      "Accepts passports and consular cards from Colombia, Guatemala or Mexico as primary ID",
+      "Published rule for non-U.S. citizens without a U.S. taxpayer ID",
+      "ITIN accepted in place of an SSN, including online",
+      "Fee avoided with $500 in qualifying electronic deposits"
+    ],
+    "officialUrl": "https://www.wellsfargo.com/checking/everyday/",
+    "sourceUrls": [
+      "https://www.wellsfargo.com/checking/everyday/",
+      "https://www.wellsfargo.com/checking/everyday/identification-required-to-open/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for applying online with an ITIN",
+      "why": "Wells Fargo accepts an ITIN instead of an SSN, including online, and lists passports and consular cards from Colombia, Guatemala or Mexico among primary IDs for branch applications.",
+      "goodFor": "Newcomers with a U.S. address who have an ITIN, or who can visit a branch with a passport or consular card.",
+      "watchOut": "Without an SSN or ITIN you must apply at a branch with government ID showing nationality or residence, and proof of address is required. The $15 monthly fee applies unless a waiver is met; non-Wells Fargo ATMs cost $3."
+    },
+    "confidence": "high",
+    "gaps": "Minimum opening deposit and overdraft fee amounts not stated on the pages opened. Opening before arrival is not addressed.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "citi-access-checking-newcomer",
+    "brand": "Citi",
+    "institution": "Citibank, N.A.",
+    "product": "Citi Access Checking for Non-U.S. Citizens",
+    "type": "checking",
+    "category": "newcomer",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$5.00",
+    "monthlyFeeWaiver": "Waived with at least $250 in direct deposits or other qualifying transactions in a calendar month, for customers age 23 or younger, or for those in a Relationship Tier.",
+    "minimumDeposit": "None (\"There is no minimum deposit to open a new checking account with Citi\")",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "\"Citi does not charge Overdraft, Returned Item, or Overdraft Protection Transfer fees.\" Access Checking is designed so that transactions that would cause an overdraft are not authorized.",
+    "foreignTransactionFee": null,
+    "insurance": "FDIC insured up to $250,000 per depositor, for each account ownership category (Citibank, N.A.)",
+    "access": "Citi branches and ATMs, Citi Mobile app and Citi Online.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "\"To apply online, you must be a U.S. citizen or a U.S. resident alien and at least 18 years old.\" Applicants provide a physical U.S. address, date of birth and \"applicable identification documentation which may include a Social Security Number\"; an Individual Taxpayer Identification Number may also be used. The product page does not describe a process for non-resident aliens.",
+    "otherFees": [],
+    "restrictions": [
+      "Online applications are limited to U.S. citizens and U.S. resident aliens",
+      "A physical U.S. address is required",
+      "Access Checking has no paper checks (Regular Checking, $15.00 monthly, is the account with check writing)"
+    ],
+    "highlights": [
+      "No overdraft, returned item or overdraft protection transfer fees",
+      "$5.00 monthly fee waived with $250 in qualifying monthly deposits",
+      "No minimum deposit to open",
+      "ITIN may be used"
+    ],
+    "officialUrl": "https://www.citi.com/banking/checking-account",
+    "sourceUrls": [
+      "https://www.citi.com/banking/checking-account"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best low-fee option for resident aliens",
+      "why": "Access Checking costs $5.00 a month, waived with $250 in qualifying monthly deposits, has no minimum opening deposit, and Citi charges no overdraft or returned item fees. An ITIN may be used.",
+      "goodFor": "U.S. resident aliens with a physical U.S. address who want a low-cost account without overdraft fees.",
+      "watchOut": "Online applications are limited to U.S. citizens and U.S. resident aliens with a physical U.S. address. Citi's product page publishes no steps for non-resident aliens, so a branch or phone inquiry would be needed."
+    },
+    "confidence": "medium",
+    "gaps": "Citi publishes very little for newcomers on its product pages: accepted foreign IDs, branch-only rules for non-resident aliens and pre-arrival opening are not stated there. The Consumer Deposit Account Agreement was not opened in this session.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "hsbc-premier-checking-newcomer",
+    "brand": "HSBC",
+    "institution": "HSBC Bank USA, N.A.",
+    "product": "HSBC Premier checking for Non-U.S. Citizens",
+    "type": "checking",
+    "category": "newcomer",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$50",
+    "monthlyFeeWaiver": "No monthly maintenance fee if you meet at least one: $100,000 total relationship balance in deposits and/or investments; at least $5,000 in total direct deposits per month; an HSBC U.S. residential mortgage; or HSBC Private Bank client status.",
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "HSBC Bank USA, N.A. Member FDIC",
+    "access": "HSBC U.S. branches (wealth centers), online and mobile banking; Global Money Account available to hold and convert multiple currencies with no HSBC fees.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": "Earn up to $3,000 when you open a new Premier checking account and complete qualifying activities. Offer ends December 31, 2026.",
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Must be at least 18 and located in an eligible country or territory (list subject to change): besides the U.S. and its territories, the page lists Argentina, Australia, Belgium, Bermuda, Brazil, Canada, Chile, China, Egypt, France, Germany, Greece, Guernsey, Hong Kong, India, Indonesia, Isle of Man, Israel, Japan, Jersey, Kuwait, Lebanon, Macau, Malaysia, Mexico, Netherlands, New Zealand, Norway, Philippines, Poland, Portugal, Russia, Singapore, South Africa, Spain, Sweden, Switzerland, Taiwan, Thailand, Turkey, UAE, UK, Uruguay and Venezuela. \"Relocating? Open an account before or after you move, with many destinations covered.\" Documents: proof of identity such as a passport \"valid for at least 6 months\"; proof of permanent address such as a bank statement or utility bill; personal, employment, income and tax details; proof of enrollment if a student. Applicants who do not meet the online criteria can request a call-back. An SSN requirement is not stated.",
+    "otherFees": [],
+    "restrictions": [
+      "Premier is HSBC's U.S. retail checking product; a $50 monthly fee applies unless a qualification is met",
+      "Account opening depends on your physical location being on HSBC's eligible list",
+      "HSBC's site says it is designed for use in the USA and refers non-U.S. residents to cross-border disclosures"
+    ],
+    "highlights": [
+      "Can be opened before or after you move to the U.S.",
+      "Passport and proof of permanent address accepted as documents",
+      "Available from more than 40 countries and territories",
+      "Fee waived with $5,000 in monthly direct deposits"
+    ],
+    "officialUrl": "https://www.us.hsbc.com/international-banking/account-opening/",
+    "sourceUrls": [
+      "https://www.us.hsbc.com/international-banking/account-opening/",
+      "https://www.us.hsbc.com/international-banking/account-opening-availability/",
+      "https://www.us.hsbc.com/checking-accounts/products/premier/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for opening before you arrive",
+      "why": "HSBC states you can open a U.S. Premier checking account before or after you move, from a published list of countries, using a passport and proof of your permanent address.",
+      "goodFor": "Relocating professionals with high balances or at least $5,000 in monthly direct deposits.",
+      "watchOut": "The monthly fee is $50 unless you hold $100,000 in balances, receive $5,000 in monthly direct deposits, have an HSBC U.S. mortgage or are a Private Bank client. Eligibility depends on your physical location."
+    },
+    "confidence": "medium",
+    "gaps": "HSBC US no longer offers a basic mass-market checking account on the pages opened; Premier is the product shown. Minimum opening deposit, APY, overdraft and ATM fees, and whether an SSN/ITIN is required were not stated. Whether non-U.S. residents apply online or by call-back is not explicit.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "zolve-checking-newcomer",
+    "brand": "Zolve",
+    "institution": "Zolve (fintech, not a bank); partner bank not named on the page opened",
+    "product": "Zolve U.S. checking account for Non-U.S. Citizens",
+    "type": "checking",
+    "category": "newcomer",
+    "rate": {
+      "kind": "APY",
+      "value": "Up to 5.13% APY",
+      "conditions": "Shown in the site navigation"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": "No minimum balance",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "\"FDIC Insurance on deposits up to $250,000\" (partner bank not named on the page opened)",
+    "access": "App-based; free cash withdrawals at 60K+ ATMs; debit card with up to 10% off at 7k+ participating merchants.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Zolve credit cards advertised with no U.S. credit history required, no security deposit, credit limits up to $15,000 and up to 1% cashback"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "\"Apply with Passport (or) SSN (or) ITIN.\" The checking account can be opened \"completely online from wherever you are\" with a \"100% digital application - No branch appointments.\" Eligible countries and visa types are not listed on the page opened.",
+    "otherFees": [],
+    "restrictions": [
+      "Fintech, not a bank; the partner bank is not named on the page opened",
+      "Eligible countries and visa types not stated"
+    ],
+    "highlights": [
+      "Apply with a passport instead of an SSN or ITIN",
+      "Fully online application from wherever you are, with no branch appointment",
+      "No minimum balance",
+      "Free cash withdrawals at 60K+ ATMs"
+    ],
+    "officialUrl": "https://zolve.com/",
+    "sourceUrls": [
+      "https://zolve.com/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for applying online with only a passport",
+      "why": "Zolve lets newcomers apply with a passport, SSN or ITIN through a fully digital application from wherever they are, with no minimum balance and free withdrawals at 60K+ ATMs.",
+      "goodFor": "International students and workers who want a U.S. account set up without a branch visit.",
+      "watchOut": "Zolve is a fintech, not a bank, and the page opened does not name its partner bank, monthly fees, eligible countries or visa types. Confirm these and the APY conditions before relying on it."
+    },
+    "confidence": "low",
+    "gaps": "Only the home page was read: partner bank name, fees, eligible countries/visas, APY conditions and date are not stated there. Majority (majority.com), the fintech named in the task, could not be read because its site blocks automated access behind a security check.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  }
+]

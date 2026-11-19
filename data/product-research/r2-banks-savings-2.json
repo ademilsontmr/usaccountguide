@@ -1,0 +1,723 @@
+[
+  {
+    "id": "ufb-direct-portfolio-savings",
+    "brand": "UFB Direct",
+    "institution": "Axos Bank",
+    "product": "UFB Portfolio Savings",
+    "type": "savings",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "Up to 4.01% APY for up to 6 months (standard 3.26% APY)",
+      "conditions": "4.01% APY is a promotional APY Boost for new UFB customers who open with promo code UFB75 between October 1, 2026 and December 1, 2026; it applies for the first six statement cycles. Standard rate is 3.26% APY (3.21% rate) on all balance tiers. Variable, tiered rate account; rates may change as often as daily."
+    },
+    "rateTable": [
+      {
+        "label": "Promotional APY with code UFB75 (new customers, up to 6 months)",
+        "value": "4.01% APY"
+      },
+      {
+        "label": "Balance $0-$9,999.99",
+        "value": "3.26% APY"
+      },
+      {
+        "label": "Balance $10,000-$24,999.99",
+        "value": "3.26% APY"
+      },
+      {
+        "label": "Balance $25,000-$49,999.99",
+        "value": "3.26% APY"
+      },
+      {
+        "label": "Balance $50,000-$99,999.99",
+        "value": "3.26% APY"
+      },
+      {
+        "label": "Balance $100,000 or greater",
+        "value": "3.26% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no maintenance or service fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$0 (no minimum deposit requirement)",
+    "minimumBalanceForRate": "None stated; same APY on all tiers",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "FDIC insured through Axos Bank (FDIC Certificate 35546) up to $250K individual and $500K joint; deposits at all Axos Bank brands are combined, not separately insured",
+    "access": "Online banking, mobile app with mobile check deposit, SMS banking; complimentary ATM card; free transfers between direct deposit accounts. No branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": "APY Boost to 4.01% APY for the first six statement cycles with promo code UFB75; accounts opened October 1, 2026 through December 1, 2026",
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Promotional rate only for new customers: anyone who has previously held any account with Axos Bank or UFB Direct is not eligible.",
+    "otherFees": [],
+    "restrictions": [
+      "Promotional boost limited to one per primary account holder per 12-month period",
+      "Promo code UFB75 must be entered in the application; offer ends 12/01/26",
+      "Deposits are combined with other Axos Bank brands for FDIC limits"
+    ],
+    "highlights": [
+      "3.26% standard APY on every balance tier",
+      "No maintenance or service fees and no minimum deposit",
+      "Complimentary ATM card",
+      "Up to 4.01% APY for 6 months for new customers with code UFB75"
+    ],
+    "officialUrl": "https://www.ufbdirect.com/savings/high-yield-savings-account",
+    "sourceUrls": [
+      "https://www.ufbdirect.com/savings/high-yield-savings-account",
+      "https://www.ufbdirect.com/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for a savings account with ATM card",
+      "why": "UFB Portfolio Savings pays 3.26% APY on every balance tier with no maintenance fees, no minimum deposit and a complimentary ATM card. New customers using code UFB75 by 12/01/26 can earn 4.01% APY for up to six months.",
+      "goodFor": "Savers who want one flat rate on any balance plus ATM card access to their savings.",
+      "watchOut": "The 4.01% APY is temporary and only for people who never held an Axos Bank or UFB Direct account. The rate is variable, and UFB deposits share FDIC coverage with other Axos Bank brands."
+    },
+    "confidence": "medium",
+    "gaps": "Product is named UFB Portfolio Savings (the task's 'main high-yield savings'). The page's rate-accuracy date renders dynamically and was not captured. Withdrawal limits, ATM network and other fees not stated on the product page; fee schedule not opened."
+  },
+  {
+    "id": "bask-bank-interest-savings",
+    "brand": "Bask Bank",
+    "institution": "Texas Capital Bank",
+    "product": "Bask Interest Savings Account",
+    "type": "savings",
+    "category": "online",
+    "rate": null,
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [],
+    "officialUrl": "https://www.baskbank.com/products/interest-savings-account",
+    "sourceUrls": [],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": null,
+      "why": null,
+      "goodFor": null,
+      "watchOut": null
+    },
+    "confidence": "low",
+    "gaps": "NOT VERIFIED. baskbank.com returned HTTP 403 (Cloudflare 'you have been blocked') to both the fetch tool and the built-in browser, so no rate, fee or deposit data could be read from the official site this session. All product fields left null. Institution name (Bask Bank is a division of Texas Capital Bank) is from general knowledge, not confirmed this session."
+  },
+  {
+    "id": "everbank-performance-savings",
+    "brand": "EverBank",
+    "institution": "EverBank, N.A.",
+    "product": "EverBank Performance Savings",
+    "type": "savings",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "4.20% APY",
+      "conditions": "All balances. The APY displayed is for new accounts only and may not be applicable for existing accounts. Variable rate; the APY may change without notice. Interest compounded daily."
+    },
+    "rateTable": [
+      {
+        "label": "All balances (new accounts)",
+        "value": "4.20% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$0 to open",
+    "minimumBalanceForRate": "No minimum balance required",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "FDIC insured up to the standard $250K per depositor for each account ownership category",
+    "access": "Available exclusively online and by phone; online transfers, mobile app, wire transfer; mobile check deposit up to $50,000 a day. No ATM access mentioned for this account.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Available exclusively online and by phone; the advertised APY is for new accounts only.",
+    "otherFees": [],
+    "restrictions": [
+      "Advertised APY applies to new accounts only and may not apply to existing accounts"
+    ],
+    "highlights": [
+      "4.20% APY on all balances for new accounts",
+      "$0 to open and no minimum balance",
+      "$0 monthly maintenance fee",
+      "Mobile check deposits up to $50,000 a day"
+    ],
+    "officialUrl": "https://www.everbank.com/banking/performance-savings",
+    "sourceUrls": [
+      "https://www.everbank.com/banking/performance-savings",
+      "https://www.everbank.com/banking/rates"
+    ],
+    "asOf": "11/13/2026",
+    "editorial": {
+      "bestFor": "Best for a single rate on any balance",
+      "why": "EverBank Performance Savings pays 4.20% APY on all balances for new accounts, with $0 to open, no minimum balance and a $0 monthly maintenance fee. Mobile check deposits are allowed up to $50,000 a day.",
+      "goodFor": "Savers opening a new online account who want the same rate regardless of balance.",
+      "watchOut": "The 4.20% APY is for new accounts only and may not apply to existing accounts. It is a variable rate that may change without notice, and the page lists no ATM access."
+    },
+    "confidence": "high",
+    "gaps": "Withdrawal limits and any excess-transaction or wire fees are in the linked account summary PDF, which was not opened."
+  },
+  {
+    "id": "bread-savings-high-yield-savings",
+    "brand": "Bread Savings",
+    "institution": "Comenity Capital Bank",
+    "product": "Bread Savings High-Yield Savings Account",
+    "type": "savings",
+    "category": "online",
+    "rate": null,
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [],
+    "officialUrl": "https://www.breadfinancial.com/en/bread-savings/high-yield-savings-account.html",
+    "sourceUrls": [],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": null,
+      "why": null,
+      "goodFor": null,
+      "watchOut": null
+    },
+    "confidence": "low",
+    "gaps": "NOT VERIFIED. www.breadfinancial.com and savings.breadfinancial.com did not resolve (DNS ENOTFOUND) from the fetch tool or shell, and the built-in browser could not navigate there. All product fields left null. Search-result snippets attributed to breadfinancial.com (not opened, so not used) mentioned 4.05% APY, $100 minimum opening deposit, no monthly maintenance fee, no ATM/debit card or checks; treat as unconfirmed leads only. Institution name from general knowledge, not confirmed this session."
+  },
+  {
+    "id": "citizens-access-savings",
+    "brand": "Citizens Access",
+    "institution": "Citizens Bank, N.A.",
+    "product": "Citizens Access Savings",
+    "type": "savings",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "2.80% APY",
+      "conditions": "2.80% APY for balances of $0.01 - $4,999.99; 2.80% APY for balances of $5,000.00 or more. Variable APY subject to increase or decrease daily after account opening without notice; not tied to an index."
+    },
+    "rateTable": [
+      {
+        "label": "Balance $0.01-$4,999.99",
+        "value": "2.80% APY"
+      },
+      {
+        "label": "Balance $5,000.00 or more",
+        "value": "2.80% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (No service fees. No account opening fees.)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$0.01",
+    "minimumBalanceForRate": "$0.01",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "FDIC insured up to the maximum amount allowed by law; Citizens Access and Citizens Bank, N.A. are treated as the same entity for FDIC limits (FDIC certificate #57957)",
+    "access": "Online-only, no branches; Citizens Access mobile app. Withdraw by linking an external bank account for one-time or recurring transfers (restrictions apply) or by requesting a mailed check. No ATM card mentioned.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Personal high-yield savings accounts offered in: AL, AK, AR, AZ, CA, CO, CT, DC, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MS, MT, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, WV, WY, AS, GU, MP, PR, TT, VI.",
+    "otherFees": [],
+    "restrictions": [
+      "Access to funds only by external transfer or mailed check",
+      "Deposits combined with Citizens Bank, N.A. for FDIC limits"
+    ],
+    "highlights": [
+      "2.80% APY on all balances",
+      "No service fees or account opening fees",
+      "$0.01 minimum deposit"
+    ],
+    "officialUrl": "https://www.secure.citizensaccess.com/Citizens/personal/savings-cds/savings",
+    "sourceUrls": [
+      "https://www.secure.citizensaccess.com/Citizens/personal/savings-cds/savings",
+      "https://www.secure.citizensaccess.com/Citizens/home"
+    ],
+    "asOf": "07/17/2026",
+    "editorial": {
+      "bestFor": "Best for a no-fee, penny-minimum savings",
+      "why": "Citizens Access Savings pays 2.80% APY on all balances with no service fees or account opening fees and a $0.01 minimum deposit. It is an online-only division of Citizens Bank, N.A.",
+      "goodFor": "Savers who want a simple online account with almost no opening requirement and no fees.",
+      "watchOut": "Money comes out only by external transfer or mailed check. The variable APY can change daily, the page's rate date is 07/17/2026, and FDIC coverage is shared with Citizens Bank, N.A."
+    },
+    "confidence": "high",
+    "gaps": "Rate footnote on the official page is dated 07/17/2026 (read 2026-11-19); no newer date shown. Transfer/withdrawal limits ('restrictions apply') not detailed on the page. The official list of states omits some (e.g., WY appears, but verify state availability at application)."
+  },
+  {
+    "id": "lendingclub-levelup-savings",
+    "brand": "LendingClub",
+    "institution": "LendingClub Bank, N.A.",
+    "product": "LevelUp Savings",
+    "type": "savings",
+    "category": "online",
+    "rate": null,
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [],
+    "officialUrl": "https://www.lendingclub.com/personal-savings/levelup-savings",
+    "sourceUrls": [],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": null,
+      "why": null,
+      "goodFor": null,
+      "watchOut": null
+    },
+    "confidence": "low",
+    "gaps": "NOT VERIFIED. lendingclub.com returned HTTP 403 to the fetch tool and to the built-in browser, so the LevelUp rate, standard rate, monthly deposit requirement, fees and ATM card details could not be read from the official site this session. All product fields left null. Institution name from general knowledge, not confirmed this session."
+  },
+  {
+    "id": "openbank-high-yield-savings",
+    "brand": "Openbank",
+    "institution": "Santander Bank, N.A.",
+    "product": "Openbank High Yield Savings",
+    "type": "savings",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "Up to 4.35% APY (includes a 0.35% promotional boost for six months); standard variable APY 4.00%",
+      "conditions": "Standard variable APY is 4.00%; the up to 4.35% APY includes a 0.35% promotional boost for six months. Variable-rate account; the rate may change at Openbank's discretion any time without notice. Rate and availability depend on the residential ZIP code entered during application. Personal accounts only."
+    },
+    "rateTable": [
+      {
+        "label": "Promotional APY (0.35% boost, six months)",
+        "value": "Up to 4.35% APY"
+      },
+      {
+        "label": "Standard variable APY",
+        "value": "4.00% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$500",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Openbank is a division of Santander Bank, N.A., Member FDIC. FDIC insured up to $250,000 per depositor, per ownership category; deposits at Santander Bank and Openbank are combined for FDIC limits (Cert #29950) and not separately insured",
+    "access": "Openbank mobile app (smartphone required) and online. High Yield Savings accounts do not include checks or debit card functionality.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": "0.35% promotional APY boost for six months (up to 4.35% APY total)",
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Must be 18+, have a U.S. mobile phone number and a smartphone for the Openbank app, and be a U.S. citizen or resident alien with a valid U.S. residential address. Page states the service area is every state in the U.S. and the District of Columbia; rate availability depends on residential ZIP code. Personal accounts only.",
+    "otherFees": [],
+    "restrictions": [
+      "No checks or debit card",
+      "$500 minimum deposit to open",
+      "Rate and availability vary by residential ZIP code",
+      "Deposits combined with Santander Bank for FDIC limits"
+    ],
+    "highlights": [
+      "4.00% standard variable APY",
+      "Up to 4.35% APY with a six-month 0.35% promotional boost",
+      "FDIC insured through Santander Bank, N.A."
+    ],
+    "officialUrl": "https://www.openbank.us/banking/high-yield-savings-account",
+    "sourceUrls": [
+      "https://www.openbank.us/banking/high-yield-savings-account",
+      "https://www.openbank.us/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for a high standard savings rate",
+      "why": "Openbank High Yield Savings lists a 4.00% standard variable APY and up to 4.35% APY with a six-month 0.35% promotional boost. Openbank is a division of Santander Bank, N.A., Member FDIC.",
+      "goodFor": "App-first savers who can open with at least $500 and do not need card or check access.",
+      "watchOut": "A $500 minimum deposit is required, and there are no checks or debit card. The rate depends on your ZIP code, and FDIC coverage is combined with Santander Bank deposits."
+    },
+    "confidence": "medium",
+    "gaps": "Monthly fee not stated on the product page (page refers to the Personal Deposit Account Fee Schedule, not opened; the home page advertises 'no fees'). Exact conditions and end date of the 0.35% promotional boost not captured. Withdrawal limits not stated. Rates shown are 'as of 12:01 AM Eastern Time today' with no calendar date."
+  },
+  {
+    "id": "axos-one-savings",
+    "brand": "Axos Bank",
+    "institution": "Axos Bank",
+    "product": "Axos ONE Savings",
+    "type": "savings",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "Up to 4.21% APY (boosted); base rate up to 1.00% APY",
+      "conditions": "Boosted rate of 4.21% APY on the first $249,999.99 and 3.50% APY on the portion above, only in statement cycles when the linked Axos ONE Checking meets Option 1 (at least $1,500 in monthly qualifying direct deposits and a $1,500 average daily checking balance) or Option 2 (at least $5,000 in monthly qualifying deposits and a $5,000 average daily checking balance). Otherwise base rate of up to 1.00% APY. Variable; may change as often as daily."
+    },
+    "rateTable": [
+      {
+        "label": "Promotional (new customers, first $49,999.99, first six statement cycles, boosted requirements met)",
+        "value": "5.00% APY"
+      },
+      {
+        "label": "Boosted, first $249,999.99",
+        "value": "4.21% APY"
+      },
+      {
+        "label": "Boosted, balance above $249,999.99",
+        "value": "3.50% APY"
+      },
+      {
+        "label": "Base rate (requirements not met)",
+        "value": "Up to 1.00% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly maintenance fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": "No savings minimum; boosted rate requires $1,500 or $5,000 average daily balance in Axos ONE Checking plus qualifying deposits",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "No overdraft fees",
+    "foreignTransactionFee": null,
+    "insurance": "FDIC insured through Axos Bank (FDIC Certificate 35546); additional FDIC coverage of up to $2.5 million available through the Axos Insured Deposit Program",
+    "access": "Online and mobile app; 95,000+ fee-free ATMs (via the Axos ONE bundle). No branches mentioned.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": "New customers: 0.79% APY above the boosted APY on the first $49,999.99 (total promotional APY of 5.00%) for the first six statement cycles; accounts opened October 1, 2026 through December 1, 2026",
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Opened as part of the Axos ONE bundle (savings plus Axos ONE Checking). Promotional APY excludes anyone who holds or previously held an account with Axos Bank or UFB Direct.",
+    "otherFees": [],
+    "restrictions": [
+      "Boosted APY requires qualifying deposits and average daily balance in the linked Axos ONE Checking each cycle",
+      "Both accounts must be open and active on the 25th of the month and on the interest payment date",
+      "Promotional APY requires average daily savings balance under $250,000.00; one promotional offer per primary account holder every 12 months"
+    ],
+    "highlights": [
+      "4.21% APY on the first $249,999.99 when checking requirements are met",
+      "No monthly maintenance fees, no minimum balance requirement, no overdraft fees",
+      "95,000+ fee-free ATMs",
+      "5.00% promotional APY on the first $49,999.99 for new customers for six cycles"
+    ],
+    "officialUrl": "https://www.axosbank.com/personal/bank/axos-one",
+    "sourceUrls": [
+      "https://www.axosbank.com/personal/bank/axos-one",
+      "https://www.axosbank.com/personal/bank/savings-accounts",
+      "https://www.axosbank.com/"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best for direct depositors bundling checking",
+      "why": "Axos ONE Savings pays a boosted 4.21% APY on the first $249,999.99 when the linked Axos ONE Checking meets deposit and balance requirements, with no monthly maintenance fees and 95,000+ fee-free ATMs through the bundle.",
+      "goodFor": "People willing to route at least $1,500 a month in direct deposits through Axos ONE Checking.",
+      "watchOut": "Without the qualifying deposits and checking balance, the savings rate drops to a base of up to 1.00% APY. The 5.00% promotional APY is limited to new customers, the first $49,999.99 and six statement cycles."
+    },
+    "confidence": "medium",
+    "gaps": "Minimum opening deposit and withdrawal limits not stated on the page. Axos has no product named 'High Yield Savings' today; its standalone option is Summit Savings (up to 4.01% APY for up to 6 months including a 0.26% APY Boost for new customers with code SUM26, no minimum initial deposit, no monthly maintenance fees), which was not researched in depth."
+  },
+  {
+    "id": "quontic-high-yield-savings",
+    "brand": "Quontic",
+    "institution": "Quontic Bank",
+    "product": "Quontic High Yield Savings",
+    "type": "savings",
+    "category": "online",
+    "rate": null,
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [],
+    "officialUrl": "https://www.quontic.com/banking/high-yield-savings/",
+    "sourceUrls": [],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": null,
+      "why": null,
+      "goodFor": null,
+      "watchOut": null
+    },
+    "confidence": "low",
+    "gaps": "NOT VERIFIED. quontic.com returned HTTP 403 to the fetch tool and showed a Cloudflare security verification page in the built-in browser that did not clear; no bypass attempted. All product fields left null. Whether the product is still open to new customers could not be confirmed."
+  },
+  {
+    "id": "sallie-mae-money-market",
+    "brand": "Sallie Mae",
+    "institution": "Sallie Mae Bank",
+    "product": "Sallie Mae Money Market Account",
+    "type": "money-market",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "3.60% APY",
+      "conditions": "No balance tiers listed. APY is variable and may change after account opening; applies to personal accounts only. Interest compounded daily and paid monthly."
+    },
+    "rateTable": [
+      {
+        "label": "All balances",
+        "value": "3.60% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly maintenance fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$0 (no minimum deposit required to open)",
+    "minimumBalanceForRate": "None",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Sallie Mae Bank, Member FDIC; up to $250,000 in coverage for each depositor, insured bank, and ownership category",
+    "access": "Online; funded by linking an external bank account; check writing included. No debit/ATM card mentioned.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "APY applies to personal accounts only; apply online. No other eligibility criteria listed.",
+    "otherFees": [
+      "$20 wire fee for outgoing transfers"
+    ],
+    "restrictions": [],
+    "highlights": [
+      "3.60% APY with no balance tiers",
+      "No minimum deposit and no monthly maintenance fees",
+      "Check writing included"
+    ],
+    "officialUrl": "https://www.salliemae.com/banking/money-market-account/",
+    "sourceUrls": [
+      "https://www.salliemae.com/banking/money-market-account/"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best for check writing with no minimum",
+      "why": "The Sallie Mae Money Market Account pays 3.60% APY with no minimum deposit, no minimum balance and no monthly maintenance fees, and it lets you write checks from the account.",
+      "goodFor": "Savers who want a money market rate plus the option to write checks.",
+      "watchOut": "The APY is variable and can change after opening. Outgoing wires cost $20, and the page does not mention a debit or ATM card."
+    },
+    "confidence": "high",
+    "gaps": "Withdrawal/transaction limits and debit/ATM card availability not stated on the product page."
+  },
+  {
+    "id": "ally-money-market",
+    "brand": "Ally",
+    "institution": "Ally Bank",
+    "product": "Ally Bank Money Market Account",
+    "type": "money-market",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "3.20% APY",
+      "conditions": "Page lists balance tiers (less than $5,000; $5,000 to $24,999.99; $25,000 or more) and says the APY is based on the tier in which the end-of-day balance falls, but shows a single 3.20% APY. Variable rate; may change after the account is opened. No minimum balance required to earn APY."
+    },
+    "rateTable": [
+      {
+        "label": "All balance tiers (single rate shown)",
+        "value": "3.20% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": "No minimum balance required to earn APY",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "$0 overdraft item fees",
+    "foreignTransactionFee": null,
+    "insurance": "Ally Bank, Member FDIC; deposits are insured by the FDIC up to the maximum allowed by law",
+    "access": "Debit card and checks included; free withdrawals at 75,000+ Allpoint and MoneyPass ATMs in the U.S.; up to $10 per statement cycle reimbursed for fees charged at other ATMs nationwide; online and mobile app. No branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "No formal eligibility requirements listed; opening requires personal information such as an address and Social Security number. Accounts can be opened in the name of a trust.",
+    "otherFees": [
+      "$20 outgoing domestic wires",
+      "$15 expedited delivery",
+      "$0 incoming domestic and international wires",
+      "$0 official/cashier's checks",
+      "$0 excessive transaction fees"
+    ],
+    "restrictions": [
+      "Certain withdrawals and transfers (including checks) limited to 10 per statement cycle combined; ATM withdrawals unlimited",
+      "No fee for exceeding the limit, but Ally will close the account if exceeded on more than an occasional basis"
+    ],
+    "highlights": [
+      "3.20% APY with no minimum balance to earn it",
+      "Debit card and checks included",
+      "75,000+ fee-free ATMs plus up to $10 per cycle in other ATM fee reimbursement",
+      "No monthly maintenance or overdraft item fees"
+    ],
+    "officialUrl": "https://www.ally.com/bank/money-market-account/",
+    "sourceUrls": [
+      "https://www.ally.com/bank/money-market-account/",
+      "https://www.ally.com/bank/view-rates/"
+    ],
+    "asOf": "11/18/2026",
+    "editorial": {
+      "bestFor": "Best for money market with debit card",
+      "why": "Ally's Money Market Account pays 3.20% APY with no monthly maintenance fees and includes a debit card and checks, free withdrawals at 75,000+ Allpoint and MoneyPass ATMs, and up to $10 per statement cycle in other ATM fee reimbursement.",
+      "goodFor": "Savers who want ATM, debit card and check access to an interest-bearing account.",
+      "watchOut": "Certain withdrawals and transfers, including checks, are capped at 10 per statement cycle, and Ally may close accounts that exceed it more than occasionally. Outgoing domestic wires cost $20."
+    },
+    "confidence": "high",
+    "gaps": "Minimum opening deposit not explicitly stated (page says only that there are no minimum balance requirements). Per-tier APYs are not broken out; a single 3.20% APY is shown."
+  },
+  {
+    "id": "cit-bank-money-market",
+    "brand": "CIT Bank",
+    "institution": "First-Citizens Bank & Trust Company",
+    "product": "CIT Bank Money Market Account",
+    "type": "money-market",
+    "category": "online",
+    "rate": {
+      "kind": "APY",
+      "value": "1.55% APY",
+      "conditions": "No tiers listed. Interest rates for the Money Market account are variable and may change at any time without prior notice. Fees may reduce earnings."
+    },
+    "rateTable": [
+      {
+        "label": "All balances",
+        "value": "1.55% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (no monthly service fees)",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$100",
+    "minimumBalanceForRate": "No minimum monthly balance required",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "CIT Bank is a division of First-Citizens Bank & Trust Company, Member FDIC; insured up to $250,000 per depositor, for each account ownership category. Deposits at First Citizens and its divisions are combined, not separately insured",
+    "access": "Online and mobile app with remote check deposit. No debit cards or checks with the Money Market account; transactions via electronic funds transfer (online banking, Zelle, Bill Pay and PayPal), wire transfers and requests via mail or telephone. Zelle limit $300 per transaction/$600 daily. No branches.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Personal account only; cannot be opened under the name of a business. Can be titled in the name of a revocable trust. Application requires Social Security number/ITIN.",
+    "otherFees": [],
+    "restrictions": [
+      "No debit card or checks",
+      "Certain transfers and withdrawals limited to six (6) preauthorized or automatic transfers or withdrawals per statement cycle",
+      "Zelle limited to $300 per transaction/$600 daily"
+    ],
+    "highlights": [
+      "No monthly service fees",
+      "$100 minimum opening deposit with no minimum monthly balance",
+      "Free Bill Pay, Zelle and PayPal transfers from the account"
+    ],
+    "officialUrl": "https://www.cit.com/cit-bank/bank/money-market-account",
+    "sourceUrls": [
+      "https://www.cit.com/cit-bank/bank/money-market-account",
+      "https://www.cit.com/cit-bank/resources/faqs"
+    ],
+    "asOf": "July 1, 2026",
+    "editorial": {
+      "bestFor": "Best for Bill Pay from savings",
+      "why": "CIT Bank's Money Market Account pays 1.55% APY with no monthly service fees and a $100 minimum opening deposit, and it supports Bill Pay, Zelle and PayPal transfers. CIT Bank is a division of First-Citizens Bank & Trust Company.",
+      "goodFor": "Existing CIT Bank customers who want to pay bills electronically from an interest-bearing account.",
+      "watchOut": "There are no debit cards or checks, and certain transfers and withdrawals are limited to six per statement cycle. The 1.55% APY is variable and is dated July 1, 2026 on the page."
+    },
+    "confidence": "high",
+    "gaps": "Fee schedule (wire, excess-transaction, overdraft fees) not opened. APY footnote on the official page is dated July 1, 2026 (read 2026-11-19)."
+  }
+]

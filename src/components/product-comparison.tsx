@@ -3,7 +3,7 @@ import { ExternalLink, ShieldCheck } from "lucide-react";
 import { RichText } from "@/components/rich-text";
 import type { FinancialProduct, ProductPick } from "@/data/product-types";
 import { PRODUCTS_CHECKED, productById } from "@/data/products.generated";
-import { displayName, productPath } from "@/data/product-pages";
+import { displayName, productKind, productPath } from "@/data/product-pages";
 
 const NOT_STATED = "Not stated by issuer";
 const show = (v: string | null | undefined) => v ?? NOT_STATED;
@@ -21,8 +21,8 @@ export function EditorialDisclosure() {
     <aside className="mt-6 flex gap-3 rounded-xl border border-border bg-surface p-4 text-sm text-muted-foreground">
       <ShieldCheck className="mt-0.5 size-5 shrink-0 text-foreground" aria-hidden="true" />
       <p className="!my-0">
-        <strong className="text-foreground">Independent and unpaid.</strong> No bank or card issuer pays for placement on
-        this page, and we earn nothing if you open an account. Rates, fees and offers were copied from each institution&apos;s
+        <strong className="text-foreground">Independent and unpaid.</strong> No bank, lender or card issuer pays for placement
+        on this page, and we earn nothing if you open an account or take a loan. Rates, fees and offers were copied from each institution&apos;s
         official site in {PRODUCTS_CHECKED} and can change at any time — confirm on the official page before applying. See{" "}
         <Link to="/how-we-compare/" className="text-accent-foreground underline-offset-2 hover:underline">
           how we compare
@@ -38,6 +38,12 @@ export function ComparisonTable({ picks }: { picks: ProductPick[] }) {
   const rows = resolvePicks(picks);
   if (!rows.length) return null;
   const cards = isCard(rows[0]!.product);
+  const loans = productKind(rows[0]!.product) === "loan";
+  const head = loans
+    ? ["Lender", "APR", "Loan amount", "Terms"]
+    : cards
+      ? ["Card", "APR", "Annual fee", "Rewards"]
+      : ["Account", "APY", "Monthly fee", "Min. deposit"];
   return (
     <figure className="mt-8">
       <div className="overflow-x-auto rounded-xl border border-border">
@@ -47,11 +53,11 @@ export function ComparisonTable({ picks }: { picks: ProductPick[] }) {
           </caption>
           <thead className="bg-muted">
             <tr>
-              <th scope="col" className="px-4 py-3 font-medium">{cards ? "Card" : "Account"}</th>
+              <th scope="col" className="px-4 py-3 font-medium">{head[0]}</th>
               <th scope="col" className="px-4 py-3 font-medium">Best for</th>
-              <th scope="col" className="px-4 py-3 font-medium">{cards ? "APR" : "APY"}</th>
-              <th scope="col" className="px-4 py-3 font-medium">{cards ? "Annual fee" : "Monthly fee"}</th>
-              <th scope="col" className="px-4 py-3 font-medium">{cards ? "Rewards" : "Min. deposit"}</th>
+              <th scope="col" className="px-4 py-3 font-medium">{head[1]}</th>
+              <th scope="col" className="px-4 py-3 font-medium">{head[2]}</th>
+              <th scope="col" className="px-4 py-3 font-medium">{head[3]}</th>
             </tr>
           </thead>
           <tbody>
@@ -66,10 +72,16 @@ export function ComparisonTable({ picks }: { picks: ProductPick[] }) {
                 <td className="px-4 py-3 text-muted-foreground">{pick.bestFor}</td>
                 <td className="px-4 py-3 tabular-nums text-muted-foreground">{product.rate.value}</td>
                 <td className="px-4 py-3 tabular-nums text-muted-foreground">
-                  {show(cards ? product.annualFee : product.monthlyFee)}
+                  {show(loans ? product.loanAmount : cards ? product.annualFee : product.monthlyFee)}
                 </td>
                 <td className="px-4 py-3 text-muted-foreground">
-                  {cards ? <span className="line-clamp-3">{show(product.rewards)}</span> : show(product.minimumDeposit)}
+                  {loans ? (
+                    <span className="line-clamp-3">{show(product.loanTerms)}</span>
+                  ) : cards ? (
+                    <span className="line-clamp-3">{show(product.rewards)}</span>
+                  ) : (
+                    show(product.minimumDeposit)
+                  )}
                 </td>
               </tr>
             ))}
@@ -107,6 +119,7 @@ export function ProductCard({
 }) {
   const href = `${productPath(product)}/`;
   const cards = isCard(product);
+  const loan = productKind(product) === "loan";
   const rateLabel = product.rate.kind;
   const extraFees = [
     ...(cards && product.foreignTransactionFee ? [`Foreign transaction fee: ${product.foreignTransactionFee}`] : []),
@@ -141,23 +154,56 @@ export function ProductCard({
         <Fact label="Institution" value={product.institution} />
         <Fact label="Product" value={product.product} />
         <Fact label={rateLabel} value={product.rate.conditions ? `${product.rate.value} — ${product.rate.conditions}` : product.rate.value} />
+        {product.rateTable.length ? (
+          <div className="border-b border-border/70 py-2 sm:grid sm:grid-cols-[11rem_1fr] sm:gap-4">
+            <dt className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+              {product.type === "cd" ? "Terms and APYs" : loan ? "Published rates" : "Rate tiers"}
+            </dt>
+            <dd className="mt-1 sm:mt-0">
+              <table className="w-full text-sm">
+                <tbody>
+                  {product.rateTable.map((row) => (
+                    <tr key={row.label} className="border-b border-border/50 last:border-0">
+                      <th scope="row" className="py-1 pr-4 text-left font-normal text-muted-foreground">
+                        {row.label}
+                      </th>
+                      <td className="py-1 text-right tabular-nums text-foreground">{row.value}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </dd>
+          </div>
+        ) : null}
+        {product.earlyWithdrawalPenalty ? <Fact label="Early withdrawal penalty" value={product.earlyWithdrawalPenalty} /> : null}
         {cards && product.introApr ? <Fact label="Intro APR" value={product.introApr} /> : null}
-        <Fact label="Annual fee" value={product.annualFee ?? (cards ? null : "None")} />
-        <Fact
-          label="Monthly fee"
-          value={
-            product.monthlyFee
-              ? product.monthlyFeeWaiver
-                ? `${product.monthlyFee} (${product.monthlyFeeWaiver})`
-                : product.monthlyFee
-              : cards
-                ? "None"
-                : null
-          }
-        />
-        <Fact label={cards && product.category === "secured" ? "Security deposit" : "Minimum deposit"} value={product.minimumDeposit ?? (cards ? "None" : null)} />
-        <Fact label="Credit requirement" value={product.creditRequirement ?? (cards ? null : "No credit check stated")} />
-        <Fact label="Rewards" value={[product.rewards, product.welcomeBonus ? `Welcome offer: ${product.welcomeBonus}` : null].filter(Boolean).join(" · ") || null} />
+        {loan ? (
+          <>
+            <Fact label="Loan amount" value={product.loanAmount} />
+            <Fact label={product.type === "mortgage" ? "Loan types" : "Terms"} value={product.loanTerms} />
+            <Fact label="Origination fee" value={product.originationFee} />
+            <Fact label="Funding time" value={product.fundingTime} />
+          </>
+        ) : (
+          <>
+            <Fact label="Annual fee" value={product.annualFee ?? (cards ? null : "None")} />
+            <Fact
+              label="Monthly fee"
+              value={
+                product.monthlyFee
+                  ? product.monthlyFeeWaiver
+                    ? `${product.monthlyFee} (${product.monthlyFeeWaiver})`
+                    : product.monthlyFee
+                  : cards
+                    ? "None"
+                    : null
+              }
+            />
+            <Fact label={cards && product.category === "secured" ? "Security deposit" : "Minimum deposit"} value={product.minimumDeposit ?? (cards ? "None" : null)} />
+          </>
+        )}
+        <Fact label="Credit requirement" value={product.creditRequirement ?? (cards || loan ? null : "No credit check stated")} />
+        {loan ? null : <Fact label="Rewards" value={[product.rewards, product.welcomeBonus ? `Welcome offer: ${product.welcomeBonus}` : null].filter(Boolean).join(" · ") || null} />}
         <Fact label="Eligibility" value={product.eligibility} />
         {!cards && product.insurance ? <Fact label="Deposit insurance" value={product.insurance} /> : null}
       </dl>

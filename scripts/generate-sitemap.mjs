@@ -59,19 +59,61 @@ const stateSlugs = extractSlugs("src/data/states.ts", /slug: "([^"]+)"/g);
 const STATE_DATE = readFileSync("src/data/states.ts", "utf8").match(/updated: "(\d{4}-\d{2}-\d{2})"/)[1];
 const authorSlugs = extractSlugs("src/data/site.ts", /slug: "([^"]+)"/g);
 
-/** Product pages: every product picked in src/data/comparison-picks.ts, routed by type. */
-function productPagePaths() {
+/** Product pages (picked or with an editorial summary) and institution pages (brands with 2+ products). */
+/** Research-dependent comparison pages: published once 3+ products qualify (mirrors comparisons.ts). */
+function researchPagePaths() {
+  const src = readFileSync("src/data/products.generated.ts", "utf8");
+  const all = JSON.parse(src.slice(src.indexOf("= [") + 2, src.lastIndexOf("];") + 1)).filter((p) => p.editorial);
+  const has = (p, re) => re.test(p.category ?? "") || (p.rateTable ?? []).some((r) => re.test(r.label));
+  const count = (test) => all.filter(test).length;
+  const personal = count((p) => p.type === "personal-loan");
+  const auto = count((p) => p.type === "auto-loan");
+  const mortgage = count((p) => p.type === "mortgage");
+  const pages = [
+    ["/best-loans", Math.min(personal, 3) + Math.min(auto, 3) + Math.min(mortgage, 3)],
+    ["/best-loans/personal-loans", personal],
+    ["/best-loans/auto-loans", auto],
+    ["/best-loans/used-car-loans", count((p) => p.type === "auto-loan" && has(p, /used/i))],
+    ["/best-loans/auto-loan-refinance", count((p) => p.type === "auto-loan" && has(p, /refinanc/i))],
+    ["/best-loans/mortgage-lenders", mortgage],
+    ["/best-banks/credit-unions", count((p) => p.category === "credit-union" && (p.type === "checking" || p.type === "savings"))],
+    ["/best-banks/small-business-banks", count((p) => p.category === "business" && p.type !== "credit-card")],
+    ["/best-banks/banks-for-foreigners", count((p) => p.category === "newcomer")],
+  ];
+  return pages.filter(([, n]) => n >= 3).map(([path]) => path);
+}
+
+const LOAN_TYPES = ["personal-loan", "auto-loan", "mortgage"];
+
+function productData() {
+  const src = readFileSync("src/data/products.generated.ts", "utf8");
+  const all = JSON.parse(src.slice(src.indexOf("= [") + 2, src.lastIndexOf("];") + 1));
   const picked = new Set(
-    [...readFileSync("src/data/comparison-picks.ts", "utf8").matchAll(/\bp\(\s*"([a-z0-9-]+)"/g)].map((m) => m[1]),
+    [...readFileSync("src/data/comparison-picks.ts", "utf8").matchAll(/\b(?:p|auto)\(\s*"([a-z0-9-]+)"/g)].map((m) => m[1]),
   );
-  const types = Object.fromEntries(
-    [...readFileSync("src/data/products.generated.ts", "utf8").matchAll(/"id": "([^"]+)",[\s\S]*?"type": "([^"]+)"/g)].map(
-      (m) => [m[1], m[2]],
-    ),
-  );
-  return [...picked]
-    .filter((id) => types[id])
-    .map((id) => (types[id] === "credit-card" ? `/best-credit-cards/cards/${id}` : `/best-banks/accounts/${id}`));
+  const paged = all.filter((p) => picked.has(p.id) || p.editorial);
+  const slug = (b) => b.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const counts = {};
+  for (const p of paged) counts[slug(p.brand)] = (counts[slug(p.brand)] ?? 0) + 1;
+  return {
+    products: [
+      "/best-credit-cards/cards",
+      "/best-banks/accounts",
+      ...(paged.some((p) => LOAN_TYPES.includes(p.type)) ? ["/best-loans/lenders"] : []),
+      ...paged.map((p) =>
+        p.type === "credit-card"
+          ? `/best-credit-cards/cards/${p.id}`
+          : LOAN_TYPES.includes(p.type)
+            ? `/best-loans/lenders/${p.id}`
+            : `/best-banks/accounts/${p.id}`,
+      ),
+    ],
+    institutions: Object.keys(counts).filter((s) => counts[s] >= 2).map((s) => `/institutions/${s}`),
+  };
+}
+function productPagePaths() {
+  const d = productData();
+  return [...d.products, ...(d.institutions.length ? ["/institutions", ...d.institutions] : [])];
 }
 
 const entries = [
@@ -103,10 +145,11 @@ const entries = [
   })),
   ...[
     "/best-banks",
-    ...["online-banks", "high-yield-savings-accounts", "checking-accounts", "no-monthly-fee-banks", "online-vs-traditional-banks"].map((s) => `/best-banks/${s}`),
+    ...["online-banks", "high-yield-savings-accounts", "checking-accounts", "no-monthly-fee-banks", "online-vs-traditional-banks", "cd-rates", "money-market-accounts", "banking-apps", "student-checking-accounts"].map((s) => `/best-banks/${s}`),
     "/best-credit-cards",
-    ...["cash-back", "travel", "no-annual-fee", "secured", "first-credit-card"].map((s) => `/best-credit-cards/${s}`),
+    ...["cash-back", "travel", "no-annual-fee", "secured", "first-credit-card", "balance-transfer", "airline", "hotel", "business", "everyday-spending"].map((s) => `/best-credit-cards/${s}`),
   ].map((path) => ({ path, changefreq: "weekly", priority: path.split("/").length === 2 ? "0.9" : "0.85", lastmod: COMPARISONS_DATE })),
+  ...researchPagePaths().map((path) => ({ path, changefreq: "weekly", priority: "0.8", lastmod: COMPARISONS_DATE })),
   { path: "/how-we-compare", changefreq: "monthly", priority: "0.4", lastmod: COMPARISONS_DATE },
   ...productPagePaths().map((path) => ({ path, changefreq: "weekly", priority: "0.7", lastmod: COMPARISONS_DATE })),
   { path: "/guides", changefreq: "weekly", priority: "0.8", lastmod: GUIDES_DATE },

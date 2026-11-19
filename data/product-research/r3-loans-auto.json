@@ -1,0 +1,1072 @@
+[
+  {
+    "id": "bank-of-america-auto-loan",
+    "brand": "Bank of America",
+    "institution": "Bank of America, N.A.",
+    "product": "Bank of America Auto Loan",
+    "type": "auto-loan",
+    "category": "new",
+    "rate": {
+      "kind": "APR",
+      "value": "As low as 5.64% APR (new car, dealer, 60 months)",
+      "conditions": "Rates as of Nov. 19, 2026 for a 60-month fixed-rate loan; 'as low as' APR assumes excellent borrower credit history and varies by credit history, approved loan amount, term and state of residence. Displayed rates do not include the BofA Rewards discount of up to 0.50%."
+    },
+    "rateTable": [
+      {
+        "label": "New car (dealer), 60 months",
+        "value": "as low as 5.64% APR"
+      },
+      {
+        "label": "Used car (dealer), 60 months",
+        "value": "as low as 5.84% APR"
+      },
+      {
+        "label": "Example: new, $54,000, 60 months",
+        "value": "60 payments of $1,035 at 5.64% APR"
+      },
+      {
+        "label": "Example: used, $34,000, 60 months",
+        "value": "60 payments of $655 at 5.84% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "BofA Rewards interest rate discount: 0.10% Member, 0.25% Preferred Plus, 0.35% Preferred Honors, 0.50% Premier (maximum 0.50%)",
+      "30-day rate lock from the date of original application approval",
+      "Network of authorized dealers with an Approval Code to streamline purchase"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Must be 18 or otherwise able to legally contract for auto financing in the state of residence. Prequalification requires a Bank of America login; others may apply online, by phone or at a financial center.",
+    "otherFees": [
+      "No prepayment penalty",
+      "Title and state fees may apply"
+    ],
+    "restrictions": [
+      "Vehicles older than 10 calendar years are not eligible",
+      "Vehicles with 125,000 miles or more are not eligible",
+      "Vehicles valued at less than $6,000 are not eligible",
+      "Commercial vehicles such as heavy-duty trucks (450/4500 series) may not be eligible",
+      "Independent dealers financed: only CarMax, Enterprise Car Sales and Carvana",
+      "New-rate vehicles must never have been titled and have under 10,000 miles",
+      "BofA Rewards discount not available on applications sourced from dealerships, manufacturers or third parties",
+      "Prequalification only for dealer purchases of new or used vehicles",
+      "Private party: seller must be the registered owner on the title; consignment sales not eligible",
+      "For refinancing, the vehicle must be titled in an eligible state"
+    ],
+    "highlights": [
+      "Prequalification with no impact to credit score (Bank of America login required)",
+      "30-day rate lock",
+      "No application or loan documentation fee and no prepayment penalty",
+      "Finances dealer purchases, refinancing, lease buyouts and private party purchases per its FAQ"
+    ],
+    "officialUrl": "https://www.bankofamerica.com/auto-loans/",
+    "sourceUrls": [
+      "https://www.bankofamerica.com/auto-loans/auto-loan-rates/",
+      "https://www.bankofamerica.com/auto-loans/auto-refinance-loan/",
+      "https://www.bankofamerica.com/auto-loans/auto-loan-faq/"
+    ],
+    "asOf": "Nov. 19, 2026",
+    "editorial": {
+      "bestFor": "Best for existing Bank of America rewards members",
+      "why": "Published 60-month rates start at 5.64% APR for new and 5.84% for used dealer purchases, and BofA Rewards members can take up to 0.50% off. Rates are locked for 30 days.",
+      "goodFor": "Bank of America customers buying from a dealer who want a rate locked before shopping.",
+      "watchOut": "Minimum financed is $7,500, and vehicles over 10 years old, at 125,000 miles or more, or valued under $6,000 are not eligible. Only CarMax, Enterprise Car Sales and Carvana are accepted among independent dealers."
+    },
+    "confidence": "medium",
+    "gaps": "Private party and lease buyout APRs are not published on the public rates page (private party applications are via Online Banking or a financial center). Rates shown were captured without selecting a state and vary by state. One automated fetch of the rates page returned text saying refinance and lease buyout are no longer offered, while the live refinance page read in the browser showed a 6.59% APR dated November 19, 2026 and the FAQ still lists lease buyouts; availability may differ by state and should be rechecked. Late fee and maximum loan amount not stated.",
+    "loanAmount": "Minimum amount financed $7,500 ($8,000 in Minnesota)",
+    "loanTerms": "48, 60 or 72 months in the online application; other terms may be discussed with a loan officer",
+    "originationFee": "No fee to apply and no loan documentation fee; title and state fees may apply",
+    "fundingTime": null
+  },
+  {
+    "id": "capital-one-auto-navigator",
+    "brand": "Capital One",
+    "institution": "Capital One, N.A.",
+    "product": "Capital One Auto Navigator (auto financing)",
+    "type": "auto-loan",
+    "category": "used",
+    "rate": {
+      "kind": "APR",
+      "value": null,
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [],
+    "officialUrl": "https://www.capitalone.com/cars/",
+    "sourceUrls": [
+      "https://www.capitalone.com/cars/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": null,
+      "why": null,
+      "goodFor": null,
+      "watchOut": "All terms must be verified on Capital One's site before publishing."
+    },
+    "confidence": "low",
+    "gaps": "capitalone.com returned HTTP 403 / 'Access Denied' to both plain fetch and the browser pane for /cars/, /auto-financing/ and the Auto Navigator FAQ, so nothing could be verified: APRs, loan amounts, terms, vehicle limits, state exclusions, prequalification and refinance rules are all null. Institution name and product name are not confirmed from the page. Do not publish without a manual check.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "chase-auto-loan",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Chase Auto financing",
+    "type": "auto-loan",
+    "category": "new",
+    "rate": {
+      "kind": "APR",
+      "value": "6.04% APR (new or used car purchase, 60 months, online application)",
+      "conditions": "Rates last updated 11/16/2026, for online applicants with excellent credit history; may vary based on credit history, vehicle, amount and term. Dealership rates and terms may differ; manufacturer promotions not included."
+    },
+    "rateTable": [
+      {
+        "label": "New car purchase, 60 months, $45,000",
+        "value": "6.04% APR ($870.81/month, $0 down)"
+      },
+      {
+        "label": "Used car purchase (2022 vehicle), 60 months, $30,000",
+        "value": "6.04% APR ($580.54/month, $0 down)"
+      },
+      {
+        "label": "Refinance (2022 vehicle), 48 months, $30,000",
+        "value": "6.69% APR ($714.08/month)"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Relationship discount: 0.25% off the rate with qualifying Chase or J.P. Morgan balances",
+      "Rate locked for 30 days",
+      "No down payment required"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Applicants must be 18 or older; co-applicants allowed. New or used purchases must be made from a dealer in the Chase network.",
+    "otherFees": [
+      "Amounts may not include tax, title and registration fees",
+      "Dealership taxes and fees not included in published rates"
+    ],
+    "restrictions": [
+      "Vehicle must have no more than 120,000 miles",
+      "Vehicle must be 10 years old or newer (5 years or newer for certain makes)",
+      "Personal, family or household use only; certain exotic makes, commercial vehicles and motorcycles may be ineligible",
+      "No financing for private party purchases",
+      "Refinance: at least 12 months remaining, current financing in place at least 91 days, not leased, no salvaged/branded/bonded title, not currently financed with Chase or certain listed lenders"
+    ],
+    "highlights": [
+      "Prequalification with no impact to credit score; a hard inquiry posts before funding",
+      "Rate locked for 30 days",
+      "Finances new and used dealer purchases and refinancing",
+      "0.25% relationship discount available"
+    ],
+    "officialUrl": "https://www.chase.com/personal/auto/auto-loans",
+    "sourceUrls": [
+      "https://www.chase.com/personal/auto/auto-loans",
+      "https://www.chase.com/personal/auto/auto-loan-rates"
+    ],
+    "asOf": "11/16/2026",
+    "editorial": {
+      "bestFor": "Best for dealer purchases within Chase's network",
+      "why": "Chase publishes a 6.04% APR for 60-month new and used purchases and 6.69% for a 48-month refinance, with a 0.25% relationship discount and a 30-day rate lock.",
+      "goodFor": "Buyers with excellent credit shopping at a Chase-network dealer, or refinancing a payoff of $4,000 to $99,999.",
+      "watchOut": "No private party financing. Vehicles must be 10 years old or newer with no more than 120,000 miles, and Indiana applications carry a $195 origination fee."
+    },
+    "confidence": "medium",
+    "gaps": "Page content was read through an automated fetch summary, not verbatim text. Full term range, purchase loan minimum/maximum, late fees and prepayment penalty not stated. Lease buyout financing is not addressed by Chase (the page refers lessees to their leasing company). Qualifying balance tiers for the relationship discount not captured.",
+    "loanAmount": "Refinance payoff between $4,000 and $99,999",
+    "loanTerms": "48- and 60-month examples published",
+    "originationFee": "$195 loan origination fee on Indiana applications; other fees not reflected may increase APR",
+    "fundingTime": "Most decisions are available within 2-3 hours, but it can take longer"
+  },
+  {
+    "id": "us-bank-auto-loan",
+    "brand": "U.S. Bank",
+    "institution": "U.S. Bank National Association",
+    "product": "U.S. Bank auto loan (dealer financing, lease buyout and refinance)",
+    "type": "auto-loan",
+    "category": "refinance",
+    "rate": {
+      "kind": "APR",
+      "value": "As low as 6.81% APR (dealer purchase / pre-approval, up to 60 months)",
+      "conditions": "Lowest APR requires a term of 60 months or less, credit score of 800 or higher, a vehicle less than 1 year old, a loan amount of $40,000 or more, LTV of 111% to 115.99% and a purchase from a dealer in MN. Fees charged in OH and IN increase the APR. No as-of date shown."
+    },
+    "rateTable": [
+      {
+        "label": "Shop and finance / pre-approval, up to 60 months",
+        "value": "as low as 6.81% APR"
+      },
+      {
+        "label": "Lease buyout, up to 72 months",
+        "value": "as low as 7.13% APR"
+      },
+      {
+        "label": "Auto refinance, up to 60 months",
+        "value": "as low as 7.11% APR"
+      },
+      {
+        "label": "Example: $40,000, 60 months",
+        "value": "$813.16/month at 8.11% APR"
+      },
+      {
+        "label": "Example: lease buyout, $30,000, 3-year-old vehicle, 60 months, $100 origination fee",
+        "value": "$613.20/month at 8.34% APR"
+      },
+      {
+        "label": "Example: refinance, $30,000, 1-year-old vehicle, 60 months, $100 origination fee",
+        "value": "$616.22/month at 8.55% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Purchase pre-approval is valid only at U.S. Bank participating dealers. Lease buyouts and refinancing available nationwide excluding Alaska and Hawaii.",
+    "otherFees": [
+      "Title and/or registration fees vary by state"
+    ],
+    "restrictions": [
+      "Lease buyout and refinance not available in Alaska and Hawaii",
+      "Refinance: existing loan must have been obtained at least 120 days before application",
+      "Pre-approval valid only at participating dealers",
+      "Used-car purchases outside participating dealers are directed to a personal loan"
+    ],
+    "highlights": [
+      "Finances buyouts of leases held by U.S. Bank or other institutions",
+      "Published starting APRs for purchase, lease buyout and refinance",
+      "Refinance and lease buyout offered nationwide except AK and HI"
+    ],
+    "officialUrl": "https://www.usbank.com/vehicle-loans/auto-loans.html",
+    "sourceUrls": [
+      "https://www.usbank.com/vehicle-loans/auto-loans.html"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for lease buyouts from any lessor",
+      "why": "U.S. Bank publishes starting APRs of 6.81% for dealer purchases, 7.13% for lease buyouts and 7.11% for refinancing, and buys out leases held by other institutions.",
+      "goodFor": "Borrowers with very high credit scores financing a late-model vehicle, a lease buyout or a refinance outside Alaska and Hawaii.",
+      "watchOut": "The lowest APR assumes an 800+ credit score, a $40,000+ loan and a vehicle under one year old; its own examples use 8.11% to 8.55% APR. Purchase pre-approval works only at participating dealers."
+    },
+    "confidence": "medium",
+    "gaps": "No as-of date on the page (checked 2026-11-19). Separate new vs used purchase rates, minimum/maximum loan amounts, vehicle age/mileage limits, soft-pull prequalification, private party financing, prepayment penalty and late fees are not stated on the page.",
+    "loanAmount": null,
+    "loanTerms": "Up to 60 months (dealer purchase, refinance); up to 72 months (lease buyout)",
+    "originationFee": "$100 origination fee shown in lease buyout and refinance examples; fees in OH and IN increase the APR",
+    "fundingTime": null
+  },
+  {
+    "id": "pnc-auto-loan",
+    "brand": "PNC",
+    "institution": "PNC Bank, National Association",
+    "product": "PNC Auto Loan (dealer purchase and refinance)",
+    "type": "auto-loan",
+    "category": "used",
+    "rate": {
+      "kind": "APR",
+      "value": null,
+      "conditions": "No APRs are published on PNC's auto loan pages; rates come through a participating dealer or the Caramel refinance application."
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Availability varies by home zip code (the site asks for it and shows 'not available in your area' for some locations). Purchase loans are offered through PNC's participating dealer network; refinancing is applied for through PNC's partner Caramel.",
+    "otherFees": [],
+    "restrictions": [
+      "Non-commercial vehicles no greater than 10 years old with up to 80,000 miles; based on credit qualifications the vehicle may have up to 125,000 miles",
+      "Maximum repayment term may vary by model year",
+      "Purchase loans only through participating dealers",
+      "Availability varies by location"
+    ],
+    "highlights": [
+      "Dealer purchase loans through a participating dealer network",
+      "Refinance handled digitally with partner Caramel, including payoff and title coordination"
+    ],
+    "officialUrl": "https://www.pnc.com/en/personal-banking/borrowing/auto-loans.html",
+    "sourceUrls": [
+      "https://www.pnc.com/en/personal-banking/borrowing/auto-loans/browse-auto-loans.html",
+      "https://www.pnc.com/en/personal-banking/borrowing/auto-loans/dealer-purchase.html",
+      "https://www.pnc.com/en/personal-banking/borrowing/auto-loans/refinance-an-auto-loan.html"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for PNC customers financing at a dealer",
+      "why": "PNC offers purchase loans through its participating dealer network and refinancing through its partner Caramel, which coordinates payoff and title work.",
+      "goodFor": "Buyers in PNC's service area who plan to finance at a participating dealership.",
+      "watchOut": "No rates are published online. Vehicles must be no more than 10 years old with up to 80,000 miles (up to 125,000 based on credit), and availability depends on zip code."
+    },
+    "confidence": "low",
+    "gaps": "PNC publishes no auto loan APRs, loan amounts, terms, fees or discounts on its public pages (checked with a Pittsburgh zip code, 15222). The pages no longer describe a direct-to-consumer purchase loan ('PNC currently offers auto loans through our dealer network'). Private party, lease buyout, prequalification and autopay discount not stated.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "lightstream-auto-loan",
+    "brand": "LightStream",
+    "institution": "Truist Bank",
+    "product": "LightStream Auto Loan",
+    "type": "auto-loan",
+    "category": "new",
+    "rate": {
+      "kind": "APR",
+      "value": "9.99% - 17.74% APR with AutoPay (new auto purchase)",
+      "conditions": "Rates quoted with AutoPay; rates without AutoPay are 0.50% points higher. Lowest rates require excellent credit. Rates vary by loan purpose, amount and term. Maximum APR for a LightStream loan is 25.44%."
+    },
+    "rateTable": [
+      {
+        "label": "New auto purchase",
+        "value": "9.99% - 17.74% APR with AutoPay"
+      },
+      {
+        "label": "Used auto purchase from dealer",
+        "value": "9.99% - 17.74% APR with AutoPay"
+      },
+      {
+        "label": "Used auto purchase from individual (private party)",
+        "value": "10.24% - 17.99% APR with AutoPay"
+      },
+      {
+        "label": "Auto loan refinance",
+        "value": "10.24% - 17.99% APR with AutoPay"
+      },
+      {
+        "label": "Auto lease buyout",
+        "value": "10.24% - 17.99% APR with AutoPay"
+      },
+      {
+        "label": "Example: $10,000, 36 months",
+        "value": "36 payments of $322.62 at 9.99% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": "Good-to-excellent FICO score required; lowest rates require excellent credit",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "AutoPay discount: rates are 0.50% points lower with AutoPay (available only prior to loan funding)",
+      "No down payment required"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Available in all 50 states; subject to credit approval",
+    "otherFees": [
+      "No fees and no prepayment penalties",
+      "Florida loans subject to documentary stamp tax (slightly more than 0.0035 times the loan amount), not included in the APR"
+    ],
+    "restrictions": [
+      "Loan proceeds may not be used to refinance an existing LightStream loan",
+      "No prequalification or pre-approval; applying is a hard inquiry (TransUnion or Equifax)",
+      "Does not offer GAP insurance"
+    ],
+    "highlights": [
+      "Unsecured loan: no appraisal and no restrictions on vehicle age, make, model or mileage",
+      "Buy from any dealer or private seller; lease buyouts and refinancing covered",
+      "No fees or prepayment penalties",
+      "Same-day funding possible"
+    ],
+    "officialUrl": "https://www.lightstream.com/auto-loans",
+    "sourceUrls": [
+      "https://www.lightstream.com/auto-loans",
+      "https://www.lightstream.com/new-car-loan",
+      "https://www.lightstream.com/used-car-loans",
+      "https://www.lightstream.com/private-party-auto-loans",
+      "https://www.lightstream.com/auto-refinance",
+      "https://www.lightstream.com/lease-buyout",
+      "https://www.lightstream.com/faq"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for older cars and private-party purchases",
+      "why": "LightStream's unsecured auto loans carry no fees and no vehicle age or mileage restrictions, and can fund the day you apply. Loans run from $5,000 to $100,000.",
+      "goodFor": "Borrowers with good-to-excellent credit buying from a private seller or financing a vehicle other lenders exclude.",
+      "watchOut": "Rates start at 9.99% APR with AutoPay, and are 0.50 points higher without it. There is no prequalification; applying triggers a hard credit inquiry."
+    },
+    "confidence": "low",
+    "gaps": "Auto-specific maximum term not stated (site says 24-240 months depending on loan type). Late fee not stated beyond 'no fees'. Rate Beat program not mentioned on the pages read.",
+    "loanAmount": "$5,000 - $100,000",
+    "loanTerms": "24 - 240 months depending on the loan type",
+    "originationFee": "None (no fees)",
+    "fundingTime": "As soon as the day you apply (steps completed by 2:30 p.m. Eastern on a banking business day); funds can be scheduled within 5 days of approval"
+  },
+  {
+    "id": "penfed-auto-loan",
+    "brand": "PenFed",
+    "institution": "Pentagon Federal Credit Union",
+    "product": "PenFed Auto Loan",
+    "type": "auto-loan",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APR",
+      "value": "As low as 4.19% APR (new car purchase, 36 months); from 3.39% APR with the PenFed Car Buying Service",
+      "conditions": "Rates and offers current as of November 17, 2026. Rates assume excellent borrower credit history; actual APR determined at disbursement. New = original owner, untitled, model year 2025 or newer with less than 7,501 miles; used = pre-owned or over 7,501 miles."
+    },
+    "rateTable": [
+      {
+        "label": "New car purchase, 36 months",
+        "value": "as low as 4.19% APR"
+      },
+      {
+        "label": "New car purchase, 48 months",
+        "value": "as low as 4.59% APR"
+      },
+      {
+        "label": "New car purchase, 60 months",
+        "value": "as low as 4.59% APR"
+      },
+      {
+        "label": "New car purchase, 72 months",
+        "value": "as low as 5.29% APR"
+      },
+      {
+        "label": "New car purchase, 84 months",
+        "value": "as low as 5.29% APR"
+      },
+      {
+        "label": "Used car purchase, 36 months",
+        "value": "as low as 4.79% APR"
+      },
+      {
+        "label": "Used car purchase, 48 months",
+        "value": "as low as 5.79% APR"
+      },
+      {
+        "label": "Used car purchase, 60 months",
+        "value": "as low as 5.79% APR"
+      },
+      {
+        "label": "Used car purchase, 72 months",
+        "value": "as low as 5.89% APR"
+      },
+      {
+        "label": "Used car purchase, 84 months",
+        "value": "as low as 6.22% APR"
+      },
+      {
+        "label": "New auto refinance, 36 months",
+        "value": "as low as 4.19% APR"
+      },
+      {
+        "label": "New auto refinance, 48 months",
+        "value": "as low as 4.39% APR"
+      },
+      {
+        "label": "New auto refinance, 60 months",
+        "value": "as low as 4.44% APR"
+      },
+      {
+        "label": "New auto refinance, 72 months",
+        "value": "as low as 4.79% APR"
+      },
+      {
+        "label": "New auto refinance, 84 months",
+        "value": "as low as 5.74% APR"
+      },
+      {
+        "label": "Used auto refinance, 36 months",
+        "value": "as low as 4.79% APR"
+      },
+      {
+        "label": "Used auto refinance, 48 months",
+        "value": "as low as 5.29% APR"
+      },
+      {
+        "label": "Used auto refinance, 60 months",
+        "value": "as low as 5.34% APR"
+      },
+      {
+        "label": "Used auto refinance, 72 months",
+        "value": "as low as 5.39% APR"
+      },
+      {
+        "label": "New, Car Buying Service (TrueCar), 36 months",
+        "value": "as low as 3.39% APR"
+      },
+      {
+        "label": "New, Car Buying Service (TrueCar), 48 months",
+        "value": "as low as 3.99% APR"
+      },
+      {
+        "label": "New, Car Buying Service (TrueCar), 60 months",
+        "value": "as low as 3.99% APR"
+      },
+      {
+        "label": "New, Car Buying Service (TrueCar), 72 months",
+        "value": "as low as 5.04% APR"
+      },
+      {
+        "label": "New, Car Buying Service (TrueCar), 84 months",
+        "value": "as low as 5.29% APR"
+      },
+      {
+        "label": "Used, Car Buying Service (TrueCar), 36 months",
+        "value": "as low as 4.44% APR"
+      },
+      {
+        "label": "Used, Car Buying Service (TrueCar), 48 months",
+        "value": "as low as 5.54% APR"
+      },
+      {
+        "label": "Used, Car Buying Service (TrueCar), 60 months",
+        "value": "as low as 5.54% APR"
+      },
+      {
+        "label": "Used, Car Buying Service (TrueCar), 72 months",
+        "value": "as low as 5.64% APR"
+      },
+      {
+        "label": "Used, Car Buying Service (TrueCar), 84 months",
+        "value": "as low as 6.22% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Federally insured by NCUA (applies to deposits)",
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Lower rates through the PenFed Car Buying Service powered by TrueCar (from 3.39% APR new, 36 months)",
+      "Up to 125% financing",
+      "Automobile Deductible Reimbursement via TrueCar program: up to $500 twice a year (not available in NH or NY)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "PenFed membership (credit union)",
+    "otherFees": [
+      "No fees to apply or to pay off the loan early"
+    ],
+    "restrictions": [
+      "Purchase loans on automobiles with fewer than 125,000 miles",
+      "Vehicle weight and mileage restrictions apply",
+      "No internal refinances of an existing PenFed auto loan",
+      "Used car advance determined by PenFed using a JD Power value",
+      "Used auto refinance not offered at 84 months"
+    ],
+    "highlights": [
+      "Pre-qualification with a soft pull that does not affect credit score",
+      "Published rate tables for new, used and refinance by term",
+      "Up to 125% financing and loans up to $150,000",
+      "Car Buying Service available in all 50 states"
+    ],
+    "officialUrl": "https://www.penfed.org/auto",
+    "sourceUrls": [
+      "https://www.penfed.org/auto"
+    ],
+    "asOf": "November 17, 2026",
+    "editorial": {
+      "bestFor": "Best for low published credit-union rates",
+      "why": "PenFed publishes new-car rates from 4.19% APR and refinance rates from 4.19% at 36 months, dropping to 3.39% through its TrueCar-powered Car Buying Service, with loans up to $150,000.",
+      "goodFor": "Borrowers with excellent credit who can join PenFed and want to compare rates by term before applying.",
+      "watchOut": "Longer terms need bigger loans: $15,000 minimum for 61-72 months and $20,000 for 73-84 months. Purchase loans require fewer than 125,000 miles, and existing PenFed auto loans cannot be refinanced."
+    },
+    "confidence": "high",
+    "gaps": "Membership eligibility wording, general minimum loan amount, late fees, private party and lease buyout financing were not stated on the page read (the dedicated refinance and FAQ pages timed out). The refinance disclosure omits the model year in its 'new' definition; the table header says 2025 or newer.",
+    "loanAmount": "Up to $150,000; minimum $15,000 for 61-72 month terms and $20,000 for 73-84 month terms; up to 125% financing",
+    "loanTerms": "36 - 84 months (used auto refinance up to 72 months)",
+    "originationFee": "None stated; no fees to apply",
+    "fundingTime": null
+  },
+  {
+    "id": "navy-federal-auto-loan",
+    "brand": "Navy Federal",
+    "institution": "Navy Federal Credit Union",
+    "product": "Navy Federal Auto Loan",
+    "type": "auto-loan",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APR",
+      "value": "As low as 4.19% APR (new vehicle, 12-36 months)",
+      "conditions": "Rates as of Nov 19, 2026 ET. 'As low as' APRs assume excellent credit and depend on model year, mileage, term and loan amount. New = 2025 and newer model years with under 7,500 miles (7,500-30,000 miles is late model used); used = 2024 and older model years or any model year over 30,000 miles."
+    },
+    "rateTable": [
+      {
+        "label": "New vehicle, 12-36 months",
+        "value": "as low as 4.19% APR"
+      },
+      {
+        "label": "New vehicle, 37-60 months",
+        "value": "as low as 5.19% APR"
+      },
+      {
+        "label": "New vehicle, 61-72 months",
+        "value": "as low as 5.49% APR"
+      },
+      {
+        "label": "New vehicle, 73-84 months",
+        "value": "as low as 6.89% APR"
+      },
+      {
+        "label": "New vehicle, 85-96 months",
+        "value": "as low as 8.29% APR"
+      },
+      {
+        "label": "Used vehicle, 12-36 months",
+        "value": "as low as 5.09% APR"
+      },
+      {
+        "label": "Used vehicle, 37-60 months",
+        "value": "as low as 6.19% APR"
+      },
+      {
+        "label": "Used vehicle, 61-72 months",
+        "value": "as low as 6.29% APR"
+      },
+      {
+        "label": "Used vehicle, 73-84 months",
+        "value": "as low as 7.88% APR"
+      },
+      {
+        "label": "Used vehicle, 85-96 months",
+        "value": "N/A"
+      },
+      {
+        "label": "Example: new, $20,000, 36 months",
+        "value": "$594/month at 4.19% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Federally insured by NCUA (applies to deposits)",
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": "$250 bonus when you refinance a loan of $5,000 or more from another lender (closing between 11/01/2026 and 01/31/2027; loan must stay open at least 90 days)",
+    "perks": [
+      "Military discount for Active Duty and retired military members",
+      "Car Buying Service powered by TRUECar",
+      "Preapproval check valid for 90 calendar days"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Membership required: open to the armed forces, the DoD, veterans and their families. Members 18 or older in most states.",
+    "otherFees": [
+      "Mailed loan checks may carry a fee depending on delivery type"
+    ],
+    "restrictions": [
+      "Must be a Navy Federal member to apply",
+      "Vehicles 20 years or older (by model year) are subject to Other Eligible Vehicle rates",
+      "Vehicle title must be received by Navy Federal within 90 days of purchase",
+      "Existing Navy Federal auto loans do not qualify for the refinance bonus",
+      "No prequalification: preapproval requires a hard credit inquiry"
+    ],
+    "highlights": [
+      "Terms up to 96 months on new vehicles",
+      "Published new and used rates by term, updated daily",
+      "$250 refinance bonus through 01/31/2027",
+      "No application fee"
+    ],
+    "officialUrl": "https://www.navyfederal.org/loans-cards/auto-loans.html",
+    "sourceUrls": [
+      "https://www.navyfederal.org/loans-cards/auto-loans/auto-rates.html",
+      "https://www.navyfederal.org/loans-cards/auto-loans.html"
+    ],
+    "asOf": "Nov 19, 2026",
+    "editorial": {
+      "bestFor": "Best for military families wanting long terms",
+      "why": "Navy Federal publishes new-vehicle rates from 4.19% APR and used from 5.09%, offers terms up to 96 months on new vehicles, and pays a $250 bonus on qualifying refinances through 01/31/2027.",
+      "goodFor": "Service members, veterans, DoD personnel and their families who qualify for membership.",
+      "watchOut": "Membership is required and there is no soft-pull prequalification; preapproval is a hard inquiry. Terms over 84 months need a $30,000 minimum and a vehicle under 7,500 miles."
+    },
+    "confidence": "medium",
+    "gaps": "Read through automated fetch summaries. Separate refinance rate table, late-model-used rate column, military discount amount, maximum loan amount, private party and lease buyout terms, prepayment penalty and late fees not captured or not stated.",
+    "loanAmount": "Minimum $30,000 for terms over 84 months",
+    "loanTerms": "12 - 96 months (terms over 84 months only for vehicles with fewer than 7,500 miles)",
+    "originationFee": "No application fee",
+    "fundingTime": null
+  },
+  {
+    "id": "alliant-auto-loan",
+    "brand": "Alliant",
+    "institution": "Alliant Credit Union",
+    "product": "Alliant Credit Union Vehicle Loan",
+    "type": "auto-loan",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APR",
+      "value": null,
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [],
+    "officialUrl": "https://www.alliantcreditunion.org/borrow/vehicle-loans",
+    "sourceUrls": [
+      "https://www.alliantcreditunion.org/borrow/vehicle-loans"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": null,
+      "why": null,
+      "goodFor": null,
+      "watchOut": "All terms must be verified on the lender's site before publishing."
+    },
+    "confidence": "low",
+    "gaps": "alliantcreditunion.org served a Cloudflare security check (HTTP 403) to plain fetch and to the browser pane, so nothing could be verified: APRs, discounts, loan amounts, terms, vehicle limits, membership rules and fees are all null. Product name and URL are unconfirmed. Do not publish without a manual check.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "consumers-credit-union-auto-loan",
+    "brand": "Consumers Credit Union",
+    "institution": "Consumers Credit Union",
+    "product": "Consumers Credit Union Auto Loan",
+    "type": "auto-loan",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APR",
+      "value": null,
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [],
+    "highlights": [],
+    "officialUrl": "https://www.myconsumers.org/loans-credit/vehicle-loans/auto-loans",
+    "sourceUrls": [
+      "https://www.myconsumers.org/loans-credit/vehicle-loans/auto-loans"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": null,
+      "why": null,
+      "goodFor": null,
+      "watchOut": "All terms must be verified on the lender's site before publishing."
+    },
+    "confidence": "low",
+    "gaps": "myconsumers.org returned a Cloudflare 'you have been blocked' page (HTTP 403) to plain fetch and to the browser pane, so nothing could be verified: APRs, discounts, loan amounts, terms, vehicle limits, membership rules and fees are all null. Product name and URL are unconfirmed. Do not publish without a manual check.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "dcu-auto-loan",
+    "brand": "DCU",
+    "institution": "Digital Federal Credit Union",
+    "product": "DCU Auto Loan",
+    "type": "auto-loan",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APR",
+      "value": "As low as 5.24% APR (new or used, up to 65 months)",
+      "conditions": "Rates effective November 19, 2026. Published rate includes a 0.50% discount for Plus and Relationship members with direct deposit of at least $500 per calendar month to a DCU checking account and electronic loan payments. Rates depend on credit history, term, Member Benefits Level and payment method."
+    },
+    "rateTable": [
+      {
+        "label": "New or used auto, up to 36 months",
+        "value": "5.24% APR"
+      },
+      {
+        "label": "New or used auto, up to 48 months",
+        "value": "5.24% APR"
+      },
+      {
+        "label": "New or used auto, up to 65 months",
+        "value": "5.24% APR"
+      },
+      {
+        "label": "New or used auto, up to 72 months",
+        "value": "5.74% APR"
+      },
+      {
+        "label": "New or used auto, up to 84 months",
+        "value": "7.24% APR"
+      },
+      {
+        "label": "Auto refinance, up to 36 months",
+        "value": "5.24% APR"
+      },
+      {
+        "label": "Auto refinance, up to 48 months",
+        "value": "5.24% APR"
+      },
+      {
+        "label": "Auto refinance, up to 65 months",
+        "value": "5.24% APR"
+      },
+      {
+        "label": "Auto refinance, up to 72 months",
+        "value": "5.74% APR"
+      },
+      {
+        "label": "Auto refinance, up to 84 months",
+        "value": "7.24% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Federally insured by NCUA (applies to deposits)",
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "0.50% rate discount for Plus and Relationship members with $500+ monthly direct deposit and electronic payments (already included in published rates)",
+      "Same rates for new and used vehicles",
+      "Optional GAP coverage for a one-time $850 (must be bought at origination)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "DCU membership required to finalize and fund the loan (you can apply before joining). Eligibility through a family relationship to a member, a participating employer or organization, or living, working, worshipping or attending school in a listed community.",
+    "otherFees": [],
+    "restrictions": [
+      "Does not finance vehicles that are or have been Lemon Law Buyback or Salvage title",
+      "Published rate requires direct deposit and electronic payments; rates without the 0.50% discount are higher",
+      "Collateral subject to review"
+    ],
+    "highlights": [
+      "Same published APR for new and used vehicles",
+      "Refinance rates match purchase rates",
+      "Financing up to 130% LTV",
+      "Rate table updated with an effective date"
+    ],
+    "officialUrl": "https://www.dcu.org/borrow/vehicle-loans/auto-loans.html",
+    "sourceUrls": [
+      "https://www.dcu.org/borrow/vehicle-loans/auto-loans.html",
+      "https://www.dcu.org/borrow/vehicle-loans/auto-refinance-loans.html"
+    ],
+    "asOf": "November 19, 2026",
+    "editorial": {
+      "bestFor": "Best for used cars at new-car rates",
+      "why": "DCU publishes one rate table for new and used vehicles, from 5.24% APR up to 65 months, and the same rates for refinancing. It finances up to 130% loan-to-value.",
+      "goodFor": "Used-car buyers and refinancers who can join DCU and set up direct deposit there.",
+      "watchOut": "The published rates already include a 0.50% discount that requires $500 monthly direct deposit to DCU checking and electronic payments. Membership is required to fund the loan."
+    },
+    "confidence": "high",
+    "gaps": "Minimum/maximum loan amounts, vehicle age/mileage limits, late fees, prepayment penalty, soft-pull prequalification, private party and lease buyout financing not stated on the pages read. No electric-vehicle discount mentioned.",
+    "loanAmount": "Up to 130% loan-to-value, subject to underwriting",
+    "loanTerms": "12 - 84 months",
+    "originationFee": "None stated",
+    "fundingTime": null
+  },
+  {
+    "id": "ally-auto-refinance",
+    "brand": "Ally",
+    "institution": "Ally Financial Inc. (issuing entity not specified on page)",
+    "product": "Ally Auto Refinance and Lease Buyout",
+    "type": "auto-loan",
+    "category": "refinance",
+    "rate": {
+      "kind": "APR",
+      "value": null,
+      "conditions": "Ally does not publish APRs; personalized APR options are shown after pre-qualification."
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": "Minimum income of $2,000 per month; no credit score stated",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "At least 18 (19 in Alabama); U.S. citizen, resident alien or non-resident alien living in the U.S.; current financing must be with another lender. Purchase financing is arranged through dealers.",
+    "otherFees": [
+      "State title, registration or tax fees may apply"
+    ],
+    "restrictions": [
+      "Refinance not available in Nevada, Vermont or the District of Columbia",
+      "Lease buyout not available in DC, Indiana, Nevada, Vermont or Wisconsin",
+      "Not for vehicles used primarily for business or commercial purposes",
+      "No branded titles (salvage, flood, fire) or unrepaired collision/comprehensive damage",
+      "No vehicles with more than one lien",
+      "Refinance: current financing must be at least four months old (seven months for lease buyout page)",
+      "Cannot refinance an existing Ally loan"
+    ],
+    "highlights": [
+      "Pre-qualification uses a soft credit pull with no score impact",
+      "No application or document fees",
+      "Refinance and lease buyout loans with 36-75 month terms",
+      "Ally reports average savings of $169 per month for customers who refinanced July 2025 - June 2026"
+    ],
+    "officialUrl": "https://www.ally.com/auto/auto-refinance/",
+    "sourceUrls": [
+      "https://www.ally.com/auto/auto-refinance/",
+      "https://www.ally.com/auto/car-lease-buyout/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for soft-pull refinance and lease buyout quotes",
+      "why": "Ally lets borrowers pre-qualify for a refinance or lease buyout with a soft credit pull, charges no application or document fees, and offers terms of 36 to 75 months.",
+      "goodFor": "Borrowers earning at least $2,000 a month whose current loan is with another lender.",
+      "watchOut": "No APRs are published. Refinancing is unavailable in Nevada, Vermont and DC, and lease buyouts also exclude Indiana and Wisconsin. A longer term usually increases total interest."
+    },
+    "confidence": "medium",
+    "gaps": "No APRs, loan amount limits or vehicle age/mileage limits are published. Legal lending entity for refinance loans is not specified on the page (page names Ally Financial Inc., Ally Bank and Ally Servicing LLC). Read through automated fetch summaries; direct consumer purchase loans are not offered online (dealer financing only) and no dealer-financing terms are published.",
+    "loanAmount": null,
+    "loanTerms": "36 - 75 months",
+    "originationFee": "No application fee and no document fees",
+    "fundingTime": "Typically takes a few days"
+  }
+]

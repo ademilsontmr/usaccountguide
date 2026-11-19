@@ -1,0 +1,779 @@
+[
+  {
+    "id": "discover-personal-loan",
+    "brand": "Discover",
+    "institution": "Discover Bank",
+    "product": "Discover Personal Loan",
+    "type": "personal-loan",
+    "category": "online",
+    "rate": {
+      "kind": "APR",
+      "value": "6.99% - 24.99% APR",
+      "conditions": "Range as shown in Discover's on-page comparison table; APR based on creditworthiness"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Minimum individual or household annual income of $25,000; over 18; valid US SSN; physical address and active email. Approval depends on income, debt-to-income ratio and credit history.",
+    "otherFees": [
+      "No prepayment penalty"
+    ],
+    "restrictions": [
+      "State restrictions may apply",
+      "Funds sent only to checking or savings accounts"
+    ],
+    "highlights": [
+      "No origination fee",
+      "Check your rate without impact to credit score (hard inquiry on application)",
+      "Terms up to 84 months"
+    ],
+    "officialUrl": "https://www.discover.com/personal-loans/",
+    "sourceUrls": [
+      "https://www.discover.com/personal-loans/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for no-fee loans up to $40,000",
+      "why": "Discover advertises no fees of any kind, terms from 36 to 84 months and funds as early as the next business day after acceptance.",
+      "goodFor": "Borrowers with household income of at least $25,000 who want a loan without an origination fee.",
+      "watchOut": "The maximum loan is $40,000 and the minimum is $2,500. State restrictions may apply, and applying triggers a hard credit inquiry."
+    },
+    "confidence": "medium",
+    "gaps": "APR range and term list taken from the on-page comparison table because the main disclosure rendered with unfilled placeholders in the fetched page. No minimum credit score or late-fee amount stated on the page.",
+    "loanAmount": "$2,500 - $40,000",
+    "loanTerms": "36, 48, 60, 72 or 84 months",
+    "originationFee": "None (\"no fees of any kind\")",
+    "fundingTime": "Funds can be sent as early as the next business day after acceptance"
+  },
+  {
+    "id": "upgrade-personal-loan",
+    "brand": "Upgrade",
+    "institution": "Upgrade, Inc. (loans made by Cross River Bank)",
+    "product": "Upgrade Personal Loan",
+    "type": "personal-loan",
+    "category": "online",
+    "rate": {
+      "kind": "APR",
+      "value": "7.74% - 35.99% APR",
+      "conditions": "Lowest rates require Autopay and paying off a portion of existing debt directly; for certain discounts, collateral may be required"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Lower rates for setting up autopay",
+      "Lower rates for using the loan to pay existing debt directly",
+      "Optional collateral (car or home fixtures) may qualify for certain discounts"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "U.S. citizens, permanent residents, or those living in the U.S. on a valid visa; at least 18 (older in some states); verifiable bank account and email address. Eligibility based on credit score, credit usage and payment history.",
+    "otherFees": [
+      "No prepayment fees",
+      "Late payment or other fees as noted in the Borrower Agreement (amounts not listed on page)"
+    ],
+    "restrictions": [
+      "Certain loan offers may not be available in all states",
+      "Joint applications may not be available for all personal loan offers"
+    ],
+    "highlights": [
+      "Loans from $1,000",
+      "Terms up to 84 months",
+      "Checking your rate is a soft inquiry that won't impact your credit score",
+      "No prepayment fees"
+    ],
+    "officialUrl": "https://www.upgrade.com/personal-loans/",
+    "sourceUrls": [
+      "https://www.upgrade.com/personal-loans/",
+      "https://www.upgrade.com/bank-partners/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for small loans with long terms",
+      "why": "Upgrade lends from $1,000 to $50,000 with terms from 24 to 84 months and can fund within one business day of clearing verifications.",
+      "goodFor": "Borrowers who want a small loan amount or plan to pay creditors directly to get a lower rate.",
+      "watchOut": "Every loan carries a 1.85% to 9.99% origination fee deducted from the proceeds, and APRs run as high as 35.99%. The lowest rates require autopay and direct debt payoff."
+    },
+    "confidence": "high",
+    "gaps": "No minimum credit score or late-fee amount stated on the page; no rate-disclosure date shown.",
+    "loanAmount": "$1,000 - $50,000",
+    "loanTerms": "24 - 84 months",
+    "originationFee": "1.85% - 9.99%, deducted from the loan proceeds",
+    "fundingTime": "Within 1 business day of clearing verifications; may take up to 2 weeks if sent directly to third-party creditors"
+  },
+  {
+    "id": "best-egg-personal-loan",
+    "brand": "Best Egg",
+    "institution": "Best Egg (loans made by Cross River Bank or Column N.A.)",
+    "product": "Best Egg Personal Loan",
+    "type": "personal-loan",
+    "category": "online",
+    "rate": {
+      "kind": "APR",
+      "value": "6.99% - 35.99% APR",
+      "conditions": "APR reflects both the interest rate and an origination fee of 0.99% - 9.99%; depends on credit score, income, debt obligations, loan amount and credit history"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [
+      "No prepayment fees or penalties"
+    ],
+    "restrictions": [
+      "Not available in Iowa, Nebraska, Vermont, West Virginia, the District of Columbia or U.S. Territories",
+      "Minimum loan amount: Massachusetts $6,500; Ohio $5,001; Georgia $3,001"
+    ],
+    "highlights": [
+      "Checking your rate won't impact your credit score",
+      "No prepayment penalty",
+      "Loans from $2,000 to $50,000"
+    ],
+    "officialUrl": "https://www.bestegg.com/personal-loans/",
+    "sourceUrls": [
+      "https://www.bestegg.com/personal-loans/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for mid-size loans from an online lender",
+      "why": "Best Egg offers $2,000 to $50,000 with APRs starting at 6.99%, a rate check that does not affect credit scores and no prepayment penalty.",
+      "goodFor": "Borrowers comfortable with a three-to-five-year term who live in a state Best Egg serves.",
+      "watchOut": "An origination fee of 0.99% to 9.99% is deducted from the proceeds, and it is at least 4.99% on terms of four years or longer. Not available in IA, NE, VT, WV or DC."
+    },
+    "confidence": "high",
+    "gaps": "No minimum credit score or late-fee details stated on the page; no rate-disclosure date shown.",
+    "loanAmount": "$2,000 - $50,000",
+    "loanTerms": "36 - 60 months",
+    "originationFee": "0.99% - 9.99% of the loan amount, deducted from proceeds; at least 4.99% on terms of 4 years or longer",
+    "fundingTime": "After successful verification, money can be deposited within 1-3 business days"
+  },
+  {
+    "id": "wells-fargo-personal-loan",
+    "brand": "Wells Fargo",
+    "institution": "Wells Fargo Bank, N.A.",
+    "product": "Wells Fargo Personal Loan",
+    "type": "personal-loan",
+    "category": "bank",
+    "rate": {
+      "kind": "APR",
+      "value": "6.74% - 25.74% APR",
+      "conditions": "Lowest APR is for a loan of at least $10,000 with a 3-year term and includes a 0.25% relationship discount with automatic payments from a Wells Fargo deposit account; based on amount, term and creditworthiness"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "0.25% relationship discount with a qualifying Wells Fargo consumer checking account and automatic payments from a Wells Fargo deposit account (one relationship discount per application)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Existing Wells Fargo customers only; must have been a Wells Fargo customer for at least 12 months and meet other applicant requirements.",
+    "otherFees": [
+      "No prepayment penalty",
+      "Late fees may be assessed"
+    ],
+    "restrictions": [
+      "Only offered to existing Wells Fargo customers",
+      "If automatic payments are canceled, the interest rate and monthly payment may increase"
+    ],
+    "highlights": [
+      "Loans up to $100,000",
+      "No origination fee, closing fee or prepayment penalty",
+      "Checking loan options does not affect credit score",
+      "Same-day funding for most customers"
+    ],
+    "officialUrl": "https://www.wellsfargo.com/personal-loans/",
+    "sourceUrls": [
+      "https://www.wellsfargo.com/personal-loans/",
+      "https://www.wellsfargo.com/personal-loans/rates/"
+    ],
+    "asOf": "10/07/2026",
+    "editorial": {
+      "bestFor": "Best for existing Wells Fargo customers",
+      "why": "Wells Fargo lends $3,000 to $100,000 with no origination fee, terms from 12 to 84 months, and most customers funded the day they sign.",
+      "goodFor": "Customers who have banked with Wells Fargo for at least 12 months and need a large loan.",
+      "watchOut": "Only existing Wells Fargo customers can apply. The lowest rates include a 0.25% relationship discount that requires a qualifying checking account and automatic payments; canceling autopay may raise the rate."
+    },
+    "confidence": "high",
+    "gaps": "Late-fee amount and the list of qualifying checking accounts not stated on the pages read.",
+    "loanAmount": "$3,000 - $100,000",
+    "loanTerms": "12 - 84 months",
+    "originationFee": "None (no origination fee, no closing fee)",
+    "fundingTime": "On average, 97% of customers received their funds the day they signed for their personal loan"
+  },
+  {
+    "id": "citi-personal-loan",
+    "brand": "Citi",
+    "institution": "Citibank, N.A.",
+    "product": "Citi Personal Loan",
+    "type": "personal-loan",
+    "category": "bank",
+    "rate": {
+      "kind": "APR",
+      "value": "10.24% - 18.49% APR",
+      "conditions": "Rates as of 9-29-2026; if you are in default, your APR may increase by 2.00%"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "0.25% APR discount for enrolling in automatic payments at loan origination",
+      "Citi banking Relationship Tier customers may be eligible for a discount (only the highest applicable discount applies)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "New and existing customers who meet credit and income requirements; at least 18 (21 in Puerto Rico). Co-applicants are not permitted. Existing Citi credit card customers with less than 12 months as a Citi customer and no Citi deposit account are not eligible.",
+    "otherFees": [
+      "No late fees",
+      "No prepayment penalty"
+    ],
+    "restrictions": [
+      "Co-applicants not permitted",
+      "Loan amounts above $30,000 limited to customers holding Citi credit cards"
+    ],
+    "highlights": [
+      "No origination fees, late fees or prepayment penalties",
+      "Rate check uses a soft credit inquiry",
+      "Same-business-day funding to a Citibank account",
+      "Maximum APR of 18.49%"
+    ],
+    "officialUrl": "https://www.citi.com/personal-loans",
+    "sourceUrls": [
+      "https://www.citi.com/personal-loans"
+    ],
+    "asOf": "9-29-2026",
+    "editorial": {
+      "bestFor": "Best for avoiding fees, including late fees",
+      "why": "Citi charges no origination fees, no late fees and no prepayment penalty, and its published APR range tops out at 18.49%.",
+      "goodFor": "Borrowers who need $2,000 to $30,000 and want predictable costs, especially existing Citi customers.",
+      "watchOut": "Loans above $30,000 are limited to Citi credit card holders, co-applicants are not allowed, and the APR may increase by 2.00% if you default."
+    },
+    "confidence": "high",
+    "gaps": "No minimum credit score or income figure stated.",
+    "loanAmount": "$2,000 - $30,000; up to $50,000 exclusively for customers holding Citi credit cards",
+    "loanTerms": "12 - 60 months",
+    "originationFee": "None",
+    "fundingTime": "Same business day into an existing Citibank account; up to 2 business days to an external account; checks by mail generally within 5 business days"
+  },
+  {
+    "id": "us-bank-personal-loan",
+    "brand": "U.S. Bank",
+    "institution": "U.S. Bank National Association",
+    "product": "U.S. Bank Personal Loan",
+    "type": "personal-loan",
+    "category": "bank",
+    "rate": {
+      "kind": "APR",
+      "value": "9.24% - 24.99% APR",
+      "conditions": "As of November 9, 2026; varies by credit score, loan amount, purpose, term and automatic payment selection. Lowest APR requires a credit score of 800 or greater and includes a discount for automatic payments from a U.S. Bank personal checking or savings account"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": "No minimum stated; lowest APR tier requires a credit score of 800 or greater",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Rate discount for automatic payments from a U.S. Bank personal checking or savings account (not required for approval)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Open to clients and non-clients; applicants provide Social Security number, home address and employment information. Joint applicants allowed.",
+    "otherFees": [
+      "No prepayment penalty"
+    ],
+    "restrictions": [
+      "Not all loan programs are available in all states",
+      "Non-clients limited to $25,000 and 60 months"
+    ],
+    "highlights": [
+      "No origination fees",
+      "Rate check uses a soft credit check",
+      "Same-day funding possible",
+      "Open to non-customers"
+    ],
+    "officialUrl": "https://www.usbank.com/loans-credit-lines/personal-loans-and-lines-of-credit/personal-loan.html",
+    "sourceUrls": [
+      "https://www.usbank.com/loans-credit-lines/personal-loans-and-lines-of-credit/personal-loan.html"
+    ],
+    "asOf": "November 9, 2026",
+    "editorial": {
+      "bestFor": "Best bank loan open to non-customers",
+      "why": "U.S. Bank charges no origination fee, lends from $1,000, and accepts applicants who are not current clients, with same-day funding possible.",
+      "goodFor": "Borrowers who want a bank loan, particularly U.S. Bank clients who can borrow up to $50,000 for up to 84 months.",
+      "watchOut": "Non-clients are capped at $25,000 and 60 months. The lowest APR requires a credit score of 800 or greater plus automatic payments from a U.S. Bank account."
+    },
+    "confidence": "high",
+    "gaps": "Late-fee amount and autopay discount size not stated on the page; headline rate rendered as a placeholder, range taken from the dated disclosure.",
+    "loanAmount": "$1,000 - $50,000 for current U.S. Bank clients; up to $25,000 for non-clients",
+    "loanTerms": "12 - 84 months (up to 60 months for non-clients)",
+    "originationFee": "None",
+    "fundingTime": "Within one to four business days of loan closing, or same-day if eligible (note signed by 9 p.m. ET on a business day; not guaranteed)"
+  },
+  {
+    "id": "navy-federal-personal-loan",
+    "brand": "Navy Federal",
+    "institution": "Navy Federal Credit Union",
+    "product": "Navy Federal Personal Expense Loan",
+    "type": "personal-loan",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APR",
+      "value": "8.74% - 18.00% APR",
+      "conditions": "Rates are subject to change and based on creditworthiness; range depends on term"
+    },
+    "rateTable": [
+      {
+        "label": "Up to 36 months",
+        "value": "8.74% - 18.00% APR"
+      },
+      {
+        "label": "37 to 60 months",
+        "value": "10.69% - 18.00% APR"
+      },
+      {
+        "label": "61 to 180 months (Home Improvement only)",
+        "value": "13.29% - 18.00% APR"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Must be at least 18 and a Navy Federal member. Membership is open to the armed forces, the DoD, veterans and their families.",
+    "otherFees": [
+      "No prepayment penalty",
+      "A late payment fee is charged for missed payments"
+    ],
+    "restrictions": [
+      "Navy Federal membership required",
+      "Loans above $50,000 require a qualified co-applicant"
+    ],
+    "highlights": [
+      "Loans from $250",
+      "No application or origination fees",
+      "Maximum APR of 18.00%",
+      "Same-day funding available"
+    ],
+    "officialUrl": "https://www.navyfederal.org/loans-cards/personal-loans.html",
+    "sourceUrls": [
+      "https://www.navyfederal.org/loans-cards/personal-loans.html"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for military members and small loans",
+      "why": "Navy Federal lends as little as $250 with no application or origination fees, a maximum APR of 18.00% and funding in as little as 24 hours.",
+      "goodFor": "Service members, veterans, DoD personnel and their families who are, or can become, Navy Federal members.",
+      "watchOut": "Membership is required. Terms beyond 60 months are for home improvement loans only, and loans above $50,000 require a qualified co-applicant. A late fee applies."
+    },
+    "confidence": "high",
+    "gaps": "No rate-effective date, late-fee amount, autopay/military discount or soft-pull prequalification mentioned on the page read; no credit score requirement stated.",
+    "loanAmount": "$250 - $150,000 (Personal Expense and Home Improvement; loans over $50,000 require a qualified co-applicant); $250 - $50,000 for Debt Consolidation",
+    "loanTerms": "Up to 60 months; 61 - 180 months for Home Improvement loans only ($25,000 minimum for 61-84 months, $30,000 minimum for 85-180 months)",
+    "originationFee": "None (no application or origination fees)",
+    "fundingTime": "Funds deposited in as little as 24 hours; same-day funding available"
+  },
+  {
+    "id": "prosper-personal-loan",
+    "brand": "Prosper",
+    "institution": "Prosper Funding LLC (all personal loans made by WebBank)",
+    "product": "Prosper Personal Loan",
+    "type": "personal-loan",
+    "category": "online",
+    "rate": {
+      "kind": "APR",
+      "value": "8.99% - 35.99% APR",
+      "conditions": "Average APR for 3-year loans funded January 1 - March 31, 2026 was 24.19%"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": "Credit score of 600 or higher",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Credit score of 600 or higher; co-applicants accepted.",
+    "otherFees": [
+      "No prepayment penalty",
+      "Late fee may apply"
+    ],
+    "restrictions": [],
+    "highlights": [
+      "Minimum credit score of 600 stated",
+      "Co-applicants allowed",
+      "Checking your rate won't affect your credit score",
+      "Funds as soon as one business day"
+    ],
+    "officialUrl": "https://www.prosper.com/personal-loans",
+    "sourceUrls": [
+      "https://www.prosper.com/personal-loans"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for fair credit with a co-applicant",
+      "why": "Prosper states a minimum credit score of 600, accepts co-applicants, and can deliver funds one business day after an offer is accepted.",
+      "goodFor": "Borrowers with credit scores around 600 or higher who may benefit from applying with another person.",
+      "watchOut": "An origination fee of 1% to 9.99% applies and APRs reach 35.99%. Prosper reports an average APR of 24.19% on three-year loans funded in early 2026."
+    },
+    "confidence": "high",
+    "gaps": "Late-fee amount and state availability not stated on the page; no dated rate disclosure beyond the Q1 2026 average-APR period.",
+    "loanAmount": "$2,000 - $50,000",
+    "loanTerms": "2 - 6 years",
+    "originationFee": "1% - 9.99%",
+    "fundingTime": "You may receive funds one business day following acceptance of the loan offer, depending on your bank's processing speed"
+  },
+  {
+    "id": "lightstream-personal-loan",
+    "brand": "LightStream",
+    "institution": "Truist Bank",
+    "product": "LightStream Personal Loan",
+    "type": "personal-loan",
+    "category": "online",
+    "rate": {
+      "kind": "APR",
+      "value": null,
+      "conditions": "No rates published; site states it is no longer accepting applications"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Closed to new applicants. Existing clients with an active LightStream account can still sign in to manage their account.",
+    "otherFees": [],
+    "restrictions": [
+      "No longer accepting applications"
+    ],
+    "highlights": [],
+    "officialUrl": "https://www.lightstream.com/personal-loans",
+    "sourceUrls": [
+      "https://www.lightstream.com/personal-loans",
+      "https://www.lightstream.com/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Closed to new applications",
+      "why": "LightStream's website states \"We are no longer accepting applications.\" Lending services were provided by Truist Bank, which offers its own unsecured personal loan.",
+      "goodFor": "Existing LightStream clients who need to manage an active loan account.",
+      "watchOut": "New loans are not available. The site gives no explanation or referral; existing clients can still sign in to manage accounts."
+    },
+    "confidence": "low",
+    "gaps": "DISCONTINUED: lightstream.com shows only \"We are no longer accepting applications.\" No rates, amounts or terms are published. See the Truist Personal Loan entry.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "truist-personal-loan",
+    "brand": "Truist",
+    "institution": "Truist Bank",
+    "product": "Truist Unsecured Personal Loan",
+    "type": "personal-loan",
+    "category": "bank",
+    "rate": {
+      "kind": "APR",
+      "value": "10.34% - 18.74% APR",
+      "conditions": "Excellent credit and a term of up to three years required to qualify for lowest rates"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": "Excellent credit required for lowest rates",
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Rate Beat Program: a rate 0.10 percentage points lower than a competing lender's unsecured loan offer, with conditions"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "At least 18 and meeting applicable credit requirements; joint applicants reviewed equally.",
+    "otherFees": [
+      "No penalty for partial or total repayment",
+      "Florida documentary stamp tax (slightly more than .0035 times the loan amount) added to the loan amount"
+    ],
+    "restrictions": [
+      "Proceeds cannot be used for business purposes, to consolidate student loan debt, or to purchase securities",
+      "Minimum loan amounts may vary by state"
+    ],
+    "highlights": [
+      "Same-business-day funding for most unsecured loans",
+      "No prepayment penalty",
+      "Rate Beat Program",
+      "Maximum APR of 18.74%"
+    ],
+    "officialUrl": "https://www.truist.com/loans/personal-loans",
+    "sourceUrls": [
+      "https://www.truist.com/loans/personal-loans"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for fast funding from a bank",
+      "why": "Truist says most unsecured loans are funded the same business day, with fixed APRs from 10.34% to 18.74% and no penalty for early repayment.",
+      "goodFor": "Borrowers with strong credit who want $3,500 to $50,000 from a traditional bank.",
+      "watchOut": "Excellent credit and a term of up to three years are required for the lowest rates. Proceeds cannot be used for business purposes, student loan consolidation or buying securities."
+    },
+    "confidence": "medium",
+    "gaps": "Full term range, origination fee, late fee, autopay discount and soft-pull prequalification not stated on the page. The page's funding and Rate Beat text still refers to 'LightStream unsecured loan', so some terms may be carried over from LightStream. No rate date shown.",
+    "loanAmount": "$3,500 - $50,000 (minimum may vary in some states)",
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": "Most unsecured loans are funded the same business day"
+  },
+  {
+    "id": "avant-personal-loan",
+    "brand": "Avant",
+    "institution": "Avant, LLC (not the lender; Avant branded credit products are issued by WebBank)",
+    "product": "Avant Personal Loan",
+    "type": "personal-loan",
+    "category": "online",
+    "rate": {
+      "kind": "APR",
+      "value": "9.95% - 35.99% APR",
+      "conditions": "Approval and loan terms vary based on credit determination and state law"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [],
+    "restrictions": [
+      "Minimum loan amounts vary by state",
+      "Not available in every state"
+    ],
+    "highlights": [
+      "Next-business-day funding",
+      "Checking loan options does not impact credit score",
+      "Loans from $2,000"
+    ],
+    "officialUrl": "https://www.avant.com/personal-loans/",
+    "sourceUrls": [
+      "https://www.avant.com/personal-loans/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for next-day funding on smaller loans",
+      "why": "Avant lends $2,000 to $35,000 over 24 to 60 months and generally sends funds for next-business-day delivery when approved by 4:30pm CT on weekdays.",
+      "goodFor": "Borrowers who need a modest loan amount quickly and can accept a higher APR range.",
+      "watchOut": "An administration fee of up to 9.99% is deducted from the proceeds but still accrues interest as principal. APRs reach 35.99%, and the maximum loan is $35,000."
+    },
+    "confidence": "medium",
+    "gaps": "Late fee, prepayment policy, minimum credit score and the excluded state(s) not readable on the page; no rate date shown.",
+    "loanAmount": "$2,000 - $35,000 (minimum amounts vary by state)",
+    "loanTerms": "24 - 60 months",
+    "originationFee": "Administration fee up to 9.99%, deducted from loan proceeds",
+    "fundingTime": "Funds generally sent by ACH for next-business-day delivery if approved by 4:30pm CT, Monday through Friday"
+  },
+  {
+    "id": "happy-money-personal-loan",
+    "brand": "Happy Money",
+    "institution": "Happy Money, Inc. (loans originated by its Lending Partners)",
+    "product": "Happy Money Personal Loan",
+    "type": "personal-loan",
+    "category": "online",
+    "rate": {
+      "kind": "APR",
+      "value": "8.95% - 35.99% APR",
+      "conditions": "Rates accurate as of July 8, 2026 and assume Autopay; without Autopay the rate and APR will be higher. Minimum APR for loans above $15,000 is 11.09%"
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Lower rate with Autopay"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "At least 18 years old with a valid Social Security number and a valid checking account; subject to credit review and approval.",
+    "otherFees": [
+      "No prepayment fees",
+      "Lenders may charge late, bounced check, failed ACH, or other fees"
+    ],
+    "restrictions": [
+      "Loans are not offered in Iowa",
+      "Proceeds only for personal, family, or household purposes"
+    ],
+    "highlights": [
+      "Checking your rate generates a soft inquiry visible only to you",
+      "No prepayment fees",
+      "Terms from 2 to 7 years"
+    ],
+    "officialUrl": "https://www.happymoney.com/",
+    "sourceUrls": [
+      "https://www.happymoney.com/"
+    ],
+    "asOf": "July 8, 2026",
+    "editorial": {
+      "bestFor": "Best for paying off credit card debt",
+      "why": "Happy Money markets its loan for paying off credit cards, with $5,000 to $50,000, terms of two to seven years and no prepayment fees.",
+      "goodFor": "Borrowers consolidating at least $5,000 of card balances who will enroll in autopay.",
+      "watchOut": "An origination fee is deducted from the proceeds and its range is not published. Rates assume Autopay, the minimum APR above $15,000 is 11.09%, and loans are not offered in Iowa."
+    },
+    "confidence": "medium",
+    "gaps": "Origination fee range, funding time, minimum credit score and lending partner names not stated on the page read.",
+    "loanAmount": "$5,000 - $50,000",
+    "loanTerms": "2 - 7 years",
+    "originationFee": "Charged; amount based on loan amount, term and credit quality and deducted from loan proceeds",
+    "fundingTime": null
+  }
+]

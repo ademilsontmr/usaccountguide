@@ -1,3 +1,4 @@
+import { NAV } from "@/data/nav-menu";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ShieldCheck } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
@@ -83,6 +84,39 @@ function Index() {
           <Button asChild variant="outline">
             <Link to="/scenarios">{scenarios.length} payment scenarios</Link>
           </Button>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 pb-16" aria-labelledby="compare-products">
+        <h2 id="compare-products" className="font-display text-3xl">
+          Compare banks, credit cards and loans
+        </h2>
+        <p className="mt-2 max-w-2xl text-muted-foreground">
+          Side-by-side comparisons built from each institution&apos;s published terms — rates, fees, requirements and who each
+          product suits.
+        </p>
+        <div className="mt-6 grid gap-4 md:grid-cols-3">
+          {NAV.filter((n) => n.menu).map((n) => (
+            <Card key={n.to} className="p-6 shadow-card">
+              <h3 className="font-display text-xl">
+                <a href={`${n.to}/`} className="hover:underline">
+                  {n.label}
+                </a>
+              </h3>
+              <ul className="mt-3 grid gap-2 text-sm">
+                {n.menu!.slice(1, 8).map((m) => (
+                  <li key={m.href}>
+                    <a href={m.href} className="text-muted-foreground hover:text-foreground hover:underline">
+                      {m.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <a href={`${n.to}/`} className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-accent-foreground">
+                See all <ArrowRight className="size-4" aria-hidden="true" />
+              </a>
+            </Card>
+          ))}
         </div>
       </section>
 

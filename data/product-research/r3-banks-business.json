@@ -1,0 +1,650 @@
+[
+  {
+    "id": "chase-business-complete-banking",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Chase Business Complete Banking",
+    "type": "checking",
+    "category": "business",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$15",
+    "monthlyFeeWaiver": "$0 when you meet one each statement period: $2,000 minimum daily ending balance; $2,000 in eligible deposits from Chase QuickAccept or other eligible Chase Payment Solutions transactions; $2,000 in eligible purchases on a Chase for Business credit card; a linked Chase Private Client Checking, JPMorgan Classic Checking or Private Client Checking Plus account; or meeting Chase Military Banking requirements.",
+    "minimumDeposit": "None required (new Chase customers must add funds within 90 days of opening)",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "JPMorgan Chase Bank, N.A. Member FDIC",
+    "access": "Chase branches and ATMs, Chase Business Online and the Chase Mobile app; \"Up to 20 paper and teller transactions and $5,000 in-branch cash deposits included each statement cycle.\"",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Chase QuickAccept card acceptance with same-day deposits at no additional fee (processing fees apply)",
+      "Digital invoicing from Chase Business Online or the Chase Mobile app",
+      "Chase QuickDeposit, Online Bill Pay and wire transfers (fees may apply)",
+      "Associate debit and employee deposit cards on request",
+      "Fraud protection: check monitoring and approval, payment limits and alerts"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Online opening for sole proprietorships, corporations and LLCs managed by a single member or manager; other business structures apply at a branch. Branch documents: two forms of ID (one government-issued), a tax ID (SSN, TIN or EIN), legal formation documents and a DBA certificate if applicable.",
+    "otherFees": [],
+    "restrictions": [
+      "20 fee-free checks and banker-assisted deposits and withdrawals per month",
+      "$5,000 of in-branch cash deposits per statement cycle without a fee"
+    ],
+    "highlights": [
+      "Five ways to waive the $15 monthly service fee",
+      "Built-in card acceptance through Chase QuickAccept with same-day deposits",
+      "No minimum opening deposit",
+      "$5,000 in-branch cash deposits included each statement cycle"
+    ],
+    "officialUrl": "https://www.chase.com/business/banking/checking/business-complete-banking",
+    "sourceUrls": [
+      "https://www.chase.com/business/banking/checking/business-complete-banking",
+      "https://www.chase.com/business/banking/checking"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for built-in card acceptance",
+      "why": "The $15 monthly fee can be waived five ways, including a $2,000 minimum daily balance, and the account includes Chase QuickAccept with same-day deposits at no additional fee.",
+      "goodFor": "Small businesses that take card payments and want branch access with modest cash deposits.",
+      "watchOut": "Only 20 paper and teller transactions and $5,000 of in-branch cash deposits are included per statement cycle; the product page does not list the fees beyond those limits. QuickAccept processing fees apply."
+    },
+    "confidence": "high",
+    "gaps": "Excess transaction and cash-deposit fees, and any current new-account bonus, were not stated on the pages opened. The page does not state an APY (no interest mentioned).",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "bank-of-america-business-advantage-fundamentals",
+    "brand": "Bank of America",
+    "institution": "Bank of America, N.A.",
+    "product": "Business Advantage Fundamentals Banking",
+    "type": "checking",
+    "category": "business",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$16 (\"No monthly fee for the first 12 months\"; then \"$0 or $16 monthly fee\")",
+    "monthlyFeeWaiver": "After the first 12 months, meet one each statement cycle: maintain a $5,000 combined average monthly balance in eligible linked business deposit accounts; make at least $500 in new net qualified purchases with your business debit card; or be a Preferred Rewards for Business member (first 4 checking accounts per enrolled business).",
+    "minimumDeposit": "None (\"Business checking accounts do not require a minimum deposit amount to open\"); an account not funded within 45 business days is closed",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Bank of America, N.A., and affiliated banks, Members FDIC",
+    "access": "Bank of America financial centers and ATMs, Online and Mobile Banking, Business Advantage 360 dashboard.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": "\"Open a new business checking account and earn up to a $2,500 cash bonus when you make and maintain New Money Deposits.\" For new business checking clients",
+    "perks": [
+      "Business debit card with $0 Liability Guarantee and digital debit card",
+      "Zelle for business",
+      "QuickBooks integration",
+      "Cash flow monitor and connected apps in Business Advantage 360",
+      "Dun & Bradstreet business credit scores, free in Business Advantage 360",
+      "Dedicated Small Business Specialists"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Described as \"best for new and smaller businesses with simple banking needs\"; small business products serve businesses with up to $1 million in revenue. Application requires business name and address, an EIN (or SSN for sole proprietors), personal ID and formation documents depending on business structure; requirements vary by ownership type and state.",
+    "otherFees": [],
+    "restrictions": [
+      "Debit card purchases for the waiver must post to one card account; spend cannot be combined across cards"
+    ],
+    "highlights": [
+      "No monthly fee for the first 12 months",
+      "Fee waived afterward with $500 in business debit card purchases or a $5,000 combined balance",
+      "No minimum deposit to open",
+      "Business Advantage 360 cash flow tools and QuickBooks integration"
+    ],
+    "officialUrl": "https://business.bankofamerica.com/en/deposits/checking-accounts",
+    "sourceUrls": [
+      "https://business.bankofamerica.com/en/deposits/checking-accounts",
+      "https://business.bankofamerica.com/en/deposits/checking-accounts/business-advantage-fundamentals-banking"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for a fee-free first year",
+      "why": "There is no monthly fee for the first 12 months, and afterward the $16 fee is waived with $500 in monthly business debit card purchases or a $5,000 combined average balance.",
+      "goodFor": "New and smaller businesses with simple banking needs that want branch access and cash flow tools.",
+      "watchOut": "The $16 monthly fee starts after 12 months unless a waiver is met each statement cycle. Free transaction and cash deposit limits are set in the Business Schedule of Fees and were not confirmed here."
+    },
+    "confidence": "medium",
+    "gaps": "Number of no-fee transactions and no-fee cash deposits per statement cycle could not be verified (the Business Schedule of Fees page failed to load). Bonus tiers and expiration not captured.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "wells-fargo-initiate-business-checking",
+    "brand": "Wells Fargo",
+    "institution": "Wells Fargo Bank, N.A.",
+    "product": "Initiate Business Checking",
+    "type": "checking",
+    "category": "business",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$15",
+    "monthlyFeeWaiver": "Avoid the fee each fee period with one of: $2,000 minimum daily balance; $5,000 average combined business deposit balance; or owning a Premier Checking, Private Bank Checking or Private Bank Interest Checking account.",
+    "minimumDeposit": "$25",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Wells Fargo Bank, N.A. Member FDIC",
+    "access": "Wells Fargo branches and more than 11,000 ATMs; online and mobile banking with Business Bill Pay and mobile deposit; digital wires and transfers.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Online and mobile banking including Business Bill Pay and mobile deposit",
+      "24/7 fraud monitoring and Zero Liability protection",
+      "Contactless debit card with digital wallet payments, account controls and alerts",
+      "Business customer service phone support"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Described by Wells Fargo as best for business owners building a foundation with simple payment needs. The $25 opening deposit can be provided later with the required business documents when applying online.",
+    "otherFees": [
+      "$0.50 for each transaction after the first 100 per fee period",
+      "$0.30 per $100 deposited in cash after the first $5,000 per fee period"
+    ],
+    "restrictions": [
+      "No transactions fee for the first 100 transactions per fee period",
+      "No cash deposit processing fee for the first $5,000 deposited per fee period"
+    ],
+    "highlights": [
+      "100 transactions per fee period with no transactions fee",
+      "First $5,000 in cash deposits per fee period with no processing fee",
+      "$15 monthly fee avoidable with a $2,000 minimum daily balance",
+      "$25 minimum opening deposit"
+    ],
+    "officialUrl": "https://www.wellsfargo.com/biz/checking/initiate/",
+    "sourceUrls": [
+      "https://www.wellsfargo.com/biz/checking/initiate/",
+      "https://www.wellsfargo.com/biz/checking/compare-checking-accounts/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for 100 free transactions at a branch",
+      "why": "It includes 100 transactions and $5,000 in cash deposits per fee period without transaction or processing fees, and the $15 monthly fee is avoided with a $2,000 minimum daily balance.",
+      "goodFor": "New businesses with simple payment needs that want access to Wells Fargo branches and more than 11,000 ATMs.",
+      "watchOut": "Each transaction after the first 100 costs $0.50, and cash deposits above $5,000 per fee period cost $0.30 per $100. The $15 fee applies if no waiver is met."
+    },
+    "confidence": "high",
+    "gaps": "No APY is stated (account appears non-interest-bearing; not confirmed). Eligibility rules not stated.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "us-bank-business-essentials",
+    "brand": "U.S. Bank",
+    "institution": "U.S. Bank National Association",
+    "product": "Business Essentials checking",
+    "type": "checking",
+    "category": "business",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 monthly maintenance fee",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$25",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "U.S. Bank National Association. Member FDIC",
+    "access": "U.S. Bank branches; fee-free transactions at over 13,000 ATMs (an ATM transaction fee may apply at non-U.S. Bank ATMs); online and mobile banking with a business dashboard for cash flow forecasting.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": "$400 bonus with promo code Q4DIG26 for accounts opened between 9/28/2026 and 1/13/2027: deposit at least $5,000 in new money within 30 days, maintain at least $5,000 for 60 days, and complete six qualifying transactions within 60 days. One bonus per business; not for businesses with an existing U.S. Bank business checking account or one closed in the past 12 months.",
+    "perks": [
+      "Free first mobile card reader ($89 for each additional reader) with $0 monthly point-of-sale software fee",
+      "Free same-day access to card payment funds",
+      "Card processing: 2.60% + 10¢ swipe/tap/insert, 3.50% + 15¢ manual, 2.90% + 30¢ online",
+      "Business banking dashboard with cash flow forecasting",
+      "Live support 24/7/365"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [
+      "$0.50 for each teller or paper transaction beyond 25 per statement cycle",
+      "Optional handheld terminal: $15 monthly hardware rental fee"
+    ],
+    "restrictions": [
+      "Unlimited digital transactions (debit card purchases, ATM transactions, electronic deposits and transfers)",
+      "25 free teller and paper transactions per statement cycle; teller deposits and withdrawals count toward the 25"
+    ],
+    "highlights": [
+      "$0 monthly maintenance fee with no balance requirement",
+      "Unlimited digital transactions",
+      "Free first mobile card reader and same-day access to card funds",
+      "$25 minimum opening deposit"
+    ],
+    "officialUrl": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/business-essentials.html",
+    "sourceUrls": [
+      "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/business-essentials.html",
+      "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account.html"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best no-monthly-fee account at a branch bank",
+      "why": "It has a $0 monthly maintenance fee with no waiver to meet, unlimited digital transactions, and a free first mobile card reader with same-day access to card payment funds.",
+      "goodFor": "Small businesses that bank mostly digitally but want branch access and simple card acceptance.",
+      "watchOut": "Only 25 teller and paper transactions per statement cycle are free; each additional one costs $0.50. Card processing fees apply, and the cash deposit allowance is not stated separately."
+    },
+    "confidence": "high",
+    "gaps": "A free cash-deposit unit allowance specific to Business Essentials is not clearly stated (a footnote mentions 25 free cash deposit units per statement cycle without tying it to this account). No APY stated.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "capital-one-basic-business-checking",
+    "brand": "Capital One",
+    "institution": "Capital One, N.A.",
+    "product": "Basic Checking (business)",
+    "type": "checking",
+    "category": "business",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$15",
+    "monthlyFeeWaiver": "Waived with $2,000 minimum balance",
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "FDIC insured (\"Your balances are protected up to allowable limits\")",
+    "access": "Capital One branches, 70,000+ no-fee ATMs (Capital One and Allpoint), online and mobile banking. Cash deposits at Capital One and select Allpoint ATMs have no fee; teller cash deposits at branches above $5,000 per month cost $1 per $1,000.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "No-fee digital transactions, including free ACH payments and mobile deposits",
+      "Online bill pay",
+      "Business debit card"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Apply online, at a branch or with a dedicated banker. Not intended for clients with annual sales above $10 million. \"Products and services may not be available in all areas and may require a physical bank branch location or a designated banker to sign up.\"",
+    "otherFees": [
+      "Teller cash deposits above $5,000 per month: $1 per $1,000",
+      "Incoming domestic wire: $15",
+      "Outgoing domestic wire: $25",
+      "Incoming international wire: $15",
+      "Outgoing international wire: $40"
+    ],
+    "restrictions": [
+      "May not be available in all areas",
+      "Treasury management not included"
+    ],
+    "highlights": [
+      "No-fee digital transactions including ACH payments and mobile deposits",
+      "70,000+ no-fee ATMs",
+      "No-fee cash deposits at Capital One and select Allpoint ATMs",
+      "$15 monthly fee waived with a $2,000 minimum balance"
+    ],
+    "officialUrl": "https://www.capitalone.com/small-business/bank/products/checking",
+    "sourceUrls": [
+      "https://www.capitalone.com/small-business/bank/products/checking",
+      "https://www.capitalone.com/small-business/bank/"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for no-fee digital transactions",
+      "why": "Digital transactions, ACH payments and mobile deposits carry no fee, cash deposits at Capital One and select Allpoint ATMs are free, and the $15 monthly fee is waived with a $2,000 minimum balance.",
+      "goodFor": "Small businesses that pay and get paid mostly electronically and can keep $2,000 in the account.",
+      "watchOut": "Incoming domestic wires cost $15 and outgoing $25. Teller cash deposits above $5,000 per month cost $1 per $1,000, and availability may depend on your area or a branch visit."
+    },
+    "confidence": "medium",
+    "gaps": "Minimum opening deposit and APY are not stated on the page. Whether the $2,000 waiver is a daily minimum or an average balance is not specified. The page calls the product \"Basic Checking\".",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "bluevine-business-checking",
+    "brand": "Bluevine",
+    "institution": "Bluevine Inc. (fintech, not a bank); banking services provided by Coastal Community Bank, Member FDIC",
+    "product": "Bluevine Business Checking (Standard plan)",
+    "type": "checking",
+    "category": "business",
+    "rate": {
+      "kind": "APY",
+      "value": "1.3% APY",
+      "conditions": "Standard plan: 1.3% APY on balances up to $250,000 when you spend $500 per month with the Bluevine Business Debit Mastercard or receive $2,500 per month in customer payments. Plus: 1.75% APY on balances up to $250,000. Premier: 3.3% APY on all balances."
+    },
+    "rateTable": [
+      {
+        "label": "Standard ($0/month), up to $250,000, activity requirement",
+        "value": "1.3% APY"
+      },
+      {
+        "label": "Plus ($30/month, waivable), up to $250,000",
+        "value": "1.75% APY"
+      },
+      {
+        "label": "Premier ($95/month, waivable), all balances",
+        "value": "3.3% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 (Standard); Plus $30/month; Premier $95/month",
+    "monthlyFeeWaiver": "Plus and Premier fees are described as waivable",
+    "minimumDeposit": null,
+    "minimumBalanceForRate": "No minimum balance requirement; Standard plan APY requires $500 monthly debit spend or $2,500 monthly customer payments",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "FDIC insurance up to $3,000,000 per depositor through Coastal Community Bank, Member FDIC, and program banks",
+    "access": "Online and mobile only (no branches); MoneyPass ATM network, with a $2.50 Bluevine fee for ATM transactions outside MoneyPass plus any operator fee; mobile check deposit.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "No limit on the number of transactions",
+      "Up to 50 sub-accounts and up to 50 physical and virtual debit cards",
+      "Invoicing, payment links and Tap to Pay",
+      "Bill pay with free standard ACH, same-day ACH, check and wire",
+      "Team access with dedicated logins",
+      "ACH fraud protection"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Business applicants provide personal information, business details and owner verification for anyone owning 25% or more. Applicants from supported countries outside the U.S. need \"a valid passport, instead of a SSN, and a legal address (physical or non-physical) located in the U.S.\"; not all features are available to international customers.",
+    "otherFees": [
+      "Outgoing wires: fee of up to $15",
+      "$2.50 fee for ATM transactions outside the MoneyPass network"
+    ],
+    "restrictions": [
+      "No branches",
+      "Standard plan interest requires meeting a monthly activity requirement and applies to balances up to $250,000"
+    ],
+    "highlights": [
+      "No monthly fee on the Standard plan and no minimum balance requirement",
+      "1.3% APY on balances up to $250,000 with monthly activity",
+      "FDIC insurance up to $3,000,000 through program banks",
+      "Up to 50 sub-accounts"
+    ],
+    "officialUrl": "https://www.bluevine.com/business-checking",
+    "sourceUrls": [
+      "https://www.bluevine.com/business-checking"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for earning interest on business checking",
+      "why": "The Standard plan has no monthly fee, no transaction limit and pays 1.3% APY on balances up to $250,000 when you meet a monthly activity requirement, with FDIC insurance up to $3,000,000 through program banks.",
+      "goodFor": "Online-first businesses that keep meaningful cash in checking and rarely need a branch or cash deposits.",
+      "watchOut": "Bluevine is a fintech, not a bank; deposits are held at Coastal Community Bank and program banks. Standard interest requires $500 in debit spend or $2,500 in customer payments monthly, and out-of-network ATM use costs $2.50."
+    },
+    "confidence": "medium",
+    "gaps": "Cash deposit options and fees, the Plus/Premier fee-waiver thresholds, minimum opening deposit and the APY effective date were not stated on the page opened (pricing sub-pages returned 404).",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "axos-basic-business-checking",
+    "brand": "Axos Bank",
+    "institution": "Axos Bank",
+    "product": "Basic Business Checking",
+    "type": "checking",
+    "category": "business",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "No monthly maintenance fees",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "None (\"There is no minimum deposit required for Basic Business Checking\")",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "FDIC insured up to $250K (FDIC Certificate 35546); coverage can expand up to $265MM through Axos Bank Insured Cash Sweep via IntraFi Network Deposits",
+    "access": "Online and mobile (Axos All-In-One Mobile App); unlimited domestic ATM fee reimbursements",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": "$200 welcome bonus with promo code START200 (apply by January 31, 2027), paid up to $50 per calendar month: keep an average daily balance of $3,000 in four of the first five statement cycles. For new Axos Small Business customers whose business was established less than one calendar year before applying; account must be funded within 60 days.",
+    "perks": [
+      "Unlimited transactions without transaction fees",
+      "Unlimited domestic ATM fee reimbursements",
+      "Free domestic and international incoming wires; two domestic outgoing wires reimbursed monthly",
+      "QuickBooks sync and statement export from the Axos app"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [
+      "Early closure fee of up to $200 if the account is closed within 180 days (stated in the bonus terms)"
+    ],
+    "restrictions": [
+      "No branches for everyday banking",
+      "Account must be funded within 60 days to avoid automatic closure (bonus terms)"
+    ],
+    "highlights": [
+      "No monthly maintenance fees and no minimum deposit",
+      "Unlimited transactions without transaction fees",
+      "Unlimited domestic ATM fee reimbursements",
+      "Free incoming wires and two outgoing domestic wires reimbursed monthly"
+    ],
+    "officialUrl": "https://www.axosbank.com/business/business-checking-accounts/basic-business-checking",
+    "sourceUrls": [
+      "https://www.axosbank.com/business/business-checking-accounts/basic-business-checking",
+      "https://www.axosbank.com/business/business-checking-accounts"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best free account with unlimited transactions",
+      "why": "It has no monthly maintenance fees, no minimum deposit, unlimited transactions without transaction fees and unlimited domestic ATM fee reimbursements, plus free incoming wires.",
+      "goodFor": "Online-first small businesses with high transaction counts that do not need branch service.",
+      "watchOut": "The page does not explain how to deposit cash. An early closure fee of up to $200 may apply within 180 days under the bonus terms, and the account earns no stated interest."
+    },
+    "confidence": "high",
+    "gaps": "Cash deposit options/limits and business eligibility rules are not stated on the product page. No APY stated for this account (Business Interest Checking is the interest-bearing option, up to 1.01% APY).",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "novo-business-checking",
+    "brand": "Novo",
+    "institution": "Novo Platform Inc. (fintech, not a bank); banking services provided by Middlesex Federal Savings, F.A., Member FDIC",
+    "product": "Novo Business Checking",
+    "type": "checking",
+    "category": "business",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "None (\"We don't charge a monthly service fee\")",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "\"Eligible deposits are insured up to $5,000,000 per depositor through Middlesex Federal Savings, F.A., Member FDIC, and other banks in its sweep network.\"",
+    "access": "Online and mobile only; Novo charges no ATM fees and reimburses third-party ATM fees monthly, up to $7, at domestic and international ATMs; check deposits subject to limits. Cash deposits are not addressed on the page.",
+    "creditRequirement": null,
+    "rewards": "Cashback of 2% on eligible debit purchases with a balance of $5,000 or more, 1% below that.",
+    "welcomeBonus": null,
+    "perks": [
+      "Virtual and physical debit cards",
+      "Invoicing with tracking and automatic reminders",
+      "Novo Reserves: up to 20 sub-accounts",
+      "Free standard ACH; free incoming domestic and international wires",
+      "10+ native integrations including Stripe, QuickBooks, Shopify, Square and Xero"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Independent businesses of any size, established or new.",
+    "otherFees": [],
+    "restrictions": [
+      "Checking earns no interest (separate Novo Savings pays 2% APY once the balance is $50,000 or more)",
+      "Limits apply to ACH transfers, check deposits, ATM withdrawals and debit card purchases",
+      "No branches"
+    ],
+    "highlights": [
+      "No monthly service fee and no minimum balance",
+      "Third-party ATM fees reimbursed up to $7 monthly",
+      "Built-in invoicing and up to 20 Reserves sub-accounts",
+      "Deposits insured up to $5,000,000 through a sweep network"
+    ],
+    "officialUrl": "https://www.novo.co/business-checking",
+    "sourceUrls": [
+      "https://www.novo.co/business-checking"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for freelancers wanting built-in invoicing",
+      "why": "There is no monthly service fee or minimum balance, and the account includes invoicing with automatic reminders, up to 20 Reserves sub-accounts and integrations with Stripe, QuickBooks, Shopify, Square and Xero.",
+      "goodFor": "Freelancers and online businesses that work digitally and want accounting and payment integrations.",
+      "watchOut": "Novo is a fintech, not a bank; deposits are held through Middlesex Federal Savings, F.A. Checking earns no interest, ATM fee refunds are capped at $7 monthly, and the page does not address cash deposits."
+    },
+    "confidence": "medium",
+    "gaps": "Minimum opening deposit, outgoing wire fees, cash deposit method and SSN/residency eligibility are not stated on the page opened (pricing page returned 404).",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "relay-business-checking",
+    "brand": "Relay",
+    "institution": "Relay Financial Technologies Inc. (fintech, not a bank); banking services provided by Thread Bank, Member FDIC",
+    "product": "Relay business checking (Starter plan)",
+    "type": "checking",
+    "category": "business",
+    "rate": {
+      "kind": "APY",
+      "value": "1.19% APY on savings (Starter)",
+      "conditions": "APY applies to Relay savings accounts, not checking: Starter 1.19% APY (interest rate 1.18%), Grow 1.87% APY, Scale 3.21% APY. Rates accurate as of 9/17/2026."
+    },
+    "rateTable": [
+      {
+        "label": "Starter ($0/month) savings",
+        "value": "1.19% APY"
+      },
+      {
+        "label": "Grow ($30/month) savings",
+        "value": "1.87% APY"
+      },
+      {
+        "label": "Scale ($90/month limited-time, regular $120) savings",
+        "value": "3.21% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0/month (Starter); Grow $30/month; Scale $120/month, shown at $90/month as a limited-time discount",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": "No minimum balance",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "\"Your deposits qualify for up to $3,000,000 in FDIC insurance coverage\" through Thread Bank, Member FDIC, and its sweep program",
+    "access": "Online and mobile only",
+    "creditRequirement": null,
+    "rewards": "Relay credit card cash back: 1% (Starter), 1.25% (Grow), 1.5% (Scale).",
+    "welcomeBonus": null,
+    "perks": [
+      "Up to 20 checking accounts on Starter and Grow, 50 on Scale",
+      "50 credit and debit cards; virtual and plastic debit cards up to 50 per cardholder per checking account",
+      "Scale plan: no fee for same-day ACH",
+      "Grow plan has a 14-day trial"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Plans are positioned by business size (Starter for solopreneurs and startups, Grow for small and medium-sized teams, Scale for large teams).",
+    "otherFees": [],
+    "restrictions": [
+      "No branches"
+    ],
+    "highlights": [
+      "$0/month Starter plan with no minimum balance",
+      "Up to 20 checking accounts on the free plan",
+      "Up to $3,000,000 in FDIC insurance coverage",
+      "1.19% APY on Starter savings"
+    ],
+    "officialUrl": "https://relayfi.com/pricing",
+    "sourceUrls": [
+      "https://relayfi.com/pricing"
+    ],
+    "asOf": "9/17/2026 (rates); page checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for splitting cash across many accounts",
+      "why": "The $0 Starter plan includes up to 20 checking accounts with no minimum balance and up to 50 debit cards per cardholder per account, with deposits qualifying for up to $3,000,000 in FDIC coverage.",
+      "goodFor": "Small teams that budget by separate accounts, such as taxes, payroll and operating expenses.",
+      "watchOut": "Relay is a fintech, not a bank; banking services come from Thread Bank. Higher savings APYs require paid plans at $30 or more per month, and the pricing page does not cover cash deposits or wire fees."
+    },
+    "confidence": "medium",
+    "gaps": "Cash deposit options and fees, ATM network, wire fee amounts, minimum opening deposit and detailed eligibility were not stated on the pricing page.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  }
+]

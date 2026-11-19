@@ -1,0 +1,590 @@
+[
+  {
+    "id": "navy-federal-free-everyday-checking",
+    "brand": "Navy Federal",
+    "institution": "Navy Federal Credit Union",
+    "product": "Free EveryDay Checking",
+    "type": "checking",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APY",
+      "value": "0.010% APY",
+      "conditions": "Dividend rate 0.010%; no minimum deposit. Rates page effective 11/19/2026; variable."
+    },
+    "rateTable": [
+      {
+        "label": "Free EveryDay Checking",
+        "value": "0.010% APY"
+      },
+      {
+        "label": "Free Active Duty / Free Easy / Free Campus Checking",
+        "value": "0.050% APY"
+      },
+      {
+        "label": "Flagship Checking $1,500 - $9,999",
+        "value": "0.350% APY"
+      },
+      {
+        "label": "Flagship Checking $10,000 - $24,999",
+        "value": "0.400% APY"
+      },
+      {
+        "label": "Flagship Checking $25,000 and over",
+        "value": "0.450% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0.00",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$0.00",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "No overdraft service: $0.00 (ATM and point-of-sale debit transactions that would overdraw are declined at no cost). Overdraft transfer from savings: $0.00. Checking Line of Credit transfer: $0.00. Optional Overdraft Protection Service (OOPS): $20.00, maximum 1 fee per day, no fee on transactions of $20.00 or less or when the overdrawn balance is under $50.00; total overdrafts cannot exceed $500 including fees. Extended overdraft fee: $0.00.",
+    "foreignTransactionFee": null,
+    "insurance": "Federally insured by NCUA",
+    "access": "Navy Federal ATMs $0.00; CO-OP Network ATMs $0.00; non-Navy Federal/non-CO-OP ATMs $1.00 (overseas included), plus any fee from the ATM owner. Branches, online and mobile banking, mobile deposit.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Membership is limited to the military community: active duty members of all branches, Delayed Entry Program, DoD Officer Candidate/ROTC, DoD Reservists, veterans, retirees and annuitants; their family members (parents, grandparents, spouses, siblings, children including adopted and stepchildren, grandchildren) and household members; DoD civilian employees, U.S. Government employees assigned to DoD installations, DoD contractors assigned to U.S. Government installations, and DoD civilian retirees and annuitants. No membership fee is listed. \"A Membership Savings Account with a $5 minimum balance is required to establish and maintain membership.\"",
+    "otherFees": [
+      "Non-Navy Federal/non-CO-OP Network ATM fee: $1.00",
+      "Dormant checking account fee: $3.00 after 365 days of inactivity when combined checking and savings balance is under $50.00 and there are no other Navy Federal products",
+      "Stop-payment fee: $20.00 ($25.00 for a series of checks)",
+      "Checking Line of Credit: $10.00 for payment of a check that exceeds the approved credit limit"
+    ],
+    "restrictions": [
+      "Membership is restricted to the military, veterans, DoD civilians and their families",
+      "Free EveryDay Checking does not include ATM fee rebates (other Navy Federal checking accounts rebate up to $10 or $20 per statement period with qualifying direct deposit)"
+    ],
+    "highlights": [
+      "$0.00 monthly service fee and $0.00 minimum deposit to open",
+      "Overdrawing debit card transactions are declined at no cost unless you opt in to OOPS",
+      "No fee at Navy Federal and CO-OP Network ATMs"
+    ],
+    "officialUrl": "https://www.navyfederal.org/checking-savings/checking/everyday-checking.html",
+    "sourceUrls": [
+      "https://www.navyfederal.org/checking-savings/checking/everyday-checking.html",
+      "https://www.navyfederal.org/checking-savings/checking.html",
+      "https://www.navyfederal.org/rates.html",
+      "https://www.navyfederal.org/content/dam/nfculibs/pdfs/checking/401c_everyday_checking.pdf",
+      "https://www.navyfederal.org/membership/eligibility.html"
+    ],
+    "asOf": "Rates effective 11/19/2026; Fees and Terms sheet (NFCU 401C) as of 6/23/2025",
+    "editorial": {
+      "bestFor": "Best for military families wanting no-fee checking",
+      "why": "It has a $0.00 monthly service fee and no minimum deposit, charges nothing at Navy Federal and CO-OP Network ATMs, and declines overdrawing debit card transactions at no cost unless you opt in to overdraft coverage.",
+      "goodFor": "Servicemembers, veterans, DoD civilians and their family members who want a basic checking account without balance requirements.",
+      "watchOut": "Membership is limited to the military community. The APY is 0.010%, out-of-network ATMs cost $1.00 plus the owner's fee, and the optional OOPS overdraft service costs $20.00 per overdraft."
+    },
+    "confidence": "high",
+    "gaps": "Foreign transaction fee not found on the pages opened. The fee sheet available on navyfederal.org is dated 6/23/2025; a newer version was not found.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "navy-federal-share-savings",
+    "brand": "Navy Federal",
+    "institution": "Navy Federal Credit Union",
+    "product": "Share Savings Account (Basic / Membership Savings)",
+    "type": "savings",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APY",
+      "value": "0.25% APY",
+      "conditions": "Dividend rate 0.25%, compounded and credited monthly. \"Requires only a $5 minimum balance to earn dividends.\" APY accurate as of 11/19/2026; variable."
+    },
+    "rateTable": [
+      {
+        "label": "Share Savings, $5.00 minimum",
+        "value": "0.25% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$5.00",
+    "minimumBalanceForRate": "$5",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Insured by NCUA (\"Member shares insured by the National Credit Union Administration\")",
+    "access": "Access your money at any time; Navy Federal branches and ATMs, online and mobile banking.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Membership is limited to the military community: active duty members of all branches, Delayed Entry Program, DoD Officer Candidate/ROTC, DoD Reservists, veterans, retirees and annuitants; their family members (parents, grandparents, spouses, siblings, children including adopted and stepchildren, grandchildren) and household members; DoD civilian employees, U.S. Government employees assigned to DoD installations, DoD contractors assigned to U.S. Government installations, and DoD civilian retirees and annuitants. No membership fee is listed. \"A Membership Savings Account with a $5 minimum balance is required to establish and maintain membership.\"",
+    "otherFees": [],
+    "restrictions": [
+      "Membership is restricted to the military, veterans, DoD civilians and their families",
+      "A $5 minimum balance must be kept to establish and maintain membership"
+    ],
+    "highlights": [
+      "$5.00 minimum deposit establishes membership",
+      "Dividends compounded and credited monthly",
+      "Insured by NCUA"
+    ],
+    "officialUrl": "https://www.navyfederal.org/checking-savings/savings.html",
+    "sourceUrls": [
+      "https://www.navyfederal.org/checking-savings/savings.html",
+      "https://www.navyfederal.org/checking-savings/savings/emergency-fund.html",
+      "https://www.navyfederal.org/rates.html",
+      "https://www.navyfederal.org/membership/eligibility.html"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best as the entry account to Navy Federal",
+      "why": "A $5.00 deposit opens the share savings account that establishes Navy Federal membership, and it pays 0.25% APY with dividends compounded and credited monthly.",
+      "goodFor": "Eligible military, veteran and DoD households who want membership access to Navy Federal's other accounts and loans.",
+      "watchOut": "The 0.25% APY is low compared with high-yield savings accounts, and only people in Navy Federal's military-related field of membership can open it."
+    },
+    "confidence": "high",
+    "gaps": "Navy Federal's pages call this account Basic Savings, Membership Savings and Share Savings interchangeably. Monthly fee and any excess-withdrawal fees were not stated on the pages opened.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "dcu-free-checking",
+    "brand": "DCU",
+    "institution": "Digital Federal Credit Union",
+    "product": "Free Checking Account",
+    "type": "checking",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0.00",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$0.00",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Federally insured by NCUA",
+    "access": "80k+ surcharge-free ATMs and 5,900+ co-op shared branches (as stated; networks not named on the page); digital banking; Apple Pay, Google Pay, Samsung Pay.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Plus benefit level (direct deposit of at least $500 per calendar month; Social Security exempt from the $500 minimum): paid up to two days early and up to $10 per month ($120 per year) in reimbursements of other institutions' ATM fees",
+      "Relationship benefit level ($500 direct deposit plus at least 5 qualifying transactions per month): up to $25 per month ($300 per year) in ATM fee reimbursements"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Membership required. Eligible through: a family relationship to a current DCU member; working for or retiring from a participating employer; belonging to (or joining) a participating organization; or living, working, worshiping or attending school in a participating community (Massachusetts: northern Chelmsford, all of Lowell, western Tewksbury, all of Worcester; Oregon: Lane County, and people who work for the State of Oregon). Organizations anyone can join when opening the DCU membership: Computer History Museum (memberships start at $15), Financial Fitness Association (memberships start at $8), New England Chapter PRRT&HS (annual dues $15), Reach Out for Schools (memberships start at $10). $5.00 must stay in Primary Savings to maintain membership.",
+    "otherFees": [
+      "See DCU's Schedule of Fees and Service Charges"
+    ],
+    "restrictions": [
+      "Benefit levels are adjusted automatically, without notice, if qualifications are not maintained",
+      "Membership requires eligibility through family, employer, organization or community"
+    ],
+    "highlights": [
+      "$0.00 monthly maintenance fee and $0.00 minimum to open",
+      "80k+ surcharge-free ATMs and 5,900+ co-op shared branches",
+      "Paycheck up to two days early with qualifying direct deposit",
+      "ATM fee reimbursements up to $25 per month at the Relationship level"
+    ],
+    "officialUrl": "https://www.dcu.org/bank/checking/free-checking.html",
+    "sourceUrls": [
+      "https://www.dcu.org/bank/checking/free-checking.html",
+      "https://www.dcu.org/membership/member-eligibility.html",
+      "https://www.firsttechfed.com/merger"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for free checking with wide ATM access",
+      "why": "There is no monthly maintenance fee and no minimum to open, with 80k+ surcharge-free ATMs, 5,900+ shared branches and ATM fee reimbursements of up to $25 per month at the Relationship benefit level.",
+      "goodFor": "People who can route at least $500 a month of direct deposit and want fee-free everyday checking at a credit union.",
+      "watchOut": "ATM reimbursements and early pay require $500 monthly direct deposit, plus 5 transactions for the top level. Most people outside DCU's communities must join a partner organization, with memberships starting at $8."
+    },
+    "confidence": "medium",
+    "gaps": "Overdraft fees, foreign transaction fee and any checking dividend rate are not stated on the product page (fee schedule not captured). No effective date shown. First Tech's website states that First Tech and DCU are merging; effect on this product not stated.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "dcu-primary-savings",
+    "brand": "DCU",
+    "institution": "Digital Federal Credit Union",
+    "product": "Primary Savings Account",
+    "type": "savings",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APY",
+      "value": "As high as 5.00% APY",
+      "conditions": "5.00% APY (4.89% dividend rate) on the first $1,000.00; 0.05% dividend rate on the remaining balance. Rates are variable and may change."
+    },
+    "rateTable": [
+      {
+        "label": "First $1,000.00",
+        "value": "5.00% APY (4.89% dividend rate)"
+      },
+      {
+        "label": "Balance above $1,000.00",
+        "value": "0.05% dividend rate"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0.00",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$5.00",
+    "minimumBalanceForRate": "$0.00",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Federally insured by NCUA",
+    "access": "80k+ surcharge-free ATMs and 5,900+ co-op shared branches (as stated on DCU's checking page); digital banking.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Membership required. Eligible through: a family relationship to a current DCU member; working for or retiring from a participating employer; belonging to (or joining) a participating organization; or living, working, worshiping or attending school in a participating community (Massachusetts: northern Chelmsford, all of Lowell, western Tewksbury, all of Worcester; Oregon: Lane County, and people who work for the State of Oregon). Organizations anyone can join when opening the DCU membership: Computer History Museum (memberships start at $15), Financial Fitness Association (memberships start at $8), New England Chapter PRRT&HS (annual dues $15), Reach Out for Schools (memberships start at $10). $5.00 must stay in Primary Savings to maintain membership.",
+    "otherFees": [
+      "\"Fees may reduce earnings on the account\"; see DCU's Schedule of Fees and Service Charges"
+    ],
+    "restrictions": [
+      "The 5.00% APY applies only to the first $1,000.00",
+      "$5.00 must remain on deposit to maintain membership status"
+    ],
+    "highlights": [
+      "5.00% APY on the first $1,000.00",
+      "$5.00 opens the account and establishes membership",
+      "No monthly maintenance fees"
+    ],
+    "officialUrl": "https://www.dcu.org/bank/savings/primary-savings.html",
+    "sourceUrls": [
+      "https://www.dcu.org/bank/savings/primary-savings.html",
+      "https://www.dcu.org/membership/member-eligibility.html"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best rate on a first $1,000",
+      "why": "It pays 5.00% APY on the first $1,000.00 with a $5.00 opening deposit, no minimum to earn and no monthly maintenance fees.",
+      "goodFor": "Savers starting a small emergency fund, or DCU members who need the required membership share account anyway.",
+      "watchOut": "Balances above $1,000.00 earn a 0.05% dividend rate. $5.00 must stay on deposit to keep membership, and joining may require a partner-organization membership starting at $8."
+    },
+    "confidence": "high",
+    "gaps": "No rate effective date is displayed on the page. The page's APY cell for the upper tier reads \"5.00% - 0.05%\" (a blended range), so the upper tier is recorded as the 0.05% dividend rate.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "connexus-xtraordinary-checking",
+    "brand": "Connexus",
+    "institution": "Connexus Credit Union",
+    "product": "Xtraordinary Checking",
+    "type": "checking",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APY",
+      "value": "Up to 4.50% APY",
+      "conditions": "4.50% APY (4.410% dividend rate) on balances up to $25,000 and 0.25% APY above $25,000 when monthly requirements are met: eStatements; at least $500 in direct or ACH deposits from a non-Connexus account; and either 15 debit card purchases or $500 in net debit card spend (ATM transactions do not count). No yield if requirements are not met. APY accurate as of 11/19/2026."
+    },
+    "rateTable": [
+      {
+        "label": "Up to $25,000, requirements met",
+        "value": "4.50% APY"
+      },
+      {
+        "label": "Above $25,000, requirements met",
+        "value": "0.25% APY"
+      },
+      {
+        "label": "Requirements not met",
+        "value": "No yield"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "None",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": "No minimum balance; requirements must be met monthly",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "Free transfers from a linked savings account (set up by phone). Overdraft Line of Credit: $300 to $2,999 limit, 18.00% APR, no annual fee, subject to approval. Privilege Pay: $18 per overdraft paid or returned item, combined maximum of two fees per account per business day, no fee on overdrafts of $10 or less; debit card and ATM transactions covered only if you opt in.",
+    "foreignTransactionFee": null,
+    "insurance": "Federally insured by the NCUA",
+    "access": "Unlimited Connexus ATMs and Co-op and MoneyPass network ATMs nationwide (a usage fee may still apply); up to $15 per month in ATM surcharge rebates at U.S. ATMs when requirements are met; digital banking and mobile deposit.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": "Up to $300 with promo code XTRABONUS for accounts opened 10/26/2026 through 12/31/2026: meet the account requirements for two calendar months within 120 days of opening; bonus based on average daily balance over those two months ($5,000 - $9,999.99: $100; $10,000 - $14,999.99: $200; $15,000 and above: $300; below $5,000: $0). Not available to existing Connexus checking members or former members whose checking closed on or after 9/1/2025.",
+    "perks": [
+      "Up to $15 per month in ATM surcharge rebates (U.S. ATMs only, requirements must be met)"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Anyone in the U.S. can join by becoming a member of the Connexus Association through a one-time $5 donation (non-refundable; does not guarantee account approval). No donation is needed for spouses, family and household members of existing members, for employees/retirees/members/students/alumni of listed organizations, or for residents of listed Illinois, Minnesota, Ohio and Wisconsin communities or counties. A $5 deposit into the savings account is required and is returned if membership is cancelled. Primary owner must be 18 or older.",
+    "otherFees": [
+      "Privilege Pay: $18 per overdraft paid or returned item",
+      "Other fees: see Connexus Fee Schedule"
+    ],
+    "restrictions": [
+      "One Xtraordinary Checking account per member",
+      "No yield and no ATM rebate in any month the requirements are not met",
+      "Debit purchases must post by the last calendar day of the month"
+    ],
+    "highlights": [
+      "Up to 4.50% APY on balances up to $25,000",
+      "No monthly maintenance fee and no minimum balance",
+      "Co-op and MoneyPass ATM networks plus up to $15 monthly ATM rebates",
+      "Anyone in the U.S. can join through a one-time $5 Connexus Association donation"
+    ],
+    "officialUrl": "https://www.connexuscu.org/accounts/checking",
+    "sourceUrls": [
+      "https://www.connexuscu.org/accounts/checking",
+      "https://www.connexuscu.org/about/membership-eligibility"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best for high-yield checking with open membership",
+      "why": "It pays up to 4.50% APY on balances up to $25,000 with no monthly fee, and anyone in the U.S. can join through a one-time $5 Connexus Association donation.",
+      "goodFor": "People who can send $500 a month by direct or ACH deposit and make 15 debit purchases or $500 in debit spend.",
+      "watchOut": "Miss any monthly requirement and the account earns no yield and no ATM rebate that month. Balances above $25,000 earn 0.25% APY, and Privilege Pay overdrafts cost $18 each."
+    },
+    "confidence": "high",
+    "gaps": "Minimum opening deposit for the checking account is not stated. Foreign transaction fee not captured (fee schedule not opened).",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "connexus-simply-savings",
+    "brand": "Connexus",
+    "institution": "Connexus Credit Union",
+    "product": "Simply Savings Account",
+    "type": "savings",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APY",
+      "value": "0.01% APY",
+      "conditions": "Minimum daily balance of $100.00 to earn the advertised APY. APY accurate as of 11/19/2026; variable."
+    },
+    "rateTable": [
+      {
+        "label": "Daily balance of $100.00 or more",
+        "value": "0.01% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "None stated; $5/month Inactivity Fee only if there is no activity for 12 months, no other accounts or loans, and the month-end balance is under $100",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$5.00",
+    "minimumBalanceForRate": "$100.00 minimum daily balance",
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Federally insured by the NCUA",
+    "access": "Free contactless Visa debit card for the savings account on request; Co-op and MoneyPass ATM networks nationwide (a usage fee may still apply); digital banking and mobile deposit.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Anyone in the U.S. can join by becoming a member of the Connexus Association through a one-time $5 donation (non-refundable; does not guarantee account approval). No donation is needed for spouses, family and household members of existing members, for employees/retirees/members/students/alumni of listed organizations, or for residents of listed Illinois, Minnesota, Ohio and Wisconsin communities or counties. A $5 deposit into the savings account is required and is returned if membership is cancelled.",
+    "otherFees": [
+      "Inactivity Fee: $5/month (12 months without activity, no other accounts or loans, month-end balance under $100)"
+    ],
+    "restrictions": [
+      "$5 must stay in the account as your share of the credit union (returned if you leave Connexus)"
+    ],
+    "highlights": [
+      "$5.00 opens the account and establishes membership",
+      "No maximum balance limit",
+      "Co-op and MoneyPass ATM access with a free savings debit card"
+    ],
+    "officialUrl": "https://www.connexuscu.org/accounts/savings",
+    "sourceUrls": [
+      "https://www.connexuscu.org/accounts/savings",
+      "https://www.connexuscu.org/about/membership-eligibility"
+    ],
+    "asOf": "11/19/2026",
+    "editorial": {
+      "bestFor": "Best as the membership account for Connexus",
+      "why": "A $5.00 deposit opens the share account that makes you a Connexus member-owner, which is the gateway to Xtraordinary Checking and other Connexus products.",
+      "goodFor": "People joining Connexus mainly for its checking, certificates or loans who need the required savings share.",
+      "watchOut": "It pays only 0.01% APY and requires a $100.00 daily balance to earn it. A $5 monthly inactivity fee can apply to small dormant accounts with no other Connexus relationship."
+    },
+    "confidence": "high",
+    "gaps": null,
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "first-tech-rewards-checking",
+    "brand": "First Tech",
+    "institution": "First Technology Federal Credit Union",
+    "product": "First Tech Rewards Checking",
+    "type": "checking",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APY",
+      "value": "No interest",
+      "conditions": null
+    },
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "None",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": "No overdraft fees: \"A $0 overdraft fee means you won't be charged a fee when we pay an eligible overdraft.\" Overdrafts are paid at First Tech's discretion and any overdraft balance is due immediately.",
+    "foreignTransactionFee": null,
+    "insurance": "Insured up to $250,000 by the NCUA",
+    "access": "No-fee access to 30,000+ CO-OP ATMs nationwide; more than 5,600 Co-Op shared branches; First Tech locations; online banking and mobile app.",
+    "creditRequirement": null,
+    "rewards": "When monthly qualifications are met: 1.00% cash back on posted First Tech credit card purchases, up to $30 per month; 0.50% cash back on the minimum scheduled payment made by autopay from a First Tech account to First Tech loans, mortgages and HELOCs, up to $15 per month; reimbursement of out-of-network U.S. ATM fees up to $10 per month.",
+    "welcomeBonus": null,
+    "perks": [
+      "Qualification per monthly cycle: at least $1,000 in ACH or direct deposits into Rewards Checking, at least $1,000 aggregate spend on First Tech debit or credit cards, and enrollment in electronic statements; the first monthly cycle qualifies automatically"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Membership required and subject to approval. You qualify if you: work for one of 1,700+ partner companies (such as Amazon, Microsoft, Intel); live, work or worship in a participating community; work for the State of Oregon; belong to a participating organization (can be joined at a location or within the online application); live in a participating condominium association; or have a family or household member who is already a member. Membership Savings requires a $5 minimum balance.",
+    "otherFees": [],
+    "restrictions": [
+      "Rewards require meeting all three monthly qualifications",
+      "Only the first qualifying Rewards Checking account per primary owner can receive cash back",
+      "Card purchases must post before the last day of the calendar month"
+    ],
+    "highlights": [
+      "No monthly fees and no minimum balance requirement",
+      "No overdraft fees",
+      "No-fee access to 30,000+ CO-OP ATMs nationwide",
+      "Up to $10 per month in out-of-network ATM fee reimbursement when qualified"
+    ],
+    "officialUrl": "https://www.firsttechfed.com/bank/rewards-checking",
+    "sourceUrls": [
+      "https://www.firsttechfed.com/bank/rewards-checking",
+      "https://www.firsttechfed.com/bank/checking",
+      "https://www.firsttechfed.com/discover/become-a-member",
+      "https://www.firsttechfed.com/merger"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for no-overdraft-fee credit union checking",
+      "why": "It charges no monthly fees and no overdraft fees, includes no-fee access to 30,000+ CO-OP ATMs, and pays cash back on First Tech credit card purchases and loan autopayments when monthly qualifications are met.",
+      "goodFor": "People who already use, or plan to use, a First Tech credit card or loan and can deposit $1,000 a month.",
+      "watchOut": "Rewards need $1,000 in monthly deposits, $1,000 in card spend and e-statements. The account's value depends on other First Tech products, and membership requires a qualifying employer, community or organization."
+    },
+    "confidence": "high",
+    "gaps": "No APY/dividend rate for the checking account is stated on the product page. Minimum opening deposit and foreign transaction fee not stated. First Tech's site states it is merging with DCU; future product changes are not described.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  },
+  {
+    "id": "first-tech-membership-savings",
+    "brand": "First Tech",
+    "institution": "First Technology Federal Credit Union",
+    "product": "Membership Savings Account",
+    "type": "savings",
+    "category": "credit-union",
+    "rate": {
+      "kind": "APY",
+      "value": null,
+      "conditions": "Pays monthly dividends; the rate is on First Tech's Rate Sheet and is not shown on the product page. The separate First Tech Rewards Savings account pays 3.00% APY on the entire balance (rates effective 11/01/2026, $25 minimum opening deposit, no balance caps, tiers or qualifications)."
+    },
+    "rateTable": [
+      {
+        "label": "First Tech Rewards Savings (separate account), entire balance",
+        "value": "3.00% APY"
+      },
+      {
+        "label": "Start Up Savings (kids and teens), $0.01 - $999.99",
+        "value": "4.00% APY"
+      },
+      {
+        "label": "Start Up Savings, $1,000 and above",
+        "value": "0.05% APY"
+      }
+    ],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "No monthly account maintenance fees",
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": "$5 minimum balance required",
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": "Balances are insured up to $250,000 by the NCUA",
+    "access": "Withdraw funds at any time; online banking and mobile app with mobile check deposit; more than 5,600 Co-Op shared branches and 33,000 surcharge-free ATMs (as stated on the membership page).",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Membership required and subject to approval. You qualify if you: work for one of 1,700+ partner companies (such as Amazon, Microsoft, Intel); live, work or worship in a participating community; work for the State of Oregon; belong to a participating organization (can be joined at a location or within the online application); live in a participating condominium association; or have a family or household member who is already a member. Membership Savings requires a $5 minimum balance.",
+    "otherFees": [],
+    "restrictions": [
+      "$5 minimum balance required for membership"
+    ],
+    "highlights": [
+      "$5 minimum balance establishes First Tech membership",
+      "No monthly account maintenance fees",
+      "Rewards Savings add-on account pays 3.00% APY on the entire balance"
+    ],
+    "officialUrl": "https://www.firsttechfed.com/bank/savings/membership-savings",
+    "sourceUrls": [
+      "https://www.firsttechfed.com/bank/savings/membership-savings",
+      "https://www.firsttechfed.com/bank/rewards-savings",
+      "https://www.firsttechfed.com/bank/savings",
+      "https://www.firsttechfed.com/discover/become-a-member"
+    ],
+    "asOf": "Rates effective as of 11/01/2026 (Rewards Savings); product page checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best as the entry account to First Tech",
+      "why": "A $5 minimum balance establishes First Tech membership with no monthly maintenance fees, and members can add Rewards Savings, which pays 3.00% APY on the entire balance.",
+      "goodFor": "People eligible for First Tech who want access to its Rewards Checking, Rewards Savings and loans.",
+      "watchOut": "The Membership Savings dividend rate is not shown on the product page. The 3.00% APY belongs to the separate Rewards Savings account, which has a $25 minimum opening deposit."
+    },
+    "confidence": "medium",
+    "gaps": "Membership Savings dividend rate/APY not captured (rate sheet not opened). First Tech's site states it is merging with DCU.",
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null
+  }
+]

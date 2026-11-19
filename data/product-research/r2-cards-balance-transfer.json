@@ -1,0 +1,742 @@
+[
+  {
+    "id": "wells-fargo-reflect-card",
+    "brand": "Wells Fargo",
+    "institution": "Wells Fargo Bank, N.A.",
+    "product": "Wells Fargo Reflect Visa Credit Card",
+    "type": "credit-card",
+    "category": "balance-transfer",
+    "rate": {
+      "kind": "APR",
+      "value": "17.74%, 24.24%, or 28.49% variable APR",
+      "conditions": "Based on creditworthiness; applies after the 21-month intro period. Varies with the U.S. Prime Rate."
+    },
+    "rateTable": [
+      {
+        "label": "Intro APR on purchases",
+        "value": "0% for 21 months from account opening"
+      },
+      {
+        "label": "Intro APR on qualifying balance transfers",
+        "value": "0% for 21 months from account opening"
+      },
+      {
+        "label": "Regular purchase and balance transfer APR",
+        "value": "17.74%, 24.24%, or 28.49% variable"
+      },
+      {
+        "label": "Cash advance APR",
+        "value": "29.74% variable"
+      }
+    ],
+    "introApr": "0% intro APR for 21 months from account opening on purchases and qualifying balance transfers. Balance transfers must be requested within 120 days from account opening to qualify for the intro APR.",
+    "balanceTransferFee": "5% for each balance transfer, with a minimum of $5 (no separate intro fee listed)",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "3% of each transaction converted to U.S. dollars",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Cell phone protection: up to $600 against damage or theft, $25 deductible, when the monthly cell phone bill is paid with the card",
+      "Roadside Dispatch",
+      "My Wells Fargo Deals (merchant-specific cash back as account credit)",
+      "Zero Liability protection",
+      "Credit Close-Up with FICO Score for eligible Wells Fargo Online customers"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [
+      "Late payment fee: up to $40",
+      "Cash advance fee: either $10 or 5% of each advance, whichever is greater"
+    ],
+    "restrictions": [
+      "Balance transfers must be requested within 120 days of account opening to get the intro APR",
+      "No rewards program"
+    ],
+    "highlights": [
+      "0% intro APR for 21 months on purchases and qualifying balance transfers",
+      "$0 annual fee",
+      "Up to $600 cell phone protection ($25 deductible)"
+    ],
+    "officialUrl": "https://creditcards.wellsfargo.com/reflect-visa-credit-card/",
+    "sourceUrls": [
+      "https://creditcards.wellsfargo.com/reflect-visa-credit-card/",
+      "https://www.wellsfargo.com/credit-cards/documents/reflect-visa-terms/"
+    ],
+    "asOf": "Terms page: correct as of September 2026; checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for 21 months at 0% on both",
+      "why": "It gives 0% intro APR for 21 months from account opening on both purchases and qualifying balance transfers, with a $0 annual fee and cell phone protection of up to $600.",
+      "goodFor": "Someone who wants the same long intro period for a new purchase and a transferred balance on one card.",
+      "watchOut": "Transfers must be requested within 120 days and cost 5% ($5 minimum). There are no rewards, and foreign transactions cost 3%. The APR after the intro period is 17.74%, 24.24% or 28.49% variable."
+    },
+    "confidence": "high",
+    "gaps": "Penalty APR is not stated on the terms page (not confirmed as none). No welcome bonus listed."
+  },
+  {
+    "id": "citi-simplicity-card",
+    "brand": "Citi",
+    "institution": "Citibank, N.A.",
+    "product": "Citi Simplicity Credit Card",
+    "type": "credit-card",
+    "category": "balance-transfer",
+    "rate": {
+      "kind": "APR",
+      "value": "17.74% - 28.49% variable APR",
+      "conditions": "Based on creditworthiness; applies after the intro period."
+    },
+    "rateTable": [
+      {
+        "label": "Intro APR on purchases",
+        "value": "0% for 18 months from account opening"
+      },
+      {
+        "label": "Intro APR on balance transfers",
+        "value": "0% for 18 months from account opening"
+      },
+      {
+        "label": "Regular purchase and balance transfer APR",
+        "value": "17.74% - 28.49% variable"
+      },
+      {
+        "label": "Cash advance APR",
+        "value": "29.99% variable"
+      }
+    ],
+    "introApr": "0% intro APR for 18 months on purchases and balance transfers from date of account opening. All balance transfers must be completed in the first 4 months of account opening.",
+    "balanceTransferFee": null,
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "3% of the U.S. dollar amount of each purchase",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "No late fees",
+      "No penalty rate",
+      "Citi Flex Pay on eligible purchases of $75 or more",
+      "Free FICO Score access",
+      "Mastercard ID Theft Protection",
+      "Citi Entertainment access",
+      "Choose your payment due date",
+      "No authorized user fee"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "New cardmembers only. Subject to credit approval.",
+    "otherFees": [
+      "Late fee: none",
+      "Penalty APR: none",
+      "Cash advance fee: either $10 or 5% of each cash advance, whichever is greater",
+      "Minimum interest charge: $0.50"
+    ],
+    "restrictions": [
+      "Balance transfers must be completed in the first 4 months of account opening",
+      "Does not earn rewards"
+    ],
+    "highlights": [
+      "No late fees and no penalty rate",
+      "0% intro APR for 18 months on purchases and balance transfers",
+      "Intro balance transfer fee of 3% ($5 minimum) in the first 4 months",
+      "$0 annual fee"
+    ],
+    "officialUrl": "https://www.citi.com/credit-cards/citi-simplicity-credit-card",
+    "sourceUrls": [
+      "https://www.citi.com/credit-cards/citi-simplicity-credit-card"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for no late fees or penalty rate",
+      "why": "Citi states the card has no late fee, no penalty rate and no annual fee, plus 0% intro APR for 18 months on purchases and balance transfers.",
+      "goodFor": "Someone paying down a balance who wants protection from late fees and penalty rates if a payment slips.",
+      "watchOut": "Transfers must be completed in the first 4 months, and a balance transfer fee applies — check the current amount on Citi's page. No rewards, a 3% foreign purchase fee, and 17.74% - 28.49% variable APR after the intro period."
+    },
+    "confidence": "medium",
+    "gaps": "Citi's product page renders its numbers by script; in this session the visible page showed blanks, so the numbers were read from the pricing data Citi's own page loads (default offer for this product): 18-month 0% intro on purchases and transfers, 17.74%-28.49% APR, 4-month transfer window, 3% foreign fee, cash advance terms. The balance transfer fee figures (3% intro / 5% after, $5 minimum) are my reading of that raw data (encoded as 30.0 / 50.0 / 0.5) and should be re-checked visually on the page. Issuer legal name not shown on this page (Citibank, N.A. is named as issuer on Citi's card terms pages). Offers may vary by channel."
+  },
+  {
+    "id": "citi-diamond-preferred-card",
+    "brand": "Citi",
+    "institution": "Citibank, N.A.",
+    "product": "Citi Diamond Preferred Credit Card",
+    "type": "credit-card",
+    "category": "balance-transfer",
+    "rate": {
+      "kind": "APR",
+      "value": "16.74% - 27.49% variable APR",
+      "conditions": "Based on creditworthiness; applies after the intro periods."
+    },
+    "rateTable": [
+      {
+        "label": "Intro APR on balance transfers",
+        "value": "0% for 21 months from account opening"
+      },
+      {
+        "label": "Intro APR on purchases",
+        "value": "0% for 12 months from account opening"
+      },
+      {
+        "label": "Regular purchase and balance transfer APR",
+        "value": "16.74% - 27.49% variable"
+      },
+      {
+        "label": "Cash advance APR",
+        "value": "29.99% variable"
+      },
+      {
+        "label": "Penalty APR",
+        "value": "Up to 29.99% variable"
+      }
+    ],
+    "introApr": "0% intro APR for 21 months on balance transfers and 0% for 12 months on purchases from date of account opening. All balance transfers must be completed in the first 4 months of account opening.",
+    "balanceTransferFee": null,
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "3% of the U.S. dollar amount of each purchase",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Citi Flex Pay on eligible purchases of $75 or more",
+      "Free FICO Score access",
+      "Mastercard ID Theft Protection",
+      "Citi Entertainment access",
+      "Choose your payment due date",
+      "No authorized user fee"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "New cardmembers only. Subject to credit approval.",
+    "otherFees": [
+      "Penalty APR: up to 29.99% variable; applies if you pay late or your payment is returned",
+      "Cash advance fee: either $10 or 5% of each cash advance, whichever is greater",
+      "Minimum interest charge: $0.50"
+    ],
+    "restrictions": [
+      "Balance transfers must be completed in the first 4 months of account opening",
+      "Purchase intro period (12 months) is shorter than the balance transfer intro period (21 months)",
+      "Does not earn rewards"
+    ],
+    "highlights": [
+      "0% intro APR for 21 months on balance transfers",
+      "Intro balance transfer fee of 3% ($5 minimum) in the first 4 months",
+      "$0 annual fee"
+    ],
+    "officialUrl": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card",
+    "sourceUrls": [
+      "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for a 21-month balance transfer window",
+      "why": "It pairs 0% intro APR for 21 months on balance transfers with a $0 annual fee.",
+      "goodFor": "Someone moving existing card debt who needs a long payoff window.",
+      "watchOut": "A balance transfer fee applies — check the current amount on Citi's page. Purchases get 0% for only 12 months. A penalty APR of up to 29.99% can apply after a late or returned payment. No rewards; 3% foreign purchase fee."
+    },
+    "confidence": "medium",
+    "gaps": "Same method as Citi Simplicity: the visible page showed blank numbers, so values come from the pricing data Citi's page loads (default offer). Balance transfer fee figures are my reading of the raw data and should be re-checked visually. Late fee amount is not stated on the product page. Issuer legal name not shown on this page."
+  },
+  {
+    "id": "bankamericard-credit-card",
+    "brand": "Bank of America",
+    "institution": "Bank of America, N.A.",
+    "product": "BankAmericard credit card",
+    "type": "credit-card",
+    "category": "balance-transfer",
+    "rate": {
+      "kind": "APR",
+      "value": "14.99% to 25.99% variable APR",
+      "conditions": "Based on creditworthiness; applies after the intro period."
+    },
+    "rateTable": [
+      {
+        "label": "Intro APR on purchases",
+        "value": "0% for the first 21 Statement Closing Dates (billing cycles)"
+      },
+      {
+        "label": "Intro APR on balance transfers",
+        "value": "0% for the first 21 Statement Closing Dates for transfers made within 60 days of opening the account"
+      },
+      {
+        "label": "Regular APR",
+        "value": "14.99% to 25.99% variable"
+      },
+      {
+        "label": "Penalty APR",
+        "value": "None"
+      }
+    ],
+    "introApr": "0% intro APR for 21 billing cycles on purchases, and on balance transfers made within 60 days of opening the account.",
+    "balanceTransferFee": "5% of the amount of each transaction (no intro fee)",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "3% of the U.S. dollar amount of each transaction made in a foreign currency",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "No penalty APR: paying late won't automatically raise your interest rate",
+      "$0 Liability Guarantee",
+      "Balance Connect overdraft protection option",
+      "Credit education resources"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [
+      "Late payment fee: up to $41 ($30 first occurrence; $41 for subsequent occurrences within 6 billing cycles; none if balance is $100 or less on the due date)"
+    ],
+    "restrictions": [
+      "Balance transfers must be made within 60 days of account opening for the intro APR",
+      "Balance transfers may not be used to pay off accounts issued by Bank of America, N.A. or its affiliates",
+      "No rewards listed"
+    ],
+    "highlights": [
+      "0% intro APR for 21 billing cycles on purchases and on transfers made in the first 60 days",
+      "No penalty APR",
+      "Regular APR starts at 14.99% variable",
+      "$0 annual fee"
+    ],
+    "officialUrl": "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/",
+    "sourceUrls": [
+      "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/",
+      "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079406&productoffercode=5Y&locale=en_US"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for 21 cycles with no penalty APR",
+      "why": "It offers 0% intro APR for 21 billing cycles on purchases and on transfers made within 60 days, states no penalty APR, and its regular APR range starts at 14.99% variable.",
+      "goodFor": "Someone who can move a balance right after opening and wants a lower possible ongoing rate afterward.",
+      "watchOut": "Only transfers made in the first 60 days get the intro APR, and each costs 5%. Late fees run up to $41, foreign transactions cost 3%, and the card lists no rewards."
+    },
+    "confidence": "high",
+    "gaps": "No effective date shown on the terms page. Regular APR range read from the product page; the terms page excerpt I captured did not repeat the post-intro numbers."
+  },
+  {
+    "id": "us-bank-shield-visa-card",
+    "brand": "U.S. Bank",
+    "institution": "U.S. Bank National Association",
+    "product": "U.S. Bank Shield Visa Card",
+    "type": "credit-card",
+    "category": "balance-transfer",
+    "rate": {
+      "kind": "APR",
+      "value": "17.24% - 28.24% variable APR",
+      "conditions": "Applies after the 21-billing-cycle intro period."
+    },
+    "rateTable": [
+      {
+        "label": "Intro APR on purchases",
+        "value": "0% for the first 21 billing cycles"
+      },
+      {
+        "label": "Intro APR on balance transfers",
+        "value": "0% for the first 21 billing cycles for balances transferred within 60 days from account opening"
+      },
+      {
+        "label": "Regular APR",
+        "value": "17.24% - 28.24% variable"
+      },
+      {
+        "label": "Penalty APR",
+        "value": "Not applicable"
+      }
+    ],
+    "introApr": "0% intro APR on purchases and balance transfers for the first 21 billing cycles. Balances must be transferred within 60 days from account opening. The intro rate does not apply to cash advances.",
+    "balanceTransferFee": "Either 5% of the amount of each transfer or $5 minimum, whichever is greater",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "3% of each foreign transaction",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": "U.S. Bank states its credit cards are generally for customers with credit scores in the good-to-excellent range.",
+    "rewards": "4% cash back on prepaid air, hotel and car reservations booked directly in the Travel Center",
+    "welcomeBonus": null,
+    "perks": [
+      "$20 annual statement credit after 11 consecutive calendar months of purchases (account in good standing)",
+      "Cell phone protection: up to $600 when the monthly cellular bill is paid with the card",
+      "One 3-month $0-fee ExtendPay Plan per calendar year after the intro APR offer expires",
+      "Free credit score access"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": null,
+    "otherFees": [
+      "Late payment fee: up to $41",
+      "Penalty APR: not applicable",
+      "Minimum interest charge: $1"
+    ],
+    "restrictions": [
+      "Balance transfers from other U.S. Bank National Association accounts are not permitted",
+      "Balances must be transferred within 60 days of account opening for the intro APR",
+      "4% cash back applies only to prepaid travel booked in the Travel Center"
+    ],
+    "highlights": [
+      "0% intro APR for the first 21 billing cycles on purchases and balance transfers",
+      "No penalty APR",
+      "4% cash back on prepaid travel booked in the Travel Center",
+      "Up to $600 cell phone protection"
+    ],
+    "officialUrl": "https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
+    "sourceUrls": [
+      "https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
+      "https://onboarding.usbank.com/gateway/partner/credit-card/begin?locationCode=8069&offerId=7HDBW6317B&sourceCode=88592&page=terms"
+    ],
+    "asOf": "Terms accurate as of 11/2026; checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for 21 billing cycles plus small perks",
+      "why": "It combines 0% intro APR for the first 21 billing cycles on purchases and balance transfers with no penalty APR, cell phone protection up to $600 and 4% cash back on Travel Center bookings.",
+      "goodFor": "Someone who wants a long intro period and a few ongoing benefits on a $0 annual fee card.",
+      "watchOut": "Balances must be transferred within 60 days and cost 5% ($5 minimum). Transfers from other U.S. Bank accounts are not allowed. Foreign transactions cost 3% and late fees run up to $41."
+    },
+    "confidence": "high",
+    "gaps": "Cell phone protection deductible and claim limits not captured (see Guide to Benefits)."
+  },
+  {
+    "id": "chase-slate-card",
+    "brand": "Chase",
+    "institution": "JPMorgan Chase Bank, N.A.",
+    "product": "Chase Slate Credit Card",
+    "type": "credit-card",
+    "category": "balance-transfer",
+    "rate": {
+      "kind": "APR",
+      "value": "18.49% to 28.49% variable APR",
+      "conditions": "Based on creditworthiness; applies after the 21-month intro period. Capped at 29.99%."
+    },
+    "rateTable": [
+      {
+        "label": "Intro APR on purchases",
+        "value": "0% for the first 21 months the account is open"
+      },
+      {
+        "label": "Intro APR on balance transfers",
+        "value": "0% for the first 21 months the account is open"
+      },
+      {
+        "label": "Regular purchase and balance transfer APR",
+        "value": "18.49% to 28.49% variable"
+      },
+      {
+        "label": "Cash advance APR",
+        "value": "28.74% variable"
+      },
+      {
+        "label": "Penalty APR",
+        "value": "Up to 29.99% variable"
+      }
+    ],
+    "introApr": "0% intro APR for 21 months from account opening on purchases and balance transfers.",
+    "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater (no intro fee)",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "3% of the amount of each transaction in U.S. dollars",
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Automatically considered for a credit line increase every 6 months or sooner",
+      "Chase Credit Journey: free credit score and identity monitoring",
+      "6 months of complimentary DashPass when activated by 12/31/2029",
+      "Zero Liability Protection"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Not available if you currently have this card or received a new cardmember bonus for it in the past 24 months. Must be 18 or older with a valid permanent U.S. address. The account may not be eligible for balance transfers.",
+    "otherFees": [
+      "Late payment fee: up to $40",
+      "Penalty APR: up to 29.99% variable if a minimum payment is missed or a payment is returned; may apply indefinitely",
+      "A minimum payment 60 days late ends the intro APR",
+      "Cash advance fee: either $10 or 5% of each transaction, whichever is greater"
+    ],
+    "restrictions": [
+      "Chase states the account may not be eligible for balance transfers",
+      "Penalty APR can apply indefinitely",
+      "No rewards program listed"
+    ],
+    "highlights": [
+      "0% intro APR for 21 months on purchases and balance transfers",
+      "$0 annual fee",
+      "Considered for a credit line increase every 6 months or sooner"
+    ],
+    "officialUrl": "https://creditcards.chase.com/balance-transfer-credit-cards/slate",
+    "sourceUrls": [
+      "https://creditcards.chase.com/balance-transfer-credit-cards/slate",
+      "https://creditcards.chase.com/no-annual-fee-credit-cards",
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65339.html"
+    ],
+    "asOf": "Pricing & Terms accurate as of 9/22/2026; checked 2026-11-19",
+    "editorial": {
+      "bestFor": "Best for Chase customers wanting 21 months",
+      "why": "Chase's current Slate card offers 0% intro APR for 21 months on purchases and balance transfers with a $0 annual fee and regular credit line increase reviews.",
+      "goodFor": "Someone who wants a long 0% intro period on a no-annual-fee Chase card.",
+      "watchOut": "Transfers cost 5% ($5 minimum). A penalty APR up to 29.99% can apply indefinitely after a missed or returned payment, and being 60 days late ends the intro APR. Foreign transactions cost 3%."
+    },
+    "confidence": "medium",
+    "gaps": "RENAMED/REPLACED: the Chase Slate Edge product page (creditcards.chase.com/no-annual-fee-credit-cards/slate-edge) returns 404, and Chase's site now lists 'Slate Credit Card' instead. Chase's own pages do not state when Slate Edge closed; third-party reports say it stopped taking applications in early 2026 after Slate relaunched in January 2026. Data here is for the current Slate card, not Slate Edge. No explicit deadline to complete balance transfers found in the terms."
+  },
+  {
+    "id": "discover-it-balance-transfer",
+    "brand": "Discover",
+    "institution": "Discover (part of Capital One)",
+    "product": "Discover it Balance Transfer",
+    "type": "credit-card",
+    "category": "balance-transfer",
+    "rate": {
+      "kind": "APR",
+      "value": "17.74% to 26.74% variable APR",
+      "conditions": "Applies after the intro periods."
+    },
+    "rateTable": [
+      {
+        "label": "Intro APR on balance transfers",
+        "value": "0% for 18 months"
+      },
+      {
+        "label": "Intro APR on purchases",
+        "value": "0% for 6 months"
+      },
+      {
+        "label": "Regular APR",
+        "value": "17.74% - 26.74% variable"
+      },
+      {
+        "label": "Cash advance APR",
+        "value": "28.74% variable"
+      }
+    ],
+    "introApr": "0% intro APR for 18 months on balance transfers and 6 months on purchases.",
+    "balanceTransferFee": "3% fee on the amounts transferred within the first 18 months; 5% on each transferred balance that posts at a promotional APR offered later",
+    "annualFee": "$0",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": "5% cash back on everyday purchases at different places each quarter, up to the quarterly maximum when you activate; 1% cash back on all other purchases",
+    "welcomeBonus": "Unlimited Cashback Match: all cash back earned from account approval through the first 365 days is matched dollar for dollar. New cardmembers only.",
+    "perks": [
+      "$0 fraud liability",
+      "Free FICO Score and Social Security number alerts through CreditWise (enrollment required)",
+      "Card lock in the mobile app"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Discover is now part of Capital One; applications are taken on capitalone.com and approved cards are managed through the Capital One site and app.",
+    "otherFees": [
+      "Cash advance fee: either $10 or 5% of the amount of each cash advance, whichever is greater"
+    ],
+    "restrictions": [
+      "5% categories require activation each quarter and are capped at a quarterly maximum",
+      "Purchase intro period is only 6 months"
+    ],
+    "highlights": [
+      "0% intro APR for 18 months on balance transfers",
+      "3% balance transfer fee in the first 18 months",
+      "5% rotating-category cash back plus first-year Cashback Match",
+      "No annual fee"
+    ],
+    "officialUrl": "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
+    "sourceUrls": [
+      "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
+      "https://www.capitalone.com/apply/credit-cards/discover/?marketableOfferId=42587"
+    ],
+    "asOf": "2026-11-19 (checked)",
+    "editorial": {
+      "bestFor": "Best for earning rewards while paying down",
+      "why": "It adds 5% rotating-category cash back and a first-year Cashback Match to a 0% intro APR for 18 months on balance transfers, with a 3% transfer fee and no annual fee.",
+      "goodFor": "Someone who wants a balance transfer card that still earns cash back on new spending.",
+      "watchOut": "Purchases get 0% for only 6 months, so new spending can accrue interest while a transferred balance is being paid. The 5% rate needs quarterly activation and has a cap."
+    },
+    "confidence": "medium",
+    "gaps": "Still offered after the Capital One acquisition: the Discover product page now carries a Capital One copyright and applications run on capitalone.com. Not verified: foreign transaction fee, late fee and penalty APR policy, dollar amount of the quarterly 5% maximum, the deadline to complete transfers, and the legal issuer name (the full rates-and-disclosures panel on the application page could not be read)."
+  },
+  {
+    "id": "navy-federal-platinum-card",
+    "brand": "Navy Federal",
+    "institution": "Navy Federal Credit Union",
+    "product": "Navy Federal Platinum Credit Card",
+    "type": "credit-card",
+    "category": "balance-transfer",
+    "rate": {
+      "kind": "APR",
+      "value": "10.49% to 18.00% variable APR",
+      "conditions": "Based on creditworthiness; applies to purchases, balance transfers and convenience checks. Varies with the U.S. Prime Rate."
+    },
+    "rateTable": [
+      {
+        "label": "Intro APR on balance transfers",
+        "value": "0.99% for 12 months (transfers requested within 60 days of account opening)"
+      },
+      {
+        "label": "Intro APR on purchases",
+        "value": "None stated"
+      },
+      {
+        "label": "Regular APR",
+        "value": "10.49% to 18.00% variable"
+      },
+      {
+        "label": "Cash advance APR",
+        "value": "18.00%"
+      },
+      {
+        "label": "Penalty APR",
+        "value": "18.00%"
+      }
+    ],
+    "introApr": "0.99% intro APR for 12 months on balance transfers requested within 60 days of account opening (application must be submitted by 01/03/2027). No intro APR on purchases is stated.",
+    "balanceTransferFee": "None",
+    "annualFee": "None",
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": "None",
+    "insurance": "Federally insured by NCUA",
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [
+      "Collision damage waiver on rental cars (secondary coverage, rentals up to 15 days)",
+      "Travel and emergency assistance services"
+    ],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Navy Federal membership required. Membership is open to the armed forces, the DoD, veterans and their families: active duty, Guard and Reserve, veterans and retirees, DoD civilian employees and contractors, and family or household members of eligible people.",
+    "otherFees": [
+      "Late payment fee: up to $20.00",
+      "Returned payment fee: none",
+      "Penalty APR: 18.00% if over 60 days past due; applies until 6 consecutive minimum payments are made on time",
+      "ATM cash advance: none at a Navy Federal branch or ATM; otherwise $0.50 per domestic or $1.00 per foreign transaction"
+    ],
+    "restrictions": [
+      "Membership in Navy Federal Credit Union required",
+      "Intro rate is 0.99%, not 0%, and applies to balance transfers only",
+      "Only balances from non-Navy Federal card issuers qualify; no single transfer over $30,000",
+      "Interest is charged on purchases while carrying a transferred balance unless the full balance is paid each month",
+      "Navy Federal takes a security interest in the member's share accounts",
+      "Balance transfers do not earn rewards"
+    ],
+    "highlights": [
+      "No balance transfer fee",
+      "Regular APR of 10.49% to 18.00% variable, capped at 18%",
+      "No annual fee and no foreign transaction fee",
+      "Late fee up to $20"
+    ],
+    "officialUrl": "https://www.navyfederal.org/loans-cards/credit-cards/platinum.html",
+    "sourceUrls": [
+      "https://www.navyfederal.org/loans-cards/credit-cards/platinum.html",
+      "https://www.navyfederal.org/content/dam/nfculibs/pdfs/credit-debit-cards/nfcu_573plat.pdf",
+      "https://www.navyfederal.org/membership/eligibility.html"
+    ],
+    "asOf": "Disclosure accurate as of November 2, 2026; rates on page as of 11/19/2026",
+    "editorial": {
+      "bestFor": "Best for no transfer fee, military families",
+      "why": "It charges no balance transfer fee, no annual fee and no foreign transaction fee, with a 0.99% intro APR for 12 months on transfers and a regular APR of 10.49% to 18.00% variable.",
+      "goodFor": "Navy Federal members who want to avoid a transfer fee and keep a lower ongoing rate.",
+      "watchOut": "Only people eligible for Navy Federal membership can apply. The intro rate is 0.99%, not 0%, covers transfers requested within 60 days, and the offer requires applying by 01/03/2027. Navy Federal takes a security interest in your share accounts."
+    },
+    "confidence": "high",
+    "gaps": "No credit requirement stated. No purchase intro APR offered on the pages checked."
+  },
+  {
+    "id": "citi-custom-cash-card",
+    "brand": "Citi",
+    "institution": "Citibank, N.A.",
+    "product": "Citi Custom Cash Card",
+    "type": "credit-card",
+    "category": "cash-back",
+    "rate": null,
+    "rateTable": [],
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": null,
+    "monthlyFeeWaiver": null,
+    "minimumDeposit": null,
+    "minimumBalanceForRate": null,
+    "earlyWithdrawalPenalty": null,
+    "overdraft": null,
+    "foreignTransactionFee": null,
+    "insurance": null,
+    "access": null,
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "perks": [],
+    "graduation": null,
+    "reportsToBureaus": null,
+    "eligibility": "Closed to new applicants. Citi states it is no longer accepting applications for the Citi Custom Cash Card as of May 28, 2026; existing cardmembers are not affected.",
+    "otherFees": [],
+    "restrictions": [
+      "Not open to new applicants as of May 28, 2026"
+    ],
+    "highlights": [
+      "Existing cardmembers can keep using the card and its benefits"
+    ],
+    "officialUrl": "https://www.citi.com/credit-cards/citi-custom-cash-credit-card",
+    "sourceUrls": [
+      "https://www.citi.com/credit-cards/citi-custom-cash-credit-card"
+    ],
+    "asOf": "May 28, 2026 (closure date shown on page); checked 2026-11-19",
+    "editorial": {
+      "bestFor": "No longer open to new applicants",
+      "why": "Citi stopped accepting applications for this card as of May 28, 2026. Existing cardmembers can continue to use it.",
+      "goodFor": "Existing cardholders only; new applicants are pointed by Citi to the Citi Double Cash Card.",
+      "watchOut": "The card cannot be applied for, so no current rates, intro APR offer or welcome bonus are published."
+    },
+    "confidence": "low",
+    "gaps": "DISCONTINUED for new applicants (Citi page: no longer accepting applications as of May 28, 2026; Citi suggests the Citi Double Cash Card). The page no longer shows rewards, APR, intro offer, fees or welcome bonus, so those fields are null. Should not be listed as an available product."
+  }
+]

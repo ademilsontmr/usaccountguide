@@ -1737,6 +1737,1612 @@ export const guides: Guide[] = [
     related: ["debt-snowball-vs-avalanche", "debt-consolidation-loan-guide"],
     terms: ["revolving-credit", "grace-period", "minimum-payment", "balance-transfer", "credit-utilization"],
   },
+  {
+    slug: "fdic-insurance-explained",
+    title: "FDIC Insurance Explained: Limits and What Is Covered",
+    excerpt:
+      "How the $250,000 limit really works, how ownership categories multiply coverage, what is never insured, and how fintech apps and credit unions fit in.",
+    category: "Banking",
+    keywords: [
+      "FDIC insurance",
+      "FDIC insurance limit",
+      "how does FDIC insurance work",
+      "is my money safe in the bank",
+      "NCUA insurance",
+      "FDIC coverage joint account",
+    ],
+    readTime: "9 min",
+    author: "elena-marsh",
+    reviewer: "priya-raman",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "FDIC insurance covers $250,000 per depositor, per insured bank, per ownership category.",
+      "A couple can insure $1,000,000 at one bank with two single accounts and one joint account.",
+      "Stocks, bonds, mutual funds, crypto, annuities and safe deposit box contents are never FDIC insured.",
+      "Credit unions have the same $250,000 protection through the NCUA.",
+      "Fintech apps are not banks: coverage passes through their partner banks, once your money is there.",
+    ],
+    sections: [
+      {
+        id: "what-it-is",
+        heading: "What FDIC insurance is",
+        body: [
+          "The Federal Deposit Insurance Corporation is an independent US government agency created in 1933 after thousands of bank failures. If an FDIC-insured bank fails, the FDIC pays depositors their insured balances, backed by the full faith and credit of the United States. The agency states that no depositor has lost a penny of insured deposits since coverage began in 1934.",
+          "Coverage is automatic. You do not apply or pay for it — banks pay the premiums — and it applies to citizens and non-citizens alike. What you do need to check is that the institution is actually an FDIC member and that your balance fits inside the limits.",
+          {
+            type: "table",
+            caption: "What FDIC insurance covers and what it does not",
+            columns: ["Covered", "Not covered"],
+            rows: [
+              ["Checking accounts", "Stocks, bonds and mutual funds"],
+              ["Savings accounts", "Crypto assets"],
+              ["Money market deposit accounts", "Annuities and life insurance policies"],
+              ["Certificates of deposit (CDs)", "Municipal securities and US Treasury securities"],
+              ["Cashier's checks and money orders issued by the bank", "Safe deposit box contents"],
+            ],
+            note: "Investment products are not insured even when you buy them at a bank branch.",
+          },
+        ],
+      },
+      {
+        id: "the-limit",
+        heading: "How the $250,000 limit works",
+        body: [
+          "The standard insurance amount is **$250,000 per depositor, per insured bank, per ownership category**. Each of the three parts matters:",
+          {
+            type: "list",
+            items: [
+              "**Per depositor:** coverage belongs to each person, not to each account. Two savings accounts in your name alone at one bank are added together.",
+              "**Per insured bank:** deposits at different chartered banks are insured separately. Different branches or brand names of the same chartered bank count as one bank.",
+              "**Per ownership category:** single, joint, retirement and trust deposits are each insured separately, even at the same bank.",
+            ],
+          },
+          {
+            type: "table",
+            caption: "Main ownership categories and their limits",
+            columns: ["Ownership category", "Coverage at one bank"],
+            rows: [
+              ["Single accounts", "$250,000 per owner"],
+              ["Joint accounts", "$250,000 per co-owner"],
+              ["Certain retirement accounts (such as IRAs held in deposits)", "$250,000 per owner"],
+              ["Trust accounts", "$250,000 per owner, per eligible beneficiary, up to five beneficiaries"],
+              ["Business accounts (corporations, partnerships, associations)", "$250,000 per entity"],
+            ],
+            note: "Simplified from the FDIC's deposit insurance rules; trust account rules were unified on April 1, 2024.",
+          },
+        ],
+      },
+      {
+        id: "worked-examples",
+        heading: "Worked examples",
+        body: [
+          {
+            type: "example",
+            title: "One person, one bank",
+            rows: [
+              { label: "Checking (single)", value: "$40,000" },
+              { label: "Savings (single)", value: "$180,000" },
+              { label: "CD (single)", value: "$80,000" },
+              { label: "Total in the single category", value: "$300,000" },
+              { label: "Insured / uninsured", value: "$250,000 / $50,000" },
+            ],
+            text: "All three accounts share one $250,000 limit because they have the same owner, bank and category.",
+          },
+          {
+            type: "example",
+            title: "A couple, one bank",
+            rows: [
+              { label: "Partner A single account", value: "$250,000 insured" },
+              { label: "Partner B single account", value: "$250,000 insured" },
+              { label: "Joint account ($250,000 per co-owner)", value: "$500,000 insured" },
+              { label: "Total insured at one bank", value: "$1,000,000" },
+            ],
+            text: "Adding IRAs or trust accounts with named beneficiaries can raise the total further.",
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Check your own numbers",
+            text: "The FDIC's free Electronic Deposit Insurance Estimator (EDIE) calculates coverage account by account. Use it before a large deposit such as a home sale or inheritance.",
+          },
+        ],
+      },
+      {
+        id: "more-coverage",
+        heading: "Four ways to insure more than $250,000",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Use more than one bank", text: "Each separately chartered bank gives you a fresh $250,000 per category." },
+              { title: "Use more ownership categories", text: "Single, joint, IRA and trust deposits are insured separately at the same bank." },
+              { title: "Name beneficiaries", text: "Payable-on-death accounts count as trust accounts, insured per eligible beneficiary up to five." },
+              { title: "Ask about deposit networks", text: "Some banks spread large deposits across many partner banks so each piece stays under the limit, while you deal with one bank." },
+            ],
+          },
+        ],
+      },
+      {
+        id: "fintech-and-credit-unions",
+        heading: "Fintech apps, brokerages and credit unions",
+        body: [
+          "**Fintech apps** are usually not banks. They place your money at partner banks, and FDIC insurance \"passes through\" to you only if the money has actually been deposited at the bank and the records identify you as the owner. The insurance protects against the failure of the bank — not the failure of the app itself — so recovering funds can be slow if the fintech company collapses. Read the account agreement for the partner bank's name.",
+          "**Brokerage cash sweep programs** work similarly, moving uninvested cash to program banks. Securities themselves are covered by SIPC, a different protection that replaces missing assets up to $500,000 (including $250,000 for cash) if a brokerage fails; it does not protect against investment losses.",
+          "**Credit unions** are insured by the National Credit Union Administration's Share Insurance Fund, with the same $250,000 limit per member, per insured credit union, per ownership category. Look for the NCUA sign; a small number of state-chartered credit unions use private insurance instead.",
+          "Ready to compare? See [[best banks|/best-banks]], [[high-yield savings accounts|/best-banks/high-yield-savings-accounts]] and [[CD rates|/best-banks/cd-rates]].",
+        ],
+      },
+      {
+        id: "if-a-bank-fails",
+        heading: "What happens if your bank fails",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Regulators close the bank", text: "Usually on a Friday, and the FDIC is appointed receiver." },
+              { title: "Insured deposits are transferred or paid", text: "Most often another bank takes over the accounts and you become its customer; otherwise the FDIC pays you directly, historically within a few business days." },
+              { title: "Cards, checks and direct deposits usually keep working", text: "When a healthy bank assumes the deposits." },
+              { title: "Uninsured amounts become a claim", text: "You receive a receiver's certificate and may recover part of the money as the failed bank's assets are sold." },
+            ],
+          },
+          "Loans do not disappear: you still owe your mortgage or car loan to whoever acquires it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does FDIC insurance cover?",
+        a: "Up to $250,000 per depositor, per FDIC-insured bank, for each account ownership category.",
+      },
+      {
+        q: "Are joint accounts insured for $500,000?",
+        a: "Yes, when there are two co-owners: each co-owner's share of all joint accounts at the bank is insured up to $250,000.",
+      },
+      {
+        q: "Are CDs FDIC insured?",
+        a: "Yes. CDs issued by FDIC member banks are deposits, covered up to the limit together with your other deposits in the same category at that bank, including accrued interest.",
+      },
+      {
+        q: "Is a money market fund FDIC insured?",
+        a: "No. A money market mutual fund is an investment. A money market deposit account at a bank is insured.",
+      },
+      {
+        q: "How do I know if my bank is FDIC insured?",
+        a: "Search for it in the FDIC's BankFind tool or look for the official FDIC sign. For credit unions, use the NCUA's Credit Union Locator.",
+      },
+      {
+        q: "Does FDIC insurance cover fraud or theft from my account?",
+        a: "No. FDIC insurance only applies when a bank fails. Unauthorized transactions are handled under other consumer protection laws such as the Electronic Fund Transfer Act.",
+      },
+    ],
+    sources: [
+      "Federal Deposit Insurance Corporation — Deposit Insurance At A Glance and Your Insured Deposits",
+      "FDIC — Electronic Deposit Insurance Estimator (EDIE) and BankFind Suite",
+      "FDIC — Final rule simplifying deposit insurance for trust accounts (effective April 1, 2024)",
+      "National Credit Union Administration — Share Insurance Fund overview",
+      "Securities Investor Protection Corporation — What SIPC Protects",
+    ],
+    calculators: ["compound-interest-calculator", "interest-calculator"],
+    related: ["how-to-switch-banks", "cd-ladder-guide"],
+    terms: ["apy"],
+  },
+  {
+    slug: "how-to-switch-banks",
+    title: "How to Switch Banks: A Step-by-Step Checklist",
+    excerpt:
+      "Move your direct deposit, bills and savings to a new bank without a missed payment or a surprise fee — with a timeline and a printable-style checklist.",
+    category: "Banking",
+    keywords: [
+      "how to switch banks",
+      "switching banks checklist",
+      "change bank accounts",
+      "move direct deposit",
+      "how to close a bank account",
+    ],
+    readTime: "8 min",
+    author: "elena-marsh",
+    reviewer: "priya-raman",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "Open and fund the new account before you touch the old one.",
+      "Run both accounts in parallel for one to two months while payments migrate.",
+      "Direct deposit changes typically take one or two pay cycles.",
+      "Close the old account in writing and keep the confirmation.",
+    ],
+    sections: [
+      {
+        id: "when-to-switch",
+        heading: "Signs it is time to switch",
+        body: [
+          {
+            type: "list",
+            items: [
+              "You pay a monthly fee you cannot reliably waive.",
+              "Your savings earn close to nothing while other insured banks pay several percent.",
+              "You were charged overdraft fees more than once this year.",
+              "The app, ATM network or support hours no longer fit how you bank.",
+              "You moved and there is no branch or fee-free ATM nearby.",
+            ],
+          },
+          {
+            type: "example",
+            title: "What staying can cost in a year",
+            rows: [
+              { label: "$12 monthly fee", value: "$144" },
+              { label: "Three $35 overdraft fees", value: "$105" },
+              { label: "$15,000 savings at 0.01% instead of 4.00% APY", value: "$598.50 in missed interest" },
+              { label: "Total", value: "$847.50" },
+            ],
+            text: "Illustrative figures. Compare real accounts in [[best banks|/best-banks]] and [[banks with no monthly fees|/best-banks/no-monthly-fee-banks]].",
+          },
+        ],
+      },
+      {
+        id: "choose",
+        heading: "Step 1: Choose the new account",
+        body: [
+          "Decide what the account must do before comparing brands. A checking account should be judged on fees, ATM access and features such as Zelle and early direct deposit; a savings account on APY, conditions and transfer speed.",
+          {
+            type: "table",
+            caption: "What to compare before you open",
+            columns: ["Question", "Where to find the answer"],
+            rows: [
+              ["Is there a monthly fee, and how is it waived?", "Fee schedule"],
+              ["How much is overdraft, and can I decline it?", "Fee schedule and overdraft disclosure"],
+              ["Which ATMs are free? Any reimbursement?", "ATM locator and account terms"],
+              ["Is the APY conditional on deposits or balance?", "Rate sheet"],
+              ["Is the institution FDIC or NCUA insured?", "FDIC BankFind or NCUA locator"],
+            ],
+          },
+          "Our [[checking account|/best-banks/checking-accounts]] and [[online bank|/best-banks/online-banks]] comparisons list these terms for each product.",
+        ],
+      },
+      {
+        id: "timeline",
+        heading: "Step 2: Follow the switching timeline",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Day 1 — Open and fund the new account", text: "Link the old account as an external account and move a starting balance. Order the debit card and set up the app." },
+              { title: "Week 1 — Build your payment inventory", text: "Go through three months of statements (twelve for annual bills) and list every direct deposit, automatic payment, subscription and linked app." },
+              { title: "Week 1 — Redirect income", text: "Give your employer, benefits agency or clients the new routing and account numbers. Some employers let you split a deposit between accounts." },
+              { title: "Weeks 2–4 — Move bills and subscriptions", text: "Update each biller, and note the date. Do not forget payment apps, brokerage links, tax refund details and insurance premiums." },
+              { title: "Weeks 4–8 — Watch both accounts", text: "Keep a buffer in the old account until a full cycle passes with no activity." },
+              { title: "Week 8 — Close the old account", text: "Transfer the remainder, download statements and request closure in writing." },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Do not close too early",
+            text: "A payment that hits a closed account can be returned unpaid, which may mean late fees from the biller. Some banks also reopen a closed account when a transaction arrives, and charge fees on it.",
+          },
+        ],
+      },
+      {
+        id: "inventory",
+        heading: "The payment inventory: what people forget",
+        body: [
+          {
+            type: "table",
+            caption: "Easy-to-miss items when switching banks",
+            columns: ["Category", "Examples"],
+            rows: [
+              ["Income", "Paycheck, Social Security, pension, tax refunds, side-gig platforms"],
+              ["Housing", "Mortgage or rent autopay, HOA dues, utilities"],
+              ["Debt", "Credit card autopay, student loans, car loan"],
+              ["Insurance", "Auto, home or renters, life — including annual premiums"],
+              ["Subscriptions", "Streaming, software, gym, cloud storage"],
+              ["Money apps", "PayPal, Venmo, Cash App, brokerage and retirement transfers"],
+              ["Annual items", "Property tax, memberships, domain renewals"],
+            ],
+          },
+        ],
+      },
+      {
+        id: "close",
+        heading: "Step 3: Close the old account properly",
+        body: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Confirm no pending transactions or outstanding checks remain.",
+              "Download or request at least a year of statements — you may need them for taxes or a mortgage application.",
+              "Move the remaining balance by transfer or ask for a check.",
+              "Ask the bank to close the account and send written confirmation.",
+              "Destroy the old debit card and checks.",
+            ],
+          },
+          "Closing a deposit account in good standing does not affect your credit score. An account closed with a negative balance, however, can be reported to ChexSystems and sent to collections, so clear any amount owed first.",
+          "If you are moving savings as well, check how deposit insurance applies to the new balances in [[FDIC insurance explained|/guides/fdic-insurance-explained]].",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long does it take to switch banks?",
+        a: "Opening the new account takes minutes; fully moving deposits and payments usually takes four to eight weeks because you should wait for a full billing cycle before closing the old account.",
+      },
+      {
+        q: "Does switching banks hurt my credit score?",
+        a: "No. Deposit accounts are not reported to the credit bureaus. Just make sure no loan or card payment is missed during the move.",
+      },
+      {
+        q: "Is there a fee to close a bank account?",
+        a: "Usually not, but some banks charge an early closure fee if the account is closed within a set period after opening, commonly 90 to 180 days. Check the fee schedule.",
+      },
+      {
+        q: "Can I switch banks if my account is overdrawn?",
+        a: "You can open a new account, but repay the negative balance before closing the old one. Unpaid overdrafts can be reported to banking-history agencies and make new accounts harder to open.",
+      },
+      {
+        q: "Should I keep my old account open?",
+        a: "Only if it is free and you have a use for it — for example, branch access for cash. Otherwise close it to avoid inactivity fees and reduce fraud exposure.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — Checklist for opening and closing a bank account",
+      "Federal Deposit Insurance Corporation — BankFind Suite",
+      "Consumer Financial Protection Bureau — Overdraft and account fees guidance; Regulation E (12 CFR 1005)",
+      "Federal Trade Commission — Checking account reporting companies (ChexSystems) and your rights under the Fair Credit Reporting Act",
+    ],
+    calculators: ["compound-interest-calculator"],
+    related: ["fdic-insurance-explained", "cd-ladder-guide"],
+    terms: ["apy"],
+  },
+  {
+    slug: "cd-ladder-guide",
+    title: "CDs and CD Ladders Explained: Rates, Penalties and Strategy",
+    excerpt:
+      "How certificates of deposit work, what early withdrawal really costs, and how to build a CD ladder that keeps cash coming due every year.",
+    category: "Banking",
+    keywords: [
+      "CD ladder",
+      "how do CDs work",
+      "certificate of deposit explained",
+      "CD early withdrawal penalty",
+      "how to build a CD ladder",
+      "CD vs savings account",
+    ],
+    readTime: "10 min",
+    author: "elena-marsh",
+    reviewer: "priya-raman",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "A CD pays a fixed rate for a fixed term in exchange for leaving the money untouched.",
+      "$10,000 at 4.00% APY earns $400 in one year and about $2,167 over five years.",
+      "Withdrawing early costs a penalty, commonly several months of interest.",
+      "A ladder splits your money across staggered terms so part of it matures regularly.",
+      "CDs at FDIC banks and NCUA credit unions are insured up to $250,000.",
+    ],
+    sections: [
+      {
+        id: "how-cds-work",
+        heading: "How a certificate of deposit works",
+        body: [
+          "A certificate of deposit is a time deposit: you give a bank or credit union a lump sum for a set term — commonly three months to five years — and it pays a guaranteed rate, quoted as an [[APY|/glossary/apy]]. Unlike a savings account, the rate cannot fall during the term. Credit unions call the same product a share certificate.",
+          {
+            type: "table",
+            caption: "CD vs high-yield savings vs money market account",
+            columns: ["", "CD", "High-yield savings", "Money market account"],
+            rows: [
+              ["Rate", "Fixed for the term", "Variable", "Variable"],
+              ["Access", "Penalty before maturity", "Any time", "Any time, often with checks or debit card"],
+              ["Add money later", "Usually not", "Yes", "Yes"],
+              ["Minimum deposit", "Often $500–$1,000 or more; some $0", "Often $0", "Often higher"],
+              ["Best for", "Money with a known date", "Emergency fund", "Savings you occasionally spend from"],
+            ],
+          },
+          "See current options in [[best CD rates|/best-banks/cd-rates]], [[high-yield savings accounts|/best-banks/high-yield-savings-accounts]] and [[money market accounts|/best-banks/money-market-accounts]].",
+        ],
+      },
+      {
+        id: "what-you-earn",
+        heading: "What a CD earns",
+        body: [
+          {
+            type: "formula",
+            expression: "Value at maturity = Deposit × (1 + APY)^years",
+            legend: [
+              { symbol: "Deposit", meaning: "Amount placed in the CD" },
+              { symbol: "APY", meaning: "Annual percentage yield, as a decimal" },
+              { symbol: "years", meaning: "Term length in years" },
+            ],
+          },
+          {
+            type: "table",
+            caption: "$10,000 CD at 4.00% APY, interest left to compound",
+            columns: ["Term", "Value at maturity", "Interest earned"],
+            rows: [
+              ["6 months", "$10,198", "$198"],
+              ["1 year", "$10,400", "$400"],
+              ["2 years", "$10,816", "$816"],
+              ["3 years", "$11,249", "$1,249"],
+              ["5 years", "$12,167", "$2,167"],
+            ],
+            note: "Illustrative rate. Real CDs pay different rates for different terms.",
+          },
+          "Run other amounts and rates in the [[compound interest calculator|/calculators/compound-interest-calculator]].",
+        ],
+      },
+      {
+        id: "penalties",
+        heading: "Early withdrawal penalties",
+        body: [
+          "Each institution sets its own penalty, normally expressed as a number of days or months of interest, and longer terms carry larger penalties. If you withdraw before the CD has earned that much interest, the penalty can come out of your principal. Federal rules set only a floor: at least seven days' simple interest on money withdrawn within the first six days after deposit.",
+          {
+            type: "example",
+            title: "$10,000 one-year CD at 4.00%, withdrawn after four months",
+            rows: [
+              { label: "Interest earned so far", value: "About $132" },
+              { label: "Penalty of 90 days' simple interest", value: "$98.63" },
+              { label: "Net interest kept", value: "About $33" },
+              { label: "With a 180-day penalty instead", value: "$197.26 — about $65 of principal lost" },
+            ],
+            text: "Always read the penalty on the product page before opening — we list it for every CD we cover.",
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "Penalties are tax-deductible",
+            text: "An early withdrawal penalty is reported on Form 1099-INT and can be deducted as an adjustment to income on your federal return.",
+          },
+        ],
+      },
+      {
+        id: "types",
+        heading: "Types of CD",
+        body: [
+          {
+            type: "table",
+            caption: "Common CD varieties",
+            columns: ["Type", "How it differs", "Trade-off"],
+            rows: [
+              ["Traditional", "Fixed rate, fixed term", "Penalty for early withdrawal"],
+              ["No-penalty", "Withdraw the full balance without a penalty after an initial period", "Usually a lower rate"],
+              ["Bump-up", "Lets you raise the rate once or twice if the bank's rates rise", "Lower starting rate"],
+              ["Add-on", "Allows extra deposits during the term", "Less common"],
+              ["Jumbo", "High minimum, often $100,000", "Not always a better rate"],
+              ["IRA CD", "Held inside an individual retirement account", "IRA contribution and withdrawal rules apply"],
+              ["Brokered", "Bought through a brokerage; can be sold before maturity", "Sale price can be below what you paid"],
+            ],
+          },
+        ],
+      },
+      {
+        id: "build-a-ladder",
+        heading: "How to build a CD ladder",
+        body: [
+          "A ladder spreads one sum across several CDs with staggered maturities. You get some of the higher yield of longer terms without locking everything up, and you reinvest at whatever rates exist as each rung matures.",
+          {
+            type: "steps",
+            items: [
+              { title: "Decide the total and the rungs", text: "For example $10,000 in five rungs of $2,000." },
+              { title: "Open one CD per term", text: "1-year, 2-year, 3-year, 4-year and 5-year." },
+              { title: "When the 1-year CD matures, reinvest in a new 5-year CD", text: "Or take the cash if you need it." },
+              { title: "Repeat each year", text: "After four years every rung is a 5-year CD, and one matures every twelve months." },
+            ],
+          },
+          {
+            type: "table",
+            caption: "A $10,000 five-rung ladder in year one",
+            columns: ["Rung", "Deposit", "Term", "Matures"],
+            rows: [
+              ["1", "$2,000", "1 year", "Year 1 → reinvest for 5 years"],
+              ["2", "$2,000", "2 years", "Year 2 → reinvest for 5 years"],
+              ["3", "$2,000", "3 years", "Year 3 → reinvest for 5 years"],
+              ["4", "$2,000", "4 years", "Year 4 → reinvest for 5 years"],
+              ["5", "$2,000", "5 years", "Year 5 → reinvest for 5 years"],
+            ],
+          },
+          "Variations: a **short ladder** (3, 6, 9 and 12 months) for money needed within a year; a **barbell** (half short, half long) when you are unsure where rates are heading.",
+        ],
+      },
+      {
+        id: "maturity-and-tax",
+        heading: "Maturity, renewal and taxes",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Grace period:** after maturity you typically have a short window, often seven to ten days, to withdraw or change the term without penalty.",
+              "**Automatic renewal:** if you do nothing, most CDs roll into a new CD of the same term at the current rate, which may be lower than rates elsewhere. Set a calendar reminder.",
+              "**Taxes:** CD interest is ordinary income in the year it is credited or made available, even if you leave it in the CD. On multi-year CDs you generally owe tax each year, not only at maturity.",
+              "**Insurance:** principal and accrued interest count toward your $250,000 limit — see [[FDIC insurance explained|/guides/fdic-insurance-explained]].",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Are CDs worth it?",
+        a: "They are when you have money you will not need until a known date and want a guaranteed rate. For money you may need at any time, a high-yield savings account is the better fit.",
+      },
+      {
+        q: "Can you lose money in a CD?",
+        a: "Not from market movements at an insured bank or credit union. You can lose part of your principal if you withdraw so early that the penalty exceeds the interest earned.",
+      },
+      {
+        q: "What happens when a CD matures?",
+        a: "The bank notifies you ahead of maturity. During the grace period you can withdraw, add funds or pick a new term; otherwise it usually renews automatically.",
+      },
+      {
+        q: "How many CDs should a ladder have?",
+        a: "Three to five rungs is typical. More rungs give more frequent access but more accounts to manage.",
+      },
+      {
+        q: "Should I choose a long or short CD?",
+        a: "Match the term to when you need the money. If you have no date in mind, a ladder avoids having to guess the direction of interest rates.",
+      },
+      {
+        q: "Is CD interest taxed?",
+        a: "Yes, as ordinary income at the federal level and usually by states with an income tax. Banks report it on Form 1099-INT.",
+      },
+    ],
+    sources: [
+      "Federal Deposit Insurance Corporation — Deposit insurance coverage for certificates of deposit",
+      "Federal Reserve Regulation D (12 CFR 204.2) — time deposit definition and minimum early withdrawal penalty",
+      "Consumer Financial Protection Bureau — What is a certificate of deposit (CD)?",
+      "Internal Revenue Service — Topic No. 403 Interest Received; Publication 550, Investment Income and Expenses",
+      "U.S. Securities and Exchange Commission — Investor Bulletin: High-Yield CDs and brokered CDs",
+    ],
+    calculators: ["compound-interest-calculator", "interest-calculator", "simple-interest-calculator"],
+    related: ["fdic-insurance-explained", "how-to-switch-banks"],
+    terms: ["apy"],
+  },
+  {
+    slug: "how-credit-card-rewards-work",
+    title: "How Credit Card Rewards Work: Cash Back, Points and Miles",
+    excerpt:
+      "Where rewards come from, how to value a point, when welcome offers are worth chasing, and the mistakes that turn rewards into a net loss.",
+    category: "Credit",
+    keywords: [
+      "how do credit card rewards work",
+      "credit card points explained",
+      "cash back vs points",
+      "how much are credit card points worth",
+      "credit card welcome bonus",
+      "are credit card rewards taxable",
+    ],
+    readTime: "10 min",
+    author: "priya-raman",
+    reviewer: "elena-marsh",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "Rewards are a rebate of roughly 1% to 5% of what you spend, funded mainly by merchant fees and interest.",
+      "One month of interest at 24% APR wipes out a 2% reward — rewards only pay if you pay in full.",
+      "Value a point by dividing the cash price of a redemption by the points it costs.",
+      "Welcome offers can be worth more than a year of everyday rewards, but only on spending you already planned.",
+      "Rewards earned by spending are generally treated as a rebate, not taxable income.",
+    ],
+    sections: [
+      {
+        id: "where-rewards-come-from",
+        heading: "Where rewards come from",
+        body: [
+          "Each time you pay by card, the merchant pays a processing fee, most of which is the interchange fee that goes to the card issuer. Issuers return part of it to you as rewards to win your spending, and they also earn interest and fees from cardholders who carry balances or pay late. That is why rewards cards usually have higher [[APRs|/glossary/apr]] than plain low-rate cards.",
+          {
+            type: "callout",
+            tone: "warning",
+            title: "The one rule that makes rewards work",
+            text: "At 24% APR, a carried balance costs about 2% a month. A card that pays 2% back and charges 2% a month is a losing trade. Pay the statement balance in full, every month.",
+          },
+        ],
+      },
+      {
+        id: "types",
+        heading: "Cash back, points and miles",
+        body: [
+          {
+            type: "table",
+            caption: "Rewards currencies compared",
+            columns: ["Currency", "Typical value", "Flexibility", "Effort"],
+            rows: [
+              ["Cash back", "Fixed — 1 cent per cent earned", "Statement credit, deposit or check", "None"],
+              ["Bank points", "Often about 1 cent; more through travel portals or transfer partners", "Cash, travel, gift cards, partner transfers", "Medium to high"],
+              ["Airline miles", "Varies by route and date", "That airline and its partners", "High"],
+              ["Hotel points", "Varies by property and night", "That hotel group", "Medium"],
+            ],
+          },
+          "Compare real cards in [[cash back|/best-credit-cards/cash-back]], [[travel|/best-credit-cards/travel]], [[airline|/best-credit-cards/airline]] and [[hotel|/best-credit-cards/hotel]] credit cards.",
+        ],
+      },
+      {
+        id: "earning",
+        heading: "How earning rates work",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Flat rate:** one rate on everything, for example 1.5% or 2%.",
+              "**Bonus categories:** higher rates at merchants coded as dining, groceries, gas, travel or streaming. The merchant's category code decides, not what you bought — groceries at a warehouse club or superstore often do not count as \"grocery stores\".",
+              "**Rotating categories:** a high rate on categories that change quarterly, usually requiring activation and capped at a set amount of spending.",
+              "**Spending caps:** many bonus rates apply only up to a yearly or quarterly limit, then drop to the base rate.",
+              "**Portal bonuses:** extra points for booking travel through the issuer's own site.",
+            ],
+          },
+          {
+            type: "example",
+            title: "One year on a card paying 3% dining, 2% groceries, 1% other",
+            rows: [
+              { label: "Dining: $300 a month × 3%", value: "$108" },
+              { label: "Groceries: $600 a month × 2%", value: "$144" },
+              { label: "Everything else: $1,100 a month × 1%", value: "$132" },
+              { label: "Total rewards", value: "$384" },
+              { label: "Effective rate on $24,000 spent", value: "1.6%" },
+            ],
+            text: "A flat 2% card would earn $480 on the same spending — always calculate your effective rate, not the headline rate.",
+          },
+        ],
+      },
+      {
+        id: "valuing-points",
+        heading: "How to value points and miles",
+        body: [
+          {
+            type: "formula",
+            expression: "Cents per point = (cash price − taxes and fees) × 100 ÷ points required",
+            legend: [
+              { symbol: "Cash price", meaning: "What you would otherwise pay in dollars" },
+              { symbol: "Taxes and fees", meaning: "Cash you still pay on the award booking" },
+              { symbol: "Points required", meaning: "Points or miles the redemption costs" },
+            ],
+          },
+          {
+            type: "table",
+            caption: "The same 50,000 points, three redemptions",
+            columns: ["Redemption", "What you get", "Cents per point"],
+            rows: [
+              ["Statement credit at 1 cent each", "$500", "1.0¢"],
+              ["Gift cards or merchandise at 0.8 cent each", "$400", "0.8¢"],
+              ["Award flight priced at $750 cash, $30 in taxes", "$720 of value", "1.44¢"],
+            ],
+          },
+          "A high cents-per-point figure only matters if you would have paid the cash price. A $4,000 business-class seat you would never buy is not $4,000 of real savings.",
+        ],
+      },
+      {
+        id: "welcome-offers",
+        heading: "Welcome offers and their fine print",
+        body: [
+          "A welcome offer pays a lump sum of cash, points or miles after you spend a set amount within a window, commonly three months from account opening.",
+          {
+            type: "steps",
+            items: [
+              { title: "Check the spending requirement against your budget", text: "If you need to spend more than usual to qualify, the bonus is costing you money." },
+              { title: "Know what counts", text: "Purchases count; balance transfers, cash advances, fees and returned purchases normally do not." },
+              { title: "Read the eligibility rules", text: "Many issuers restrict bonuses if you have held the same card, or opened several cards, in recent years." },
+              { title: "Mark the deadline", text: "The window usually starts on the approval date, not when the card arrives." },
+              { title: "Factor in the annual fee", text: "Subtract it from the bonus value, especially if it is not waived in year one." },
+            ],
+          },
+        ],
+      },
+      {
+        id: "mistakes-and-taxes",
+        heading: "Common mistakes, and how rewards are taxed",
+        body: [
+          {
+            type: "list",
+            items: [
+              "Carrying a balance on a rewards card.",
+              "Paying an annual fee for credits you do not use — work it out in [[are annual fee credit cards worth it?|/guides/are-annual-fee-credit-cards-worth-it]]",
+              "Letting points lapse by closing the account before redeeming.",
+              "Redeeming points for merchandise at a poor rate.",
+              "Applying for many cards in a short period and lowering your credit score before a mortgage application.",
+            ],
+          },
+          "**Taxes:** rewards you earn by spending are generally treated by the IRS as a rebate or discount on the purchase, not as income. Rewards received without a spending requirement — such as a bank account opening bonus or a referral bonus — can be taxable, and issuers may report them on Form 1099-MISC or 1099-INT. Business owners should note that rebates reduce the deductible cost of the purchases.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Are credit card rewards free money?",
+        a: "Only if you pay in full, avoid fees you would not otherwise pay, and do not spend more because of the rewards. Otherwise interest and fees quickly exceed what you earn.",
+      },
+      {
+        q: "How much is a credit card point worth?",
+        a: "Often about one cent when redeemed for cash or travel through the issuer, sometimes less for gift cards or merchandise and sometimes more through airline or hotel transfer partners.",
+      },
+      {
+        q: "Do points expire?",
+        a: "Most bank points do not expire while the account is open and in good standing. Airline and hotel programs set their own rules, and some expire points after a period of inactivity.",
+      },
+      {
+        q: "What happens to my rewards if I close the card?",
+        a: "With many issuers you forfeit unredeemed rewards when the account closes. Redeem or transfer them first. Miles already moved to an airline or hotel program stay in that program.",
+      },
+      {
+        q: "Do I earn rewards on returned purchases?",
+        a: "No. When a purchase is refunded, the rewards earned on it are deducted.",
+      },
+      {
+        q: "Is it better to have one rewards card or several?",
+        a: "One flat-rate card is simplest. Adding one category card for your largest expense can raise your effective rate; beyond two or three cards the extra reward is usually small relative to the effort.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — Credit card rewards: issue spotlight and consumer guidance",
+      "Federal Reserve — Regulation II and interchange fee data",
+      "Internal Revenue Service — Announcement 2002-18 and related guidance on rebates and rewards",
+      "Credit CARD Act of 2009 and Regulation Z (12 CFR 1026)",
+    ],
+    calculators: ["credit-card-payoff-calculator", "balance-transfer-calculator"],
+    related: ["credit-card-interest-explained", "are-annual-fee-credit-cards-worth-it", "how-to-do-a-balance-transfer"],
+    terms: ["apr", "credit-score"],
+  },
+  {
+    slug: "how-to-do-a-balance-transfer",
+    title: "How to Do a Balance Transfer (and When It Saves Money)",
+    excerpt:
+      "A step-by-step walkthrough of moving card debt to a 0% intro APR card, with the fee math on a $6,000 balance and the traps that cancel the savings.",
+    category: "Credit",
+    keywords: [
+      "how to do a balance transfer",
+      "balance transfer credit card",
+      "is a balance transfer worth it",
+      "balance transfer fee",
+      "0% APR balance transfer",
+      "how do balance transfers work",
+    ],
+    readTime: "9 min",
+    author: "priya-raman",
+    reviewer: "elena-marsh",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "A balance transfer moves debt to a card with a low or 0% introductory APR, usually for a fee of 3% to 5%.",
+      "Moving $6,000 from 24% APR to 0% for 18 months with a 3% fee saves about $1,277 if you pay it off in the promo period.",
+      "Divide the balance plus fee by the promo months to get the payment that clears it in time.",
+      "A transfer does not reduce what you owe — it only stops interest while you repay.",
+    ],
+    sections: [
+      {
+        id: "how-it-works",
+        heading: "How a balance transfer works",
+        body: [
+          "You open (or already hold) a card with a promotional [[APR|/glossary/apr]] on transferred balances, and ask that issuer to pay off a balance you owe elsewhere. The debt, plus a transfer fee, then appears on the new card and accrues little or no interest until the promotional period ends. After that, the card's regular APR applies to whatever remains.",
+          {
+            type: "table",
+            caption: "The terms that decide whether a transfer is worth it",
+            columns: ["Term", "What to look for"],
+            rows: [
+              ["Intro APR and length", "0% for as long as possible; by law a promotional rate must last at least six months"],
+              ["Balance transfer fee", "Commonly 3% to 5% of the amount moved, with a minimum of about $5"],
+              ["Transfer window", "The intro rate or fee often applies only to transfers made within a set period after opening"],
+              ["Regular APR afterward", "Applies to any balance left when the promotion ends"],
+              ["Credit limit", "You can only move what fits, fee included"],
+              ["Purchase APR", "May be different from the transfer APR"],
+            ],
+          },
+          "Compare current offers in [[balance transfer credit cards|/best-credit-cards/balance-transfer]].",
+        ],
+      },
+      {
+        id: "the-math",
+        heading: "The math on a $6,000 balance",
+        body: [
+          {
+            type: "formula",
+            expression: "Monthly payment to finish in time = (balance + transfer fee) ÷ promo months",
+            legend: [
+              { symbol: "Transfer fee", meaning: "Balance × fee percentage" },
+              { symbol: "Promo months", meaning: "Length of the introductory period" },
+            ],
+          },
+          {
+            type: "example",
+            title: "$6,000 at 24% APR vs a 0% transfer for 18 months with a 3% fee",
+            rows: [
+              { label: "Transfer fee (3%)", value: "$180" },
+              { label: "New balance", value: "$6,180" },
+              { label: "Payment to clear in 18 months", value: "$343.33 a month" },
+              { label: "Cost of the transfer route", value: "$180" },
+              { label: "Same $343.33 a month at 24% APR", value: "22 months, about $1,457 interest" },
+              { label: "Saving", value: "About $1,277 and four months" },
+            ],
+            text: "Model your own balance in the [[balance transfer calculator|/calculators/balance-transfer-calculator]].",
+          },
+          {
+            type: "table",
+            caption: "Transfer fee on different balances",
+            columns: ["Balance moved", "3% fee", "4% fee", "5% fee"],
+            rows: [
+              ["$2,000", "$60", "$80", "$100"],
+              ["$5,000", "$150", "$200", "$250"],
+              ["$10,000", "$300", "$400", "$500"],
+              ["$15,000", "$450", "$600", "$750"],
+            ],
+          },
+          "If you can only afford $250 a month, $1,680 of the $6,180 would remain after 18 months and start accruing interest at the regular APR — still far cheaper than the roughly $2,256 of interest from paying $250 a month at 24% for 34 months, but no longer interest-free.",
+        ],
+      },
+      {
+        id: "steps",
+        heading: "Step by step",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Add up your balances and APRs", text: "Prioritize the highest-rate debt if the new limit will not cover everything." },
+              { title: "Check your credit", text: "The longest 0% offers generally go to applicants with good to excellent credit. Use the issuer's preapproval tool where available." },
+              { title: "Choose a card from a different issuer", text: "Issuers generally do not allow transfers between their own cards." },
+              { title: "Request the transfer", text: "During the application or afterward online, giving the old card's account number and the amount." },
+              { title: "Keep paying the old card", text: "Until you see the transfer post, which can take from a few days to a few weeks." },
+              { title: "Set up autopay for the payoff amount", text: "Use the formula above, not the minimum payment." },
+              { title: "Stop using the old card for new debt", text: "Keep it open if it has no annual fee, to protect your credit utilization." },
+            ],
+          },
+        ],
+      },
+      {
+        id: "traps",
+        heading: "Traps that cancel the savings",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Paying only the minimum:** the balance will not be cleared by the end of the promotion.",
+              "**Paying late:** a late payment can end the promotional rate early and trigger a late fee.",
+              "**New purchases on the transfer card:** if purchases do not share the 0% rate, they accrue interest, and carrying a transferred balance can remove the grace period on new purchases.",
+              "**Missing the transfer window:** transfers made after the stated period may not get the intro rate or fee.",
+              "**Running the old cards back up:** you end with two balances instead of one.",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "0% intro APR is not deferred interest",
+            text: "On a true 0% introductory APR card, interest starts only on the remaining balance after the promotion. Store financing advertised as \"no interest if paid in full\" is deferred interest: miss the deadline and interest is charged back to the purchase date.",
+          },
+        ],
+      },
+      {
+        id: "alternatives",
+        heading: "When another option is better",
+        body: [
+          {
+            type: "table",
+            caption: "Balance transfer vs alternatives",
+            columns: ["Option", "Works best when", "Watch for"],
+            rows: [
+              ["Balance transfer card", "You can repay within the promo period and have good credit", "Transfer fee; rate jump afterward"],
+              ["Debt consolidation loan", "You need three to five years and a fixed payment", "Origination fees; rate depends on credit"],
+              ["Avalanche or snowball payoff", "Balances are small or you would not qualify for 0%", "Requires discipline, no rate relief"],
+              ["Nonprofit credit counseling plan", "You are struggling to make minimums", "Accounts are usually closed; monthly fee"],
+            ],
+          },
+          "Compare the first two with the [[debt consolidation calculator|/calculators/debt-consolidation-calculator]], and read [[debt snowball vs avalanche|/guides/debt-snowball-vs-avalanche]] and the [[debt consolidation loan guide|/guides/debt-consolidation-loan-guide]].",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a balance transfer hurt your credit score?",
+        a: "Applying usually adds a hard inquiry and a new account, which can lower your score slightly at first. Paying the debt down then lowers your utilization, which tends to help over time.",
+      },
+      {
+        q: "How long does a balance transfer take?",
+        a: "From a few days to a few weeks depending on the issuers. Keep making payments on the old card until the transfer posts.",
+      },
+      {
+        q: "Can I transfer a balance between two cards from the same bank?",
+        a: "Generally no. Issuers normally accept transfers only from other lenders.",
+      },
+      {
+        q: "Is a 3% balance transfer fee worth it?",
+        a: "Usually, when the alternative is paying card interest for a year or more. At 24% APR, a 3% fee equals roughly six weeks of interest.",
+      },
+      {
+        q: "Can I transfer more than my credit limit?",
+        a: "No. The transfer plus the fee must fit within the new card's limit, and some issuers cap transfers below the full limit.",
+      },
+      {
+        q: "What happens when the 0% period ends?",
+        a: "Any remaining balance starts accruing interest at the card's regular APR from that date. Interest is not charged retroactively on a true introductory APR offer.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — What is a balance transfer and how does it work?",
+      "Credit CARD Act of 2009 and Regulation Z (12 CFR 1026.55) — promotional rates must last at least six months; payment allocation rules",
+      "Consumer Financial Protection Bureau — Deferred interest promotions explained",
+      "Federal Reserve — G.19 Consumer Credit",
+    ],
+    calculators: ["balance-transfer-calculator", "credit-card-payoff-calculator", "debt-consolidation-calculator"],
+    related: ["credit-card-interest-explained", "debt-snowball-vs-avalanche", "debt-consolidation-loan-guide"],
+    terms: ["apr", "credit-score"],
+  },
+  {
+    slug: "are-annual-fee-credit-cards-worth-it",
+    title: "Are Annual Fee Credit Cards Worth It? The Break-Even Math",
+    excerpt:
+      "A simple formula to decide whether a $95, $250 or $550 card pays for itself, how to value credits honestly, and what to do when it no longer does.",
+    category: "Credit",
+    keywords: [
+      "are annual fee credit cards worth it",
+      "credit card annual fee",
+      "annual fee break even",
+      "is a travel card worth it",
+      "how to avoid credit card annual fee",
+      "downgrade credit card",
+    ],
+    readTime: "8 min",
+    author: "priya-raman",
+    reviewer: "elena-marsh",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "An annual fee is worth paying only when the extra rewards and credits you would actually use exceed it.",
+      "A $95 card earning 1 point more per dollar than your no-fee card breaks even at $9,500 of yearly spending in its bonus categories.",
+      "Value credits at what you would have spent anyway, not at face value.",
+      "Judge the card on year two onward — welcome offers are one-time.",
+      "If the math stops working, ask for a downgrade before closing the account.",
+    ],
+    sections: [
+      {
+        id: "what-the-fee-buys",
+        heading: "What an annual fee buys",
+        body: [
+          {
+            type: "table",
+            caption: "Typical annual fee tiers",
+            columns: ["Tier", "Usually includes", "Suits"],
+            rows: [
+              ["$0", "Solid base rewards, sometimes a 0% intro APR", "Most people; anyone who wants simplicity"],
+              ["About $95–$150", "Higher travel and dining rates, no foreign transaction fee, larger welcome offer", "Regular travelers and heavy dining or grocery spenders"],
+              ["About $250–$400", "Annual travel or dining credits, some lounge or hotel perks", "People who will use the credits every year"],
+              ["$500 and up", "Airport lounge access, elite status, multiple statement credits", "Frequent flyers who value the perks"],
+            ],
+            note: "Tiers are a general guide; each card's exact fee and benefits are on its product page.",
+          },
+          "See fee and no-fee options side by side in [[travel credit cards|/best-credit-cards/travel]] and [[no-annual-fee credit cards|/best-credit-cards/no-annual-fee]].",
+        ],
+      },
+      {
+        id: "formula",
+        heading: "The break-even formula",
+        body: [
+          {
+            type: "formula",
+            expression: "Net value = extra rewards + credits you would use − annual fee",
+            legend: [
+              { symbol: "Extra rewards", meaning: "Rewards on the fee card minus what your no-fee card would earn on the same spending" },
+              { symbol: "Credits you would use", meaning: "Only benefits that replace money you already spend" },
+              { symbol: "Annual fee", meaning: "The yearly charge, plus any authorized-user fees" },
+            ],
+          },
+          {
+            type: "formula",
+            expression: "Break-even spending = (annual fee − credits you would use) ÷ extra rewards rate",
+            legend: [
+              { symbol: "Extra rewards rate", meaning: "Fee card rate minus no-fee card rate, as a decimal" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "examples",
+        heading: "Three worked examples",
+        body: [
+          {
+            type: "example",
+            title: "A $95 card: 3% on dining and travel vs a 2% no-fee card",
+            rows: [
+              { label: "Extra rewards rate", value: "1%" },
+              { label: "Break-even spending on dining and travel", value: "$9,500 a year" },
+              { label: "If you spend $6,000 a year there", value: "$60 extra − $95 fee = −$35" },
+              { label: "If you spend $15,000 a year there", value: "$150 extra − $95 fee = +$55" },
+            ],
+          },
+          {
+            type: "example",
+            title: "A $250 card with a $120 dining credit and 4% on groceries vs 2% no-fee",
+            rows: [
+              { label: "Credit you would fully use", value: "$120" },
+              { label: "Fee left to cover", value: "$130" },
+              { label: "Extra rewards rate on groceries", value: "2%" },
+              { label: "Break-even grocery spending", value: "$6,500 a year (about $542 a month)" },
+            ],
+          },
+          {
+            type: "example",
+            title: "A $550 premium card",
+            rows: [
+              { label: "$300 travel credit, fully used", value: "$300" },
+              { label: "Lounge visits: 8 a year at $25 you would otherwise spend on airport food", value: "$200" },
+              { label: "Other credits you would use about half of", value: "$60" },
+              { label: "Extra rewards on $10,000 of travel at 2 points more", value: "$200" },
+              { label: "Net value", value: "$760 − $550 = +$210" },
+            ],
+            text: "Remove the lounge visits and the result is +$10 — premium cards depend heavily on perks you personally use.",
+          },
+        ],
+      },
+      {
+        id: "valuing-credits",
+        heading: "How to value credits honestly",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Would I buy this anyway?", text: "A credit for a service you never use is worth $0, not face value." },
+              { title: "Is it easy to use?", text: "Credits split into monthly amounts or limited to specific merchants are often partly wasted. Discount them." },
+              { title: "Does it change my spending?", text: "If a $10 monthly credit leads to a $25 order you would not have placed, it costs you $15." },
+              { title: "What would I pay in cash?", text: "Value lounge access or elite status at what you would actually pay for it, not the list price." },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Run the numbers for year two",
+            text: "A welcome offer can make almost any card profitable in the first year. Decide based on the ongoing value, and set a reminder a month before the fee renews.",
+          },
+        ],
+      },
+      {
+        id: "when-it-stops",
+        heading: "When the card no longer pays for itself",
+        body: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "**Ask for a retention offer.** Call before the fee posts and ask whether any offers are available on your account; there is no guarantee.",
+              "**Request a product change.** Many issuers let you move to a no-annual-fee card in the same family, keeping the account's age and credit limit.",
+              "**Redeem or transfer your rewards first.** Points can be forfeited when an account closes.",
+              "**Close as a last resort.** Closing removes that credit limit from your utilization calculation, which can lower your score for a while.",
+            ],
+          },
+          "Many issuers refund the annual fee if you close or downgrade shortly after it posts — ask about the refund window. For how rewards are earned and valued, read [[how credit card rewards work|/guides/how-credit-card-rewards-work]].",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is a $95 annual fee worth it?",
+        a: "It is if the card earns at least $95 more per year than your best no-fee alternative, after counting only the credits you would truly use. For a card that earns one percentage point more, that means about $9,500 of spending in its bonus categories.",
+      },
+      {
+        q: "Can I get an annual fee waived?",
+        a: "Some cards waive the fee in the first year as part of the offer. After that, issuers occasionally grant retention offers on request, but it is not something to count on.",
+      },
+      {
+        q: "Does an annual fee affect my credit score?",
+        a: "No. The fee is simply a charge on your statement. It counts toward your balance until you pay it.",
+      },
+      {
+        q: "What happens if I do not pay the annual fee?",
+        a: "It is billed like any purchase. Leaving it unpaid leads to interest, late fees and eventually negative credit reporting.",
+      },
+      {
+        q: "Should I close a card to avoid the annual fee?",
+        a: "Ask for a downgrade to a no-fee version first. That keeps the account history and credit limit; closing should be the fallback.",
+      },
+      {
+        q: "Are annual fees tax-deductible?",
+        a: "Not for personal cards. For a card used for business, the fee is generally deductible as a business expense.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — Credit card fees and how to compare card terms (Schumer box)",
+      "Regulation Z (12 CFR 1026.6) — account-opening disclosures including annual fees",
+      "Fair Isaac Corporation (FICO) — What is in my FICO Scores?",
+      "Internal Revenue Service — Publication 535 / business expense guidance",
+    ],
+    calculators: ["credit-card-payoff-calculator", "balance-transfer-calculator"],
+    related: ["how-credit-card-rewards-work", "credit-card-interest-explained", "how-to-do-a-balance-transfer"],
+    terms: ["apr", "credit-score"],
+  },
+  {
+    slug: "how-to-build-credit-score",
+    title: "How to Build Your Credit Score in the USA",
+    excerpt:
+      "A step-by-step plan to go from no credit file to a good score: what counts, what does not, how long it takes, and how newcomers to the US can start.",
+    category: "Credit",
+    keywords: [
+      "how to build credit",
+      "how to build credit score",
+      "build credit from scratch",
+      "how to improve credit score",
+      "build credit in the USA",
+      "what is a good credit score",
+    ],
+    readTime: "11 min",
+    author: "priya-raman",
+    reviewer: "elena-marsh",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "Payment history (35%) and amounts owed (30%) make up about two-thirds of a FICO score.",
+      "You can start with a secured card, a student card, a credit-builder loan or as an authorized user.",
+      "A FICO score usually appears after about six months of reported activity.",
+      "Keep balances low relative to limits and pay every bill on time — autopay removes most of the risk.",
+      "Income, debit cards and bank balances are not part of your credit score.",
+    ],
+    sections: [
+      {
+        id: "what-is-a-credit-score",
+        heading: "What a credit score is — and what counts as good",
+        body: [
+          "A [[credit score|/glossary/credit-score]] is a three-digit summary of the information in your credit reports at Equifax, Experian and TransUnion. Lenders use it to decide whether to approve you and what rate to charge. The most widely used model, FICO, runs from 300 to 850.",
+          {
+            type: "table",
+            caption: "FICO score ranges",
+            columns: ["Score", "Rating", "What it usually means"],
+            rows: [
+              ["800–850", "Exceptional", "Best available rates and terms"],
+              ["740–799", "Very good", "Better-than-average rates"],
+              ["670–739", "Good", "Approved for most mainstream products"],
+              ["580–669", "Fair", "Higher rates; fewer options"],
+              ["300–579", "Poor", "Secured products or a co-signer often needed"],
+            ],
+            note: "Ranges as published by FICO. Each lender sets its own cut-offs.",
+          },
+          "The difference is real money: see how score bands change loan costs in [[credit score and borrowing costs|/guides/credit-score-and-borrowing-costs]].",
+        ],
+      },
+      {
+        id: "what-counts",
+        heading: "The five things that make up your score",
+        body: [
+          {
+            type: "table",
+            caption: "FICO score factors",
+            columns: ["Factor", "Weight", "How to do well"],
+            rows: [
+              ["Payment history", "35%", "Never be 30 or more days late"],
+              ["Amounts owed (utilization)", "30%", "Use a small share of your credit limits"],
+              ["Length of credit history", "15%", "Keep your oldest accounts open"],
+              ["New credit", "10%", "Space out applications"],
+              ["Credit mix", "10%", "Over time, a card plus an installment loan helps slightly"],
+            ],
+          },
+          {
+            type: "list",
+            items: [
+              "**Not in your score:** income, savings, checking balances, debit card use, rent and utilities (unless specifically reported), age, marital status, and checking your own credit.",
+              "**In your reports but handled separately:** collections, bankruptcies and other public records.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "start-from-zero",
+        heading: "Step 1: Open your first reported account",
+        body: [
+          "With no accounts, there is nothing to score. Choose one starter product that reports to all three bureaus:",
+          {
+            type: "table",
+            caption: "Ways to start a credit file",
+            columns: ["Option", "How it works", "Cost", "Best for"],
+            rows: [
+              ["Secured credit card", "A refundable deposit sets your limit", "Deposit; ideally no annual fee", "Anyone who can set aside a deposit"],
+              ["Student credit card", "Unsecured card for college students", "Usually no annual fee", "Students with some income"],
+              ["Authorized user", "Added to a relative's card", "None", "Someone with a trusted family member who pays on time"],
+              ["Credit-builder loan", "Payments go into a locked account, released at the end", "Interest and sometimes a fee", "People who prefer saving to spending"],
+              ["Rent and utility reporting", "A service adds on-time payments to your file", "Free to a monthly fee", "Renters with thin files"],
+            ],
+          },
+          "Compare real options in [[secured credit cards|/best-credit-cards/secured]] and [[first credit cards|/best-credit-cards/first-credit-card]].",
+          {
+            type: "callout",
+            tone: "info",
+            title: "New to the United States?",
+            text: "Credit history from another country does not transfer to the US bureaus. You can still begin right away: many issuers accept an Individual Taxpayer Identification Number (ITIN) instead of a Social Security number, and secured cards are designed for applicants with no US file.",
+          },
+        ],
+      },
+      {
+        id: "use-it-right",
+        heading: "Step 2: Use the account the right way",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Charge something small every month", text: "A subscription or a tank of gas is enough to generate reported activity." },
+              { title: "Turn on autopay for the statement balance", text: "This guarantees on-time payments and avoids interest." },
+              { title: "Keep utilization low", text: "Aim for under 30% of your limit when the statement closes; under 10% is better." },
+              { title: "Do not carry a balance on purpose", text: "Paying interest does nothing for your score." },
+              { title: "Leave the account open", text: "Its age and limit keep working for you." },
+            ],
+          },
+          {
+            type: "example",
+            title: "Utilization on a $500 limit",
+            rows: [
+              { label: "$45 statement balance", value: "9% — excellent" },
+              { label: "$150 statement balance", value: "30% — acceptable" },
+              { label: "$400 statement balance", value: "80% — likely to lower your score" },
+            ],
+            text: "Utilization has no memory in most scoring models: pay the balance down and the score recovers when the next statement reports.",
+          },
+        ],
+      },
+      {
+        id: "timeline",
+        heading: "Step 3: Know the timeline",
+        body: [
+          {
+            type: "table",
+            caption: "What to expect and when",
+            columns: ["When", "What happens"],
+            rows: [
+              ["Month 1–2", "The account appears on your credit reports"],
+              ["About month 6", "Enough history exists for a FICO score to be calculated"],
+              ["Months 6–12", "Eligible for a limit increase or graduation from a secured card"],
+              ["Year 1–2", "With no missed payments, many people reach the good range"],
+              ["Year 2 and beyond", "Account age builds; a second card or a loan adds depth"],
+            ],
+            note: "Typical pattern, not a guarantee — results depend on your whole file.",
+          },
+        ],
+      },
+      {
+        id: "raise-existing",
+        heading: "Raising a score you already have",
+        body: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "**Bring every account current.** A late payment hurts most when it is recent; the effect fades as on-time payments accumulate.",
+              "**Pay down revolving balances.** This is usually the fastest lever — work out a plan with the [[credit card payoff calculator|/calculators/credit-card-payoff-calculator]].",
+              "**Ask for a higher limit** on a card you manage well, without increasing spending.",
+              "**Dispute errors** with the bureau and the company that reported them.",
+              "**Avoid unnecessary applications** in the months before a mortgage or car loan.",
+              "**Keep old no-fee cards open** rather than closing them.",
+            ],
+          },
+          {
+            type: "table",
+            caption: "How long negative items stay on credit reports",
+            columns: ["Item", "Typical time on report"],
+            rows: [
+              ["Late payments", "7 years"],
+              ["Accounts in collections", "7 years from the original delinquency"],
+              ["Chapter 13 bankruptcy", "7 years"],
+              ["Chapter 7 bankruptcy", "10 years"],
+              ["Hard inquiries", "2 years (scored for about 12 months)"],
+            ],
+          },
+        ],
+      },
+      {
+        id: "monitor",
+        heading: "Check your reports — it is free and does not hurt your score",
+        body: [
+          "You can get your reports from all three bureaus free every week at AnnualCreditReport.com, the site authorized by federal law. Many banks and card issuers also show a free score in their apps. Checking your own credit is a soft inquiry and never lowers your score.",
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Be wary of “credit repair” promises",
+            text: "No company can legally remove accurate negative information. Under the Credit Repair Organizations Act, a company cannot charge you before it has performed its services. Everything such a firm can do — disputing errors — you can do yourself for free.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How long does it take to build credit?", a: "About six months of reported activity to generate a FICO score, and typically one to two years of on-time payments and low balances to reach the good range." },
+      { q: "What is a good credit score?", a: "On the FICO scale, 670 to 739 is good, 740 to 799 is very good and 800 or higher is exceptional." },
+      { q: "Can I build credit without a credit card?", a: "Yes. Credit-builder loans, student loans, auto loans and rent or utility reporting services can all add positive history, although a credit card is usually the simplest tool." },
+      { q: "Does checking my credit score lower it?", a: "No. Checking your own reports or score is a soft inquiry with no effect. Only hard inquiries from applications can lower a score slightly." },
+      { q: "Does paying rent build credit?", a: "Only if your payments are reported to the bureaus, usually through a rent-reporting service or your landlord's property management system." },
+      { q: "Can I build credit with an ITIN?", a: "Yes. Credit bureaus can create a file without a Social Security number, and many issuers accept an ITIN on applications. Policies differ by issuer, so check before applying." },
+      { q: "Will a debit card build credit?", a: "No. Debit card transactions use your own money and are not reported to the credit bureaus." },
+    ],
+    sources: [
+      "Fair Isaac Corporation (FICO) — What is in my FICO Scores? and FICO Score ranges",
+      "Consumer Financial Protection Bureau — How do I get and keep a good credit score?",
+      "Federal Trade Commission — Free credit reports (AnnualCreditReport.com) and Credit Repair Organizations Act guidance",
+      "Fair Credit Reporting Act (15 U.S.C. 1681c) — reporting time limits for negative information",
+    ],
+    calculators: ["credit-card-payoff-calculator", "debt-to-income-calculator", "debt-payoff-calculator"],
+    related: ["credit-score-and-borrowing-costs", "credit-card-interest-explained", "how-credit-card-rewards-work"],
+    terms: ["credit-score", "apr"],
+  },
+  {
+    slug: "new-vs-used-car-financing",
+    title: "New vs Used Car Financing: Rates, Costs and Trade-Offs",
+    excerpt:
+      "Used cars cost less but usually carry higher APRs. See both financed side by side, with depreciation, loan terms and how to avoid negative equity.",
+    category: "Auto loans",
+    keywords: [
+      "new vs used car financing",
+      "new vs used car loan",
+      "used car loan rates",
+      "is it better to finance a new or used car",
+      "certified pre-owned financing",
+      "car loan term",
+    ],
+    readTime: "9 min",
+    author: "elena-marsh",
+    reviewer: "daniel-okafor",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "Used-car loans usually have higher APRs and shorter maximum terms than new-car loans.",
+      "A cheaper used car can still cost far less in total, even at a higher rate.",
+      "New cars lose value fastest in the first years, which raises the risk of owing more than the car is worth.",
+      "Compare total cost, not the monthly payment — and get preapproved before visiting a dealer.",
+    ],
+    sections: [
+      {
+        id: "how-they-differ",
+        heading: "How new and used car loans differ",
+        body: [
+          {
+            type: "table",
+            caption: "New vs used car financing at a glance",
+            columns: ["", "New car", "Used car"],
+            rows: [
+              ["Typical APR", "Lower", "Higher, rising with the car's age"],
+              ["Manufacturer promotions", "0% or low-rate offers for strong credit, at times", "Rare, except some certified pre-owned programs"],
+              ["Maximum term", "Often up to 72 or 84 months", "Often shorter for older vehicles"],
+              ["Lender restrictions", "Few", "Age and mileage limits are common"],
+              ["Depreciation", "Fastest in the first years", "Slower — the first owner absorbed the steepest drop"],
+              ["Insurance cost", "Higher", "Usually lower"],
+              ["Warranty", "Full factory coverage", "Remaining or none; certified programs add some"],
+            ],
+          },
+          "Lenders charge more on used cars because the collateral is worth less and harder to value. For how rates are set, read [[car loan interest rates|/guides/car-loan-interest-rates]], and compare lenders in [[best auto loan rates|/best-loans/auto-loans]].",
+        ],
+      },
+      {
+        id: "side-by-side",
+        heading: "Side by side: a $40,000 new car vs a $25,000 used car",
+        body: [
+          {
+            type: "example",
+            title: "10% down, 60-month loans",
+            rows: [
+              { label: "New: $36,000 financed at 6.5% APR", value: "$704.38 a month" },
+              { label: "New: total interest", value: "$6,263" },
+              { label: "Used: $22,500 financed at 9.0% APR", value: "$467.06 a month" },
+              { label: "Used: total interest", value: "$5,524" },
+              { label: "Difference in monthly payment", value: "$237.32" },
+              { label: "Difference in total paid (price + interest)", value: "$15,739" },
+            ],
+            text: "Rates are illustrative. Even with an APR 2.5 points higher, the used car costs far less overall because much less is borrowed. Model your own numbers in the [[auto loan calculator|/calculators/auto-loan-calculator]].",
+          },
+          {
+            type: "table",
+            caption: "The same loans at different terms",
+            columns: ["Loan", "Term", "Monthly payment", "Total interest"],
+            rows: [
+              ["$36,000 at 6.5%", "60 months", "$704.38", "$6,263"],
+              ["$36,000 at 6.5%", "72 months", "$605.16", "$7,571"],
+              ["$22,500 at 9.0%", "48 months", "$559.91", "$4,376"],
+              ["$22,500 at 9.0%", "60 months", "$467.06", "$5,524"],
+            ],
+          },
+        ],
+      },
+      {
+        id: "depreciation",
+        heading: "Depreciation and negative equity",
+        body: [
+          "A new car loses value fastest in its first years. If you put little money down and choose a long term, the loan balance can stay above the car's value for years — called negative equity or being “upside down”. That becomes a problem if the car is totaled or you need to sell.",
+          {
+            type: "list",
+            items: [
+              "**Put money down:** 20% on a new car and 10% on a used one is a common guideline.",
+              "**Keep the term short:** the balance falls faster than the value.",
+              "**Do not roll an old loan into a new one:** it starts you underwater.",
+              "**Consider GAP coverage** when you finance most of a new car's price; compare your insurer's price with the dealer's.",
+            ],
+          },
+          "Check what price fits your budget with the [[car affordability calculator|/calculators/car-affordability-calculator]].",
+        ],
+      },
+      {
+        id: "cpo",
+        heading: "The middle path: certified pre-owned",
+        body: [
+          "Certified pre-owned (CPO) vehicles are late-model used cars inspected and warrantied under a manufacturer's program. They cost more than ordinary used cars, but manufacturers' finance arms sometimes offer promotional rates on them, narrowing the APR gap with new cars.",
+          {
+            type: "table",
+            caption: "Which option fits",
+            columns: ["If you…", "Consider"],
+            rows: [
+              ["Keep cars 8–10 years and want the full warranty", "New"],
+              ["Want the lowest total cost", "Used, 2–4 years old"],
+              ["Want warranty cover without new-car depreciation", "Certified pre-owned"],
+              ["Change cars every 2–3 years", "Compare with leasing in the [[lease vs buy calculator|/calculators/lease-vs-buy-calculator]]"],
+            ],
+          },
+        ],
+      },
+      {
+        id: "shop-the-loan",
+        heading: "Shop the loan before you shop the car",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Check your credit", text: "Your score band largely determines the APR you will be offered." },
+              { title: "Get preapproved by a bank or credit union", text: "Credit unions frequently post lower auto rates than banks; a preapproval gives you a rate to beat." },
+              { title: "Keep applications within two weeks", text: "Scoring models treat auto-loan inquiries made in a short window as one." },
+              { title: "Negotiate the price, not the payment", text: "A longer term can hide a higher price behind a lower payment." },
+              { title: "Let the dealer try to beat your rate", text: "Then compare APR, term and fees on the contract itself." },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "For older used cars, check the lender's limits first",
+            text: "Many lenders will not finance vehicles above a certain age or mileage, or charge more for them. Confirm before you agree on a car.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is it cheaper to finance a new or used car?", a: "A used car is usually cheaper overall because you borrow less, even though its APR is typically higher. Compare total cost over the years you will own the car." },
+      { q: "Why are used car loan rates higher?", a: "Older vehicles are worth less as collateral and their value is less predictable, so lenders price in more risk." },
+      { q: "What is a good loan term for a car?", a: "Shorter is cheaper. Many advisers suggest no more than 60 months for a new car and 48 for a used one, with payments that fit comfortably in your budget." },
+      { q: "Can I finance a car from a private seller?", a: "Some banks and credit unions offer private-party auto loans, sometimes at a higher rate. Dealer-arranged financing is not available for private sales." },
+      { q: "Is 0% financing really free?", a: "The loan carries no interest, but it normally requires excellent credit and may replace a cash rebate. Compare the rebate plus an outside loan with the 0% offer." },
+      { q: "How much should I put down on a car?", a: "A common guideline is 20% for new and 10% for used, enough to stay ahead of depreciation and reduce interest." },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — Auto loans: shopping for your loan and understanding the contract",
+      "Federal Trade Commission — Financing or leasing a car; Buying a used car from a dealer (Used Car Rule)",
+      "Federal Reserve — G.19 Consumer Credit, terms of credit at commercial banks and finance companies",
+      "Fair Isaac Corporation (FICO) — How rate shopping affects your FICO Scores",
+    ],
+    calculators: ["auto-loan-calculator", "car-affordability-calculator", "lease-vs-buy-calculator"],
+    related: ["car-loan-interest-rates", "how-to-refinance-an-auto-loan", "credit-score-and-borrowing-costs"],
+    terms: ["apr", "credit-score"],
+  },
+  {
+    slug: "how-to-refinance-an-auto-loan",
+    title: "How to Refinance an Auto Loan (and When It Pays)",
+    excerpt:
+      "When refinancing a car loan saves money, the steps and paperwork, and a worked example on a $22,000 balance — including the trap of stretching the term.",
+    category: "Auto loans",
+    keywords: [
+      "how to refinance an auto loan",
+      "refinance car loan",
+      "auto loan refinance",
+      "when to refinance car loan",
+      "is refinancing a car worth it",
+      "auto refinance rates",
+    ],
+    readTime: "8 min",
+    author: "elena-marsh",
+    reviewer: "daniel-okafor",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "Refinancing replaces your car loan with a new one from another lender, ideally at a lower APR.",
+      "On a $22,000 balance with 48 months left, dropping from 11% to 7% saves about $2,006 at the same term.",
+      "Extending the term lowers the payment but gives back part of the saving.",
+      "It pays most when your credit has improved or your original loan came from a dealer mark-up.",
+    ],
+    sections: [
+      {
+        id: "when-it-makes-sense",
+        heading: "When refinancing makes sense",
+        body: [
+          {
+            type: "table",
+            caption: "Refinance or keep the loan?",
+            columns: ["Situation", "Refinance?", "Why"],
+            rows: [
+              ["Your credit score has risen since you bought", "Likely yes", "You may qualify for a lower APR"],
+              ["The dealer arranged your loan", "Worth checking", "Dealer-arranged rates can include a mark-up"],
+              ["Market rates have fallen", "Likely yes", "New loans are cheaper"],
+              ["You need a lower payment", "Maybe", "A longer term cuts the payment but adds interest"],
+              ["Fewer than about 12 months remain", "Usually no", "Little interest is left to save"],
+              ["You owe more than the car is worth", "Difficult", "Most lenders cap the loan-to-value ratio"],
+              ["The car is old or has high mileage", "Check limits", "Lenders set age and mileage maximums"],
+            ],
+          },
+        ],
+      },
+      {
+        id: "the-math",
+        heading: "The math on a $22,000 balance",
+        body: [
+          {
+            type: "example",
+            title: "48 months remaining at 11% APR",
+            rows: [
+              { label: "Keep the loan", value: "$568.60 a month · $5,293 interest left" },
+              { label: "Refinance at 7% for 48 months", value: "$526.82 a month · $3,287 interest" },
+              { label: "Saving at the same term", value: "$41.78 a month · $2,006 total" },
+              { label: "Refinance at 7% for 60 months", value: "$435.63 a month · $4,138 interest" },
+              { label: "Saving with the longer term", value: "$132.97 a month · $1,155 total" },
+            ],
+            text: "Stretching to 60 months frees up more cash each month but costs about $850 more in interest than refinancing at 48 months. Test your own loan in the [[refinancing calculator|/calculators/refinancing-calculator]] and the [[auto loan calculator|/calculators/auto-loan-calculator]].",
+          },
+          {
+            type: "formula",
+            expression: "Net saving = interest remaining on old loan − interest on new loan − fees",
+            legend: [
+              { symbol: "Fees", meaning: "Title transfer, lien recording, and any lender or prepayment fee" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "steps",
+        heading: "How to refinance, step by step",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Get your payoff amount", text: "Ask your current lender for the 10-day payoff figure and check the contract for a prepayment penalty." },
+              { title: "Check the car's value", text: "Lenders compare the loan with the vehicle's value; owing more than it is worth limits your options." },
+              { title: "Check your credit", text: "Correct any report errors before you apply." },
+              { title: "Collect quotes within 14 days", text: "Include a credit union, a bank and an online lender. Many offer prequalification with a soft inquiry." },
+              { title: "Compare APR, term and fees", text: "Choose the lowest total cost at a term no longer than what you have left, if you can afford the payment." },
+              { title: "Submit documents", text: "Typically proof of income, insurance, registration, the VIN and mileage, and the payoff letter." },
+              { title: "Keep paying the old loan", text: "Until the new lender confirms it has been paid off; then verify the lien was transferred." },
+            ],
+          },
+          "See current lenders and their published terms in [[best auto loan rates|/best-loans/auto-loans]].",
+        ],
+      },
+      {
+        id: "costs",
+        heading: "Costs and restrictions to check",
+        body: [
+          {
+            type: "table",
+            caption: "What can reduce the saving",
+            columns: ["Item", "What to know"],
+            rows: [
+              ["Title and lien fees", "Charged by your state's motor vehicle agency; amounts vary by state"],
+              ["Prepayment penalty", "Uncommon, and prohibited in some states; check your contract"],
+              ["Lender fees", "Many refinance lenders charge none; some charge a processing fee"],
+              ["Minimum and maximum balance", "Lenders set a floor and a ceiling for refinance loans"],
+              ["Vehicle age and mileage", "Maximums are common, for example a model-year or odometer limit"],
+              ["Add-on products", "GAP or service contracts from the old loan may be refundable pro rata when it is paid off"],
+            ],
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Ask about a refund on GAP and warranties",
+            text: "If you financed GAP coverage or a service contract in the original loan, paying that loan off early may entitle you to a partial refund. Contact the provider with your payoff confirmation.",
+          },
+        ],
+      },
+      {
+        id: "credit-impact",
+        heading: "Effect on your credit",
+        body: [
+          "Each full application is a hard inquiry, but FICO models count auto-loan inquiries made within a short shopping window as a single inquiry. The new loan also lowers the average age of your accounts slightly. Both effects are small and temporary compared with the benefit of a lower rate and on-time payments.",
+          "If your score is the obstacle, work on it first with [[how to build your credit score|/guides/how-to-build-credit-score]].",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How soon can I refinance a car loan?", a: "As soon as the title and lien from the original purchase have been recorded, which can take a few weeks to a couple of months. Many lenders also want to see a few on-time payments." },
+      { q: "Does refinancing a car hurt your credit?", a: "Slightly and briefly: the application adds a hard inquiry and a new account. Rate shopping within about two weeks is treated as one inquiry by FICO models." },
+      { q: "Is it worth refinancing for 1%?", a: "It depends on the balance and remaining term. On a large balance with several years left it can be; on a small or nearly paid-off loan the saving may not cover the fees." },
+      { q: "Can I refinance with the same lender?", a: "Some lenders do not refinance their own auto loans. Ask, but expect to move to a different lender." },
+      { q: "Can I refinance if I am upside down on the loan?", a: "It is harder. Lenders limit the loan-to-value ratio, so you may need to pay down the balance first." },
+      { q: "Does refinancing restart my loan?", a: "Yes, it is a new loan with a new term. Choosing a term equal to or shorter than what you have left keeps you from paying longer." },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — Should I refinance my auto loan? and auto loan key terms",
+      "Federal Trade Commission — Understanding vehicle financing",
+      "Fair Isaac Corporation (FICO) — Rate shopping and credit inquiries",
+      "Federal Reserve — G.19 Consumer Credit",
+    ],
+    calculators: ["refinancing-calculator", "auto-loan-calculator", "early-payoff-calculator"],
+    related: ["car-loan-interest-rates", "new-vs-used-car-financing", "how-to-build-credit-score"],
+    terms: ["apr", "refinancing"],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);

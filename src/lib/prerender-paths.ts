@@ -5,7 +5,7 @@ import { authors } from "../data/site";
 import { getScenarioPaths } from "../data/scenarios";
 import { states } from "../data/states";
 import { comparisonPages, comparisonPath } from "../data/comparisons";
-import { pagedProducts, productPath } from "../data/product-pages";
+import { institutions, pagedProducts, productKind, productPath } from "../data/product-pages";
 import { guidesPageCount } from "../components/guides-listing";
 
 /** All indexable paths — prerendered at build time (scripts/prerender-static.mjs). */
@@ -24,7 +24,12 @@ export function getPrerenderPaths(): string[] {
     ...states.map((s) => `/calculators/mortgage-calculator/${s.slug}`),
     ...comparisonPages.map(comparisonPath),
     "/how-we-compare",
+    "/best-credit-cards/cards",
+    ...(pagedProducts.some((p) => productKind(p) === "loan") ? ["/best-loans/lenders"] : []),
+    "/best-banks/accounts",
     ...pagedProducts.map(productPath),
+    "/institutions",
+    ...institutions.map((g) => `/institutions/${g.slug}`),
     "/guides",
     ...Array.from({ length: guidesPageCount - 1 }, (_, i) => `/guides/page/${i + 2}`),
     ...guides.map((g) => `/guides/${g.slug}`),
