@@ -3,6 +3,8 @@ import { SCENARIO_SLUGS } from "../scenario-slugs.mjs";
 
 const DOMAIN = "loanwise365.com";
 const LEGAL_DATE = "2026-08-07";
+/** Keep in sync with UPDATED in src/data/comparisons.ts. */
+const COMPARISONS_DATE = "2026-11-19";
 
 /** Read `const UPDATED = "YYYY-MM-DD"` from a data file so sitemap lastmod matches on-page dates. */
 function readUpdated(file) {
@@ -12,6 +14,14 @@ function readUpdated(file) {
 }
 
 const CALC_DATE = readUpdated("src/data/calculators.ts");
+
+/** Calculators with a literal `updated: "YYYY-MM-DD"` override the shared UPDATED date. */
+const calcUpdated = Object.fromEntries(
+  readFileSync("src/data/calculators.ts", "utf8")
+    .split(/\n  \{\n/)
+    .map((block) => [block.match(/slug: "([^"]+-calculator)"/)?.[1], block.match(/updated: "(\d{4}-\d{2}-\d{2})"/)?.[1]])
+    .filter(([slug, date]) => slug && date),
+);
 const GLOSSARY_DATE = readUpdated("src/data/glossary.ts");
 
 /** Per-guide `updated` dates, paired with slugs in file order. */
@@ -34,7 +44,7 @@ function extractSlugs(file, pattern) {
   return [...readFileSync(file, "utf8").matchAll(pattern)].map((m) => m[1]);
 }
 
-const CATEGORY_IDS = ["loans", "mortgage", "auto", "student", "business", "debt", "interest"];
+const CATEGORY_IDS = ["loans", "mortgage", "auto", "student", "business", "debt", "interest", "insurance"];
 
 const calcSlugs = extractSlugs("src/data/calculators.ts", /slug: "([^"]+)"/g);
 const guideSlugs = extractSlugs("src/data/guides.ts", /slug: "([^"]+)"/g);
@@ -45,7 +55,24 @@ const glossarySlugs = [
 /** Keep in sync with GUIDES_PER_PAGE in src/components/guides-listing.tsx. */
 const GUIDES_PER_PAGE = 6;
 const guidePageCount = Math.max(1, Math.ceil(guideSlugs.length / GUIDES_PER_PAGE));
+const stateSlugs = extractSlugs("src/data/states.ts", /slug: "([^"]+)"/g);
+const STATE_DATE = readFileSync("src/data/states.ts", "utf8").match(/updated: "(\d{4}-\d{2}-\d{2})"/)[1];
 const authorSlugs = extractSlugs("src/data/site.ts", /slug: "([^"]+)"/g);
+
+/** Product pages: every product picked in src/data/comparison-picks.ts, routed by type. */
+function productPagePaths() {
+  const picked = new Set(
+    [...readFileSync("src/data/comparison-picks.ts", "utf8").matchAll(/\bp\(\s*"([a-z0-9-]+)"/g)].map((m) => m[1]),
+  );
+  const types = Object.fromEntries(
+    [...readFileSync("src/data/products.generated.ts", "utf8").matchAll(/"id": "([^"]+)",[\s\S]*?"type": "([^"]+)"/g)].map(
+      (m) => [m[1], m[2]],
+    ),
+  );
+  return [...picked]
+    .filter((id) => types[id])
+    .map((id) => (types[id] === "credit-card" ? `/best-credit-cards/cards/${id}` : `/best-banks/accounts/${id}`));
+}
 
 const entries = [
   { path: "/", changefreq: "weekly", priority: "1.0", lastmod: CONTENT_DATE },
@@ -66,8 +93,22 @@ const entries = [
     path: `/calculators/${slug}`,
     changefreq: "monthly",
     priority: "0.8",
-    lastmod: CALC_DATE,
+    lastmod: calcUpdated[slug] ?? CALC_DATE,
   })),
+  ...stateSlugs.map((slug) => ({
+    path: `/calculators/mortgage-calculator/${slug}`,
+    changefreq: "monthly",
+    priority: "0.7",
+    lastmod: STATE_DATE,
+  })),
+  ...[
+    "/best-banks",
+    ...["online-banks", "high-yield-savings-accounts", "checking-accounts", "no-monthly-fee-banks", "online-vs-traditional-banks"].map((s) => `/best-banks/${s}`),
+    "/best-credit-cards",
+    ...["cash-back", "travel", "no-annual-fee", "secured", "first-credit-card"].map((s) => `/best-credit-cards/${s}`),
+  ].map((path) => ({ path, changefreq: "weekly", priority: path.split("/").length === 2 ? "0.9" : "0.85", lastmod: COMPARISONS_DATE })),
+  { path: "/how-we-compare", changefreq: "monthly", priority: "0.4", lastmod: COMPARISONS_DATE },
+  ...productPagePaths().map((path) => ({ path, changefreq: "weekly", priority: "0.7", lastmod: COMPARISONS_DATE })),
   { path: "/guides", changefreq: "weekly", priority: "0.8", lastmod: GUIDES_DATE },
   ...Array.from({ length: guidePageCount - 1 }, (_, i) => ({
     path: `/guides/page/${i + 2}`,

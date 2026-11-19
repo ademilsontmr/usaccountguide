@@ -5,7 +5,7 @@ import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 
 const TITLE = "Privacy Policy | LoanWise365";
 const DESC =
-  "How LoanWise365 collects, uses and protects your information. We do not sell personal data or require accounts to use our calculators.";
+  "How LoanWise365 collects, uses and protects your information, including advertising cookies from Google AdSense and how to opt out.";
 const KEYWORDS = ["privacy policy", "loanwise365 privacy", "data protection", "calculator privacy"];
 
 export const Route = createFileRoute("/privacy")({
@@ -28,7 +28,7 @@ function PrivacyPage() {
     <SiteShell>
       <div className="mx-auto max-w-3xl px-4 py-14">
         <h1 className="text-4xl">Privacy Policy</h1>
-        <p className="mt-3 text-sm text-muted-foreground">Last updated: August 7, 2026</p>
+        <p className="mt-3 text-sm text-muted-foreground">Last updated: November 19, 2026</p>
         <div className="prose-content mt-8">
           <p>
             {site.name} ("we", "us") operates {site.domain}. This policy explains what information we collect when you
@@ -43,13 +43,68 @@ function PrivacyPage() {
           <p>We may collect standard server logs (IP address, browser type, pages visited, timestamps) for security and analytics.</p>
           <h2>Cookies and analytics</h2>
           <p>
-            We use essential cookies required for the site to function. If we enable analytics in future, we will use
-            privacy-respecting tools and update this policy before doing so.
+            We use essential cookies required for the site to function. We measure aggregate traffic with Cloudflare Web
+            Analytics, which does not use cookies or track individual visitors across sites.
+          </p>
+          <h2 id="advertising">Advertising</h2>
+          <p>
+            We show advertising served by Google AdSense to keep our calculators and guides free. Advertising is kept
+            separate from editorial decisions: advertisers do not choose, review or influence our content, rankings or
+            calculator results.
+          </p>
+          <ul>
+            <li>
+              Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website
+              or other websites.
+            </li>
+            <li>
+              Google&apos;s use of advertising cookies enables it and its partners to serve ads to you based on your visits
+              to this site and/or other sites on the Internet.
+            </li>
+            <li>
+              You may opt out of personalised advertising by visiting{" "}
+              <a
+                href="https://adssettings.google.com"
+                rel="noopener noreferrer"
+                target="_blank"
+                className="text-accent-foreground hover:underline"
+              >
+                Google Ads Settings
+              </a>
+              , or opt out of some third-party vendors&apos; use of cookies for personalised advertising at{" "}
+              <a
+                href="https://www.aboutads.info/choices"
+                rel="noopener noreferrer"
+                target="_blank"
+                className="text-accent-foreground hover:underline"
+              >
+                aboutads.info
+              </a>
+              .
+            </li>
+            <li>
+              Learn more in{" "}
+              <a
+                href="https://policies.google.com/technologies/partner-sites"
+                rel="noopener noreferrer"
+                target="_blank"
+                className="text-accent-foreground hover:underline"
+              >
+                how Google uses information from sites that use its services
+              </a>
+              .
+            </li>
+          </ul>
+          <p>
+            Where required by law — for example for visitors in the European Economic Area, the United Kingdom and
+            Switzerland — we ask for your consent before personalised advertising cookies are used, and you can change
+            your choice at any time.
           </p>
           <h2>How we use information</h2>
           <ul>
             <li>Operate, secure and improve the website</li>
             <li>Respond to editorial or support enquiries</li>
+            <li>Show advertising that keeps the site free, as described above</li>
             <li>Comply with legal obligations</li>
           </ul>
           <h2>What we do not do</h2>

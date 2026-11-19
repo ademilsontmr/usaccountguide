@@ -1,15 +1,13 @@
 import { Link } from "@tanstack/react-router";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { formatDate } from "@/components/editorial-byline";
-import { guides } from "@/data/guides";
+import { guidesNewestFirst } from "@/data/guides";
 import { authorBySlug } from "@/data/site";
 
 /** Keep in sync with GUIDES_PER_PAGE in prerender-paths.mjs and scripts/generate-sitemap.mjs. */
 export const GUIDES_PER_PAGE = 6;
 
-export const sortedGuides = [...guides].sort(
-  (a, b) => b.published.localeCompare(a.published) || a.title.localeCompare(b.title),
-);
+export const sortedGuides = guidesNewestFirst;
 
 export const guidesPageCount = Math.max(1, Math.ceil(sortedGuides.length / GUIDES_PER_PAGE));
 

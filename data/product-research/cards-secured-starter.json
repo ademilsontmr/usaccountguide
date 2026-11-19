@@ -1,0 +1,545 @@
+[
+ {
+  "id": "discover-it-secured-cash-back",
+  "institution": "Discover (a Capital One company)",
+  "product": "Discover it Secured Cash Back Credit Card (formerly Discover it Secured)",
+  "type": "credit-card",
+  "category": "secured",
+  "rate": {
+   "kind": "APR",
+   "value": null,
+   "conditions": "Purchase APR not shown on the official page; the 'Rates And Fees Information' section was empty in the fetched page"
+  },
+  "introApr": null,
+  "balanceTransferFee": null,
+  "annualFee": "$0",
+  "monthlyFee": null,
+  "minimumDeposit": "Refundable deposit of $49, $99, or $200 based on creditworthiness; deposits must be at least $20 in whole-dollar increments, paid within 35 days of approval via electronic funds transfer from a bank account (no cash/checks). Maximum credit limit assigned at approval, $1,000 to $3,000 based on creditworthiness.",
+  "foreignTransactionFee": null,
+  "rewards": "5% cash back on everyday purchases at different places each quarter up to the quarterly maximum when you activate; 1% cash back on all other purchases",
+  "welcomeBonus": "Unlimited Cashback Match: dollar-for-dollar match of all cash back earned in the first year (first 365 days), new cardholders only; no purchase minimums",
+  "graduation": "When you establish a positive track record, you earn your deposit back and upgrade to the Discover it Cash Back Credit Card; deposit returned and account unsecured. No review timeline stated.",
+  "creditRequirement": "No credit score required to apply (Discover may use credit scores if available)",
+  "eligibility": "Deposit must be funded from a bank account by electronic funds transfer within 35 days of approval",
+  "reportsToBureaus": "We report your credit standing to the three major credit bureaus",
+  "otherFees": [],
+  "restrictions": [
+   "Deposit cannot be paid in cash, check, or money transfer services",
+   "5% categories require quarterly activation and are capped at a quarterly maximum (amount not stated on page)"
+  ],
+  "highlights": [
+   "$0 annual fee",
+   "Rewards card that earns cash back while building credit",
+   "First-year Cashback Match for new cardholders",
+   "Path to the unsecured Discover it Cash Back card"
+  ],
+  "officialUrl": "https://www.discover.com/credit-cards/secured/",
+  "sourceUrls": [
+   "https://www.discover.com/credit-cards/secured/"
+  ],
+  "asOf": "2026-11-19 (checked)",
+  "confidence": "medium",
+  "gaps": "Still offered but renamed 'Discover it Secured Cash Back' and the page now states 'You are now on a Capital One webpage'; deposit structure now mirrors Capital One ($49/$99/$200). Purchase APR, foreign transaction fee, late fee, cash advance fee and 5% quarterly cap were not shown on the official page fetched. Do not use older 'automatic reviews starting at 7 months' language; it no longer appears."
+ },
+ {
+  "id": "capital-one-platinum-secured",
+  "institution": "Capital One",
+  "product": "Capital One Platinum Secured Credit Card",
+  "type": "credit-card",
+  "category": "secured",
+  "rate": {
+   "kind": "APR",
+   "value": "29.24% variable",
+   "conditions": "Purchase APR as shown on product page"
+  },
+  "introApr": null,
+  "balanceTransferFee": null,
+  "annualFee": "$0",
+  "monthlyFee": null,
+  "minimumDeposit": "$49, $99, or $200 minimum refundable deposit based on creditworthiness for an initial credit line of at least $200; deposits at least $20 in whole-dollar increments. Deposit more (within 35 days of approval and before activation) to raise the initial line, up to $1,000. Funded by electronic funds transfer from a bank account.",
+  "foreignTransactionFee": "None",
+  "rewards": null,
+  "welcomeBonus": null,
+  "graduation": "With responsible use you can earn your deposit back by moving up to an unsecured card; you may earn credit line increases based on payment history and creditworthiness with no additional deposit. Deposit also refunded when you close the account and pay the balance in full.",
+  "creditRequirement": "Rebuilding Credit (Capital One label); no credit score is required to apply",
+  "eligibility": "Deposit due within 35 days of approval; account will not open if deposit is not made in time",
+  "reportsToBureaus": "Card status regularly reported to the three major credit bureaus",
+  "otherFees": [],
+  "restrictions": [
+   "Deposit must be paid via electronic funds transfer; cash and checks not accepted",
+   "Deposit does not cover monthly minimum payments"
+  ],
+  "highlights": [
+   "$0 annual fee",
+   "Deposit as low as $49 for a $200+ line",
+   "No foreign transaction fee",
+   "Reports to all three major bureaus"
+  ],
+  "officialUrl": "https://www.capitalone.com/credit-cards/platinum-secured/",
+  "sourceUrls": [
+   "https://www.capitalone.com/credit-cards/platinum-secured/",
+   "https://www.capitalone.com/credit-cards/compare/"
+  ],
+  "asOf": "2026-11-19 (checked)",
+  "confidence": "high",
+  "gaps": "Late fee, cash advance fee and balance transfer fee amounts not shown on the fetched product page (Rate and fee section rendered empty)."
+ },
+ {
+  "id": "capital-one-quicksilver-secured",
+  "institution": "Capital One",
+  "product": "Capital One Quicksilver Secured Cash Rewards Credit Card",
+  "type": "credit-card",
+  "category": "secured",
+  "rate": {
+   "kind": "APR",
+   "value": "29.24% variable",
+   "conditions": "Purchase APR as shown on product page"
+  },
+  "introApr": null,
+  "balanceTransferFee": null,
+  "annualFee": "$0",
+  "monthlyFee": null,
+  "minimumDeposit": "$200 minimum refundable deposit for an initial credit line of at least $200; deposit more before activation to raise the line up to a maximum assigned at approval ($1,000 to $3,000 based on creditworthiness). No interest paid on the deposit.",
+  "foreignTransactionFee": "None",
+  "rewards": "Unlimited 1.5% cash back on every purchase",
+  "welcomeBonus": null,
+  "graduation": "With responsible use, such as on-time payments, you could earn back your deposit and upgrade to an unsecured Quicksilver card; deposit returned and account unsecured. Deposit also refunded on closing with balance paid in full.",
+  "creditRequirement": "Fair (Capital One label)",
+  "eligibility": "Check eligibility with no credit score impact; deposit can be paid all at once or over time via link in approval email/letter",
+  "reportsToBureaus": "Card status regularly reported to the three major credit bureaus",
+  "otherFees": [
+   "No replacement card fee",
+   "No authorized user fee"
+  ],
+  "restrictions": [
+   "Statement credits cannot be used to meet minimum payments"
+  ],
+  "highlights": [
+   "$0 annual fee",
+   "1.5% cash back on every purchase",
+   "No foreign transaction fee",
+   "Upgrade path to unsecured Quicksilver"
+  ],
+  "officialUrl": "https://www.capitalone.com/credit-cards/quicksilver-secured/",
+  "sourceUrls": [
+   "https://www.capitalone.com/credit-cards/quicksilver-secured/",
+   "https://www.capitalone.com/credit-cards/compare/"
+  ],
+  "asOf": "2026-11-19 (checked)",
+  "confidence": "high",
+  "gaps": "Late fee, cash advance fee and balance transfer fee amounts not shown on the fetched page. Compare page names it 'Quicksilver Secured Rewards'."
+ },
+ {
+  "id": "bank-of-america-customized-cash-rewards-secured",
+  "institution": "Bank of America",
+  "product": "Bank of America Customized Cash Rewards Secured Credit Card",
+  "type": "credit-card",
+  "category": "secured",
+  "rate": {
+   "kind": "APR",
+   "value": "27.49% variable",
+   "conditions": "Standard purchase APR; no introductory APR on secured cards"
+  },
+  "introApr": null,
+  "balanceTransferFee": "5% of each transaction",
+  "annualFee": "$0",
+  "monthlyFee": null,
+  "minimumDeposit": "Minimum $200, maximum $5,000 security deposit; maximum credit limit determined by deposit amount, income and ability to pay",
+  "foreignTransactionFee": null,
+  "rewards": "Choose one 3% category (gas & EV charging, online shopping incl. cable/internet/phone/streaming, dining, travel, drug stores & pharmacies, or home improvement & furnishings), boosted to 6% in the first year; automatic 2% at grocery stores and wholesale clubs; 1% on all other purchases. 6%/3% and 2% apply to the first $2,500 in combined choice-category/grocery/wholesale club purchases each quarter, then 1%.",
+  "welcomeBonus": "None (secured cards not eligible for new account bonus; first-year 6% category bonus applies)",
+  "graduation": "Bank of America periodically reviews the account and you may qualify to have your security deposit returned; not all customers will qualify",
+  "creditRequirement": null,
+  "eligibility": null,
+  "reportsToBureaus": null,
+  "otherFees": [],
+  "restrictions": [
+   "Quarterly $2,500 cap on 6%/3% and 2% combined"
+  ],
+  "highlights": [
+   "$0 annual fee",
+   "Category cash back on a secured card",
+   "Deposit up to $5,000",
+   "Periodic reviews for deposit return"
+  ],
+  "officialUrl": "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/",
+  "sourceUrls": [
+   "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/"
+  ],
+  "asOf": "2026-11-19 (checked)",
+  "confidence": "medium",
+  "gaps": "Fetched page displayed 'This card is unavailable' (ZIP-code panel) and 'this page is temporarily unavailable' notices, so current availability is uncertain. Foreign transaction fee, late/cash advance fees, bureau reporting and eligibility not shown on page (refers to Terms and Conditions, not retrieved)."
+ },
+ {
+  "id": "chime-card-secured",
+  "institution": "Chime (issued by Stride Bank, N.A. or The Bancorp Bank, N.A.)",
+  "product": "Chime Card (Secured Chime Visa Credit Card; formerly Chime Credit Builder Secured Visa)",
+  "type": "credit-card",
+  "category": "secured",
+  "rate": {
+   "kind": "APR",
+   "value": "None (no interest)",
+   "conditions": "Agreement describes it as a Secured Charge Card: balance due in full by the Payment Due Date, no interest rate or minimum payment"
+  },
+  "introApr": null,
+  "balanceTransferFee": null,
+  "annualFee": "$0",
+  "monthlyFee": null,
+  "minimumDeposit": "No minimum security deposit; money moved into the Chime secured deposit account is held as collateral and is the amount you can spend. Initial credit limit is $0 per agreement.",
+  "foreignTransactionFee": "None (per Stride Bank cardholder agreement)",
+  "rewards": "5% cash back for Chime Prime members, 2% for Chime Plus members, on up to $1,500 of eligible secured Chime Visa Credit Card purchases (as stated)",
+  "welcomeBonus": null,
+  "graduation": null,
+  "creditRequirement": "No credit check to apply",
+  "eligibility": "Must open/have a Chime Checking Account in good standing. Rewards tiers require qualifying direct deposits: Prime = $3,000+ in past 34 days; Plus = single $200+ or $400+ cumulative in past 34 days.",
+  "reportsToBureaus": "Chime reports activities, as applicable, to TransUnion, Experian and Equifax; utilization is not reported",
+  "otherFees": [
+   "$2.50 per over-the-counter cash withdrawal and out-of-network ATM withdrawal (no fee at Allpoint ATMs)",
+   "No late fee, but unpaid balance is a default; card paused if statement balance unpaid 24 days after due date"
+  ],
+  "restrictions": [
+   "Requires Chime Checking Account",
+   "Daily cash advance limit lesser of $1,015 or available amount",
+   "Issuer (Stride or Bancorp) shown on back of card"
+  ],
+  "highlights": [
+   "No annual fee or interest",
+   "No credit check",
+   "No minimum deposit",
+   "Reports to all three bureaus"
+  ],
+  "officialUrl": "https://www.chime.com/credit-builder/",
+  "sourceUrls": [
+   "https://www.chime.com/credit-builder/",
+   "https://www.chime.com/policies/stride/chime-card-agreement/"
+  ],
+  "asOf": "Agreement Rev. 02/2026; page checked 2026-11-19",
+  "confidence": "high",
+  "gaps": "Renamed 'Chime Card'. Product page cites issuers as The Bancorp Bank or Stride Bank; only the Stride agreement was read. Cash-back cap period for $1,500 not specified in what was read."
+ },
+ {
+  "id": "opensky-secured-visa",
+  "institution": "OpenSky (Capital Bank, N.A.)",
+  "product": "OpenSky Secured Visa Credit Card",
+  "type": "credit-card",
+  "category": "secured",
+  "rate": {
+   "kind": "APR",
+   "value": null,
+   "conditions": "Not verified from issuer page"
+  },
+  "introApr": null,
+  "balanceTransferFee": null,
+  "annualFee": null,
+  "monthlyFee": null,
+  "minimumDeposit": null,
+  "foreignTransactionFee": null,
+  "rewards": null,
+  "welcomeBonus": null,
+  "graduation": null,
+  "creditRequirement": null,
+  "eligibility": null,
+  "reportsToBureaus": null,
+  "otherFees": [],
+  "restrictions": [],
+  "highlights": [],
+  "officialUrl": "https://apply.openskycc.com/secured-credit-card",
+  "sourceUrls": [],
+  "asOf": "2026-11-19 (attempted)",
+  "confidence": "low",
+  "gaps": "All official OpenSky URLs failed: apply.openskycc.com/secured-credit-card redirects to app.openskycc.com (HTTP 403); app.openskycc.com terms PDF 403; openskycc.com and www.openskycc.com 404. No figures recorded. Third-party sources cite a $35 annual fee, $200-$3,000 deposit and no credit check, but these were NOT verified on the issuer site."
+ },
+ {
+  "id": "us-bank-altitude-go-secured",
+  "institution": "U.S. Bank",
+  "product": "U.S. Bank Altitude Go Secured Visa Card",
+  "type": "credit-card",
+  "category": "secured",
+  "rate": {
+   "kind": "APR",
+   "value": null,
+   "conditions": "Purchase APR not rendered on product page"
+  },
+  "introApr": null,
+  "balanceTransferFee": null,
+  "annualFee": "$0 (FAQ: no annual membership fee)",
+  "monthlyFee": null,
+  "minimumDeposit": "Refundable security deposit of $300 to $5,000; credit limit $300 to $5,000",
+  "foreignTransactionFee": null,
+  "rewards": "4X points on dining, takeout and restaurant delivery on the first $2,000 each quarter; 2X at grocery stores, grocery delivery, gas/EV charging (excluding discount stores, supercenters, wholesale clubs) and streaming services; 1X on all other eligible purchases",
+  "welcomeBonus": null,
+  "graduation": "You may automatically graduate to the U.S. Bank Altitude Go Visa Signature Card; upon graduation the security deposit is returned",
+  "creditRequirement": "Designed for people looking to build or rebuild credit (no score stated)",
+  "eligibility": "U.S. residents only",
+  "reportsToBureaus": "Regularly report your card status to the three major credit bureaus",
+  "otherFees": [],
+  "restrictions": [
+   "4X capped at first $2,000 dining each quarter",
+   "Account must be open and in good standing to earn/redeem rewards"
+  ],
+  "highlights": [
+   "No annual fee",
+   "Up to 4X points on dining",
+   "Automatic graduation path",
+   "Reports to three bureaus"
+  ],
+  "officialUrl": "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
+  "sourceUrls": [
+   "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
+   "https://www.usbank.com/credit-cards/secured-credit-cards.html"
+  ],
+  "asOf": "2026-11-19 (checked)",
+  "confidence": "medium",
+  "gaps": "APR, foreign transaction fee, balance transfer, cash advance and late fees not rendered on page (dynamic values blank). Hub page also mentions a $15 annual streaming credit, not confirmed on product page. Both Altitude Go Secured and Cash+ Secured exist."
+ },
+ {
+  "id": "us-bank-cash-plus-secured",
+  "institution": "U.S. Bank",
+  "product": "U.S. Bank Cash+ Secured Visa Card",
+  "type": "credit-card",
+  "category": "secured",
+  "rate": {
+   "kind": "APR",
+   "value": null,
+   "conditions": "Purchase APR not rendered on product page"
+  },
+  "introApr": null,
+  "balanceTransferFee": null,
+  "annualFee": null,
+  "monthlyFee": null,
+  "minimumDeposit": "Refundable security deposit of $300 to $5,000; deposit becomes credit limit",
+  "foreignTransactionFee": null,
+  "rewards": "5% cash back on first $2,000 in combined eligible purchases each quarter in two categories you choose (then 1%); 5% on prepaid air, hotel and car booked in the Travel Center; 2% on one everyday category (grocery stores/delivery, restaurants, or gas/EV charging); 1% on all other eligible purchases. Categories must be chosen/activated each quarter.",
+  "welcomeBonus": null,
+  "graduation": "You may be able to automatically graduate to the U.S. Bank Cash+ Visa Signature Card; upon graduation the security deposit is returned",
+  "creditRequirement": "Designed for building or rebuilding credit (no score stated)",
+  "eligibility": "U.S. residents only",
+  "reportsToBureaus": "Regularly report your card status to the three major credit bureaus",
+  "otherFees": [],
+  "restrictions": [
+   "Must choose categories each quarter or earn max 1%",
+   "Cash rewards expire 36 months after the billing cycle earned"
+  ],
+  "highlights": [
+   "Up to 5% cash back in chosen categories",
+   "Automatic graduation path",
+   "Reports to three bureaus"
+  ],
+  "officialUrl": "https://www.usbank.com/credit-cards/cash-plus-secured-visa-credit-card.html",
+  "sourceUrls": [
+   "https://www.usbank.com/credit-cards/cash-plus-secured-visa-credit-card.html",
+   "https://www.usbank.com/credit-cards/secured-credit-cards.html"
+  ],
+  "asOf": "2026-11-19 (checked)",
+  "confidence": "medium",
+  "gaps": "Annual fee amount blank on page (FAQ text garbled: 'No.' then '$ annual fee'); APR, foreign transaction, balance transfer, cash advance and late fees not rendered."
+ },
+ {
+  "id": "capital-one-platinum",
+  "institution": "Capital One",
+  "product": "Capital One Platinum Credit Card",
+  "type": "credit-card",
+  "category": "starter",
+  "rate": {
+   "kind": "APR",
+   "value": "29.24% variable",
+   "conditions": "Purchase APR as shown on product page"
+  },
+  "introApr": null,
+  "balanceTransferFee": null,
+  "annualFee": "$0",
+  "monthlyFee": null,
+  "minimumDeposit": null,
+  "foreignTransactionFee": "None",
+  "rewards": null,
+  "welcomeBonus": null,
+  "graduation": "Automatically considered for a higher credit line in as little as 6 months",
+  "creditRequirement": "Fair Credit (Capital One label); no credit score is required to apply",
+  "eligibility": "Check eligibility in as little as 90 seconds with no credit score impact",
+  "reportsToBureaus": null,
+  "otherFees": [],
+  "restrictions": [],
+  "highlights": [
+   "$0 annual fee",
+   "No foreign transaction fee",
+   "Credit line review in as little as 6 months",
+   "No security deposit"
+  ],
+  "officialUrl": "https://www.capitalone.com/credit-cards/platinum/",
+  "sourceUrls": [
+   "https://www.capitalone.com/credit-cards/platinum/",
+   "https://www.capitalone.com/credit-cards/compare/"
+  ],
+  "asOf": "2026-11-19 (checked)",
+  "confidence": "high",
+  "gaps": "Bureau reporting statement, late/cash advance/balance transfer fee amounts not shown on fetched page."
+ },
+ {
+  "id": "capital-one-savor-student",
+  "institution": "Capital One",
+  "product": "Capital One Savor Student Cash Rewards (Savor Rewards for Students)",
+  "type": "credit-card",
+  "category": "student",
+  "rate": {
+   "kind": "APR",
+   "value": "18.74% - 28.74% variable",
+   "conditions": "Based on creditworthiness"
+  },
+  "introApr": null,
+  "balanceTransferFee": "Balance transfer fee applies (amount not stated on page)",
+  "annualFee": "$0",
+  "monthlyFee": null,
+  "minimumDeposit": null,
+  "foreignTransactionFee": "None",
+  "rewards": "Unlimited 3% cash back at grocery stores, on dining, entertainment and popular streaming services; 1% on all other purchases",
+  "welcomeBonus": "One-time $50 cash bonus after spending $100 on purchases within 3 months from account opening",
+  "graduation": null,
+  "creditRequirement": "Fair Credit (Capital One label); no credit score is required to apply",
+  "eligibility": "Student = currently enrolled or admitted and planning to enroll in the next three months",
+  "reportsToBureaus": null,
+  "otherFees": [],
+  "restrictions": [],
+  "highlights": [
+   "$0 annual fee",
+   "3% on dining, grocery, entertainment, streaming",
+   "No foreign transaction fee",
+   "$50 bonus"
+  ],
+  "officialUrl": "https://www.capitalone.com/credit-cards/savor-student/",
+  "sourceUrls": [
+   "https://www.capitalone.com/credit-cards/savor-student/",
+   "https://www.capitalone.com/credit-cards/students/"
+  ],
+  "asOf": "2026-11-19 (checked)",
+  "confidence": "high",
+  "gaps": "Bureau reporting and fee amounts not on page."
+ },
+ {
+  "id": "capital-one-quicksilver-student",
+  "institution": "Capital One",
+  "product": "Capital One Quicksilver Student Cash Rewards (Quicksilver Rewards for Students)",
+  "type": "credit-card",
+  "category": "student",
+  "rate": {
+   "kind": "APR",
+   "value": "18.74% - 28.74% variable",
+   "conditions": "Based on creditworthiness"
+  },
+  "introApr": null,
+  "balanceTransferFee": "Balance transfer fee applies (amount not stated on page)",
+  "annualFee": "$0",
+  "monthlyFee": null,
+  "minimumDeposit": null,
+  "foreignTransactionFee": "None",
+  "rewards": "Unlimited 1.5% cash back on every purchase; rewards don't expire for life of account",
+  "welcomeBonus": "One-time $50 cash bonus after spending $100 on purchases within 3 months from account opening",
+  "graduation": null,
+  "creditRequirement": "Fair Credit (Capital One students page label)",
+  "eligibility": "Student = currently enrolled, or admitted and planning to enroll in the next 3 months, at an accredited higher education institution",
+  "reportsToBureaus": null,
+  "otherFees": [],
+  "restrictions": [
+   "Statement credits cannot be used to meet minimum payments"
+  ],
+  "highlights": [
+   "$0 annual fee",
+   "Flat 1.5% cash back",
+   "No foreign transaction fee",
+   "$50 bonus"
+  ],
+  "officialUrl": "https://www.capitalone.com/credit-cards/quicksilver-student/",
+  "sourceUrls": [
+   "https://www.capitalone.com/credit-cards/quicksilver-student/",
+   "https://www.capitalone.com/credit-cards/students/"
+  ],
+  "asOf": "2026-11-19 (checked)",
+  "confidence": "high",
+  "gaps": "Bureau reporting and fee amounts not on page. Both Savor and Quicksilver student versions exist."
+ },
+ {
+  "id": "discover-it-student-cash-back",
+  "institution": "Discover (a Capital One company)",
+  "product": "Discover it Student Cash Back",
+  "type": "credit-card",
+  "category": "student",
+  "rate": {
+   "kind": "APR",
+   "value": "16.74% - 25.74% variable",
+   "conditions": "After intro period"
+  },
+  "introApr": "0% intro APR for 6 months on purchases",
+  "balanceTransferFee": "No fee at the standard transfer APR (16.74% - 25.74% variable); 5% fee for transfers at a promotional APR Discover may offer",
+  "annualFee": "$0",
+  "monthlyFee": null,
+  "minimumDeposit": null,
+  "foreignTransactionFee": null,
+  "rewards": "5% cash back on everyday purchases at different places each quarter (activation/quarterly max); 1% on all other purchases",
+  "welcomeBonus": "Unlimited Cashback Match: dollar-for-dollar match of all cash back earned in the first year, new cardholders only",
+  "graduation": null,
+  "creditRequirement": "No credit score required to apply (Discover may use scores if available)",
+  "eligibility": "At least 18 and meet income requirements; applicants typically need proof of enrollment",
+  "reportsToBureaus": "Discover reports your credit card account activity to the three major credit bureaus",
+  "otherFees": [
+   "Cash advance APR 28.74% variable",
+   "Cash advance fee: $10 or 5% of each advance, whichever is greater"
+  ],
+  "restrictions": [
+   "Cashback Match may not be available in the future"
+  ],
+  "highlights": [
+   "$0 annual fee",
+   "0% intro APR for 6 months on purchases",
+   "First-year Cashback Match",
+   "No credit score required"
+  ],
+  "officialUrl": "https://www.discover.com/credit-cards/student/",
+  "sourceUrls": [
+   "https://www.discover.com/credit-cards/student/"
+  ],
+  "asOf": "2026-11-19 (checked)",
+  "confidence": "high",
+  "gaps": "Still offered; page now marked as a Capital One webpage. Foreign transaction fee and late fee not stated on fetched page."
+ },
+ {
+  "id": "bank-of-america-customized-cash-rewards-students",
+  "institution": "Bank of America",
+  "product": "Bank of America Customized Cash Rewards Credit Card for Students",
+  "type": "credit-card",
+  "category": "student",
+  "rate": {
+   "kind": "APR",
+   "value": "17.49% - 27.49% variable",
+   "conditions": "Standard APR after intro period"
+  },
+  "introApr": "0% intro APR for first 15 billing cycles on purchases and on balance transfers made within the first 60 days",
+  "balanceTransferFee": "3% intro fee for first 60 days, then 5%",
+  "annualFee": "$0",
+  "monthlyFee": null,
+  "minimumDeposit": null,
+  "foreignTransactionFee": null,
+  "rewards": "6% in chosen category first year (3% after), 2% at grocery stores and wholesale clubs, 1% on other purchases; 6%/3% and 2% on first $2,500 combined each quarter, then 1%",
+  "welcomeBonus": "$200 online cash rewards bonus after at least $1,000 in purchases in the first 90 days",
+  "graduation": null,
+  "creditRequirement": null,
+  "eligibility": "Marketed to students; specific requirements in Terms and Conditions (not retrieved)",
+  "reportsToBureaus": null,
+  "otherFees": [],
+  "restrictions": [
+   "Quarterly $2,500 cap on bonus categories"
+  ],
+  "highlights": [
+   "$0 annual fee",
+   "0% intro APR for 15 billing cycles",
+   "$200 bonus",
+   "Choice of 3% category"
+  ],
+  "officialUrl": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
+  "sourceUrls": [
+   "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
+   "https://www.bankofamerica.com/credit-cards/student-credit-cards/"
+  ],
+  "asOf": "2026-11-19 (checked)",
+  "confidence": "medium",
+  "gaps": "Page showed 'This card is unavailable' and 'temporarily unavailable' notices; availability uncertain. Foreign transaction fee, other fees, credit requirement and bureau reporting not on page. Bank of America Travel Rewards for Students not researched (student hub page listed no specific cards)."
+ }
+]

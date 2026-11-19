@@ -8,6 +8,8 @@ import { site } from "@/data/site";
 
 const nav = [
   { to: "/calculators", label: "Calculators" },
+  { to: "/best-banks", label: "Best Banks" },
+  { to: "/best-credit-cards", label: "Best Credit Cards" },
   { to: "/guides", label: "Guides" },
   { to: "/glossary", label: "Glossary" },
   { to: "/about", label: "About" },
@@ -79,7 +81,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
               <li><Link to="/calculators/loan-calculator" className="hover:text-foreground">Loan Calculator</Link></li>
               <li><Link to="/calculators/mortgage-calculator" className="hover:text-foreground">Mortgage Calculator</Link></li>
-              <li><Link to="/calculators/auto-loan-calculator" className="hover:text-foreground">Auto Loan Calculator</Link></li>
+              <li><Link to="/calculators/auto-loan-calculator" className="hover:text-foreground">Car Loan Calculator</Link></li>
               <li><Link to="/calculators" className="hover:text-foreground">All calculators</Link></li>
             </ul>
             <ul className="mt-4 grid gap-2 text-sm text-muted-foreground">
@@ -97,6 +99,8 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
               <li><Link to="/guides" className="hover:text-foreground">Financial guides</Link></li>
               <li><Link to="/scenarios" className="hover:text-foreground">Payment scenarios</Link></li>
+              <li><Link to="/best-banks/" className="hover:text-foreground">Best banks</Link></li>
+              <li><Link to="/best-credit-cards/" className="hover:text-foreground">Best credit cards</Link></li>
               <li><Link to="/glossary" className="hover:text-foreground">Glossary</Link></li>
               <li><Link to="/authors" className="hover:text-foreground">Our experts</Link></li>
             </ul>
@@ -105,6 +109,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <p className="text-sm font-semibold">Trust</p>
             <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
               <li><Link to="/about" className="hover:text-foreground">About & editorial policy</Link></li>
+              <li><Link to="/how-we-compare/" className="hover:text-foreground">How we compare</Link></li>
               <li><Link to="/contact" className="hover:text-foreground">Contact</Link></li>
               <li><Link to="/privacy" className="hover:text-foreground">Privacy policy</Link></li>
               <li><Link to="/terms" className="hover:text-foreground">Terms of use</Link></li>

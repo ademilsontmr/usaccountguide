@@ -59,7 +59,28 @@ export type CalcKey =
   | "value"
   | "years"
   | "yearsA"
-  | "yearsB";
+  | "yearsB"
+  | "minPercent"
+  | "minFloor"
+  | "promoMonths"
+  | "postRate"
+  | "pmiRate"
+  | "vaUse"
+  | "exempt"
+  | "cash"
+  | "points"
+  | "perPoint"
+  | "holdYears"
+  | "leasePayment"
+  | "leaseMonths"
+  | "dueAtSigning"
+  | "residualPct"
+  | "incomeYears"
+  | "children"
+  | "education"
+  | "finalExpenses"
+  | "savings"
+  | "coverage";
 
 export type CalcValues = Record<CalcKey, number>;
 
@@ -102,7 +123,8 @@ export type CategoryId =
   | "student"
   | "business"
   | "debt"
-  | "interest";
+  | "interest"
+  | "insurance";
 
 export interface Calculator {
   slug: string;
@@ -346,6 +368,36 @@ export const categories: {
       {
         q: "Why is APR higher than the stated rate?",
         a: "APR includes mandatory finance charges spread over the loan term. Origination fees and certain closing costs raise APR above the nominal interest rate.",
+      },
+    ],
+  },
+  {
+    id: "insurance",
+    name: "Insurance & Protection",
+    blurb: "Protect your family and your home loan.",
+    icon: "Shield",
+    title: "Insurance Calculators — Life Insurance Needs & Coverage",
+    description:
+      "Free insurance calculators to estimate how much life insurance your family needs to cover income, the mortgage, debts and education.",
+    keywords: [
+      "insurance calculator",
+      "life insurance calculator",
+      "how much life insurance do I need",
+      "mortgage protection",
+      "coverage calculator",
+    ],
+    intro: [
+      "Borrowing for a home or a car creates obligations that outlive a paycheck. The right amount of life insurance lets your family keep the house and stay on track if your income stops — without paying for far more cover than you need.",
+      "Our calculators use the DIME method — debts, income, mortgage and education — and subtract the savings and coverage you already have, so you can shop for a specific amount instead of a rule of thumb.",
+    ],
+    faqs: [
+      {
+        q: "How do I know how much life insurance to buy?",
+        a: "Add up debts, years of income to replace, your mortgage balance and education costs, then subtract savings and existing coverage. Our [[life insurance calculator|/calculators/life-insurance-calculator]] does this for you.",
+      },
+      {
+        q: "Does a mortgage require life insurance?",
+        a: "No. Lenders require homeowners insurance, not life insurance. Life cover simply lets your family pay off or keep paying the [[mortgage|/calculators/mortgage-calculator]] if you die.",
       },
     ],
   },
@@ -595,13 +647,20 @@ export const calculators: Calculator[] = [
   },
   {
     slug: "auto-loan-calculator",
-    name: "Auto Loan Calculator",
-    h1: "Auto Loan Calculator",
-    tagline: "Car payments with trade-in, deposit, sales tax and fees.",
+    name: "Car Loan Calculator",
+    h1: "Car Loan Calculator (Auto Loan Payment)",
+    tagline: "Monthly car payment with trade-in, down payment, sales tax and interest.",
     description:
-      "Work out your real car payment including sales tax, trade-in value and dealer fees, and see how much interest the financing adds over the life of the loan.",
+      "Free car loan calculator: work out your monthly auto loan payment with sales tax, trade-in and down payment, and see how much interest the financing adds.",
     category: "auto",
-    keywords: ["auto loan calculator", "car payment calculator", "car finance calculator"],
+    keywords: [
+      "car loan calculator",
+      "auto loan calculator",
+      "car payment calculator",
+      "car loan payment calculator",
+      "car loan interest calculator",
+      "car finance calculator",
+    ],
     fields: [
       { id: "price", label: "Vehicle price", type: "currency", min: 3000, max: 250000, step: 500, default: 32000 },
       { id: "down", label: "Cash down payment", type: "currency", min: 0, max: 100000, step: 250, default: 4000 },
@@ -647,8 +706,12 @@ export const calculators: Calculator[] = [
       "Terms beyond 60 months almost guarantee negative equity.",
       "Dealer add-ons are often financed at the loan rate.",
     ],
-    guides: ["how-to-calculate-loan-payment"],
+    guides: ["car-loan-interest-rates", "how-to-calculate-loan-payment"],
     faqs: [
+      {
+        q: "What is a good interest rate for a car loan?",
+        a: "It depends mostly on your credit score, the term and whether the car is new or used. Borrowers with excellent credit get the lowest rates; deep-subprime borrowers can pay several times more. See [[car loan interest rates by credit score|/guides/car-loan-interest-rates]] for how the tiers compare.",
+      },
       {
         q: "How long should a car loan be?",
         a: "Sixty months or less for most buyers. Longer terms reduce the payment but keep you underwater on the vehicle's value for years, which is costly if you sell or crash the car.",
@@ -821,7 +884,7 @@ export const calculators: Calculator[] = [
     description:
       "See how long it takes to clear a credit card or loan balance at your chosen payment, how much interest you pay, and what overpaying saves.",
     category: "debt",
-    keywords: ["debt payoff calculator", "credit card payoff calculator"],
+    keywords: ["debt payoff calculator", "loan payoff calculator", "how long to pay off debt"],
     fields: [
       { id: "balance", label: "Current balance", type: "currency", min: 100, max: 200000, step: 100, default: 9500 },
       { id: "rate", label: "Interest rate (APR)", type: "percent", min: 0, max: 40, step: 0.1, default: 22.9 },
@@ -899,11 +962,279 @@ export const calculators: Calculator[] = [
         a: "Hold a small emergency buffer, then attack any debt priced above what savings earn. Clearing a 23% APR balance beats almost any investment on a risk-adjusted basis.",
       },
     ],
-    related: ["debt-consolidation-calculator", "debt-to-income-calculator", "early-payoff-calculator", "extra-payment-calculator"],
-    guides: ["debt-snowball-vs-avalanche"],
+    related: ["credit-card-payoff-calculator", "debt-consolidation-calculator", "debt-to-income-calculator", "early-payoff-calculator"],
+    guides: ["debt-snowball-vs-avalanche", "credit-card-interest-explained"],
     updated: UPDATED,
     featured: true,
     trending: true,
+  },
+  {
+    slug: "credit-card-payoff-calculator",
+    name: "Credit Card Payoff Calculator",
+    h1: "Credit Card Payoff Calculator",
+    tagline: "Minimum payments vs a fixed payment — time to debt-free and interest saved.",
+    description:
+      "See how long it takes to pay off a credit card on minimum payments versus a fixed monthly payment, how much interest each costs and how much you save.",
+    category: "debt",
+    keywords: [
+      "credit card payoff calculator",
+      "credit card minimum payment calculator",
+      "credit card interest calculator",
+      "pay off credit card calculator",
+      "how long to pay off credit card",
+    ],
+    fields: [
+      { id: "balance", label: "Card balance", type: "currency", min: 100, max: 100000, step: 100, default: 6000 },
+      { id: "rate", label: "Card APR", type: "percent", min: 0, max: 40, step: 0.1, default: 24 },
+      { id: "payment", label: "Your fixed monthly payment", type: "currency", min: 25, max: 10000, step: 25, default: 250 },
+      {
+        id: "minPercent",
+        label: "Minimum payment (% of balance + interest)",
+        type: "percent",
+        min: 0.5,
+        max: 5,
+        step: 0.5,
+        default: 1,
+        help: "Many issuers use 1% of the balance plus that month's interest. Check your statement.",
+      },
+      { id: "minFloor", label: "Minimum payment floor", type: "currency", min: 0, max: 200, step: 5, default: 35 },
+    ],
+    compute: (v) => {
+      const r = v.rate / 100 / 12;
+      const firstInterest = v.balance * r;
+      const firstMinimum = Math.max(firstInterest + (v.balance * v.minPercent) / 100, v.minFloor);
+
+      // Minimum-payment path: the payment shrinks as the balance falls.
+      let minBal = v.balance;
+      let minMonths = 0;
+      let minInterest = 0;
+      while (minBal > 0.005 && minMonths < 1200) {
+        const interest = minBal * r;
+        const pay = Math.min(Math.max(interest + (minBal * v.minPercent) / 100, v.minFloor), minBal + interest);
+        if (pay <= interest) break;
+        minBal = minBal + interest - pay;
+        minInterest += interest;
+        minMonths++;
+      }
+      const minClears = minBal <= 0.005;
+      const fmtTime = (m: number) => `${Math.floor(m / 12)}y ${m % 12}m`;
+
+      if (v.payment <= firstInterest) {
+        return {
+          metrics: [
+            { label: "Debt-free in", value: "Never", emphasis: true },
+            { label: "Monthly interest charge", value: currency2(firstInterest) },
+            { label: "Payment shortfall", value: currency2(firstInterest - v.payment) },
+          ],
+          note: "Your payment does not cover the monthly interest, so the balance will grow. Pay more than the interest charge to make progress.",
+        };
+      }
+
+      const schedule: AmortRow[] = [];
+      let bal = v.balance;
+      let i = 0;
+      while (bal > 0.005 && i < 1200) {
+        i++;
+        const interest = bal * r;
+        const pay = Math.min(v.payment, bal + interest);
+        bal = bal + interest - pay;
+        schedule.push({ period: i, payment: pay, principal: pay - interest, interest, balance: Math.max(bal, 0) });
+      }
+      const t = totals(schedule);
+
+      return {
+        metrics: [
+          { label: "Debt-free in (fixed payment)", value: fmtTime(i), emphasis: true },
+          { label: "Interest with fixed payment", value: currency(t.interest) },
+          {
+            label: "Minimum payments only",
+            value: minClears ? fmtTime(minMonths) : "Never",
+            hint: `First minimum payment: ${currency2(firstMinimum)}`,
+          },
+          { label: "Interest on minimums only", value: minClears ? currency(minInterest) : "—" },
+          {
+            label: "Interest saved vs minimums",
+            value: minClears ? currency(Math.max(minInterest - t.interest, 0)) : "—",
+          },
+        ],
+        schedule,
+        breakdown: [
+          { name: "Balance", value: Math.round(v.balance) },
+          { name: "Interest", value: Math.round(t.interest) },
+        ],
+        ...(v.payment < firstMinimum
+          ? {
+              note: `Your fixed payment is below this month's estimated minimum of ${currency2(firstMinimum)}. Card issuers require at least the minimum.`,
+            }
+          : {}),
+      };
+    },
+    formula: "Interest = balance × APR ÷ 12;  minimum = max(interest + p% × balance, floor)",
+    formulaNote:
+      "Issuers actually charge interest daily on the average daily balance, so real statements differ by a few dollars. The minimum shrinks as the balance falls, which is why paying only the [[minimum payment|/glossary/minimum-payment]] stretches payoff over many years.",
+    howItWorks: [
+      "Each month interest is added to the balance, then your payment is applied.",
+      "A minimum payment falls as the balance falls, so progress slows the longer you pay it.",
+      "A fixed payment stays the same, so more of it goes to principal every month.",
+      "Paying the full statement balance by the due date keeps your [[grace period|/glossary/grace-period]] and avoids interest on new purchases.",
+    ],
+    example:
+      "A $6,000 balance at 24% APR paid at the minimum (1% of the balance plus interest, at least $35) takes about 18 years 3 months and costs roughly $10,442 in interest. A fixed $250 a month clears it in 2 years 10 months with about $2,256 of interest — saving roughly $8,186.",
+    pros: [
+      "Shows the real cost of minimum payments next to a concrete plan.",
+      "A fixed payment gives you a firm debt-free date.",
+      "Lower balances reduce [[credit utilization|/glossary/credit-utilization]], which helps your credit score.",
+    ],
+    cons: [
+      "Assumes no new purchases on the card during payoff.",
+      "Variable APRs can rise, lengthening the timeline.",
+      "Minimum-payment rules vary by issuer; check your card agreement.",
+    ],
+    faqs: [
+      {
+        q: "How long does it take to pay off a credit card with minimum payments?",
+        a: "Often well over a decade. In our example, $6,000 at 24% takes about 18 years and costs more in interest than the original balance. Your statement's minimum payment warning shows your card's own estimate.",
+      },
+      {
+        q: "How is credit card interest calculated?",
+        a: "Most issuers divide the APR by 365 to get a daily rate and apply it to your average daily balance over the billing cycle. Our guide on [[how credit card interest works|/guides/credit-card-interest-explained]] walks through an example.",
+      },
+      {
+        q: "Is it better to pay off one card at a time?",
+        a: "Pay the minimum on every card and put extra money on one target — the highest APR (avalanche) to save the most, or the smallest balance (snowball) for quicker wins. See [[debt snowball vs avalanche|/guides/debt-snowball-vs-avalanche]].",
+      },
+      {
+        q: "Would a balance transfer help?",
+        a: "If you qualify for a 0% promotional APR and can clear most of the balance during the promo period, usually yes. Compare the fee and timeline in our [[balance transfer calculator|/calculators/balance-transfer-calculator]].",
+      },
+    ],
+    related: ["balance-transfer-calculator", "debt-payoff-calculator", "debt-consolidation-calculator", "apr-calculator"],
+    guides: ["credit-card-interest-explained", "debt-snowball-vs-avalanche"],
+    updated: "2026-11-19",
+    trending: true,
+  },
+  {
+    slug: "balance-transfer-calculator",
+    name: "Balance Transfer Calculator",
+    h1: "Balance Transfer Calculator",
+    tagline: "Is a 0% balance transfer worth the fee? Compare the cost side by side.",
+    description:
+      "Compare keeping your credit card balance with moving it to a 0% balance transfer card: transfer fee, interest after the promo ends, payoff time and net savings.",
+    category: "debt",
+    keywords: [
+      "balance transfer calculator",
+      "credit card balance transfer calculator",
+      "0% balance transfer calculator",
+      "is a balance transfer worth it",
+      "balance transfer savings",
+    ],
+    fields: [
+      { id: "balance", label: "Balance to transfer", type: "currency", min: 500, max: 100000, step: 100, default: 8000 },
+      { id: "rate", label: "Current card APR", type: "percent", min: 0, max: 40, step: 0.1, default: 23 },
+      { id: "fee", label: "Balance transfer fee", type: "percent", min: 0, max: 6, step: 0.5, default: 3 },
+      { id: "promoMonths", label: "0% promo period", type: "months", min: 0, max: 24, step: 1, default: 18 },
+      { id: "postRate", label: "APR after promo ends", type: "percent", min: 0, max: 40, step: 0.1, default: 24 },
+      { id: "payment", label: "Monthly payment", type: "currency", min: 25, max: 10000, step: 25, default: 400 },
+    ],
+    compute: (v) => {
+      const simulate = (start: number, promo: number, apr: number) => {
+        const rows: AmortRow[] = [];
+        let bal = start;
+        let interestTotal = 0;
+        let month = 0;
+        let leftAtPromoEnd = promo === 0 ? start : 0;
+        while (bal > 0.005 && month < 600) {
+          const r = month < promo ? 0 : apr / 100 / 12;
+          const interest = bal * r;
+          const pay = Math.min(v.payment, bal + interest);
+          if (pay <= interest) return { rows, interestTotal, months: Infinity, leftAtPromoEnd };
+          bal = bal + interest - pay;
+          interestTotal += interest;
+          month++;
+          rows.push({ period: month, payment: pay, principal: pay - interest, interest, balance: Math.max(bal, 0) });
+          if (month === promo) leftAtPromoEnd = Math.max(bal, 0);
+        }
+        return { rows, interestTotal, months: month, leftAtPromoEnd };
+      };
+
+      const fee = (v.balance * v.fee) / 100;
+      const transferred = v.balance + fee;
+      const stay = simulate(v.balance, 0, v.rate);
+      const move = simulate(transferred, v.promoMonths, v.postRate);
+      const fmtTime = (m: number) => (Number.isFinite(m) ? `${Math.floor(m / 12)}y ${m % 12}m` : "Never");
+      const transferCost = fee + move.interestTotal;
+      const savings = stay.interestTotal - transferCost;
+      const clearInPromo = v.promoMonths > 0 ? transferred / v.promoMonths : 0;
+
+      return {
+        metrics: [
+          {
+            label: Number.isFinite(stay.months) && Number.isFinite(move.months) ? (savings >= 0 ? "Net savings from transferring" : "Extra cost of transferring") : "Net savings",
+            value: Number.isFinite(stay.months) && Number.isFinite(move.months) ? currency(Math.abs(savings)) : "—",
+            emphasis: true,
+          },
+          { label: "Transfer fee", value: currency(fee) },
+          { label: "Interest if you keep the card", value: Number.isFinite(stay.months) ? currency(stay.interestTotal) : "Never paid off", hint: `Debt-free in ${fmtTime(stay.months)}` },
+          { label: "Interest after transferring", value: Number.isFinite(move.months) ? currency(move.interestTotal) : "Never paid off", hint: `Debt-free in ${fmtTime(move.months)}` },
+          {
+            label: "Payment to clear it within the promo",
+            value: v.promoMonths > 0 ? currency2(clearInPromo) : "—",
+            ...(v.promoMonths > 0 ? { hint: `Balance left when the promo ends: ${currency(move.leftAtPromoEnd)}` } : {}),
+          },
+        ],
+        schedule: move.rows,
+        breakdown: [
+          { name: "Balance", value: Math.round(v.balance) },
+          { name: "Transfer fee", value: Math.round(fee) },
+          { name: "Interest", value: Math.round(move.interestTotal) },
+        ],
+        ...(!Number.isFinite(move.months) || !Number.isFinite(stay.months)
+          ? { note: "At this payment the balance never clears once interest applies. Increase the monthly payment." }
+          : {}),
+      };
+    },
+    formula: "Transferred = balance × (1 + fee%);  0% interest for the promo months, then APR ÷ 12 per month",
+    formulaNote:
+      "The fee is added to the new balance on day one. Interest only starts when the promotional period ends, so the key question is how much is left by then. The schedule shows the balance-transfer path month by month.",
+    howItWorks: [
+      "The transfer fee (typically 3–5%) is added to the balance immediately.",
+      "No interest accrues during the 0% promo period, so the whole payment reduces the balance.",
+      "Whatever is left when the promo ends is charged the card's regular APR.",
+      "New purchases on the transfer card may not get the 0% rate — keep it for the transferred balance only.",
+    ],
+    example:
+      "Moving $8,000 from a 23% card to an 18-month 0% offer with a 3% fee costs $240 up front. Paying $400 a month clears it in 21 months with about $40 of interest after the promo, versus about $2,186 of interest staying put — a net saving of roughly $1,907. Paying $457.78 a month would clear it before the promo ends.",
+    pros: [
+      "Can eliminate interest for 12–21 months on high-APR debt.",
+      "Every dollar of payment goes to principal during the promo.",
+      "Combining balances simplifies repayment to one card.",
+    ],
+    cons: [
+      "The 3–5% [[balance transfer|/glossary/balance-transfer]] fee is paid even if you clear the debt early.",
+      "Remaining balances revert to a high APR when the promo ends.",
+      "Requires good credit to qualify, and a new card adds a [[hard inquiry|/glossary/hard-inquiry]].",
+    ],
+    faqs: [
+      {
+        q: "Is a balance transfer worth it?",
+        a: "Usually, if your current APR is high and you can repay most of the balance during the 0% period. In our example the 3% fee costs $240 but saves about $2,146 of interest.",
+      },
+      {
+        q: "How much should I pay each month on a balance transfer?",
+        a: "Divide the transferred balance (including the fee) by the promo months. $8,240 over 18 months is $457.78 a month to finish before interest starts.",
+      },
+      {
+        q: "Does a balance transfer hurt your credit score?",
+        a: "Applying for a new card causes a hard inquiry and lowers your average account age slightly. Lower overall [[credit utilization|/glossary/credit-utilization]] as you pay down the balance usually more than offsets it over time.",
+      },
+      {
+        q: "Balance transfer or personal loan?",
+        a: "A transfer is cheaper if you can clear the debt within the promo period. A fixed-rate personal loan suits larger balances that need several years — compare in our [[debt consolidation guide|/guides/debt-consolidation-loan-guide]].",
+      },
+    ],
+    related: ["credit-card-payoff-calculator", "debt-consolidation-calculator", "debt-payoff-calculator", "apr-calculator"],
+    guides: ["credit-card-interest-explained", "debt-consolidation-loan-guide"],
+    updated: "2026-11-19",
   },
   {
     slug: "debt-consolidation-calculator",
@@ -1806,6 +2137,884 @@ export const calculators: Calculator[] = [
     ],
     related: ["mortgage-calculator", "refinancing-calculator", "affordability-calculator", "debt-consolidation-calculator"],
     updated: UPDATED,
+  },
+  {
+    slug: "amortization-calculator",
+    name: "Amortization Calculator",
+    h1: "Amortization Calculator & Schedule",
+    tagline: "Full month-by-month amortization schedule with yearly totals and CSV export.",
+    description:
+      "Free amortization calculator: build a full amortization schedule for any fixed-rate loan or mortgage, with principal vs interest each month and CSV export.",
+    category: "loans",
+    keywords: [
+      "amortization calculator",
+      "amortization schedule",
+      "loan amortization calculator",
+      "mortgage amortization calculator",
+      "amortization schedule with extra payments",
+    ],
+    fields: [
+      { id: "amount", label: "Loan amount", type: "currency", min: 1000, max: 3000000, step: 1000, default: 250000 },
+      { id: "rate", label: "Interest rate", type: "percent", min: 0, max: 30, step: 0.05, default: 6.5 },
+      { id: "years", label: "Term", type: "years", min: 1, max: 40, step: 1, default: 30 },
+      { id: "extra", label: "Extra monthly principal", type: "currency", min: 0, max: 10000, step: 25, default: 0 },
+    ],
+    compute: (v) => {
+      const months = v.years * 12;
+      const schedule = buildSchedule(v.amount, v.rate, months, v.extra);
+      const base = v.extra > 0 ? buildSchedule(v.amount, v.rate, months) : schedule;
+      const t = totals(schedule);
+      const tb = totals(base);
+      const firstYear = schedule.slice(0, 12);
+      const crossover = schedule.findIndex((r) => r.principal > r.interest) + 1;
+      const pay = monthlyPayment(v.amount, v.rate, months) + v.extra;
+      return {
+        metrics: [
+          { label: "Monthly payment", value: currency2(pay), emphasis: true },
+          { label: "Total interest", value: currency(t.interest) },
+          {
+            label: "Payoff time",
+            value: `${Math.floor(schedule.length / 12)}y ${schedule.length % 12}m`,
+            ...(v.extra > 0 ? { hint: `${months - schedule.length} months sooner than scheduled` } : {}),
+          },
+          {
+            label: "First-year interest vs principal",
+            value: `${currency(totals(firstYear).interest)} / ${currency(totals(firstYear).principal)}`,
+          },
+          {
+            label: "Principal exceeds interest from",
+            value: crossover > 0 ? `Payment ${crossover}` : "—",
+          },
+          ...(v.extra > 0 ? [{ label: "Interest saved by extra payments", value: currency(tb.interest - t.interest) }] : []),
+        ],
+        schedule,
+        breakdown: [
+          { name: "Principal", value: Math.round(v.amount) },
+          { name: "Interest", value: Math.round(t.interest) },
+        ],
+      };
+    },
+    formula: "M = P·r / (1 − (1 + r)^−n);  interestₖ = balanceₖ₋₁ × r;  principalₖ = M − interestₖ",
+    formulaNote:
+      "Each row of the schedule charges one month of interest on the previous balance; the rest of the payment reduces [[principal|/glossary/principal]]. Extra principal is applied in full every month.",
+    howItWorks: [
+      "The payment is fixed, but its split changes every month as the balance falls.",
+      "Early payments are mostly interest; the crossover point is when principal overtakes interest.",
+      "Extra principal payments skip the end of the schedule, which is where the savings come from.",
+      "Use the Schedule tab or export to CSV for the full month-by-month [[amortization|/glossary/amortization]] table.",
+    ],
+    example:
+      "A $250,000 loan at 6.5% over 30 years costs $1,580.17 a month. In year one you pay $16,167.73 of interest and only $2,794.31 of principal; principal does not exceed interest until payment 233. Total interest over the full term is $318,861.",
+    pros: [
+      "Shows exactly how much of every payment builds equity.",
+      "Reveals the effect of extra payments month by month.",
+      "Exportable schedule for budgeting or tax records.",
+    ],
+    cons: [
+      "Assumes a fixed rate; adjustable-rate loans re-amortize when the rate changes.",
+      "Excludes taxes, insurance and escrow.",
+      "Lenders may round each payment slightly differently.",
+    ],
+    faqs: [
+      {
+        q: "What is an amortization schedule?",
+        a: "A table showing every payment over the life of a loan, split into interest and principal, with the remaining balance after each payment.",
+      },
+      {
+        q: "Why is most of my early payment interest?",
+        a: "Interest is charged on the outstanding balance, which is largest at the start. Read [[how loan interest works|/guides/how-loan-interest-works]] for the full explanation.",
+      },
+      {
+        q: "How do extra payments change the schedule?",
+        a: "Extra principal lowers the balance immediately, so every later interest charge is smaller and the loan ends sooner. See [[how extra mortgage payments shorten your loan|/guides/extra-mortgage-payments-savings]].",
+      },
+    ],
+    related: ["loan-calculator", "mortgage-calculator", "extra-payment-calculator", "early-payoff-calculator"],
+    guides: ["how-to-calculate-loan-payment", "how-loan-interest-works"],
+    updated: "2026-11-19",
+    trending: true,
+  },
+  {
+    slug: "pmi-calculator",
+    name: "PMI Calculator",
+    h1: "PMI Calculator: Cost and When It Ends",
+    tagline: "Monthly private mortgage insurance and the month it can be removed.",
+    description:
+      "Free PMI calculator: estimate private mortgage insurance on a conventional loan, the month you reach 80% and 78% loan-to-value, and your total PMI cost.",
+    category: "mortgage",
+    keywords: [
+      "PMI calculator",
+      "private mortgage insurance calculator",
+      "how to remove PMI",
+      "when does PMI go away",
+      "PMI cost",
+    ],
+    fields: [
+      { id: "price", label: "Home price", type: "currency", min: 50000, max: 3000000, step: 5000, default: 400000 },
+      { id: "down", label: "Down payment", type: "percent", min: 3, max: 19.5, step: 0.5, default: 10 },
+      { id: "rate", label: "Interest rate", type: "percent", min: 1, max: 15, step: 0.05, default: 6.75 },
+      { id: "years", label: "Term", type: "years", min: 10, max: 30, step: 5, default: 30 },
+      {
+        id: "pmiRate",
+        label: "PMI rate (yearly)",
+        type: "percent",
+        min: 0.1,
+        max: 2,
+        step: 0.05,
+        default: 0.5,
+        help: "Quoted by your lender; depends mainly on credit score and down payment.",
+      },
+      { id: "extra", label: "Extra monthly principal", type: "currency", min: 0, max: 5000, step: 25, default: 0 },
+    ],
+    compute: (v) => {
+      const loan = v.price * (1 - v.down / 100);
+      const months = v.years * 12;
+      const schedule = buildSchedule(loan, v.rate, months, v.extra);
+      const scheduled = buildSchedule(loan, v.rate, months);
+      const pmiMonthly = (loan * v.pmiRate) / 100 / 12;
+      const reach = (rows: AmortRow[], ltv: number) => rows.findIndex((r) => r.balance <= v.price * ltv) + 1;
+      const request80 = reach(schedule, 0.8);
+      const auto78 = reach(scheduled, 0.78);
+      const fmt = (m: number) => `${Math.floor(m / 12)}y ${m % 12}m`;
+      const pi = monthlyPayment(loan, v.rate, months);
+      return {
+        metrics: [
+          { label: "Monthly PMI", value: currency2(pmiMonthly), emphasis: true, hint: `${percent((loan / v.price) * 100, 1)} starting loan-to-value` },
+          { label: "Payment with PMI", value: currency2(pi + v.extra + pmiMonthly), hint: "Principal, interest and PMI — taxes and insurance excluded" },
+          { label: "Request removal at 80% LTV", value: request80 > 0 ? `Month ${request80} (${fmt(request80)})` : "—" },
+          { label: "Automatic removal at 78% LTV", value: auto78 > 0 ? `Month ${auto78} (${fmt(auto78)})` : "—", hint: "Based on the original amortization schedule" },
+          { label: "PMI paid until 80% request", value: request80 > 0 ? currency(pmiMonthly * request80) : "—" },
+          { label: "PMI paid until automatic removal", value: auto78 > 0 ? currency(pmiMonthly * auto78) : "—" },
+        ],
+        schedule,
+        breakdown: [
+          { name: "Principal & interest", value: Math.round(pi + v.extra) },
+          { name: "PMI", value: Math.round(pmiMonthly) },
+        ],
+        note: "Uses the original home value. Under the Homeowners Protection Act you can ask to cancel PMI at 80% of the original value if you are current and meet lender conditions; it ends automatically at 78% on schedule. A new appraisal after appreciation may let you remove it sooner.",
+      };
+    },
+    formula: "Monthly PMI = loan × PMI rate ÷ 12;  remove at balance ≤ 80% (request) or 78% (automatic) of original value",
+    formulaNote:
+      "PMI applies to conventional loans with less than 20% down. The 78% automatic termination follows the original amortization schedule, so extra payments only bring forward the 80% request date.",
+    howItWorks: [
+      "[[PMI|/glossary/pmi]] protects the lender, not you, when your [[down payment|/glossary/down-payment]] is under 20%.",
+      "Annual PMI rates typically fall between about 0.3% and 1.5% of the loan, depending on credit score and [[loan-to-value|/glossary/loan-to-value]].",
+      "Extra principal reaches the 80% threshold sooner, so you can request removal earlier.",
+      "PMI rules here apply to conventional loans; FHA loans use mortgage insurance premiums with different rules.",
+    ],
+    example:
+      "A $400,000 home with 10% down borrows $360,000. At 6.75% for 30 years and a 0.5% PMI rate, PMI costs $150 a month. The balance reaches 80% of the original value in month 98 and 78% in month 112 — about $14,700 of PMI before a request, or $16,800 until it ends automatically. Paying $200 a month extra moves the 80% date to month 66.",
+    pros: [
+      "Lets you buy with as little as 3–5% down instead of waiting to save 20%.",
+      "Temporary: it ends once you build enough equity.",
+      "Often cheaper over time than FHA mortgage insurance for strong-credit borrowers.",
+    ],
+    cons: [
+      "Pure cost to you — it protects the lender.",
+      "Removal on request needs a good payment history and may need an appraisal.",
+      "Higher rates for lower credit scores and smaller down payments.",
+    ],
+    faqs: [
+      {
+        q: "When does PMI go away?",
+        a: "You can request cancellation once your balance is scheduled to reach 80% of the home's original value, and it ends automatically at 78% if you are current on payments.",
+      },
+      {
+        q: "How much is PMI per month?",
+        a: "Typically about 0.3%–1.5% of the loan per year. On a $360,000 loan at 0.5%, that is $150 a month.",
+      },
+      {
+        q: "Can I remove PMI if my home value goes up?",
+        a: "Often yes. Many lenders allow removal based on a new appraisal once you reach 75–80% loan-to-value, usually after a minimum seasoning period. Ask your loan servicer for its rules.",
+      },
+      {
+        q: "Is PMI worth it?",
+        a: "It can be, if waiting to save 20% means missing out on years of equity or paying more rent. Compare total PMI against those costs and read our [[first-time buyer guide|/guides/first-time-buyer-mortgage-guide]].",
+      },
+    ],
+    related: ["mortgage-calculator", "affordability-calculator", "fha-loan-calculator", "extra-payment-calculator"],
+    guides: ["first-time-buyer-mortgage-guide", "how-much-house-can-i-afford"],
+    updated: "2026-11-19",
+    trending: true,
+  },
+  {
+    slug: "fha-loan-calculator",
+    name: "FHA Loan Calculator",
+    h1: "FHA Loan Calculator with MIP",
+    tagline: "FHA payment including upfront and annual mortgage insurance premiums.",
+    description:
+      "Free FHA loan calculator: estimate your FHA payment with the 1.75% upfront MIP, annual MIP, property tax and insurance, and see how long MIP lasts.",
+    category: "mortgage",
+    keywords: ["FHA loan calculator", "FHA mortgage calculator", "FHA MIP calculator", "FHA payment calculator", "FHA mortgage insurance"],
+    fields: [
+      { id: "price", label: "Home price", type: "currency", min: 50000, max: 1500000, step: 5000, default: 350000 },
+      { id: "down", label: "Down payment", type: "percent", min: 3.5, max: 30, step: 0.5, default: 3.5 },
+      { id: "rate", label: "Interest rate", type: "percent", min: 1, max: 15, step: 0.05, default: 6.5 },
+      { id: "years", label: "Term", type: "years", min: 15, max: 30, step: 15, default: 30 },
+      { id: "tax", label: "Property tax (yearly)", type: "percent", min: 0, max: 5, step: 0.05, default: 1.1 },
+      { id: "insurance", label: "Home insurance (yearly)", type: "currency", min: 0, max: 12000, step: 100, default: 1600 },
+    ],
+    compute: (v) => {
+      const base = v.price * (1 - v.down / 100);
+      const ltv = (base / v.price) * 100;
+      const upfront = base * 0.0175;
+      const loan = base + upfront;
+      const months = v.years * 12;
+      const longTerm = v.years > 15;
+      const annualRate = longTerm ? (ltv > 95 ? 0.55 : 0.5) : ltv > 90 ? 0.4 : 0.15;
+      const mip = (base * annualRate) / 100 / 12;
+      const pi = monthlyPayment(loan, v.rate, months);
+      const taxM = (v.price * v.tax) / 100 / 12;
+      const insM = v.insurance / 12;
+      const schedule = buildSchedule(loan, v.rate, months);
+      return {
+        metrics: [
+          { label: "Total monthly payment", value: currency2(pi + mip + taxM + insM), emphasis: true },
+          { label: "Principal & interest", value: currency2(pi), hint: `Loan ${currency(loan)} incl. upfront MIP` },
+          { label: "Monthly MIP", value: currency2(mip), hint: `${annualRate.toFixed(2)}% annual MIP` },
+          { label: "Upfront MIP (financed)", value: currency(upfront) },
+          { label: "MIP lasts", value: ltv > 90 ? "Life of the loan" : "11 years" },
+          { label: "Taxes + insurance", value: currency2(taxM + insM) },
+        ],
+        schedule,
+        breakdown: [
+          { name: "Principal & interest", value: Math.round(pi) },
+          { name: "MIP", value: Math.round(mip) },
+          { name: "Property tax", value: Math.round(taxM) },
+          { name: "Insurance", value: Math.round(insM) },
+        ],
+        note: "Annual MIP rates shown apply to base loans up to $726,200 under the FHA premium schedule in effect since March 2023. MIP is estimated on the starting balance; your servicer recalculates it yearly on the declining balance.",
+      };
+    },
+    formula: "Loan = base loan × 1.0175;  monthly MIP = base loan × annual MIP rate ÷ 12",
+    formulaNote:
+      "The 1.75% upfront premium is usually financed into the loan. For terms over 15 years, annual MIP is 0.55% with less than 5% down and 0.50% with 5% or more; with 10% or more down, MIP ends after 11 years instead of lasting the life of the loan.",
+    howItWorks: [
+      "FHA loans allow 3.5% down with a credit score of 580 or higher.",
+      "Two premiums apply: 1.75% upfront and an annual premium paid monthly.",
+      "Putting at least 10% down limits annual MIP to 11 years.",
+      "Many borrowers later [[refinance|/glossary/refinancing]] into a conventional loan to drop MIP once they reach 20% equity.",
+    ],
+    example:
+      "A $350,000 home with 3.5% down has a base loan of $337,750. The $5,910.63 upfront MIP is financed, for a loan of $343,660.63. At 6.5% over 30 years, principal and interest is $2,172.17, plus about $154.80 a month of annual MIP at 0.55%.",
+    pros: [
+      "Low 3.5% down payment and flexible credit requirements.",
+      "Rates are often competitive with conventional loans for lower credit scores.",
+      "Upfront premium can be financed rather than paid in cash.",
+    ],
+    cons: [
+      "With under 10% down, annual MIP lasts for the life of the loan.",
+      "Loan limits cap how much you can borrow in each county.",
+      "Total insurance cost can exceed conventional PMI for strong-credit borrowers.",
+    ],
+    faqs: [
+      {
+        q: "How much is FHA mortgage insurance?",
+        a: "An upfront premium of 1.75% of the base loan plus an annual premium — 0.50% or 0.55% for most 30-year loans up to $726,200 — divided into monthly payments.",
+      },
+      {
+        q: "Can you remove MIP from an FHA loan?",
+        a: "If you put at least 10% down, MIP ends after 11 years. Otherwise it lasts the life of the loan, and the usual way to drop it is refinancing into a conventional loan.",
+      },
+      {
+        q: "What credit score do you need for an FHA loan?",
+        a: "FHA guidelines allow 3.5% down with a score of 580 or higher, and 10% down for scores from 500 to 579. Lenders may set higher minimums.",
+      },
+      {
+        q: "FHA or conventional with PMI?",
+        a: "Compare both. Strong-credit borrowers often pay less with conventional PMI, which can be removed; FHA can be cheaper with lower scores. Model the conventional side in our [[PMI calculator|/calculators/pmi-calculator]].",
+      },
+    ],
+    related: ["pmi-calculator", "mortgage-calculator", "va-loan-calculator", "affordability-calculator"],
+    guides: ["first-time-buyer-mortgage-guide", "how-much-house-can-i-afford"],
+    updated: "2026-11-19",
+  },
+  {
+    slug: "va-loan-calculator",
+    name: "VA Loan Calculator",
+    h1: "VA Loan Calculator with Funding Fee",
+    tagline: "VA mortgage payment with the funding fee and no monthly mortgage insurance.",
+    description:
+      "Free VA loan calculator: estimate your VA mortgage payment and funding fee for first or subsequent use, with property tax and insurance and no PMI.",
+    category: "mortgage",
+    keywords: ["VA loan calculator", "VA mortgage calculator", "VA funding fee calculator", "VA home loan calculator", "VA loan payment"],
+    fields: [
+      { id: "price", label: "Home price", type: "currency", min: 50000, max: 2000000, step: 5000, default: 400000 },
+      { id: "down", label: "Down payment", type: "percent", min: 0, max: 30, step: 0.5, default: 0 },
+      { id: "rate", label: "Interest rate", type: "percent", min: 1, max: 15, step: 0.05, default: 6.25 },
+      { id: "years", label: "Term", type: "years", min: 15, max: 30, step: 15, default: 30 },
+      { id: "vaUse", label: "VA loan use (1 = first, 2 = subsequent)", type: "number", min: 1, max: 2, step: 1, default: 1 },
+      { id: "exempt", label: "Funding fee exempt (1 = yes, 0 = no)", type: "number", min: 0, max: 1, step: 1, default: 0, help: "Veterans receiving VA disability compensation are generally exempt." },
+      { id: "tax", label: "Property tax (yearly)", type: "percent", min: 0, max: 5, step: 0.05, default: 1.1 },
+      { id: "insurance", label: "Home insurance (yearly)", type: "currency", min: 0, max: 12000, step: 100, default: 1600 },
+    ],
+    compute: (v) => {
+      const base = v.price * (1 - v.down / 100);
+      const feeRate = v.exempt >= 1 ? 0 : v.down >= 10 ? 1.25 : v.down >= 5 ? 1.5 : v.vaUse >= 2 ? 3.3 : 2.15;
+      const fee = (base * feeRate) / 100;
+      const loan = base + fee;
+      const months = v.years * 12;
+      const pi = monthlyPayment(loan, v.rate, months);
+      const taxM = (v.price * v.tax) / 100 / 12;
+      const insM = v.insurance / 12;
+      const schedule = buildSchedule(loan, v.rate, months);
+      return {
+        metrics: [
+          { label: "Total monthly payment", value: currency2(pi + taxM + insM), emphasis: true },
+          { label: "Principal & interest", value: currency2(pi) },
+          { label: "VA funding fee", value: currency(fee), hint: `${feeRate.toFixed(2)}% of the base loan, financed` },
+          { label: "Total loan amount", value: currency(loan) },
+          { label: "Monthly mortgage insurance", value: "None" },
+          { label: "Taxes + insurance", value: currency2(taxM + insM) },
+        ],
+        schedule,
+        breakdown: [
+          { name: "Principal & interest", value: Math.round(pi) },
+          { name: "Property tax", value: Math.round(taxM) },
+          { name: "Insurance", value: Math.round(insM) },
+        ],
+        note: "Funding fee rates follow the VA purchase-loan schedule effective April 7, 2023: 2.15% (first use) or 3.3% (subsequent use) with under 5% down, 1.5% with 5–9.99% down and 1.25% with 10% or more.",
+      };
+    },
+    formula: "Loan = base loan × (1 + funding fee %);  payment = standard amortization on the total loan",
+    formulaNote:
+      "VA loans have no monthly mortgage insurance. Instead, a one-time funding fee — usually financed — depends on your down payment and whether you have used the benefit before.",
+    howItWorks: [
+      "Eligible veterans, service members and some surviving spouses can buy with 0% down.",
+      "There is no [[PMI|/glossary/pmi]]; the funding fee replaces it.",
+      "Veterans receiving VA disability compensation are generally exempt from the fee.",
+      "Lenders still check credit and [[residual income|/guides/debt-to-income-ratio-explained]] before approving.",
+    ],
+    example:
+      "A $400,000 home with 0% down on first use carries a 2.15% funding fee of $8,600, for a total loan of $408,600. At 6.25% over 30 years, principal and interest is $2,515.82 a month — with no mortgage insurance on top.",
+    pros: [
+      "No down payment required for eligible borrowers.",
+      "No monthly mortgage insurance.",
+      "Competitive rates and limits on certain closing costs.",
+    ],
+    cons: [
+      "Funding fee adds 1.25%–3.3% to the loan unless you are exempt.",
+      "Only for eligible service members, veterans and qualifying spouses.",
+      "The home must be your primary residence and meet VA property requirements.",
+    ],
+    faqs: [
+      {
+        q: "How much is the VA funding fee?",
+        a: "For purchase loans: 2.15% on first use or 3.3% on subsequent use with less than 5% down, 1.5% with 5–9.99% down, and 1.25% with 10% or more down.",
+      },
+      {
+        q: "Who is exempt from the VA funding fee?",
+        a: "Veterans receiving VA compensation for a service-connected disability, Purple Heart recipients on active duty and certain surviving spouses, among others. Your Certificate of Eligibility shows your status.",
+      },
+      {
+        q: "Do VA loans have PMI?",
+        a: "No. VA loans do not require monthly mortgage insurance, even with 0% down.",
+      },
+      {
+        q: "VA or FHA — which is cheaper?",
+        a: "For eligible borrowers a VA loan is usually cheaper because there is no monthly mortgage insurance. Compare with our [[FHA loan calculator|/calculators/fha-loan-calculator]].",
+      },
+    ],
+    related: ["fha-loan-calculator", "mortgage-calculator", "affordability-calculator", "pmi-calculator"],
+    guides: ["first-time-buyer-mortgage-guide", "15-vs-30-year-mortgage"],
+    updated: "2026-11-19",
+  },
+  {
+    slug: "cash-out-refinance-calculator",
+    name: "Cash-Out Refinance Calculator",
+    h1: "Cash-Out Refinance Calculator",
+    tagline: "How much cash you can take out, your new payment and new loan-to-value.",
+    description:
+      "Free cash-out refinance calculator: see the most cash you can take from your home equity, your new loan amount and payment versus your current mortgage.",
+    category: "mortgage",
+    keywords: ["cash out refinance calculator", "cash-out refi calculator", "how much cash can I get from refinance", "home equity cash out", "cash out refinance payment"],
+    fields: [
+      { id: "value", label: "Home value", type: "currency", min: 50000, max: 5000000, step: 5000, default: 450000 },
+      { id: "balance", label: "Current mortgage balance", type: "currency", min: 0, max: 4000000, step: 1000, default: 250000 },
+      { id: "currentPayment", label: "Current monthly payment (P&I)", type: "currency", min: 0, max: 30000, step: 25, default: 1800 },
+      { id: "cash", label: "Cash you want", type: "currency", min: 0, max: 2000000, step: 1000, default: 50000 },
+      { id: "newRate", label: "New interest rate", type: "percent", min: 1, max: 15, step: 0.05, default: 6.75 },
+      { id: "newYears", label: "New term", type: "years", min: 10, max: 30, step: 5, default: 30 },
+      { id: "costs", label: "Closing costs (% of new loan)", type: "percent", min: 0, max: 6, step: 0.25, default: 3 },
+      { id: "ltv", label: "Maximum loan-to-value", type: "percent", min: 50, max: 100, step: 5, default: 80, help: "Conventional cash-out loans are usually capped at 80%." },
+    ],
+    compute: (v) => {
+      const costShare = v.costs / 100;
+      const newLoan = (v.balance + v.cash) / (1 - costShare);
+      const closing = newLoan - v.balance - v.cash;
+      const maxLoan = (v.value * v.ltv) / 100;
+      const maxCash = Math.max(maxLoan * (1 - costShare) - v.balance, 0);
+      const months = v.newYears * 12;
+      const pay = monthlyPayment(newLoan, v.newRate, months);
+      const newLtv = (newLoan / v.value) * 100;
+      const schedule = buildSchedule(newLoan, v.newRate, months);
+      return {
+        metrics: [
+          { label: "New monthly payment", value: currency2(pay), emphasis: true, hint: `${pay >= v.currentPayment ? "+" : "−"}${currency2(Math.abs(pay - v.currentPayment))} vs current` },
+          { label: "New loan amount", value: currency(newLoan), hint: `Includes ${currency(closing)} of closing costs` },
+          { label: "New loan-to-value", value: percent(newLtv, 1) },
+          { label: "Maximum cash available", value: currency(maxCash), hint: `At ${v.ltv}% LTV after closing costs` },
+          { label: "Total interest on new loan", value: currency(totals(schedule).interest) },
+        ],
+        schedule,
+        breakdown: [
+          { name: "Existing balance", value: Math.round(v.balance) },
+          { name: "Cash out", value: Math.round(v.cash) },
+          { name: "Closing costs", value: Math.round(closing) },
+        ],
+        ...(newLtv > v.ltv
+          ? { note: `This request needs ${percent(newLtv, 1)} loan-to-value, above the ${v.ltv}% maximum. Reduce the cash amount to ${currency(maxCash)} or less.` }
+          : {}),
+      };
+    },
+    formula: "New loan = (balance + cash) ÷ (1 − closing cost %);  max cash = value × max LTV × (1 − cost %) − balance",
+    formulaNote:
+      "Closing costs are assumed to be rolled into the new loan. Lenders cap cash-out loans at a maximum [[loan-to-value|/glossary/loan-to-value]] — commonly 80% for conventional loans.",
+    howItWorks: [
+      "A cash-out refinance replaces your mortgage with a larger one and pays you the difference.",
+      "You need enough [[equity|/glossary/equity]] to stay under the lender's LTV cap after closing costs.",
+      "Your whole balance moves to the new rate — painful if your current rate is much lower.",
+      "If you want to keep a low first-mortgage rate, compare a [[HELOC|/calculators/heloc-calculator]] or home equity loan instead.",
+    ],
+    example:
+      "With a $450,000 home and a $250,000 balance, taking $50,000 cash with 3% closing costs creates a $309,278 loan at about 68.7% LTV. At 6.75% for 30 years the payment is $2,005.97 — $205.97 more than a $1,800 current payment. The most you could take at 80% LTV is about $99,200.",
+    pros: [
+      "Usually a lower rate than personal loans or credit cards.",
+      "One loan and one payment instead of a mortgage plus a second lien.",
+      "Can fund renovations that add value to the home.",
+    ],
+    cons: [
+      "Resets your whole mortgage at today's rate and term.",
+      "Closing costs of roughly 2–5% of the new loan.",
+      "Your home secures the debt — missed payments risk foreclosure.",
+    ],
+    faqs: [
+      {
+        q: "How much cash can I get from a cash-out refinance?",
+        a: "Typically up to 80% of your home's value minus your current balance and closing costs. On a $450,000 home with a $250,000 balance, that is about $99,200 with 3% costs.",
+      },
+      {
+        q: "Is a cash-out refinance a good idea?",
+        a: "It can be when the new rate is close to or below your current rate and the cash has a clear purpose. If your current rate is much lower, a HELOC or home equity loan usually costs less.",
+      },
+      {
+        q: "Cash-out refinance or HELOC?",
+        a: "A cash-out refi gives one fixed loan but moves your entire balance to a new rate. A HELOC keeps your first mortgage and adds a variable second loan — compare both with our [[HELOC calculator|/calculators/heloc-calculator]].",
+      },
+    ],
+    related: ["refinancing-calculator", "heloc-calculator", "mortgage-points-calculator", "mortgage-calculator"],
+    guides: ["mortgage-refinance-break-even", "debt-consolidation-loan-guide"],
+    updated: "2026-11-19",
+  },
+  {
+    slug: "mortgage-points-calculator",
+    name: "Mortgage Points Calculator",
+    h1: "Mortgage Points Calculator: Are Points Worth It?",
+    tagline: "Cost of discount points, monthly savings and break-even month.",
+    description:
+      "Free mortgage points calculator: see what discount points cost, how much they cut your rate and payment, your break-even month and your net savings.",
+    category: "mortgage",
+    keywords: ["mortgage points calculator", "discount points calculator", "are mortgage points worth it", "buying down the rate", "points break even"],
+    fields: [
+      { id: "amount", label: "Loan amount", type: "currency", min: 50000, max: 3000000, step: 5000, default: 400000 },
+      { id: "rate", label: "Rate with no points", type: "percent", min: 1, max: 15, step: 0.05, default: 6.75 },
+      { id: "points", label: "Points to buy", type: "number", min: 0, max: 4, step: 0.25, default: 2 },
+      { id: "perPoint", label: "Rate reduction per point", type: "percent", min: 0.05, max: 0.5, step: 0.05, default: 0.25, help: "Quoted by the lender; 0.25% per point is a common rule of thumb." },
+      { id: "years", label: "Loan term", type: "years", min: 10, max: 30, step: 5, default: 30 },
+      { id: "holdYears", label: "Years you expect to keep the loan", type: "years", min: 1, max: 30, step: 1, default: 10 },
+    ],
+    compute: (v) => {
+      const months = v.years * 12;
+      const hold = Math.min(v.holdYears * 12, months);
+      const newRate = Math.max(v.rate - v.points * v.perPoint, 0);
+      const cost = (v.amount * v.points) / 100;
+      const p0 = monthlyPayment(v.amount, v.rate, months);
+      const p1 = monthlyPayment(v.amount, newRate, months);
+      const saving = p0 - p1;
+      const s0 = buildSchedule(v.amount, v.rate, months);
+      const s1 = buildSchedule(v.amount, newRate, months);
+      const balanceGain = (s0[hold - 1]?.balance ?? 0) - (s1[hold - 1]?.balance ?? 0);
+      const net = saving * hold + balanceGain - cost;
+      const breakEven = saving > 0 ? Math.ceil(cost / saving) : Infinity;
+      return {
+        metrics: [
+          { label: "Net savings over your horizon", value: `${net >= 0 ? "" : "−"}${currency(Math.abs(net))}`, emphasis: true, hint: `Over ${v.holdYears} years, incl. faster principal paydown` },
+          { label: "Cost of points", value: currency(cost) },
+          { label: "New rate", value: percent(newRate, 3) },
+          { label: "Monthly savings", value: currency2(saving) },
+          { label: "Break-even", value: Number.isFinite(breakEven) ? `${breakEven} months (${(breakEven / 12).toFixed(1)} years)` : "Never" },
+        ],
+        schedule: s1,
+        breakdown: [
+          { name: "Points cost", value: Math.round(cost) },
+          { name: "Savings over horizon", value: Math.round(Math.max(saving * hold + balanceGain, 0)) },
+        ],
+        ...(Number.isFinite(breakEven) && breakEven > hold
+          ? { note: "You expect to leave or refinance before the break-even month, so buying points would lose money." }
+          : {}),
+      };
+    },
+    formula: "Cost = loan × points %;  break-even months = cost ÷ (payment without points − payment with points)",
+    formulaNote:
+      "One [[discount point|/glossary/discount-points]] costs 1% of the loan. Net savings also count the slightly lower balance you owe at the end of your horizon, because a lower rate pays principal down faster.",
+    howItWorks: [
+      "Points are prepaid interest: you pay now to lower the rate for the life of the loan.",
+      "They only pay off if you keep the loan past the break-even month.",
+      "Selling or refinancing early throws away the unrecovered cost.",
+      "Compare offers on [[APR|/guides/apr-vs-interest-rate]], which spreads the points over the full term.",
+    ],
+    example:
+      "On a $400,000 loan, 2 points cost $8,000 and cut the rate from 6.75% to 6.25%. The payment falls from $2,594.39 to $2,462.87 — $131.52 a month — so break-even is month 61. Keeping the loan 10 years nets about $12,036 including the lower remaining balance.",
+    pros: [
+      "Permanently lower rate and payment.",
+      "Strong return if you keep the loan for many years.",
+      "Points on a purchase loan may be tax-deductible — ask a tax adviser.",
+    ],
+    cons: [
+      "Large upfront cash at closing.",
+      "Lost if you sell or refinance before break-even.",
+      "The rate reduction per point varies by lender and market.",
+    ],
+    faqs: [
+      {
+        q: "Are mortgage points worth it?",
+        a: "They are if you keep the loan longer than the break-even period — often five years or more. If you might move or refinance sooner, skipping points is usually better.",
+      },
+      {
+        q: "How much does one point lower the rate?",
+        a: "It varies by lender and market; about 0.25% per point is a common rule of thumb. Always ask for quotes with and without points.",
+      },
+      {
+        q: "Points or a bigger down payment?",
+        a: "A larger down payment reduces the balance and may remove PMI; points only lower the rate. Run both through the [[mortgage calculator|/calculators/mortgage-calculator]] and compare total cost.",
+      },
+    ],
+    related: ["mortgage-calculator", "refinancing-calculator", "apr-calculator", "loan-comparison-calculator"],
+    guides: ["apr-vs-interest-rate", "mortgage-refinance-break-even"],
+    updated: "2026-11-19",
+  },
+  {
+    slug: "sba-loan-calculator",
+    name: "SBA Loan Calculator",
+    h1: "SBA Loan Calculator (7(a) & 504 Payments)",
+    tagline: "Monthly payment on an SBA loan, including the upfront guarantee fee.",
+    description:
+      "Free SBA loan calculator: estimate the monthly payment, total interest and guarantee fee on an SBA 7(a) or 504 loan for working capital, equipment or property.",
+    category: "business",
+    keywords: ["SBA loan calculator", "SBA 7a loan calculator", "SBA loan payment calculator", "SBA 504 loan calculator", "small business loan calculator"],
+    fields: [
+      { id: "amount", label: "Loan amount", type: "currency", min: 10000, max: 5000000, step: 5000, default: 250000 },
+      { id: "rate", label: "Interest rate", type: "percent", min: 1, max: 20, step: 0.05, default: 10.5 },
+      { id: "years", label: "Term", type: "years", min: 1, max: 25, step: 1, default: 10, help: "Typically up to 10 years for working capital and equipment, 25 years for real estate." },
+      { id: "fee", label: "Upfront guarantee fee", type: "percent", min: 0, max: 4, step: 0.25, default: 2, help: "Set by the SBA each fiscal year by loan size — use your lender's quote." },
+    ],
+    compute: (v) => {
+      const fee = (v.amount * v.fee) / 100;
+      const loan = v.amount + fee;
+      const out = amortOutput(loan, v.rate, v.years * 12);
+      return {
+        ...out,
+        metrics: [
+          out.metrics[0]!,
+          { label: "Guarantee fee (financed)", value: currency(fee) },
+          { label: "Total financed", value: currency(loan) },
+          out.metrics[1]!,
+          out.metrics[2]!,
+        ],
+        note: "Guarantee fees and maximum interest rates are set by the SBA and change by fiscal year and loan size. Many SBA loans are variable-rate, tied to the prime rate.",
+      };
+    },
+    formula: "Financed = loan × (1 + guarantee fee %);  M = P·r / (1 − (1 + r)^−n)",
+    formulaNote:
+      "This assumes a fixed rate and a financed guarantee fee. Variable-rate SBA loans re-amortize when the [[prime rate|/glossary/prime-rate]] changes.",
+    howItWorks: [
+      "SBA loans are made by banks and partly guaranteed by the U.S. Small Business Administration.",
+      "7(a) loans go up to $5 million for working capital, equipment, refinancing or real estate.",
+      "504 loans finance major fixed assets such as buildings and machinery.",
+      "Longer terms than most bank business loans keep payments lower.",
+    ],
+    example:
+      "A $250,000 SBA 7(a) loan at 10.5% over 10 years with a 2% guarantee fee finances $255,000. The payment is about $3,440.84 a month and total interest about $157,901.",
+    pros: [
+      "Longer terms and lower down payments than many conventional business loans.",
+      "Interest rates are capped by SBA rules.",
+      "Usable for a wide range of business purposes.",
+    ],
+    cons: [
+      "Paperwork-heavy with longer approval times.",
+      "Personal guarantees are usually required from major owners.",
+      "Guarantee fees add to the cost.",
+    ],
+    faqs: [
+      {
+        q: "How long are SBA loan terms?",
+        a: "Commonly up to 10 years for working capital and equipment and up to 25 years for real estate.",
+      },
+      {
+        q: "What is the maximum SBA 7(a) loan?",
+        a: "$5 million. The SBA guarantees up to 85% of loans of $150,000 or less and up to 75% of larger loans.",
+      },
+      {
+        q: "SBA loan or regular business loan?",
+        a: "SBA loans usually offer longer terms and lower payments but take longer to close. Compare the payment on a conventional loan with our [[business loan calculator|/calculators/business-loan-calculator]].",
+      },
+    ],
+    related: ["business-loan-calculator", "loan-comparison-calculator", "balloon-payment-calculator", "apr-calculator"],
+    guides: ["apr-vs-interest-rate", "how-to-calculate-loan-payment"],
+    updated: "2026-11-19",
+  },
+  {
+    slug: "car-affordability-calculator",
+    name: "Car Affordability Calculator",
+    h1: "How Much Car Can I Afford? (20/4/10 Rule)",
+    tagline: "Maximum car price from your income using the 20/4/10 rule.",
+    description:
+      "Free car affordability calculator: use the 20/4/10 rule — 20% down, a 4-year loan, car costs under 10% of income — to find the price you can afford.",
+    category: "auto",
+    keywords: ["how much car can I afford", "car affordability calculator", "20/4/10 rule", "car budget calculator", "how much should I spend on a car"],
+    fields: [
+      { id: "income", label: "Annual gross income", type: "currency", min: 15000, max: 1000000, step: 1000, default: 75000 },
+      { id: "insurance", label: "Car insurance (monthly)", type: "currency", min: 0, max: 1000, step: 10, default: 150 },
+      { id: "rate", label: "Interest rate", type: "percent", min: 0, max: 25, step: 0.1, default: 7 },
+      { id: "years", label: "Loan term", type: "years", min: 2, max: 7, step: 1, default: 4 },
+      { id: "down", label: "Down payment", type: "percent", min: 0, max: 50, step: 1, default: 20 },
+    ],
+    compute: (v) => {
+      const budget = (v.income / 12) * 0.1;
+      const maxPayment = Math.max(budget - v.insurance, 0);
+      const months = v.years * 12;
+      const r = v.rate / 100 / 12;
+      const maxLoan = r === 0 ? maxPayment * months : (maxPayment * (1 - Math.pow(1 + r, -months))) / r;
+      const price = v.down >= 100 ? 0 : maxLoan / (1 - v.down / 100);
+      const downCash = price - maxLoan;
+      const schedule = buildSchedule(maxLoan, v.rate, months);
+      return {
+        metrics: [
+          { label: "Car price you can afford", value: currency(price), emphasis: true },
+          { label: "Maximum monthly payment", value: currency2(maxPayment), hint: `10% of income (${currency2(budget)}) minus insurance` },
+          { label: "Loan amount", value: currency(maxLoan) },
+          { label: "Down payment needed", value: currency(downCash) },
+          { label: "Total interest", value: currency(totals(schedule).interest) },
+        ],
+        schedule,
+        breakdown: [
+          { name: "Down payment", value: Math.round(downCash) },
+          { name: "Loan", value: Math.round(maxLoan) },
+        ],
+        ...(v.years > 4 || v.down < 20
+          ? { note: "You have moved away from the 20/4/10 guideline (20% down, 4 years). A longer term or smaller down payment raises the price you can reach but increases interest and the risk of owing more than the car is worth." }
+          : {}),
+      };
+    },
+    formula: "Max payment = gross monthly income × 10% − insurance;  max loan = payment × (1 − (1 + r)^−n) ÷ r;  price = loan ÷ (1 − down %)",
+    formulaNote:
+      "The 20/4/10 rule is a conservative guideline: at least 20% down, a loan of no more than 4 years, and total car costs (payment plus insurance) under 10% of gross income. Fuel and maintenance are extra.",
+    howItWorks: [
+      "Start from income, not from the car you want.",
+      "20% down limits negative equity as the car depreciates.",
+      "A 4-year term keeps total interest low.",
+      "Shopping your rate matters — see [[car loan interest rates by credit score|/guides/car-loan-interest-rates]].",
+    ],
+    example:
+      "On a $75,000 salary the 10% budget is $625 a month; minus $150 of insurance leaves a $475 payment. At 7% over 4 years that supports a $19,836 loan — a car of about $24,795 with $4,959 down.",
+    pros: [
+      "Keeps transport costs from crowding out savings.",
+      "Limits the time you owe more than the car is worth.",
+      "Easy to apply before you visit a dealer.",
+    ],
+    cons: [
+      "Conservative — many buyers exceed it with long terms.",
+      "Ignores fuel, maintenance and registration costs.",
+      "Doesn't account for other debts; check your overall [[debt-to-income ratio|/guides/debt-to-income-ratio-explained]].",
+    ],
+    faqs: [
+      {
+        q: "What is the 20/4/10 rule for buying a car?",
+        a: "Put at least 20% down, finance for no more than 4 years, and keep the payment plus insurance under 10% of your gross monthly income.",
+      },
+      {
+        q: "How much car can I afford on $75,000 a year?",
+        a: "Under 20/4/10, with $150 a month of insurance and a 7% rate, about $24,800 including a roughly $5,000 down payment.",
+      },
+      {
+        q: "Is a 72-month car loan a bad idea?",
+        a: "It lowers the payment but costs more interest and keeps you underwater on the car for longer. Compare terms in our [[car loan calculator|/calculators/auto-loan-calculator]].",
+      },
+    ],
+    related: ["auto-loan-calculator", "lease-vs-buy-calculator", "debt-to-income-calculator", "loan-comparison-calculator"],
+    guides: ["car-loan-interest-rates", "debt-to-income-ratio-explained"],
+    updated: "2026-11-19",
+  },
+  {
+    slug: "lease-vs-buy-calculator",
+    name: "Lease vs Buy Car Calculator",
+    h1: "Lease vs Buy Car Calculator",
+    tagline: "Compare the real cost of leasing and financing the same car.",
+    description:
+      "Free lease vs buy calculator: compare the total cost of leasing a car with financing it over the same period, counting resale value and the loan balance.",
+    category: "auto",
+    keywords: ["lease vs buy calculator", "lease or buy a car", "car lease vs finance", "should I lease or buy a car", "lease vs loan calculator"],
+    fields: [
+      { id: "price", label: "Car price", type: "currency", min: 5000, max: 250000, step: 500, default: 35000 },
+      { id: "leasePayment", label: "Lease payment (monthly)", type: "currency", min: 50, max: 5000, step: 10, default: 450 },
+      { id: "leaseMonths", label: "Lease term", type: "months", min: 12, max: 60, step: 6, default: 36 },
+      { id: "dueAtSigning", label: "Due at lease signing", type: "currency", min: 0, max: 20000, step: 100, default: 3000 },
+      { id: "down", label: "Down payment if buying", type: "currency", min: 0, max: 100000, step: 500, default: 3000 },
+      { id: "rate", label: "Loan interest rate", type: "percent", min: 0, max: 25, step: 0.1, default: 7 },
+      { id: "years", label: "Loan term", type: "years", min: 2, max: 8, step: 1, default: 5 },
+      { id: "residualPct", label: "Car value at lease end (% of price)", type: "percent", min: 20, max: 90, step: 1, default: 58 },
+    ],
+    compute: (v) => {
+      const months = v.years * 12;
+      const financed = Math.max(v.price - v.down, 0);
+      const pay = monthlyPayment(financed, v.rate, months);
+      const schedule = buildSchedule(financed, v.rate, months);
+      const span = Math.min(v.leaseMonths, months);
+      const paidOverLease = schedule.slice(0, span).reduce((s, r) => s + r.payment, 0);
+      const balance = v.leaseMonths >= months ? 0 : (schedule[v.leaseMonths - 1]?.balance ?? 0);
+      const resale = (v.price * v.residualPct) / 100;
+      const equity = resale - balance;
+      const leaseCost = v.dueAtSigning + v.leasePayment * v.leaseMonths;
+      const buyCost = v.down + paidOverLease - equity;
+      const diff = leaseCost - buyCost;
+      return {
+        metrics: [
+          { label: diff >= 0 ? "Buying saves" : "Leasing saves", value: currency(Math.abs(diff)), emphasis: true, hint: `Over ${v.leaseMonths} months` },
+          { label: "Total cost to lease", value: currency(leaseCost) },
+          { label: "Net cost to buy", value: currency(buyCost), hint: "Payments + down − equity you keep" },
+          { label: "Loan payment", value: currency2(pay) },
+          { label: "Your equity at lease end", value: currency(equity), hint: `${currency(resale)} value − ${currency(balance)} still owed` },
+        ],
+        schedule,
+        breakdown: [
+          { name: "Lease cost", value: Math.round(leaseCost) },
+          { name: "Net buy cost", value: Math.round(Math.max(buyCost, 0)) },
+        ],
+        note: "Excludes sales tax, registration, maintenance and lease-end fees for excess mileage or wear, which can change the result.",
+      };
+    },
+    formula: "Lease cost = due at signing + payment × months;  buy cost = down + loan payments − (car value − loan balance)",
+    formulaNote:
+      "Both options are measured over the lease term. Buying is credited with the equity you hold at that point — the car's value minus what you still owe on the loan.",
+    howItWorks: [
+      "Leasing pays for the car's depreciation during the lease, plus interest (the money factor) and fees.",
+      "Buying costs more each month but builds equity you keep.",
+      "The longer you keep a car after paying it off, the more buying wins.",
+      "Mileage limits and wear charges make leasing expensive for high-mileage drivers.",
+    ],
+    example:
+      "For a $35,000 car, a 36-month lease at $450 with $3,000 due at signing costs $19,200. Buying with $3,000 down at 7% over 5 years costs $633.64 a month; after 36 months you owe $14,152 on a car worth about $20,300, so the net cost of buying is about $19,663 — $463 more than leasing over that period.",
+    pros: [
+      "Shows the full picture, not just the monthly payment.",
+      "Accounts for equity built when buying.",
+      "Lets you test different resale assumptions.",
+    ],
+    cons: [
+      "Resale value is an estimate.",
+      "Ignores taxes and fees that differ by state.",
+      "Doesn't model keeping the car for years after the loan ends.",
+    ],
+    faqs: [
+      {
+        q: "Is it better to lease or buy a car?",
+        a: "Buying usually wins if you keep the car well beyond the loan term. Leasing can make sense if you want a new car every few years, drive within the mileage limit and value lower payments.",
+      },
+      {
+        q: "Why is a lease payment lower than a loan payment?",
+        a: "You only pay for the car's expected depreciation during the lease, plus finance charges and fees — not its full price.",
+      },
+      {
+        q: "Can I negotiate a car lease?",
+        a: "Yes. The capitalized cost (price), money factor and fees are all negotiable, and they set your payment.",
+      },
+    ],
+    related: ["auto-loan-calculator", "car-affordability-calculator", "loan-comparison-calculator", "balloon-payment-calculator"],
+    guides: ["car-loan-interest-rates", "apr-vs-interest-rate"],
+    updated: "2026-11-19",
+  },
+  {
+    slug: "life-insurance-calculator",
+    name: "Life Insurance Calculator",
+    h1: "Life Insurance Calculator: How Much Do I Need?",
+    tagline: "Estimate how much life insurance coverage your family needs.",
+    description:
+      "Free life insurance calculator: estimate the coverage you need with the DIME method — debts, income, mortgage and education — minus savings and existing cover.",
+    category: "insurance",
+    keywords: ["life insurance calculator", "how much life insurance do I need", "life insurance needs calculator", "DIME method life insurance", "term life insurance calculator"],
+    fields: [
+      { id: "income", label: "Annual income to replace", type: "currency", min: 0, max: 2000000, step: 1000, default: 80000 },
+      { id: "incomeYears", label: "Years of income to replace", type: "years", min: 0, max: 40, step: 1, default: 10 },
+      { id: "mortgage", label: "Mortgage balance", type: "currency", min: 0, max: 5000000, step: 5000, default: 250000 },
+      { id: "debt", label: "Other debts", type: "currency", min: 0, max: 1000000, step: 1000, default: 20000 },
+      { id: "children", label: "Children to educate", type: "number", min: 0, max: 10, step: 1, default: 2 },
+      { id: "education", label: "Education cost per child", type: "currency", min: 0, max: 500000, step: 5000, default: 50000 },
+      { id: "finalExpenses", label: "Final expenses", type: "currency", min: 0, max: 100000, step: 1000, default: 15000 },
+      { id: "savings", label: "Savings and investments", type: "currency", min: 0, max: 10000000, step: 5000, default: 50000 },
+      { id: "coverage", label: "Existing life insurance", type: "currency", min: 0, max: 10000000, step: 10000, default: 100000 },
+    ],
+    compute: (v) => {
+      const incomeNeed = v.income * v.incomeYears;
+      const educationNeed = v.children * v.education;
+      const debtNeed = v.debt + v.finalExpenses;
+      const gross = incomeNeed + v.mortgage + debtNeed + educationNeed;
+      const need = Math.max(gross - v.savings - v.coverage, 0);
+      return {
+        metrics: [
+          { label: "Additional coverage needed", value: currency(need), emphasis: true },
+          { label: "Total needs", value: currency(gross) },
+          { label: "Income replacement", value: currency(incomeNeed) },
+          { label: "Mortgage payoff", value: currency(v.mortgage) },
+          { label: "Debts and final expenses", value: currency(debtNeed) },
+          { label: "Education", value: currency(educationNeed) },
+        ],
+        breakdown: [
+          { name: "Income", value: Math.round(incomeNeed) },
+          { name: "Mortgage", value: Math.round(v.mortgage) },
+          { name: "Debts & final expenses", value: Math.round(debtNeed) },
+          { name: "Education", value: Math.round(educationNeed) },
+        ],
+        note: "A needs estimate for planning only, not a recommendation of a specific policy. Inflation, Social Security survivor benefits and taxes are not modeled.",
+      };
+    },
+    formula: "Need = Debts + Income × years + Mortgage + Education − savings − existing coverage  (DIME method)",
+    formulaNote:
+      "The DIME method adds up what your family would have to pay or replace if you died: Debts (plus final expenses), Income for a chosen number of years, the Mortgage balance and Education costs.",
+    howItWorks: [
+      "Replace income for the years your dependents would rely on it.",
+      "Paying off the mortgage keeps the family in the home without the payment.",
+      "Subtract savings and any coverage you already have, including through work.",
+      "Term life insurance usually covers these needs at a far lower cost than permanent policies.",
+    ],
+    example:
+      "With an $80,000 income replaced for 10 years, a $250,000 mortgage, $20,000 of other debt, $15,000 of final expenses and $50,000 of education for each of two children, total needs are $1,185,000. Subtracting $50,000 of savings and $100,000 of existing cover leaves about $1,035,000 of additional coverage.",
+    pros: [
+      "Gives a concrete number to shop for instead of a rule of thumb.",
+      "Ties coverage to your actual mortgage and debts.",
+      "Easy to update as balances fall and children grow up.",
+    ],
+    cons: [
+      "Ignores inflation and investment returns on the payout.",
+      "Doesn't model Social Security survivor benefits.",
+      "Not a substitute for advice from a licensed insurance professional.",
+    ],
+    faqs: [
+      {
+        q: "How much life insurance do I need?",
+        a: "Add debts, years of income to replace, your mortgage balance and education costs, then subtract savings and existing coverage. A common rule of thumb is 10–15 times annual income, but your own numbers are a better guide.",
+      },
+      {
+        q: "Term or whole life insurance?",
+        a: "Term insurance covers a fixed period at low cost and suits most income-replacement needs. Permanent policies cost much more and are usually only worth it for specific estate-planning goals.",
+      },
+      {
+        q: "Should my coverage pay off the mortgage?",
+        a: "Often yes — clearing the mortgage removes the largest fixed cost for your family. See what that balance looks like over time in our [[amortization calculator|/calculators/amortization-calculator]].",
+      },
+    ],
+    related: ["mortgage-calculator", "amortization-calculator", "debt-payoff-calculator", "affordability-calculator"],
+    guides: ["how-much-house-can-i-afford", "debt-to-income-ratio-explained"],
+    updated: "2026-11-19",
   },
 ];
 

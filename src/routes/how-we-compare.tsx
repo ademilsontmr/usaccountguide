@@ -1,0 +1,108 @@
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { SiteShell } from "@/components/site-shell";
+import { PRODUCTS_CHECKED } from "@/data/products.generated";
+import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
+
+const TITLE = "How We Compare Banks and Credit Cards | LoanWise365";
+const DESC =
+  "Our methodology for comparing bank accounts and credit cards: the data we collect, how we choose picks, how often we check terms and how we stay independent.";
+
+export const Route = createFileRoute("/how-we-compare")({
+  head: () => ({
+    ...pageSeo({ title: TITLE, description: DESC, path: "/how-we-compare", keywords: ["methodology", "how we rate banks", "credit card comparison methodology"] }),
+    scripts: [
+      jsonLdScript(
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "How we compare", path: "/how-we-compare" },
+        ]),
+      ),
+    ],
+  }),
+  component: HowWeCompare,
+});
+
+function HowWeCompare() {
+  return (
+    <SiteShell>
+      <div className="mx-auto max-w-3xl px-4 py-14">
+        <h1 className="text-4xl">How we compare banks and credit cards</h1>
+        <p className="mt-3 text-lg text-muted-foreground">{DESC}</p>
+        <div className="prose-content mt-8">
+          <h2 id="independence">Independence</h2>
+          <p>
+            No bank, credit union or card issuer pays to appear in our comparisons or to influence their order. We do not
+            use affiliate links: every link goes to the institution&apos;s official page, and we earn nothing if you apply or
+            open an account. The site is funded by display advertising, which is kept separate from our picks.
+          </p>
+
+          <h2 id="data">The data we collect</h2>
+          <p>For every product we record, from the institution&apos;s own website and official disclosures:</p>
+          <ul>
+            <li>Institution and product name</li>
+            <li>APY (bank accounts) or APR, including intro offers (credit cards)</li>
+            <li>Annual and monthly fees, and how monthly fees can be waived</li>
+            <li>Minimum deposit or security deposit</li>
+            <li>The credit level the issuer says it looks for, when it states one</li>
+            <li>Rewards, welcome offers and their conditions</li>
+            <li>Eligibility rules, other fees and restrictions</li>
+            <li>A link to the official page and the date we checked it</li>
+          </ul>
+          <p>
+            When an institution doesn&apos;t publish a figure we show &ldquo;Not stated by issuer&rdquo; rather than
+            estimating it. Products we could not verify are left out.
+          </p>
+
+          <h2 id="picks">How we choose our picks</h2>
+          <p>Each pick is labelled with the need it serves best. We weigh, in order:</p>
+          <ol>
+            <li>
+              <strong>Total cost:</strong> fees and the rate you would really pay or earn after conditions.
+            </li>
+            <li>
+              <strong>Value for the stated need:</strong> APY for savings, waivable fees and access for checking, net rewards
+              for cards, deposit and reporting for credit-building cards.
+            </li>
+            <li>
+              <strong>Accessibility:</strong> minimums, eligibility and the credit needed.
+            </li>
+            <li>
+              <strong>Transparency:</strong> how clearly terms and conditions are disclosed.
+            </li>
+          </ol>
+          <p>
+            We never show only the lowest rate: every pick lists the conditions, extra fees, restrictions and the kind of
+            customer it suits.
+          </p>
+
+          <h2 id="updates">How often we check</h2>
+          <p>
+            Rates and offers change frequently. Terms on our comparison pages were last checked in {PRODUCTS_CHECKED}; we
+            review them regularly and update the date on each page. Always confirm current terms on the official site before
+            applying.
+          </p>
+
+          <h2 id="people">Who reviews comparisons</h2>
+          <p>
+            Comparisons are written and reviewed by our{" "}
+            <Link to="/authors/" className="text-accent-foreground hover:underline">
+              specialists
+            </Link>{" "}
+            under our{" "}
+            <Link to="/about/" hash="editorial-policy" className="text-accent-foreground hover:underline">
+              editorial policy
+            </Link>
+            .
+          </p>
+
+          <h2 id="limits">Limits</h2>
+          <p>
+            We compare a selection of widely available national products, not every account or card in the market.
+            Information is general and educational, not financial advice, and approval is always at the institution&apos;s
+            discretion.
+          </p>
+        </div>
+      </div>
+    </SiteShell>
+  );
+}

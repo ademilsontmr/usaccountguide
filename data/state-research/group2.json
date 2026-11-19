@@ -1,0 +1,186 @@
+[
+ {
+  "state": "Florida",
+  "transferTax": {
+   "exists": true,
+   "summary": "Florida charges a documentary stamp tax on deeds of 70 cents per $100 of consideration (60 cents in Miami-Dade, which adds a surtax that does not apply to deeds transferring only a single-family dwelling). All parties are liable.",
+   "rate": "70 cents on each $100 or portion thereof of the total consideration (Section 201.02(1)(a), F.S.)",
+   "localAddOns": "Miami-Dade County: 60 cents per $100 rate plus a 45 cents per $100 surtax; the surtax is not due on a document that transfers only a single-family dwelling.",
+   "sourceName": "Florida Department of Revenue — Documentary Stamp Tax",
+   "sourceUrl": "https://floridarevenue.com/taxes/taxesfees/Pages/doc_stamp.aspx",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Up to $25,000 off assessed value, plus an additional up-to-$25,000 (CPI-indexed) on assessed value between $50,000 and $75,000 that excludes school taxes. Voters approved Amendment 3 in Nov 2026 raising the non-school exemption to $150,000 (2027) and $250,000 (2028).",
+   "amount": "Up to $25,000 of assessed value, plus an additional exemption of up to $25,000 on assessed value greater than $50,000, adjusted annually for CPI (s. 196.031, F.S. 2026)",
+   "condition": "Own and make it your permanent residence on January 1; apply to county property appraiser by March 1.",
+   "sourceName": "Florida Legislature — 2026 Florida Statutes s. 196.031 (and s. 196.011 for the March 1 deadline)",
+   "sourceUrl": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0196/Sections/0196.031.html",
+   "asOf": "2026 Florida Statutes; Amendment 3 effective January 1, 2027"
+  },
+  "confidence": "high",
+  "gaps": "Current CPI-adjusted dollar figure of the additional exemption not confirmed (DOR CPI PDF returned 401). Amendment 3 (HJR 1F) details come from news reports (Spectrum News 13, 62% approval, unofficial) and a GrayRobinson law-firm summary: $150,000 from Jan 1, 2027 and $250,000 from Jan 1, 2028 on non-school levies, indexed from 2029; new residents after Jan 1, 2027 wait five years for the enhanced amount. Certified results and DOR implementation guidance were not checked. The source does not say who customarily pays the doc stamp tax."
+ },
+ {
+  "state": "Georgia",
+  "transferTax": {
+   "exists": true,
+   "summary": "Georgia's real estate transfer tax is $1 for the first $1,000 of sale price plus 10 cents per additional $100 (about 0.1%). The person executing the deed (seller) is liable, though contracts often have the buyer pay.",
+   "rate": "$1 for the first $1,000 or fractional part of $1,000 and 10 cents for each additional $100 or fractional part of $100",
+   "localAddOns": null,
+   "sourceName": "Georgia Department of Revenue — Real Estate Transfer Tax",
+   "sourceUrl": "https://dor.georgia.gov/real-estate-transfer-tax",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "A statewide $2,000 exemption from county and school taxes for an owner-occupied primary residence. Since 2025, an HB 581 floating exemption also limits assessed-value increases to inflation unless a local government opted out.",
+   "amount": "$2,000 exemption from county and school taxes",
+   "condition": "Own and occupy as legal residence on January 1; file with county by April 1.",
+   "sourceName": "Georgia Department of Revenue — Property Tax Homestead Exemptions",
+   "sourceUrl": "https://dor.georgia.gov/property-tax-homestead-exemptions",
+   "asOf": null
+  },
+  "confidence": "high",
+  "gaps": "HB 581 floating exemption details (effective Jan 1, 2025; base year is the year before application; increases limited to prior-year inflation; local opt-out by March 1, 2025; automatic for existing homestead holders) come from the Gwinnett County Tax Commissioner page (https://www.gwinnetttaxcommissioner.com/hb581), not a DOR page. The DOR PDF could not be read. Many local governments opted out. The DOR page does not mention local transfer add-ons. Senior variants: $4,000 county exemption at 65+ (income limit $10,000) and others. Outcomes of Nov 2026 local homestead referendums not checked."
+ },
+ {
+  "state": "Hawaii",
+  "transferTax": {
+   "exists": true,
+   "summary": "Hawaii's state conveyance tax is tiered by value. If the buyer qualifies for a county homeowner's exemption, rates run from 10 cents per $100 under $600,000 to $1.00 per $100 at $10M or more. Other residential buyers pay higher rates. The seller is generally liable.",
+   "rate": "Buyer eligible for county homeowner's exemption (and non-residential): $0.10 per $100 (<$600,000); $0.20 ($600,000–<$1M); $0.30 ($1M–<$2M); $0.50 ($2M–<$4M); $0.70 ($4M–<$6M); $0.90 ($6M–<$10M); $1.00 ($10M+). Condo/single-family residence where buyer is ineligible for homeowner's exemption: $0.15; $0.25; $0.40; $0.60; $0.85; $1.10; $1.25 per $100 for the same brackets. Minimum $1.00.",
+   "localAddOns": null,
+   "sourceName": "Hawaii Department of Taxation — Instructions for Form P-64A (Rev. 2025)",
+   "sourceUrl": "https://files.hawaii.gov/tax/forms/current/p64ains.pdf",
+   "asOf": "Rev. 2025"
+  },
+  "homestead": {
+   "exists": "local-option",
+   "summary": "No statewide homestead exemption. Each county sets its own home exemption. In Honolulu, it is $120,000 off assessed value, or $160,000 at age 65+, for owner-occupants.",
+   "amount": "Honolulu example: $120,000 (under 65); $160,000 (65 and older)",
+   "condition": "Honolulu: own and occupy as principal home; file by September 30 before the tax year.",
+   "sourceName": "City and County of Honolulu Real Property Assessment Division — Exemption FAQ",
+   "sourceUrl": "https://realproperty.honolulu.gov/tax-relief-and-forms/exemptions/exemption-faq/",
+   "asOf": "2026–2027 tax year (September 30, 2025 deadline)"
+  },
+  "confidence": "medium",
+  "gaps": "In 2026 the Legislature considered bills (SB 3028, HB 2049) to restructure the conveyance tax into marginal brackets with higher rates. As of an April 4, 2026 Hawaii Tribune-Herald report they were pending; final passage or veto could not be confirmed (capitol.hawaii.gov blocked fetches). Rates above are from the Rev. 2025 DOTAX form. Maui, Hawaii and Kauai county exemption amounts were not checked. No source was opened that explicitly states there is no statewide exemption; property tax is county-administered. A draft Honolulu ordinance (ORD25-043) proposing $140,000 was seen in search results only and not verified."
+ },
+ {
+  "state": "Idaho",
+  "transferTax": {
+   "exists": false,
+   "summary": "Idaho does not levy a state real estate transfer tax.",
+   "rate": "none",
+   "localAddOns": null,
+   "sourceName": "Tax Foundation — 2027 Idaho Property Tax Rankings (State Tax Competitiveness Index)",
+   "sourceUrl": "https://taxfoundation.org/state-tax-index/states/idaho/property-taxes/",
+   "asOf": "2027 Index"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "The homeowner's exemption removes 50% of the value of an owner-occupied primary residence and up to one acre of land from taxation, up to a $125,000 maximum.",
+   "amount": "50% of the value of the home and up to one acre of land, maximum $125,000 (Idaho Code 63-602G)",
+   "condition": "Own and occupy as primary residence; apply with county assessor; new owners must reapply.",
+   "sourceName": "Elmore County Assessor — Homeowner's Exemption",
+   "sourceUrl": "https://elmorecounty.org/assessor/homeowners-exemption/",
+   "asOf": "cap in place since 2021"
+  },
+  "confidence": "medium",
+  "gaps": "Idaho State Tax Commission and Legislature sites refused connections, so no official state page was opened. Transfer tax: secondary source only (Tax Foundation; HomeLight agrees). No source confirmed whether local transfer taxes are barred. Homestead: Elmore County Assessor plus an Idaho REALTORS white paper (current as of July 2026). Deadline conflict: Elmore County says apply by Dec 31 for the current year (April 15 deadline removed from 2021); search snippets attributed to the State Tax Commission mention Jan 1–April 15, but that could not be verified and may refer to the circuit breaker program."
+ },
+ {
+  "state": "Illinois",
+  "transferTax": {
+   "exists": true,
+   "summary": "Illinois charges a state real estate transfer tax of $0.50 per $500 of value (0.1%). Counties add $0.25 per $500, and some home-rule cities such as Chicago add their own tax.",
+   "rate": "$0.50 for each $500 of value or fraction thereof",
+   "localAddOns": "County tax of 50 cents per $1,000 of sale price ($0.25 per $500). Home-rule municipalities (e.g., Chicago) may impose their own transfer taxes, approved by referendum.",
+   "sourceName": "Illinois Department of Revenue — Other Tax Rates",
+   "sourceUrl": "https://tax.illinois.gov/research/taxrates/other.html",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "The General Homestead Exemption reduces the equalized assessed value of an owner-occupied home by its increase over the 1977 EAV. The maximum is $10,000 in Cook County, $8,000 in counties next to Cook, and $6,000 elsewhere.",
+   "amount": "Up to a maximum of $10,000 in Cook County, $8,000 in counties contiguous to Cook County, and $6,000 in all other counties (EAV reduction)",
+   "condition": "Occupied by owner as principal dwelling place; filing requirements vary by county.",
+   "sourceName": "Illinois Department of Revenue — Property Tax Relief",
+   "sourceUrl": "https://tax.illinois.gov/localgovernments/property/taxrelief.html",
+   "asOf": null
+  },
+  "confidence": "high",
+  "gaps": "County add-on and municipal details come from an Illinois REALTORS one-sheet (Jan 2024), a secondary source. The statute text (35 ILCS 200/31-10, 31-75) could not be opened because ilga.gov refused the connection. The IDOR page states no application deadline; deadlines are set by counties. Senior homestead exemption: $8,000 EAV in Cook and contiguous counties, $5,000 elsewhere, age 65+."
+ },
+ {
+  "state": "Indiana",
+  "transferTax": {
+   "exists": false,
+   "summary": "Indiana does not levy a state real estate transfer tax.",
+   "rate": "none",
+   "localAddOns": null,
+   "sourceName": "Tax Foundation — 2027 Indiana Property Tax Rankings (State Tax Competitiveness Index)",
+   "sourceUrl": "https://taxfoundation.org/state-tax-index/states/indiana/property-taxes/",
+   "asOf": "2027 Index"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Homesteads get a standard deduction that is phasing down ($48,000 for 2025 assessments, $40,000 for 2026, zero from 2030), plus a supplemental deduction of 40% of the remainder for taxes due in 2026 that rises to 66.7% by 2031.",
+   "amount": "Standard deduction max: $48,000 (2025 assessment), $40,000 (2026), $30,000 (2027), $20,000 (2028), $10,000 (2029), $0 (2030+); supplemental deduction 40% (pay 2026), 46% (pay 2027), rising to 66.7% (pay 2031+)",
+   "condition": "Principal place of residence; file with county auditor by January 15 of year taxes first due.",
+   "sourceName": "Indiana Code 6-1-1-12-37 and 6-1-1-12-37.5 (via FindLaw, current as of Jan 1, 2026)",
+   "sourceUrl": "https://codes.findlaw.com/in/title-6-taxation/in-code-sect-6-1-1-12-37/",
+   "asOf": "Current as of January 1, 2026 (SEA 1-2025 / P.L.68-2025)"
+  },
+  "confidence": "medium",
+  "gaps": "DLGF (in.gov) refused connections, so no official DLGF page was opened. The statute text is from FindLaw, which warns it may be outdated, and 2026 legislation (a DLGF memo says it is effective July 1, 2026) could not be checked. The supplemental percentages are at https://codes.findlaw.com/in/title-6-taxation/in-code-sect-6-1-1-12-37-5/. Purdue Extension describes a new homestead credit of 10% of the bill, up to $300. The transfer tax is secondary-source only (Tax Foundation); Indiana requires a sales disclosure form, but its fee was not verified. Seniors: Over 65 Credit of $150 (Indiana Senate Republicans release, Jan 2026)."
+ },
+ {
+  "state": "Iowa",
+  "transferTax": {
+   "exists": true,
+   "summary": "Iowa's real estate transfer tax is 80 cents per $500 of consideration above the first $500, about 0.16%.",
+   "rate": "eighty cents for each five hundred dollars or fractional part of five hundred dollars in excess of five hundred dollars (Iowa Code 428A.1)",
+   "localAddOns": null,
+   "sourceName": "Iowa Legislature — Iowa Code §428A.1 Real Estate Transfer Tax",
+   "sourceUrl": "https://www.legis.iowa.gov/docs/code/428a.1.pdf",
+   "asOf": "current Iowa Code (PDF generated December 12, 2025)"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Starting with assessment year 2026, SF 2472 replaces Iowa's homestead credit with an exemption of 10% of taxable value, at least $5,500 and at most $20,000. The maximum is inflation-indexed from 2027. Existing credit holders convert automatically.",
+   "amount": "10% of the taxable value of the homestead, not less than $5,500 and not more than $20,000 of taxable value",
+   "condition": "Own and occupy as homestead on July 1, at least six months a year; file by July 1.",
+   "sourceName": "Iowa Department of Revenue — Homestead Tax Credit and Exemption",
+   "sourceUrl": "https://revenue.iowa.gov/taxes/tax-guidance/property-tax/homestead-tax-credit-and-exemption",
+   "asOf": "SF 2472 signed May 18, 2026; applies to assessment year 2026 (taxes paid Sept 2027/March 2028)"
+  },
+  "confidence": "medium",
+  "gaps": "The eligibility condition and July 1 filing deadline come from the City of Ames Assessor page, which describes the pre-2026 credit; whether SF 2472 changed them was not confirmed. Before AY2026 the credit equaled the levy on $4,850 of taxable value. Who pays the transfer tax and local add-ons were not confirmed (no IDR transfer tax page found). Seniors 65+: an additional $6,500 taxable-value exemption."
+ },
+ {
+  "state": "Kansas",
+  "transferTax": {
+   "exists": false,
+   "summary": "Kansas does not levy a state real estate transfer tax. Its former mortgage registration tax was fully repealed beginning in 2019.",
+   "rate": "none",
+   "localAddOns": null,
+   "sourceName": "Tax Foundation — 2027 Kansas Property Tax Rankings (State Tax Competitiveness Index)",
+   "sourceUrl": "https://taxfoundation.org/state-tax-index/states/kansas/property-taxes/",
+   "asOf": "2027 Index"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Kansas exempts the first $75,000 of a residential property's appraised value from the statewide school finance levy only (20 mills). Local levies still apply. There is no general statewide homestead exemption from all property taxes.",
+   "amount": "Property used for residential purposes to the extent of $75,000 of its appraised valuation (exempt from the K.S.A. 72-5142 statewide school levy)",
+   "condition": "Applies to residential property for tax year 2024 and later.",
+   "sourceName": "K.S.A. 79-201x (via FindLaw, current as of Jan 1, 2025)",
+   "sourceUrl": "https://codes.findlaw.com/ks/chapter-79-taxation/ks-st-sect-79-201x/",
+   "asOf": "Taxable year 2024 and after; text current as of January 1, 2025"
+  },
+  "confidence": "medium",
+  "gaps": "ksrevenue.gov refused connections, so no Kansas DOR page was opened. Transfer tax 'none' rests on the Tax Foundation (secondary); the mortgage registration tax repeal is confirmed by the Kansas Legislative Research Department (https://klrd.gov/2023/11/22/mortgage-registration-tax-and-statutory-fees/). Bills in 2025–2026 (HB 2011 to $100,000, HB 2278 to $110,000, SB 309 to $150,000) would raise the exemption; enactment was not confirmed. A search snippet suggested annual indexing, but the statute text seen does not include it. The Homestead Refund and SAFESR programs for low-income seniors and disabled people were not verified."
+ }
+]

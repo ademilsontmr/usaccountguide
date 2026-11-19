@@ -101,8 +101,27 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+/**
+ * Load Google AdSense after hydration. Rendering the script in the SSR <head>
+ * lets it mutate the document before React hydrates, which breaks hydration
+ * (React error #418). Injecting it once on the client avoids that and keeps
+ * the ad script off the critical rendering path.
+ */
+function useAdSense() {
+  useEffect(() => {
+    if (document.querySelector("script[data-adsense-loader]")) return;
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`;
+    script.crossOrigin = "anonymous";
+    script.setAttribute("data-adsense-loader", "");
+    document.head.appendChild(script);
+  }, []);
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  useAdSense();
 
   return (
     <QueryClientProvider client={queryClient}>

@@ -1,0 +1,380 @@
+[
+ {
+  "id": "ally-online-savings",
+  "institution": "Ally Bank",
+  "product": "Online Savings Account",
+  "type": "savings",
+  "rate": {
+   "kind": "APY",
+   "value": "3.20%",
+   "conditions": "Same APY on all balance tiers (under $5,000; $5,000-$24,999.99; $25,000+). Variable; may change after opening. Interest compounded daily."
+  },
+  "annualFee": null,
+  "monthlyFee": "$0",
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": "$0",
+  "otherFees": [
+   "Outgoing domestic wire: $20",
+   "Expedited delivery: $15",
+   "Excessive transaction fee: $0 (but Ally may close the account if the limit is exceeded more than occasionally)",
+   "Overdraft item, ACH, incoming wire, official check: $0"
+  ],
+  "insurance": "Ally Bank, Member FDIC (cert # not shown on product page)",
+  "access": "Online/mobile only, no branches. Deposits via online transfer, mobile check deposit, direct deposit, wire, mailed check. No cash deposits to savings (cash deposits only to Ally Spending Account via Walmart). 24/7 customer support.",
+  "eligibility": "Not stated on product page beyond needing personal info including address and Social Security number to open.",
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "Variable rate",
+   "10 limited withdrawals/transfers per statement cycle",
+   "No cash deposits to savings"
+  ],
+  "highlights": [
+   "No monthly fee and no minimum deposit",
+   "Savings buckets for goal-based saving",
+   "Round Ups, recurring transfers and Surprise Savings tools",
+   "Interest compounded daily"
+  ],
+  "officialUrl": "https://www.ally.com/bank/online-savings-account/",
+  "sourceUrls": [
+   "https://www.ally.com/bank/online-savings-account/"
+  ],
+  "asOf": "11/18/2026 (rate 'correct as of 11/18/26'; page checked 2026-11-19)",
+  "confidence": "high",
+  "gaps": "FDIC certificate number not on page. ATM access for savings not stated. Page read via automated fetch summarizer, not a full raw-text read."
+ },
+ {
+  "id": "marcus-online-savings",
+  "institution": "Goldman Sachs Bank USA (Marcus by Goldman Sachs)",
+  "product": "Online Savings Account (High-Yield Savings)",
+  "type": "savings",
+  "rate": {
+   "kind": "APY",
+   "value": "3.50%",
+   "conditions": "Variable; may change at any time before or after opening. Maximum balance limits apply (limit not stated on page)."
+  },
+  "annualFee": null,
+  "monthlyFee": "$0",
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": "$0",
+  "otherFees": [
+   "Marcus charges no fees for transfers to/from the account (external bank may charge)"
+  ],
+  "insurance": "Goldman Sachs Bank USA, Salt Lake City Branch, Member FDIC",
+  "access": "Online and Marcus app only. Fund via linked external account transfer, direct deposit, mailed check, or domestic wire. Same-day transfers of $100,000 or less to/from other banks. 24/7 phone support; chat for logged-in customers.",
+  "eligibility": null,
+  "creditRequirement": "Marcus states no credit check is required to open.",
+  "rewards": "Refer-a-friend: referrer and new customer each can get a 1.00% APY boost for 3 months on top of standard APY; up to 5 referrals. Terms apply.",
+  "restrictions": [
+   "Variable rate",
+   "Maximum balance limits apply",
+   "Referral boost lasts 3 months, then reverts to standard APY"
+  ],
+  "highlights": [
+   "No fees and no minimum deposit",
+   "No limit on number of withdrawals/transfers (per FAQ)",
+   "Same-day transfers up to $100,000",
+   "24/7 phone support"
+  ],
+  "officialUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
+  "sourceUrls": [
+   "https://www.marcus.com/us/en/savings/high-yield-savings"
+  ],
+  "asOf": "November 19, 2026 (APY as of date shown on page)",
+  "confidence": "high",
+  "gaps": "Eligibility (age/residency) and maximum balance amount not on product page; no ATM or cash deposit access stated; fee schedule not opened."
+ },
+ {
+  "id": "amex-high-yield-savings",
+  "institution": "American Express National Bank",
+  "product": "High Yield Savings Account",
+  "type": "savings",
+  "rate": {
+   "kind": "APY",
+   "value": "3.20%",
+   "conditions": "Variable; subject to change at any time without notice before and after opening. No minimum balance to obtain the APY."
+  },
+  "annualFee": null,
+  "monthlyFee": "$0",
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": "$0",
+  "otherFees": [],
+  "insurance": "American Express National Bank, Member FDIC (insured to at least $250,000 per depositor, per insured bank, per ownership category)",
+  "access": "Online and phone; fund by linking an external bank account (linking can take up to 2 days) or mailing a check. 24/7 phone customer service. Transfers after 7:00 PM ET or on non-business days process next business day.",
+  "eligibility": null,
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "Variable rate",
+   "Funds deposited may be subject to holds"
+  ],
+  "highlights": [
+   "No monthly fees and no minimum balance",
+   "24/7 customer service by phone",
+   "Backed by American Express National Bank, Member FDIC"
+  ],
+  "officialUrl": "https://www.americanexpress.com/en-us/banking/online-savings/account/",
+  "sourceUrls": [
+   "https://www.americanexpress.com/en-us/banking/online-savings/account/",
+   "https://www.americanexpress.com/en-us/banking/online-savings/support/"
+  ],
+  "asOf": "11/19/2026 (APY 'accurate as of 11/19/2026' on page)",
+  "confidence": "medium",
+  "gaps": "FAQ answers (ATM/debit card, withdrawal methods, withdrawal limits) load dynamically and could not be read; other fees (wire, excessive withdrawal) and eligibility not found; Consumer Deposit Account Agreement not opened."
+ },
+ {
+  "id": "capital-one-360-performance-savings",
+  "institution": "Capital One, N.A.",
+  "product": "360 Performance Savings",
+  "type": "savings",
+  "rate": {
+   "kind": "APY",
+   "value": "3.20%",
+   "conditions": "Applies to all account balances (not tiered). Variable; subject to change any time before or after opening. Interest accrues daily, compounds monthly."
+  },
+  "annualFee": null,
+  "monthlyFee": "$0",
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": "$0",
+  "otherFees": [
+   "No fees to open or maintain (page states); other transaction fees not listed"
+  ],
+  "insurance": "Capital One, N.A., Member FDIC. Capital One or Discover Bank deposit accounts opened on or after May 18, 2025 are counted together for FDIC coverage.",
+  "access": "Online, Capital One Mobile app, branches and Capital One Cafés (can open in person). Withdraw online or at a branch, not by ATM (transfer to a checking account first). Mobile check deposit. Transfers to linked Capital One or external accounts.",
+  "eligibility": "Need personal info, SSN or ITIN and citizenship information; may be denied based on varied factors; must fund within 60 days of approval.",
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "Variable rate",
+   "No ATM withdrawals directly from savings",
+   "Must fund within 60 days of approval"
+  ],
+  "highlights": [
+   "No fees or minimums",
+   "Branch and Café access in addition to app",
+   "Up to 10 payable-on-death beneficiaries"
+  ],
+  "officialUrl": "https://www.capitalone.com/bank/savings-accounts/online-performance-savings-account/",
+  "sourceUrls": [
+   "https://www.capitalone.com/bank/savings-accounts/online-performance-savings-account/"
+  ],
+  "asOf": "11/19/2026 (page: 'effective 19/11/2026'; an earlier load the same day showed 11/18/2026)",
+  "confidence": "high",
+  "gaps": "Zelle and cash deposit for savings not stated; fee schedule for wires not opened. Server-rendered HTML shows 'NaN' for the APY; the 3.20% was read from the browser-rendered page."
+ },
+ {
+  "id": "synchrony-high-yield-savings",
+  "institution": "Synchrony Bank",
+  "product": "High Yield Savings",
+  "type": "savings",
+  "rate": {
+   "kind": "APY",
+   "value": "3.75%",
+   "conditions": "No minimum balance. Rate may change after account is opened; APY subject to change without notice. Personal non-IRA accounts."
+  },
+  "annualFee": null,
+  "monthlyFee": "$0",
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": "$0",
+  "otherFees": [
+   "Synchrony charges no ATM fee; ATM owner fees may apply; domestic ATM fees from other institutions refunded up to $5.00 per statement cycle (unlimited for Perks Diamond status)",
+   "Charges for specific services may reduce earnings (not itemized on page)"
+  ],
+  "insurance": "Synchrony Bank, Member FDIC (up to $250,000 per depositor, per insured bank, per ownership category)",
+  "access": "Online and Synchrony Bank app; optional ATM card usable at Plus/Accel ATMs in U.S. and overseas. Deposits by internal/external transfer, mobile check deposit ($2,000 daily limit per account), direct deposit, incoming wire, mailed check.",
+  "eligibility": "SSN or Tax ID needed to apply; no other criteria stated.",
+  "creditRequirement": null,
+  "rewards": "Perks Rewards Program (Diamond status gives unlimited ATM fee refunds); no sign-up bonus shown.",
+  "restrictions": [
+   "Variable rate"
+  ],
+  "highlights": [
+   "Optional ATM card with domestic ATM fee refunds up to $5 per cycle",
+   "No minimum deposit or balance",
+   "No monthly fees"
+  ],
+  "officialUrl": "https://www.synchrony.com/banking/products/high-yield-savings",
+  "sourceUrls": [
+   "https://www.synchronybank.com/banking/high-yield-savings/",
+   "https://www.synchrony.com/banking/products/high-yield-savings"
+  ],
+  "asOf": "11/19/2026 ('All APYs are accurate as of 11/19/2026')",
+  "confidence": "high",
+  "gaps": "Outgoing wire and excessive-withdrawal fees not on product page; account agreement not opened. synchronybank.com URL now redirects to synchrony.com."
+ },
+ {
+  "id": "sofi-checking-and-savings",
+  "institution": "SoFi Bank, N.A.",
+  "product": "SoFi Checking and Savings (Savings)",
+  "type": "savings",
+  "rate": {
+   "kind": "APY",
+   "value": "3.30%",
+   "conditions": "3.30% APY on savings and Vaults with Eligible Direct Deposit or $5,000+ in qualifying deposits every 31 days; otherwise 0.80% APY. Checking earns 0.50% APY. No current cap on balance. New members can add a 1.10% APY Boost (up to 4.40%) for up to 6 months: open first account 10/20/2026-12/31/2027 and get eligible direct deposit or $5,000 qualifying deposits within 60 days, maintained every 31 days. SoFi Plus balances earn 4.70% APY (boost not combinable). Rates variable."
+  },
+  "annualFee": null,
+  "monthlyFee": "$0",
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": "$0 (rate depends on direct deposit or $5,000 deposits every 31 days, not balance)",
+  "otherFees": [
+   "Transaction fees for outgoing wire transfers, Instant Transfers, and global remittance transfers (amounts on SoFi fee sheet, not opened)",
+   "No overdraft, minimum-balance, dormancy or maintenance fees",
+   "Third-party fees possible at out-of-network ATMs"
+  ],
+  "insurance": "SoFi Bank, N.A., Member FDIC: $250,000 per depositor per ownership category; up to $3M via opt-in SoFi Insured Deposit Program (participating banks)",
+  "access": "Online/app only, no branches. Fee-free withdrawals at 55,000+ Allpoint ATMs; cash deposits at retail locations offering Green Dot services. Checking and savings opened together (no standalone savings). No limits on savings withdrawals or transfers.",
+  "eligibility": "Age 18+ for individual or joint accounts; name, home address and SSN required; ID documents may be requested.",
+  "creditRequirement": null,
+  "rewards": "Direct Deposit Bonus: $50 for $1,000-$4,999.99 or $400 for $5,000+ in eligible direct deposits within 25 days of first eligible direct deposit; first DD must be received by 12/31/2027 (promotion 5/15/2026-12/31/2027); members who have never set up DD with SoFi. Plus 1.10% APY Boost for new members (see rate).",
+  "restrictions": [
+   "Top APY requires eligible direct deposit or $5,000 qualifying deposits every 31 days",
+   "Base savings APY 0.80% without qualifying activity",
+   "APY Boost is promotional, up to 6 months, ends for new openings 12/31/2027",
+   "Rates variable",
+   "Savings only available bundled with checking"
+  ],
+  "highlights": [
+   "Up to $3M FDIC coverage through opt-in sweep program",
+   "Cash bonus up to $400 with direct deposit",
+   "Allpoint ATM access and cash deposits",
+   "No account fees"
+  ],
+  "officialUrl": "https://www.sofi.com/banking/",
+  "sourceUrls": [
+   "https://www.sofi.com/banking/"
+  ],
+  "asOf": "10/20/2026 (rates 'current as of 10/20/26'; page checked 2026-11-19)",
+  "confidence": "high",
+  "gaps": "SoFi fee sheet (sofi.com/legal/banking-fees) and rate sheet blocked by bot challenge, so exact wire/Instant Transfer fee amounts are null. Zelle not confirmed on page read."
+ },
+ {
+  "id": "barclays-online-savings",
+  "institution": "Barclays Bank Delaware",
+  "product": "Online Savings",
+  "type": "savings",
+  "rate": {
+   "kind": "APY",
+   "value": "3.20%",
+   "conditions": "Rates may change any time before or after opening. No minimum to open, but balance must earn at least $0.01 for interest to post. Interest compounded daily, credited monthly."
+  },
+  "annualFee": null,
+  "monthlyFee": "$0",
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": "$0",
+  "otherFees": [
+   "No account fees stated",
+   "Barclays does not accept wire transfers"
+  ],
+  "insurance": "Barclays Bank Delaware, Member FDIC (insured up to the maximum allowed by law)",
+  "access": "Online and Barclays US App only. Deposits via ACH transfer, mobile check deposit (max $5,000 per check, $10,000 per day), direct deposit, mailed check. No cash deposits, foreign or third-party checks. Withdrawals by transfer to external account (2-3 business days) or mailed check by phone request. Phone support 8am-8pm ET 7 days. 5-business-day hold on check/electronic deposits.",
+  "eligibility": null,
+  "creditRequirement": null,
+  "rewards": "None on Online Savings. Separate product (Barclays Tiered Savings) has a $200 bonus for new customers depositing $25,000 within 30 days and keeping it 120 days, open by 01/31/2027.",
+  "restrictions": [
+   "Variable rate",
+   "No wire transfers accepted",
+   "No cash deposits",
+   "5-business-day hold on deposits"
+  ],
+  "highlights": [
+   "No limit on number of withdrawals/transfers",
+   "No monthly fees or opening minimum",
+   "Mobile check deposit"
+  ],
+  "officialUrl": "https://banking.us.barclays/online-savings.html",
+  "sourceUrls": [
+   "https://banking.barclaysus.com/online-savings.html",
+   "https://banking.us.barclays/online-savings.html",
+   "https://banking.us.barclays/"
+  ],
+  "asOf": "10/07/2026 (APY 'accurate as of 10/07/2026'; page checked 2026-11-19)",
+  "confidence": "high",
+  "gaps": "Site moved from banking.barclaysus.com to banking.us.barclays. Eligibility not on page. Barclays now also markets a Tiered Savings account (not researched)."
+ },
+ {
+  "id": "cit-platinum-savings",
+  "institution": "CIT Bank (a division of First Citizens Bank)",
+  "product": "Platinum Savings",
+  "type": "savings",
+  "rate": {
+   "kind": "APY",
+   "value": "3.75%",
+   "conditions": "Tiered: 3.75% APY on balances of $5,000.00 or more; 0.25% APY on $0.01-$4,999.99. Rate for tier applies to entire balance based on end-of-day balance. Variable; may change without notice."
+  },
+  "annualFee": null,
+  "monthlyFee": "$0",
+  "minimumDeposit": "$100",
+  "minimumBalanceForRate": "$5,000",
+  "otherFees": [
+   "Outgoing domestic wire (minimum $1,000): $10 if available balance under $25,000; free at $25,000+",
+   "Incoming wire, online transfer/ACH, mail check from bank, overdraft/NSF, return deposit item: $0",
+   "Legal process: $40/hour plus $0.25 per copy"
+  ],
+  "insurance": "First Citizens Bank and Trust Company, Member FDIC; up to $250,000 per depositor per ownership category; deposits at CIT and other FCB divisions are combined (not separately insured)",
+  "access": "Online and mobile app only. Fund by electronic transfer, mail-in check or wire.",
+  "eligibility": "SSN or ITIN required; Zelle use requires a U.S. bank account. No other criteria stated.",
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "Top APY only on balances of $5,000+; 0.25% below",
+   "Variable rate",
+   "$100 minimum opening deposit"
+  ],
+  "highlights": [
+   "3.75% APY at $5,000+",
+   "No monthly service fees",
+   "Free outgoing wires with $25,000+ balance"
+  ],
+  "officialUrl": "https://www.cit.com/cit-bank/platinum-savings",
+  "sourceUrls": [
+   "https://www.cit.com/cit-bank/platinum-savings",
+   "https://www.cit.com/cit-bank/resources/schedule-of-fees"
+  ],
+  "asOf": "October 19, 2026 (APYs 'accurate as of October 19, 2026'; fee schedule dated August 2026; checked 2026-11-19)",
+  "confidence": "high",
+  "gaps": "An automated fetch returned a cached version dated July 1, 2026 with the same rates; the live browser page shows October 19, 2026. Zelle availability for Platinum Savings specifically not confirmed."
+ },
+ {
+  "id": "varo-savings",
+  "institution": "Varo Bank, N.A.",
+  "product": "Varo Savings Account",
+  "type": "savings",
+  "rate": {
+   "kind": "APY",
+   "value": "3.75%",
+   "conditions": "3.75% APY on balances up to $5,000 starting the next month if you receive direct deposits totaling $800+ in the month AND end the month with a positive balance in all Varo accounts; otherwise 1.00% APY. Balances above $5,000 earn 1.00%. Qualifying deposits: paychecks, pension, government benefits (excludes tax refunds, stimulus, P2P, Varo routing-number deposits). Rates subject to change."
+  },
+  "annualFee": "$0",
+  "monthlyFee": "$0",
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": "$0 (top rate requires $800+ monthly direct deposits; capped at $5,000 balance)",
+  "otherFees": [
+   "Out-of-network and international ATM cash withdrawals: $3.50 (plus possible third-party fees)",
+   "Cash deposits at some retail locations may incur a fee",
+   "Loans and optional services have fees"
+  ],
+  "insurance": "Varo Bank, N.A., Member FDIC (up to $250,000)",
+  "access": "App only. Requires a Varo Bank Account. Fee-free U.S. Allpoint ATMs; cash deposits at stand-alone CVS locations ($20-$500 per transaction).",
+  "eligibility": "Age 18+, U.S. citizen or permanent resident with physical address in the 50 states or D.C., device that runs the app, active email, identity verification. One individually owned account per customer; no joint accounts.",
+  "creditRequirement": "Varo states applying requires no hard credit check and won't impact credit score.",
+  "rewards": null,
+  "restrictions": [
+   "Top APY requires $800+ monthly direct deposits and positive month-end balances in all Varo accounts",
+   "Top APY capped at $5,000 balance",
+   "Must open Varo Bank Account first",
+   "No joint accounts"
+  ],
+  "highlights": [
+   "3.75% APY on first $5,000 with qualifying direct deposit",
+   "No monthly fees or minimums",
+   "Allpoint ATMs and CVS cash deposits"
+  ],
+  "officialUrl": "https://www.varomoney.com/savings-account/",
+  "sourceUrls": [
+   "https://www.varomoney.com/savings-account/"
+  ],
+  "asOf": "October 5, 2026 (APY 'accurate as of October 5, 2026'; checked 2026-11-19)",
+  "confidence": "high",
+  "gaps": "Page read via automated fetch summarizer. Zelle not mentioned; full fee schedule not opened."
+ }
+]

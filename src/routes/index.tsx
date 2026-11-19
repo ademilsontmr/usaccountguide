@@ -4,7 +4,7 @@ import { SiteShell } from "@/components/site-shell";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { calculators, categories } from "@/data/calculators";
-import { guides } from "@/data/guides";
+import { guidesNewestFirst } from "@/data/guides";
 import { glossary } from "@/data/glossary";
 import { scenarios } from "@/data/scenarios";
 import { site, trustSignals } from "@/data/site";
@@ -99,9 +99,9 @@ function Index() {
 
       <section className="mx-auto grid max-w-6xl gap-10 px-4 py-16 lg:grid-cols-2">
         <div>
-          <h2 className="font-display text-3xl">Editor's picks</h2>
+          <h2 className="font-display text-3xl">Latest guides</h2>
           <ul className="mt-6 grid gap-4">
-            {guides.slice(0, 4).map((g) => (
+            {guidesNewestFirst.slice(0, 4).map((g) => (
               <li key={g.slug}>
                 <Link to="/guides/$slug" params={{ slug: g.slug }} className="block rounded-xl border border-border p-5 hover:bg-accent">
                   <p className="text-xs uppercase tracking-wide text-muted-foreground">{g.category} · {g.readTime}</p>

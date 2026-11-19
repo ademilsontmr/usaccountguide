@@ -1,0 +1,219 @@
+import { Link } from "@tanstack/react-router";
+import { SiteShell } from "@/components/site-shell";
+import { EditorialByline } from "@/components/editorial-byline";
+import { ComparisonLink } from "@/components/comparison-page";
+import { EditorialDisclosure, ProductCard } from "@/components/product-comparison";
+import { RichText } from "@/components/rich-text";
+import type { FinancialProduct } from "@/data/product-types";
+import { displayName, featuredIn, isCardProduct, productPath, similarProducts } from "@/data/product-pages";
+import { PRODUCTS_CHECKED } from "@/data/products.generated";
+import { authorBySlug } from "@/data/site";
+import {
+  absoluteUrl,
+  authorPersonSchema,
+  breadcrumbSchema,
+  faqPageSchema,
+  fitTitle,
+  jsonLdScript,
+  organizationRef,
+  pageSeo,
+} from "@/lib/seo";
+
+const TEAM = {
+  card: { author: "priya-raman", reviewer: "elena-marsh", hub: "best-credit-cards", label: "Best Credit Cards" },
+  bank: { author: "elena-marsh", reviewer: "priya-raman", hub: "best-banks", label: "Best Banks" },
+} as const;
+
+const UPDATED = "2026-11-19";
+
+function productFaqs(p: FinancialProduct) {
+  const card = isCardProduct(p);
+  return [
+    {
+      q: card ? `What is the APR on the ${displayName(p)}?` : `What is the APY on the ${displayName(p)}?`,
+      a: `${p.institution} lists ${p.rate.value}${p.rate.conditions ? ` (${p.rate.conditions})` : ""}, as of ${p.asOf}. Rates can change — confirm on the official page.`,
+    },
+    {
+      q: card ? `Does the ${displayName(p)} have an annual fee?` : `Does the ${displayName(p)} have a monthly fee?`,
+      a: card
+        ? `Annual fee: ${p.annualFee ?? "not stated by the issuer"}.`
+        : `Monthly fee: ${p.monthlyFee ?? "not stated by the bank"}${p.monthlyFeeWaiver ? `. Waiver: ${p.monthlyFeeWaiver}` : ""}.`,
+    },
+    ...(p.creditRequirement
+      ? [{ q: `What credit do you need for the ${displayName(p)}?`, a: `${p.institution} states: ${p.creditRequirement}.` }]
+      : []),
+  ];
+}
+
+export function productHead(p: FinancialProduct) {
+  const card = isCardProduct(p);
+  const team = card ? TEAM.card : TEAM.bank;
+  const path = productPath(p);
+  const name = displayName(p);
+  const title = fitTitle(
+    `${name}: Rates, Fees & Details | LoanWise365`,
+    `${name}: Rates, Fees & Details`,
+    `${name} | LoanWise365`,
+    name,
+  );
+  const description = `${displayName(p)}: ${p.rate.kind} ${p.rate.value}, ${
+    card ? `annual fee ${p.annualFee ?? "not stated"}` : `monthly fee ${p.monthlyFee ?? "not stated"}`
+  }. Conditions, fees, eligibility and who it suits.`.slice(0, 158);
+  const reviewer = authorBySlug(team.reviewer);
+  return {
+    ...pageSeo({
+      title,
+      description,
+      path,
+      keywords: [p.product, `${p.product} review`, `${p.product} ${card ? "APR" : "APY"}`, p.institution],
+    }),
+    scripts: [
+      jsonLdScript([
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": absoluteUrl(path),
+          url: absoluteUrl(path),
+          name: title,
+          description,
+          dateModified: UPDATED,
+          ...(reviewer ? { reviewedBy: authorPersonSchema(reviewer) } : {}),
+          publisher: organizationRef,
+          about: {
+            "@type": card ? "CreditCard" : "BankAccount",
+            name: p.product,
+            provider: { "@type": "BankOrCreditUnion", name: p.institution },
+            url: p.officialUrl,
+          },
+        },
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: team.label, path: `/${team.hub}` },
+          { name: displayName(p), path },
+        ]),
+        faqPageSchema(productFaqs(p)),
+      ]),
+    ],
+  };
+}
+
+export function ProductPageView({ product }: { product: FinancialProduct }) {
+  const card = isCardProduct(product);
+  const team = card ? TEAM.card : TEAM.bank;
+  const features = featuredIn(product.id);
+  const primary = features[0]?.pick;
+  const similar = similarProducts(product);
+  const faqs = productFaqs(product);
+
+  return (
+    <SiteShell>
+      <article className="mx-auto max-w-4xl px-4 py-12">
+        <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
+          <Link to="/" className="hover:text-foreground">
+            Home
+          </Link>
+          <span className="px-2">/</span>
+          <ComparisonLink hub={team.hub} slug="" className="hover:text-foreground">
+            {team.label}
+          </ComparisonLink>
+          <span className="px-2">/</span>
+          <span className="text-foreground">{displayName(product)}</span>
+        </nav>
+
+        <p className="mt-4 text-sm font-medium text-accent-foreground">{product.institution}</p>
+        <h1 className="mt-1 text-4xl">{displayName(product)}</h1>
+        {primary ? (
+          <p className="mt-3 text-lg text-muted-foreground">
+            <RichText text={primary.why} />
+          </p>
+        ) : null}
+
+        <dl className="mt-6 grid gap-3 sm:grid-cols-3">
+          {[
+            [product.rate.kind, product.rate.value],
+            card ? ["Annual fee", product.annualFee ?? "Not stated"] : ["Monthly fee", product.monthlyFee ?? "Not stated"],
+            card
+              ? ["Foreign transaction fee", product.foreignTransactionFee ?? "Not stated"]
+              : ["Minimum deposit", product.minimumDeposit ?? "Not stated"],
+          ].map(([k, v]) => (
+            <div key={k} className="rounded-xl border border-border p-4">
+              <dt className="text-xs text-muted-foreground">{k}</dt>
+              <dd className="mt-1 font-display text-xl">{v}</dd>
+            </div>
+          ))}
+        </dl>
+
+        <EditorialByline author={authorBySlug(team.author)} reviewer={authorBySlug(team.reviewer)} updated={UPDATED} />
+        <EditorialDisclosure />
+
+        {primary ? (
+          <div className="mt-8">
+            <ProductCard pick={primary} product={product} variant="page" />
+          </div>
+        ) : null}
+
+        {features.length ? (
+          <section className="mt-10" aria-labelledby="featured-in">
+            <h2 id="featured-in" className="font-display text-2xl">
+              Where we rank it
+            </h2>
+            <ul className="mt-4 grid gap-3">
+              {features.map(({ page, pick }) => (
+                <li key={`${page.hub}/${page.slug}`}>
+                  <ComparisonLink
+                    hub={page.hub}
+                    slug={page.slug}
+                    className="block rounded-xl border border-border p-4 transition-colors hover:bg-accent"
+                  >
+                    <span className="text-xs font-semibold uppercase tracking-wide text-accent-foreground">
+                      {pick.bestFor}
+                    </span>
+                    <span className="mt-1 block font-medium">{page.h1}</span>
+                  </ComparisonLink>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
+
+        <section className="prose-content mt-10" aria-labelledby="product-faqs">
+          <h2 id="product-faqs">Frequently asked questions</h2>
+          {faqs.map((f) => (
+            <div key={f.q}>
+              <h3>{f.q}</h3>
+              <p>{f.a}</p>
+            </div>
+          ))}
+          <p className="text-xs">
+            Terms copied from {product.institution}&apos;s official pages ({product.sourceUrls.length || 1} source
+            {product.sourceUrls.length === 1 ? "" : "s"}) in {PRODUCTS_CHECKED}. Approval and terms are at the institution&apos;s
+            discretion.
+          </p>
+        </section>
+
+        {similar.length ? (
+          <section className="mt-10" aria-labelledby="similar">
+            <h2 id="similar" className="font-display text-2xl">
+              Compare with similar {card ? "cards" : "accounts"}
+            </h2>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+              {similar.map((s) => (
+                <li key={s.id}>
+                  <a
+                    href={`${productPath(s)}/`}
+                    className="block h-full rounded-xl border border-border p-4 transition-colors hover:bg-accent"
+                  >
+                    <span className="font-medium">{displayName(s)}</span>
+                    <span className="block text-sm text-muted-foreground">
+                      {s.institution} · {s.rate.kind} {s.rate.value}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
+      </article>
+    </SiteShell>
+  );
+}

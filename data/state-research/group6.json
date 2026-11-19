@@ -1,0 +1,209 @@
+[
+ {
+  "state": "Tennessee",
+  "transferTax": {
+   "exists": true,
+   "summary": "Tennessee charges a state realty transfer tax (part of its recordation tax) on recorded transfers of real property, collected by the county register of deeds. A separate mortgage tax applies to recorded debt.",
+   "rate": "$0.37 per $100 of purchase price for the realty transfer",
+   "localAddOns": null,
+   "sourceName": "Tennessee Department of Revenue — Recordation Tax: Due Date and Tax Rates / Recordation Tax Overview",
+   "sourceUrl": "https://www.tn.gov/revenue/taxes/local-taxes/recordation-taxes/due-date-tax-rate.html",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "no",
+   "summary": "There is no general homestead property tax exemption. The state Tax Relief program reimburses part of property taxes on the primary residence for low-income elderly and disabled homeowners and disabled veterans.",
+   "amount": null,
+   "condition": "Low-income elderly/disabled homeowners or disabled veterans; primary residence; apply through county trustee",
+   "sourceName": "Tennessee Comptroller of the Treasury — Tax Relief",
+   "sourceUrl": "https://comptroller.tn.gov/office-functions/pa/property-taxes/property-tax-programs/tax-relief.html",
+   "asOf": null
+  },
+  "confidence": "medium",
+  "gaps": "Who customarily pays: the Revenue overview page says the grantee/transferee pays the realty transfer tax at the register of deeds (rate page itself undated). No official page found that explicitly states 'Tennessee has no general homestead exemption' (only a secondary blog said so); conclusion is from the absence of one on Comptroller pages. Tax relief income limits/age and deadlines are in the 2026 brochure, which was not opened. Local option property tax freeze exists as a separate Comptroller program but was not researched. Whether any local transfer add-ons exist was not verified."
+ },
+ {
+  "state": "Texas",
+  "transferTax": {
+   "exists": false,
+   "summary": "Texas does not levy a state real estate transfer tax.",
+   "rate": "none",
+   "localAddOns": null,
+   "sourceName": "PropertyShark — All You Need to Know About Real Estate Transfer Taxes by State (secondary)",
+   "sourceUrl": "https://www.propertyshark.com/info/real-estate-transfer-taxes-by-state",
+   "asOf": "December 2025"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "School districts must exempt $140,000 of a residence homestead's value. Owners 65+ or disabled get an extra $60,000 school exemption; other taxing units may adopt up to a 20% local option exemption.",
+   "amount": "$140,000 school district exemption (Tax Code Sec. 11.13(b)); additional $60,000 if age 65+ or disabled; local option up to 20% of appraised value (minimum $5,000)",
+   "condition": "Own and use as principal residence; no homestead claimed elsewhere; file Form 50-114 before May 1",
+   "sourceName": "Texas Comptroller of Public Accounts — Property Tax Exemptions",
+   "sourceUrl": "https://comptroller.texas.gov/taxes/property-tax/exemptions/",
+   "asOf": null
+  },
+  "confidence": "medium",
+  "gaps": "No-transfer-tax status comes only from a secondary source (official Texas sources don't address a tax that doesn't exist). Comptroller page is undated; search snippets attribute the $140,000 figure to a November 2025 constitutional amendment effective tax year 2025, not verified on an official page."
+ },
+ {
+  "state": "Utah",
+  "transferTax": {
+   "exists": false,
+   "summary": "Utah does not levy a state real estate transfer tax.",
+   "rate": "none",
+   "localAddOns": null,
+   "sourceName": "PropertyShark — All You Need to Know About Real Estate Transfer Taxes by State (secondary)",
+   "sourceUrl": "https://www.propertyshark.com/info/real-estate-transfer-taxes-by-state",
+   "asOf": "December 2025"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Primary residences get a 45% exemption from property tax, so they are taxed on 55% of fair market value. Only one residential exemption per household.",
+   "amount": "45% property tax exemption; primary residences taxed on 55% of fair market value (Utah Code 59-2-103)",
+   "condition": "Occupant resides at least 183 consecutive days a year; one per household; declaration may be required",
+   "sourceName": "Utah County Assessor — Residential Exemption",
+   "sourceUrl": "https://assessor.utahcounty.gov/residential-exemption",
+   "asOf": null
+  },
+  "confidence": "medium",
+  "gaps": "State Tax Commission pages (propertytax.utah.gov, tax.utah.gov) and le.utah.gov returned 403/timeouts, so the exemption is sourced from a county assessor page citing state statute. Acreage limit (search snippets mention 1 acre) not verified. Declaration deadline (90 days from letter) is Utah County practice and may differ by county. No-transfer-tax status from a secondary source only."
+ },
+ {
+  "state": "Vermont",
+  "transferTax": {
+   "exists": true,
+   "summary": "Vermont's property transfer tax is paid by the buyer. A principal residence pays 0.5% on the first $200,000 and 1.47% (1.25% plus 0.22% clean water surcharge) above that. Non-principal year-round homes not used as long-term rentals pay 3.62%.",
+   "rate": "Principal Residence: first $200,000 at 0.5%; value above $200,000 at 1.25% General Tax Rate plus 0.22% Clean Water Surcharge (total 1.47%). Non-Principal Residence (fit for year-round habitation, not a long-term rental): 3.40% (3.62% including the Clean Water Surcharge). Exemption 99 (VHCB/VHFA/USDA-assisted principal residence): first $250,000 exempt, 1.47% above.",
+   "localAddOns": null,
+   "sourceName": "Vermont Department of Taxes — Property Transfer Tax",
+   "sourceUrl": "https://tax.vermont.gov/property/property-transfer-tax",
+   "asOf": "1.47% combined rate for transfers on or after August 1, 2024; page references Act 164 of 2026"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Owners who file a Homestead Declaration have their home taxed at the homestead education tax rate instead of the nonhomestead rate. Income-eligible homeowners can also claim a property tax credit.",
+   "amount": "Homestead classification (homestead education tax rate); Property Tax Credit maximum $5,600 for the state education property tax portion and $2,400 for the municipal portion (household income limit $115,400 for 2025)",
+   "condition": "Vermont resident who owns and occupies the home as domicile on April 1; file by April 15 (final October 15)",
+   "sourceName": "Vermont Department of Taxes — Homestead Declaration; Property Tax Credit",
+   "sourceUrl": "https://tax.vermont.gov/property/homestead-declaration",
+   "asOf": "2026 (April 15, 2026 due date; April 1, 2026 ownership date)"
+  },
+  "confidence": "high",
+  "gaps": "Effective date of the 3.40% non-principal residence rate not captured (page cites Act 164 of 2026 and examples from October 2025). Property tax credit details come from https://tax.vermont.gov/ptc. No source states whether towns add transfer taxes; none found."
+ },
+ {
+  "state": "Virginia",
+  "transferTax": {
+   "exists": true,
+   "summary": "Virginia charges a state recordation tax on deeds plus a separate grantor's tax paid by the seller. Cities and counties may add a local recordation tax equal to one-third of the state recordation tax.",
+   "rate": "State recordation tax: 25 cents on every $100 or fraction thereof of the consideration or actual value, whichever is greater (Va. Code § 58.1-801). Grantor tax: 50 cents for each $500 or fraction thereof, paid by the grantor (§ 58.1-802).",
+   "localAddOns": "City/county recordation tax equal to one-third of the state recordation tax (§ 58.1-814). Northern Virginia regional fees reported by Fairfax County not verified.",
+   "sourceName": "Code of Virginia (Virginia LIS) — §§ 58.1-801, 58.1-802, 58.1-814",
+   "sourceUrl": "https://law.lis.virginia.gov/vacode/title58.1/section58.1-801/",
+   "asOf": "Code as displayed 11/19/2026"
+  },
+  "homestead": {
+   "exists": "local-option",
+   "summary": "There is no general statewide homestead exemption. Localities may, by ordinance, exempt or defer real estate taxes for homeowners 65+ or permanently and totally disabled, on terms and amounts they set.",
+   "amount": null,
+   "condition": "Owned and occupied as sole dwelling by someone 65+ (or disabled, if ordinance allows); local income/asset limits",
+   "sourceName": "Code of Virginia (Virginia LIS) — § 58.1-3210",
+   "sourceUrl": "https://law.lis.virginia.gov/vacode/title58.1/section58.1-3210/",
+   "asOf": "Code as displayed 11/19/2026"
+  },
+  "confidence": "high",
+  "gaps": "Statute § 58.1-802 says the grantor pays the grantor tax but grantor and grantee may arrange otherwise; who customarily pays the recordation tax is not stated in § 58.1-801. A 2025 Tax Commissioner ruling referenced rules for deeds recorded before July 1, 2024; current statute text was used. Disabled-veteran exemptions are separate and not covered. No official statement that no general homestead exemption exists; inferred from the statute structure."
+ },
+ {
+  "state": "Washington",
+  "transferTax": {
+   "exists": true,
+   "summary": "Washington charges a graduated state real estate excise tax (REET) based on sale price; the seller usually pays. Local REET is added on top of the state rate.",
+   "rate": "Effective Jan. 1, 2023: $525,000 or less 1.10%; $525,000.01–$1,525,000 1.28%; $1,525,000.01–$3,025,000 2.75%; $3,025,000.01 or more 3%. For sales beginning Jan. 1, 2027: ≤$551,000 1.1%; >$551,000–$1,551,000 1.28%; >$1,551,000–$3,051,000 2.75%; >$3,051,000 3.0%.",
+   "localAddOns": "Local REET must be calculated and added to the graduated state rate; local rates vary by location (see DOR rate schedules).",
+   "sourceName": "Washington State Department of Revenue — Real estate excise tax",
+   "sourceUrl": "https://dor.wa.gov/taxes-rates/other-taxes/real-estate-excise-tax",
+   "asOf": "Thresholds effective Jan. 1, 2023; new thresholds Jan. 1, 2027"
+  },
+  "homestead": {
+   "exists": "no",
+   "summary": "There is no general homestead exemption. A property tax exemption is available to seniors 61+, people retired due to disability and certain disabled veterans whose household income is at or below their county threshold.",
+   "amount": null,
+   "condition": "Age 61+/disabled/qualifying veteran by Dec. 31 prior year; own and occupy primary residence; income ≤ county Threshold 3",
+   "sourceName": "Washington State Department of Revenue — Property tax exemptions for senior citizens and people with disabilities",
+   "sourceUrl": "https://dor.wa.gov/PTexemptions",
+   "asOf": null
+  },
+  "confidence": "high",
+  "gaps": "DOR links separate rate schedules for Jan 1–Feb 28, 2026, Mar 1–Apr 30, 2026 and May 1, 2026+, but their contents (likely local rate changes) were not opened. 2026 legislation (ESSB 6162) changed senior/disabled relief programs; details not verified. No official page explicitly says Washington lacks a general homestead exemption."
+ },
+ {
+  "state": "West Virginia",
+  "transferTax": {
+   "exists": true,
+   "summary": "West Virginia imposes an excise tax on transferring title to real estate, plus an additional county excise tax and a $20 Affordable Housing Fund fee. The grantor pays unless the grantee accepts the deed unpaid.",
+   "rate": "$1.10 for each $500 value or fraction thereof (W. Va. Code § 11-22-2(a)); since July 1, 2025 this is retained by the county where collected. Plus a $20 fee on transfers for consideration.",
+   "localAddOns": "Additional county excise tax of 55 cents per $500; county may increase it up to $1.65 per $500 (§ 11-22-2(b)).",
+   "sourceName": "West Virginia Legislature — Enrolled Com. Sub. for Com. Sub. for SB 522 (2023), amending § 11-22-2",
+   "sourceUrl": "https://www.wvlegislature.gov/Bill_Text_HTML/2023_SESSIONS/RS/bills/sb522%20sub2%20enr.docx",
+   "asOf": "Passed March 11, 2023; county-retention provision effective July 1, 2025"
+  },
+  "homestead": {
+   "exists": "no",
+   "summary": "No general homestead exemption for all owners. The first $20,000 of assessed value of an owner-occupied home is exempt for owners 65 or older or permanently and totally disabled.",
+   "amount": "The first $20,000 of assessed value of owner-occupied residential property (age 65+ or permanently and totally disabled only)",
+   "condition": "Owner age 65+ or permanently and totally disabled; owner-occupied; apply via county assessor",
+   "sourceName": "West Virginia Tax Division — Property Tax Exemptions",
+   "sourceUrl": "https://tax.wv.gov/Business/PropertyTax/Pages/PropertyTaxExemptions.aspx",
+   "asOf": null
+  },
+  "confidence": "medium",
+  "gaps": "The current codified § 11-22-2 on code.wvlegislature.gov could not be opened (redirected/blocked); rate is from the 2023 enrolled bill, and later amendments (2024–2026) were not checked. Rate text describes the $1.10 tax as now county-retained, so 'state-level' is technically imposed by state law but kept by counties. Homestead application deadline not stated on the official page."
+ },
+ {
+  "state": "Wisconsin",
+  "transferTax": {
+   "exists": true,
+   "summary": "Wisconsin charges a real estate transfer fee of $0.30 per $100 of value (equal to $3 per $1,000), paid by the grantor (seller). Counties keep 20% and the state 80%.",
+   "rate": "$0.30 for each $100 of value or fraction thereof",
+   "localAddOns": "No separate local transfer tax stated; counties receive 20 percent of the state fee.",
+   "sourceName": "Wisconsin Department of Revenue, Division of Research and Policy — Real Estate Transfer Fee (report)",
+   "sourceUrl": "https://www.revenue.wi.gov/DORReports/RET2025.pdf",
+   "asOf": "November 20, 2025"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Wisconsin's lottery and gaming credit reduces property taxes on an owner's primary residence. The amount varies yearly; once granted it continues automatically.",
+   "amount": "Maximum credit value set annually by DOR, multiplied by the applicable school tax rate (no fixed dollar amount stated)",
+   "condition": "Wisconsin resident owning and using dwelling as primary residence; if missing, apply to treasurer by Jan 31 (late claim to DOR by Oct 1)",
+   "sourceName": "Wisconsin Department of Revenue — Lottery and Gaming Credit common questions",
+   "sourceUrl": "https://www.revenue.wi.gov/Pages/FAQS/slf-lottcr.aspx",
+   "asOf": null
+  },
+  "confidence": "high",
+  "gaps": "Grantor-pays rule taken from DOR FAQ (https://www.revenue.wi.gov/Pages/FAQS/slf-retr-retr-t.aspx) which states 'The grantor must pay the transfer fee' in a specific context; statute 77.22 could not be opened. Wisconsin's income-based 'homestead credit' (an income tax credit) and school levy tax credit were not researched."
+ },
+ {
+  "state": "Wyoming",
+  "transferTax": {
+   "exists": false,
+   "summary": "Wyoming does not levy a state real estate transfer tax.",
+   "rate": "none",
+   "localAddOns": null,
+   "sourceName": "PropertyShark — All You Need to Know About Real Estate Transfer Taxes by State (secondary)",
+   "sourceUrl": "https://www.propertyshark.com/info/real-estate-transfer-taxes-by-state",
+   "asOf": "December 2025"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "The homeowner exemption removes 25% of the taxable value of an owner-occupied single-family home and its improved land, on the first $1 million of fair market value. Owners must apply by affidavit. A separate 50% long-term homeowner exemption exists.",
+   "amount": "Removes 25% of the taxable value; applies to the first $1 million ($1,000,000) of fair market value",
+   "condition": "Owner-occupied primary residence, lived in at least 8 months/year (tax year 2027); file affidavit with county assessor",
+   "sourceName": "Wyoming Department of Revenue, Property Tax Division — Wyoming Residential Owner-Occupied Affidavit",
+   "sourceUrl": "https://ptd.wyo.gov/OWNEROCC",
+   "asOf": "Tax year 2027"
+  },
+  "confidence": "medium",
+  "gaps": "Official page states no filing deadline; Wyoming Public Media (Feb 5, 2026) reported a March 1 deadline for tax year 2026 (extended from Feb 1). 2026 bill HB0045 would revise the deadline/exemption; its final status was not verified. No-transfer-tax status from a secondary source only."
+ }
+]

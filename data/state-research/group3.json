@@ -1,0 +1,186 @@
+[
+ {
+  "state": "Kentucky",
+  "transferTax": {
+   "exists": true,
+   "summary": "Kentucky charges a real estate transfer tax of 50 cents per $500 of the value stated in the deed. The county clerk collects it when the deed is recorded, and the tax is imposed on the grantor (seller).",
+   "rate": "$.50 for each $500.00 of value or fraction thereof",
+   "localAddOns": null,
+   "sourceName": "Adair County Clerk (KY) — Deeds / Deed Transfer Tax (citing KRS 142.050)",
+   "sourceUrl": "https://adaircoclerkky.gov/?p=284",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Kentucky's homestead exemption takes up to $49,100 off a home's assessed value for 2025–2026. It is only for owner-occupants who are 65 or older or classified as totally disabled. There is no general exemption for all homeowners.",
+   "amount": "$49,100 (maximum, 2025 and 2026 tax periods)",
+   "condition": "Age 65+ or totally disabled; owned and occupied as primary residence Jan 1; apply to PVA by Dec 31.",
+   "sourceName": "Kentucky Department of Revenue — DOR Sets 2025-2026 Homestead Exemption",
+   "sourceUrl": "https://revenue.ky.gov/News/Pages/DOR-Sets-2025-2026-Homestead-Exemption.aspx",
+   "asOf": "2025–2026 tax periods (release dated Nov. 14, 2024)"
+  },
+  "confidence": "medium",
+  "gaps": "The official KRS 142.050 text (legislature and Justia) could not be opened, so the transfer tax rate comes from a county clerk page that is official but undated. Whether any local add-on exists was not confirmed. The homestead exemption is restricted to age 65+/disabled owners, so 'yes' here does not mean a general homestead exemption. The amount is recalculated every two years, and no 2027–2028 figure was found."
+ },
+ {
+  "state": "Louisiana",
+  "transferTax": {
+   "exists": false,
+   "summary": "Louisiana has no state real estate transfer tax. A 2011 constitutional amendment bars any new tax or fee on property sales or transfers after Nov. 30, 2011. Some older local documentary taxes, such as Orleans Parish's, still apply.",
+   "rate": "none",
+   "localAddOns": "Orleans Parish levies a documentary transaction tax (clerk page cites a $25 additional tax and a $2,525 per-document cap); the base schedule was not verified.",
+   "sourceName": "Louisiana Constitution Art. VII §2.3 (via FindLaw) — Prohibition of new taxes on sale or transfer of immovable property",
+   "sourceUrl": "https://codes.findlaw.com/la/louisiana-constitution-of-1974/la-const-art-vii-sect-2-3/",
+   "asOf": "In force since November 30, 2011"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Louisiana exempts the first $7,500 of assessed value on an owner-occupied primary residence. Because homes are assessed at 10% of market value, this equals about $75,000 of market value. Only one homestead exemption is allowed per owner.",
+   "amount": "first $7,500 of assessed value",
+   "condition": "Owner-occupied primary residence; apply in person at parish assessor with recorded act of sale and photo ID.",
+   "sourceName": "Jefferson Parish Assessor — Homestead Exemption",
+   "sourceUrl": "https://www.jpassessor.net/Resources/HomesteadExemption",
+   "asOf": null
+  },
+  "confidence": "medium",
+  "gaps": "Official legis.la.gov and house.louisiana.gov pages refused connections, so the constitutional text was read on FindLaw, a secondary mirror. The homestead amount comes from a parish assessor page (official but local and undated), not from the Louisiana Tax Commission or a statewide page. Neither source states an application deadline. Secondary sources describe the exemption as generally not applying to municipal taxes, but this was not confirmed on an official page. The full Orleans Parish documentary transaction tax schedule and the status of Livingston Parish's tax (La. R.S. 33:2740.63) were not verified. Senior assessment freeze (age 65+, income limit) exists."
+ },
+ {
+  "state": "Maine",
+  "transferTax": {
+   "exists": true,
+   "summary": "Maine's real estate transfer tax is $2.20 per $500 of value, split equally between seller and buyer. For transfers on or after Nov. 1, 2025, an extra $3.80 per $500 applies to the value above $1 million.",
+   "rate": "$2.20 for each $500 or fractional part of $500 of the value of the property transferred; additional $3.80 for each $500 or fractional part of $500 of the value that exceeds $1,000,000",
+   "localAddOns": null,
+   "sourceName": "Maine Legislature — Maine Revised Statutes Title 36, §4641-A: Rate of tax; liability for tax",
+   "sourceUrl": "https://legislature.maine.gov/legis/statutes/36/title36sec4641-A.html",
+   "asOf": "As amended by PL 2025, c. 388 (surcharge for transfers on/after Nov. 1, 2025); statute text extracted Oct. 2026"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Maine exempts $25,000 of just value on the homestead of a permanent resident who has owned a Maine homestead for the past 12 months. The local assessor applies the town's assessment ratio to that amount. First-time applicants must file by April 1.",
+   "amount": "$10,000 of just value plus additional $15,000 (tax years beginning on or after April 1, 2020) = $25,000",
+   "condition": "Permanent Maine resident who has owned a homestead for preceding 12 months; file with local assessor by April 1.",
+   "sourceName": "Maine Legislature — Maine Revised Statutes Title 36, §683: Exemption of homesteads (and §684 for April 1 filing)",
+   "sourceUrl": "https://legislature.maine.gov/legis/statutes/36/title36sec683.html",
+   "asOf": "Current statute (2026); new §683-A keeps up to $25,000 for tax years beginning on or after April 1, 2027"
+  },
+  "confidence": "high",
+  "gaps": "Maine Revenue Services pages returned 403, so all figures come from the statutes directly. The statute does not state a customary payer beyond the 50/50 legal split. PL 2025, c. 650 re-enacts the exemption as §683-A starting with the April 1, 2027 tax year, still at $25,000, with veteran and blind add-ons. A secondary source claimed a higher Cumberland County rate, but the statute shows no local add-on, so that claim was not used."
+ },
+ {
+  "state": "Maryland",
+  "transferTax": {
+   "exists": true,
+   "summary": "Maryland's state transfer tax is 0.5% of the price. For a qualifying first-time Maryland home buyer who will live in the home, the rate is 0.25% and the seller pays it entirely. Counties add recordation taxes, and some add their own transfer taxes.",
+   "rate": "0.5% of the consideration payable for the instrument of writing (0.25%, paid entirely by the seller, for a sale of improved residential property to a first-time Maryland home buyer who will occupy it)",
+   "localAddOns": "Each county (and Baltimore City) sets a recordation tax per $500 of consideration; some counties also levy a county transfer tax. Rates vary.",
+   "sourceName": "Maryland General Assembly — Tax-Property Article §13-203 (and §12-103 for county recordation tax)",
+   "sourceUrl": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtp&section=13-203&enactments=false",
+   "asOf": "Current statute as published 2026"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Maryland's Homestead Tax Credit limits the yearly growth in a principal residence's taxable assessment to 10% for state tax. Counties and cities set their own cap between 0% and 10%. Owners apply once with SDAT.",
+   "amount": "Taxable assessment increase capped at 110% of prior year for State tax; local cap set between 100% and 110%",
+   "condition": "Owner's principal residence, occupied by July 1; one dwelling only; one-time application to SDAT.",
+   "sourceName": "Maryland General Assembly — Tax-Property Article §9-105 (Homestead property tax credit)",
+   "sourceUrl": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtp&section=9-105&enactments=false",
+   "asOf": "Current statute as published 2026"
+  },
+  "confidence": "high",
+  "gaps": "The SDAT homestead page returned 403, so the statute was used. In the statute the cap is a formula (110%), not the phrase '10% cap'. A summary of §9-105 cited a general application deadline of May 1 of the prior year; this was not confirmed against the full text and is left out of the condition. Who customarily pays outside the first-time-buyer rule (often split) was not confirmed on an official page. County recordation and transfer rates were not compiled."
+ },
+ {
+  "state": "Massachusetts",
+  "transferTax": {
+   "exists": true,
+   "summary": "Massachusetts charges a deeds excise of $2.28 per $500 of sale price, less any mortgage the buyer assumes. Barnstable County has a different rate. The excise is paid at the registry of deeds when the deed is recorded.",
+   "rate": "$2.28 per $500 (sales price less mortgage assumed)",
+   "localAddOns": "Barnstable County (Cape Cod) uses its own rate.",
+   "sourceName": "Mass.gov (Department of Revenue) — Tax Rates",
+   "sourceUrl": "https://www.mass.gov/info-details/tax-rates",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "local-option",
+   "summary": "Massachusetts has no statewide homestead exemption for all owners. A city or town may choose to adopt a residential exemption for owner-occupied principal residences. It reduces taxable value by the adopted percentage, up to 35% of the average residential assessed value.",
+   "amount": "Adopted percentage, not to exceed 35 percent of the average assessed value of all residential class properties",
+   "condition": "Only in municipalities that adopt it; property must be the owner's principal residence.",
+   "sourceName": "Mass.gov (Division of Local Services) — Municipal Finance Glossary: Residential Exemption",
+   "sourceUrl": "https://www.mass.gov/info-details/municipal-finance-glossary",
+   "asOf": null
+  },
+  "confidence": "medium",
+  "gaps": "malegislature.gov (G.L. c. 64D and c. 59 §5C) refused connections. The mass.gov tax-rates table gives $2.28 per $500 but sends readers to TIR 19-14 for surcharge details, and that page could not be found. The current Barnstable County rate is unresolved: an FY26 budget outside section shows a $2.50 base, while secondary sources give $3.24 per $500 combined. Who customarily pays was not confirmed on an official page. Residential exemption application deadlines vary by municipality and were not found. Senior and other personal exemptions (c. 59 §5 clauses) exist but were not researched."
+ },
+ {
+  "state": "Michigan",
+  "transferTax": {
+   "exists": true,
+   "summary": "Michigan's state real estate transfer tax is $3.75 per $500 of the property's total value. Counties add their own tax, commonly $0.55 per $500. The seller (grantor) is legally responsible for both.",
+   "rate": "$3.75 for each $500, or fraction of $500, of the total value of the property (MCL 207.525)",
+   "localAddOns": "County real estate transfer tax: $.55 for each $500.00 or fraction thereof (per county register of deeds).",
+   "sourceName": "Michigan Department of Treasury — State Real Estate Transfer Tax (SRETT)",
+   "sourceUrl": "https://www.michigan.gov/taxes/business-taxes/misc/state-real-estate-transfer-tax-srett",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Michigan's Principal Residence Exemption (PRE) exempts an owner-occupied principal residence from local school operating millage, up to 18 mills. It is claimed with Form 2368 filed with the city or township assessor.",
+   "amount": "Exemption from local school operating millage, up to 18 mills",
+   "condition": "Owner's principal residence; file Form 2368 by June 1 (summer and winter levies) or November 1 (winter levy).",
+   "sourceName": "Michigan Department of Treasury — Principal Residence Exemption",
+   "sourceUrl": "https://www.michigan.gov/taxes/property/principal",
+   "asOf": null
+  },
+  "confidence": "high",
+  "gaps": "The $0.55 county rate and the June 1/November 1 deadlines come from local government pages (Newaygo County Register of Deeds; Cascade Township assessing), not the Treasury page. Michigan's taxable-value increase cap (Proposal A) and the income-tax Homestead Property Tax Credit were not researched."
+ },
+ {
+  "state": "Minnesota",
+  "transferTax": {
+   "exists": true,
+   "summary": "Minnesota's state deed tax is 0.0033 of net consideration (0.33%), with a $1.65 minimum when consideration is $3,000 or less. Hennepin and Ramsey counties add a 0.0001 Environmental Response Fund tax.",
+   "rate": ".0033 of the net consideration (consideration over $3,000); $1.65 when consideration is $3,000 or less",
+   "localAddOns": "Hennepin and Ramsey counties: additional Environmental Response Fund Tax of 0.0001.",
+   "sourceName": "Minnesota Revisor of Statutes — 2026 Minnesota Statutes §287.21 (and MN Dept. of Revenue — Deed Tax Rate)",
+   "sourceUrl": "https://www.revisor.mn.gov/statutes/cite/287.21",
+   "asOf": "2026 Minnesota Statutes (subd. 1 last amended 2019)"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Minnesota's homestead market value exclusion is 40% of value for homes worth $95,000 or less. Above that it phases down, and it reaches zero at $517,200. Owners apply to the county assessor for homestead classification.",
+   "amount": "40% of market value up to $95,000; $38,000 minus 9% of value over $95,000; no exclusion at $517,200 or more",
+   "condition": "Owner-occupied as homestead; apply to county assessor by December 31 of year of occupancy.",
+   "sourceName": "Minnesota Revisor of Statutes — 2026 Minnesota Statutes §273.13 subd. 35 (deadline: §273.124)",
+   "sourceUrl": "https://www.revisor.mn.gov/statutes/cite/273.13",
+   "asOf": "2026 Minnesota Statutes"
+  },
+  "confidence": "high",
+  "gaps": "Some MN Dept. of Revenue pages are behind bot protection and were not opened; the statutes were used instead. Who customarily pays the deed tax is not stated in the sources opened. Sources conflict on the minimum tax in Hennepin/Ramsey ($1.65 vs $1.70), and this was not resolved. One 2020 blog cites a December 15 filing date, but current statute §273.124 says December 31."
+ },
+ {
+  "state": "Mississippi",
+  "transferTax": {
+   "exists": false,
+   "summary": "Mississippi has no state or local real estate transfer tax on ordinary home sales. Recording a deed requires only nominal recording fees. A separate documentary tax applies only to transfers of mineral interests.",
+   "rate": "none",
+   "localAddOns": null,
+   "sourceName": "Butler Snow LLP — Mississippi Real Estate Law and Practice (Chambers USA Regional Real Estate Guide 2019)",
+   "sourceUrl": "https://www.butlersnow.com/news-and-events/mississippi-real-estate-law-and-practice-chambers-usa-regional-real-estate-guide-2019-2",
+   "asOf": "May 21, 2019"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Mississippi's regular homestead exemption gives eligible owner-occupants a tax credit of up to $300. Owners 65 or older or totally disabled are instead exempt from taxes on the first $7,500 of assessed value. Applications go to the county tax assessor.",
+   "amount": "Tax credit of up to $300 (regular); age 65+/disabled: exempt on first $7,500 of assessed value",
+   "condition": "Own and occupy as primary residence on January 1; apply at county tax assessor January 1–April 1.",
+   "sourceName": "Mississippi Department of Revenue — Homestead Exemption",
+   "sourceUrl": "https://www.dor.ms.gov/county-services/homestead-exemption",
+   "asOf": null
+  },
+  "confidence": "medium",
+  "gaps": "No official Mississippi government page stating that there is no transfer tax was found. The 'none' finding rests on a 2019 law-firm guide (secondary), which agrees with other secondary sources. The DOR homestead page is undated."
+ }
+]

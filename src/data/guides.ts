@@ -226,7 +226,7 @@ export const guides: Guide[] = [
     ],
     sources: ["Journal of Consumer Research — debt repayment and motivation", "Consumer Financial Protection Bureau"],
     calculators: ["debt-payoff-calculator", "debt-consolidation-calculator", "debt-to-income-calculator"],
-    related: ["how-loan-interest-works", "credit-score-and-borrowing-costs", "debt-consolidation-loan-guide"],
+    related: ["how-loan-interest-works", "credit-score-and-borrowing-costs", "debt-consolidation-loan-guide", "credit-card-interest-explained"],
     terms: ["debt", "interest"],
   },
   {
@@ -348,7 +348,7 @@ export const guides: Guide[] = [
     ],
     sources: ["FICO score factor weightings", "Consumer Financial Protection Bureau — Credit reports and scores"],
     calculators: ["personal-loan-calculator", "loan-comparison-calculator", "debt-to-income-calculator"],
-    related: ["apr-vs-interest-rate", "debt-snowball-vs-avalanche", "debt-to-income-ratio-explained"],
+    related: ["apr-vs-interest-rate", "debt-snowball-vs-avalanche", "debt-to-income-ratio-explained", "car-loan-interest-rates"],
     terms: ["credit-score", "apr"],
   },
   {
@@ -1350,9 +1350,402 @@ export const guides: Guide[] = [
       "Federal Reserve — G.19 Consumer Credit, interest rates on credit card plans and personal loans",
     ],
     calculators: ["debt-consolidation-calculator", "debt-payoff-calculator", "personal-loan-calculator"],
-    related: ["debt-snowball-vs-avalanche", "debt-to-income-ratio-explained"],
+    related: ["debt-snowball-vs-avalanche", "debt-to-income-ratio-explained", "credit-card-interest-explained"],
     terms: ["debt-consolidation", "origination-fee", "balance-transfer", "credit-utilization", "personal-loan"],
+  },
+  {
+    slug: "car-loan-interest-rates",
+    title: "Car Loan Interest Rates by Credit Score: What You'll Pay",
+    excerpt:
+      "How credit tier, term and new-vs-used change your auto loan rate — with the payment and total interest on a $35,000 car loan at each tier.",
+    category: "Auto loans",
+    keywords: [
+      "car loan interest rate",
+      "car loan interest rates by credit score",
+      "auto loan rates",
+      "average car loan interest rate",
+      "good interest rate for a car loan",
+      "car loan calculator",
+    ],
+    readTime: "9 min",
+    author: "elena-marsh",
+    reviewer: "priya-raman",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "Your credit tier is the biggest driver of your car loan rate — on a $35,000, 60-month loan, deep-subprime pricing can cost about $10,955 more interest than super-prime.",
+      "Used-car loans are typically priced a few points above new-car loans for the same borrower.",
+      "Longer terms lower the payment but raise total interest: 84 months costs $2,790 more than 60 months at the same 7% rate.",
+      "Get pre-approved before visiting the dealer — it gives you a rate to beat and limits dealer rate markups.",
+    ],
+    sections: [
+      {
+        id: "what-sets-rate",
+        heading: "What determines your car loan rate",
+        body: [
+          "An auto loan is a [[secured loan|/glossary/secured-loan]] — the car is the [[collateral|/glossary/collateral]] — so rates sit below unsecured personal loans. Within that, lenders price five factors:",
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "**Credit score and history.** The single largest factor. Lenders group borrowers into tiers and price each tier differently.",
+              "**Loan term.** Longer terms carry more risk of the car being worth less than the balance, so they usually cost more.",
+              "**New or used.** Used cars depreciate less predictably and are harder to resell after a default, so rates are higher.",
+              "**Down payment and loan-to-value.** More money down lowers the [[loan-to-value|/glossary/loan-to-value]] ratio and the lender's risk.",
+              "**Where you borrow.** Credit unions, banks, online lenders and manufacturer finance arms all price differently; dealers can add a markup when they arrange the loan.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "by-credit-score",
+        heading: "Car loan rates by credit score",
+        body: [
+          "Lenders and credit bureaus commonly sort borrowers into five score tiers. The table applies an illustrative rate to each tier to show how much the tier alone changes your cost on the same $35,000 car loan over 60 months.",
+          {
+            type: "table",
+            caption: "$35,000 new-car loan, 60 months — effect of credit tier (illustrative rates)",
+            columns: ["Credit tier", "Score range", "Example APR", "Monthly payment", "Total interest"],
+            rows: [
+              ["Super prime", "781–850", "5.5%", "$668.54", "$5,112"],
+              ["Prime", "661–780", "7.0%", "$693.04", "$6,583"],
+              ["Near prime", "601–660", "9.5%", "$735.07", "$9,104"],
+              ["Subprime", "501–600", "13.0%", "$796.36", "$12,781"],
+              ["Deep subprime", "300–500", "16.0%", "$851.13", "$16,068"],
+            ],
+            note: "Example rates illustrate typical spreads between tiers; they are not current market quotes. For today's averages, see the latest quarterly auto-finance report from Experian or the Federal Reserve G.19 release, and get real quotes from lenders.",
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "The same car, a $10,955 difference",
+            text: "Moving from deep-subprime to super-prime pricing on this loan cuts total interest from $16,068 to $5,112. Raising your score before you buy is often worth more than negotiating the sticker price — see [[how your credit score sets borrowing costs|/guides/credit-score-and-borrowing-costs]].",
+          },
+        ],
+      },
+      {
+        id: "new-vs-used",
+        heading: "New vs used: why used-car rates are higher",
+        body: [
+          "For the same borrower, used-car loans are usually priced a few percentage points higher. The illustrative comparison below keeps the amount and term identical.",
+          {
+            type: "table",
+            caption: "$35,000 over 60 months — new vs used (illustrative rates)",
+            columns: ["Credit tier", "New-car APR", "Used-car APR", "Extra interest on used"],
+            rows: [
+              ["Super prime", "5.5%", "7.5%", "$1,967"],
+              ["Prime", "7.0%", "9.5%", "$2,521"],
+              ["Near prime", "9.5%", "13.5%", "$4,217"],
+              ["Subprime", "13.0%", "18.5%", "$6,118"],
+              ["Deep subprime", "16.0%", "21.5%", "$6,336"],
+            ],
+          },
+          "A used car can still be the cheaper purchase overall because the price is lower — compare the total cost of each option in our [[car loan calculator|/calculators/auto-loan-calculator]], not just the rate.",
+        ],
+      },
+      {
+        id: "term",
+        heading: "How the loan term changes what you pay",
+        body: [
+          {
+            type: "table",
+            caption: "$35,000 at 7.0% — effect of the term",
+            columns: ["Term", "Monthly payment", "Total interest"],
+            rows: [
+              ["36 months", "$1,080.70", "$3,905"],
+              ["48 months", "$838.12", "$5,230"],
+              ["60 months", "$693.04", "$6,583"],
+              ["72 months", "$596.72", "$7,964"],
+              ["84 months", "$528.24", "$9,372"],
+            ],
+            note: "Same rate for every term to isolate the effect of time; in practice lenders often charge more for 72- and 84-month loans, widening the gap.",
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Long terms and negative equity",
+            text: "Cars lose value fastest in the first years. On a 72- or 84-month loan you can owe more than the car is worth for years — a problem if it is totaled or you want to trade it in. Many advisers cap new-car loans at 60 months and used-car loans at 48.",
+          },
+        ],
+      },
+      {
+        id: "lower-rate",
+        heading: "How to get a lower car loan rate",
+        body: [
+          {
+            type: "steps",
+            items: [
+              {
+                title: "Check your credit first",
+                text: "Fix report errors and pay card balances down to lower [[credit utilization|/glossary/credit-utilization]] a month or two before applying.",
+              },
+              {
+                title: "Get pre-approved by a credit union or bank",
+                text: "A [[pre-approval|/glossary/pre-approval]] gives you a firm rate to compare with dealer financing. Rate shopping within a short window is generally treated as a single inquiry for scoring.",
+              },
+              {
+                title: "Let the dealer try to beat it",
+                text: "Dealers can earn a markup on the rate they arrange. On $35,000 over 60 months, a 2-point markup (9% instead of 7%) costs about $2,010.",
+              },
+              {
+                title: "Shorten the term or put more down",
+                text: "Both reduce the lender's risk and your total interest. Even an extra $2,000–$3,000 down can move you into a better pricing band.",
+              },
+              {
+                title: "Compare 0% offers with cash rebates",
+                text: "Manufacturer deals often make you choose. Do the maths before you sign — the next section shows how.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "zero-percent",
+        heading: "0% financing vs a cash rebate",
+        body: [
+          {
+            type: "example",
+            title: "$35,000 car: 0% for 60 months, or a $3,000 rebate and a 6.0% credit-union loan",
+            rows: [
+              { label: "0% offer — monthly payment", value: "$583.33" },
+              { label: "0% offer — total paid", value: "$35,000" },
+              { label: "Rebate — amount financed", value: "$32,000" },
+              { label: "Rebate — monthly payment at 6.0%", value: "$618.65" },
+              { label: "Rebate — total paid", value: "$37,119" },
+            ],
+            text: "Here 0% wins by about $2,119. The rebate only wins if you can borrow the $32,000 at roughly 3.6% or less over 60 months. Run both options through the [[loan comparison calculator|/calculators/loan-comparison-calculator]].",
+          },
+        ],
+      },
+      {
+        id: "mistakes",
+        heading: "Mistakes that raise your real cost",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Shopping on the monthly payment.** A dealer can hit any payment by stretching the term. Negotiate price, then rate, then term.",
+              "**Rolling negative equity into the new loan.** You pay interest on the old car's shortfall for years.",
+              "**Financing add-ons.** Extended warranties, GAP and protection packages bought at the dealer are financed at your loan rate; price them separately.",
+              "**Ignoring the APR.** Fees change the true cost — compare offers on [[APR|/guides/apr-vs-interest-rate]], not the quoted rate.",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is a good interest rate for a car loan?",
+        a: "A good rate is one at or below what lenders charge your credit tier for the same term and vehicle age. Borrowers with scores above about 780 get the lowest rates; compare at least three quotes, including a credit union.",
+      },
+      {
+        q: "What credit score do you need for a car loan?",
+        a: "There is no universal minimum — lenders finance every tier — but scores above about 660 usually qualify for prime pricing, and scores below 600 face much higher subprime rates.",
+      },
+      {
+        q: "Are used-car loan rates higher than new-car rates?",
+        a: "Yes, typically by a few percentage points for the same borrower, because used cars are riskier collateral. The lower purchase price can still make a used car cheaper overall.",
+      },
+      {
+        q: "Does getting pre-approved for a car loan hurt my credit?",
+        a: "It causes a hard inquiry and a small, temporary dip. Scoring models generally treat multiple auto-loan inquiries within a short shopping window as one.",
+      },
+      {
+        q: "How do I calculate my car loan payment?",
+        a: "Use the amortization formula with the amount financed, monthly rate and number of months — or enter price, down payment, trade-in, tax, rate and term in our car loan calculator.",
+      },
+    ],
+    sources: [
+      "Experian — State of the Automotive Finance Market (quarterly report; credit tier definitions)",
+      "Federal Reserve — G.19 Consumer Credit, auto loan interest rates",
+      "Consumer Financial Protection Bureau — Auto loans: shopping for financing and dealer rate markups",
+      "myFICO — How credit inquiries for auto loans are scored during rate shopping",
+    ],
+    calculators: ["auto-loan-calculator", "loan-comparison-calculator", "apr-calculator"],
+    related: ["credit-score-and-borrowing-costs", "how-to-calculate-loan-payment"],
+    terms: ["secured-loan", "collateral", "loan-to-value", "pre-approval", "apr"],
+  },
+  {
+    slug: "credit-card-interest-explained",
+    title: "How Credit Card Interest Works (and How to Pay Less)",
+    excerpt:
+      "Daily rates, average daily balance, grace periods and the real cost of minimum payments — worked through on a $5,000 balance at 24% APR.",
+    category: "Credit",
+    keywords: [
+      "how does credit card interest work",
+      "credit card interest calculation",
+      "credit card APR explained",
+      "average daily balance",
+      "credit card minimum payment",
+      "how to avoid credit card interest",
+    ],
+    readTime: "9 min",
+    author: "priya-raman",
+    reviewer: "elena-marsh",
+    published: "2026-11-19",
+    updated: "2026-11-19",
+    keyTakeaways: [
+      "Card interest is charged daily: APR ÷ 365, applied to your average daily balance.",
+      "Pay the full statement balance by the due date and you pay no interest on purchases, thanks to the grace period.",
+      "A $5,000 balance at 24% paid only at the minimum takes about 16 years 9 months and costs $8,442 in interest.",
+      "A fixed $200 a month clears the same balance in 3 years for about $2,001 of interest.",
+    ],
+    sections: [
+      {
+        id: "how-calculated",
+        heading: "How credit card interest is calculated",
+        body: [
+          "Credit cards are [[revolving credit|/glossary/revolving-credit]]: you borrow, repay and borrow again up to your [[credit limit|/glossary/credit-limit]]. Interest is quoted as an [[APR|/glossary/apr]] but charged daily, and most US issuers use the average daily balance method.",
+          {
+            type: "formula",
+            expression: "Interest = average daily balance × (APR ÷ 365) × days in cycle",
+            legend: [
+              { symbol: "Average daily balance", meaning: "Sum of each day's balance in the billing cycle ÷ number of days" },
+              { symbol: "APR ÷ 365", meaning: "Daily periodic rate (some issuers divide by 360)" },
+              { symbol: "Days in cycle", meaning: "Usually 28–31 days" },
+            ],
+          },
+          {
+            type: "example",
+            title: "$5,000 balance, 24% APR, 30-day cycle",
+            rows: [
+              { label: "Daily periodic rate (24% ÷ 365)", value: "0.0658%" },
+              { label: "Interest if the balance stays at $5,000", value: "$98.63" },
+              { label: "Pay $2,000 on day 16 → average daily balance", value: "$4,000" },
+              { label: "Interest on that average balance", value: "$78.90" },
+            ],
+            text: "Paying earlier in the cycle lowers the average daily balance, so even a mid-cycle payment saves interest.",
+          },
+        ],
+      },
+      {
+        id: "grace-period",
+        heading: "The grace period: how to pay zero interest",
+        body: [
+          "Most cards give a [[grace period|/glossary/grace-period]] on purchases: if you pay the full statement balance by the due date, no interest is charged on those purchases. Under the CARD Act, issuers that offer a grace period must mail or deliver statements at least 21 days before the payment is due.",
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Carry a balance and you lose the grace period",
+            text: "If you pay less than the full statement balance, interest usually applies to new purchases from the day you make them until you pay the card off in full again — typically for one or two cycles.",
+          },
+        ],
+      },
+      {
+        id: "minimum-payments",
+        heading: "The real cost of minimum payments",
+        body: [
+          "A common [[minimum payment|/glossary/minimum-payment]] formula is 1% of the balance plus that month's interest, with a floor such as $35. Because the minimum falls as the balance falls, the debt shrinks more and more slowly.",
+          {
+            type: "table",
+            caption: "$5,000 at 24% APR — minimum payments vs fixed payments",
+            columns: ["Payment strategy", "Time to pay off", "Total interest"],
+            rows: [
+              ["Minimum only (1% + interest, $35 floor)", "16 years 9 months", "$8,442"],
+              ["Fixed $150 a month", "4 years 8 months", "$3,322"],
+              ["Fixed $200 a month", "3 years", "$2,001"],
+              ["Fixed $300 a month", "1 year 9 months", "$1,143"],
+            ],
+            note: "Assumes no new purchases and a constant APR. Model your own card in the [[credit card payoff calculator|/calculators/credit-card-payoff-calculator]].",
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "Read the minimum payment warning on your statement",
+            text: "The CARD Act requires statements to show how long payoff takes at the minimum and the monthly payment needed to clear the balance in 3 years. For $5,000 at 24%, that 3-year payment is about $196.",
+          },
+        ],
+      },
+      {
+        id: "other-rates",
+        heading: "Other APRs on the same card",
+        body: [
+          {
+            type: "table",
+            caption: "Rates a single card can carry",
+            columns: ["Rate", "Applies to", "What to know"],
+            rows: [
+              ["Purchase APR", "Everyday purchases", "Avoidable with the grace period"],
+              ["[[Balance transfer|/glossary/balance-transfer]] APR", "Moved balances", "Often 0% for a promo period, plus a 3–5% fee"],
+              ["Cash advance APR", "ATM withdrawals and cash equivalents", "Usually higher, no grace period, plus a fee"],
+              ["Penalty APR", "Balances after a serious late payment", "Can apply to existing balances once you are 60+ days late"],
+              ["Introductory APR", "New accounts", "Reverts to the regular rate when the promo ends"],
+            ],
+          },
+        ],
+      },
+      {
+        id: "pay-less",
+        heading: "How to pay less credit card interest",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Pay the full statement balance", text: "This keeps the grace period and makes purchases interest-free." },
+              {
+                title: "Pay more than the minimum — on a fixed amount",
+                text: "Choose a fixed payment and keep it as the balance falls. Use the [[debt payoff calculator|/calculators/debt-payoff-calculator]] to find the amount that hits your target date.",
+              },
+              { title: "Pay early in the cycle", text: "A payment before the statement date lowers the average daily balance and the reported utilization." },
+              {
+                title: "Ask for a lower APR",
+                text: "Issuers sometimes reduce rates for customers with a good payment history. It costs nothing to ask.",
+              },
+              {
+                title: "Consider a 0% balance transfer",
+                text: "If you can clear most of the balance during the promo, the fee is usually far smaller than the interest saved — check the [[balance transfer calculator|/calculators/balance-transfer-calculator]].",
+              },
+              {
+                title: "Target the highest APR first",
+                text: "With several cards, the [[avalanche method|/guides/debt-snowball-vs-avalanche]] minimizes total interest.",
+              },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Interest and your credit score",
+            text: "Lower balances also lower your [[credit utilization|/glossary/credit-utilization]], one of the fastest-moving parts of your score — see [[how your credit score sets borrowing costs|/guides/credit-score-and-borrowing-costs]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How is credit card interest calculated?",
+        a: "Most issuers divide the APR by 365 to get a daily rate and apply it to your average daily balance for each day in the billing cycle.",
+      },
+      {
+        q: "Do you pay interest if you pay your credit card in full?",
+        a: "Not on purchases, as long as you pay the full statement balance by the due date and your card has a grace period. Cash advances usually accrue interest immediately.",
+      },
+      {
+        q: "Why is my credit card interest so high?",
+        a: "Card APRs are high because the debt is unsecured and revolving. Carrying a balance also removes the grace period, so new purchases start accruing interest too.",
+      },
+      {
+        q: "How long will it take to pay off $5,000 on a credit card?",
+        a: "At 24% APR, about 16 years 9 months on minimum payments, 3 years at $200 a month, or 1 year 9 months at $300 a month.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — How do credit card companies calculate interest?",
+      "Credit CARD Act of 2009 and Regulation Z (12 CFR 1026) — grace period, minimum payment disclosure and penalty APR rules",
+      "Federal Reserve — G.19 Consumer Credit, interest rates on credit card plans",
+    ],
+    calculators: ["credit-card-payoff-calculator", "balance-transfer-calculator", "debt-payoff-calculator"],
+    related: ["debt-snowball-vs-avalanche", "debt-consolidation-loan-guide"],
+    terms: ["revolving-credit", "grace-period", "minimum-payment", "balance-transfer", "credit-utilization"],
   },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);
+
+/**
+ * Guides from newest to oldest by publish date. Guides published the same day
+ * keep their order of addition: the one added last to this file counts as newest.
+ */
+export const guidesNewestFirst = guides
+  .map((guide, index) => ({ guide, index }))
+  .sort((a, b) => b.guide.published.localeCompare(a.guide.published) || b.index - a.index)
+  .map(({ guide }) => guide);

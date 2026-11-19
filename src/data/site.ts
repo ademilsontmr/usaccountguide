@@ -4,7 +4,9 @@ export const site = {
   tagline: "Financial intelligence for every borrowing decision",
   description:
     "Independent loan and financial calculators, plain-English guides and a complete borrowing glossary. Free, ad-light and built on transparent methodology.",
-  contactEmail: "editorial@loanwise365.com",
+  contactEmail: "smartxdigitalx@gmail.com",
+  /** Google AdSense publisher ID (must match public/ads.txt). */
+  adsenseClient: "ca-pub-7369074864505211",
 };
 
 export interface Author {
@@ -68,6 +70,7 @@ export const CALCULATOR_REVIEWER_BY_CATEGORY: Record<string, string> = {
   mortgage: "daniel-okafor",
   debt: "priya-raman",
   student: "priya-raman",
+  insurance: "priya-raman",
 };
 
 /** Who reviews each glossary category. */

@@ -1,0 +1,579 @@
+[
+ {
+  "id": "chase-total-checking",
+  "institution": "Chase",
+  "product": "Chase Total Checking",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "none",
+   "conditions": "Fee schedule states the account does not earn interest"
+  },
+  "annualFee": null,
+  "monthlyFee": "$15",
+  "monthlyFeeWaiver": "$0 with any ONE per monthly statement period: $500+ in qualifying electronic deposits (ACH, RTP, FedNow, or Visa/Mastercard push-to-card payments such as payroll or government benefits; Zelle, cash, checks, wires and interest do not count); OR $1,500+ balance at the beginning of each day; OR $5,000+ average beginning-day balance in this account or combined with linked qualifying Chase deposits/investments; OR link to a qualifying primary checking account (e.g., Chase Premier Plus, Sapphire, Private Client Checking).",
+  "minimumDeposit": null,
+  "minimumBalanceForRate": null,
+  "overdraft": "$34 Overdraft Fee per transaction, max 3 per business day ($102). No fee if overdrawn by $50 or less at end of business day, or if brought back to $50-or-less overdrawn by end of next business day (Chase Overdraft Assist); no fee on transactions of $5 or less, on returned checks/ACH, or on declined debit/ATM transactions.",
+  "otherFees": [
+   "Non-Chase ATM: $3 per withdrawal in the U.S./territories; $5 outside the U.S. (plus ATM owner surcharges)",
+   "Foreign Exchange Rate Adjustment: 3% of the converted amount on non-USD card purchases and ATM withdrawals",
+   "Non-ATM cash at another bank: greater of 3% or $5",
+   "Rush debit card replacement: $15"
+  ],
+  "insurance": "FDIC member (JPMorgan Chase Bank, N.A.)",
+  "access": "Chase branches; product page cites 14,000+ Chase ATMs; online and mobile banking. No reimbursement of non-Chase ATM fees on this account.",
+  "eligibility": "Account subject to approval (no other age/residency criteria stated on the pages opened).",
+  "creditRequirement": null,
+  "rewards": "New-customer offer: $400 bonus after opening a new Total Checking account and receiving direct deposits totaling $1,000+ within 90 days of coupon enrollment (paycheck, pension or government benefits; Zelle, mobile/branch deposits, transfers, tax refunds etc. excluded). Not available to existing Chase checking customers or those with accounts closed within 90 days or closed with a negative balance in the last 3 years; one new-checking bonus every two years. Paid within 15 days. Expiration date not shown on the offer page.",
+  "restrictions": [
+   "Monthly fee applies unless a waiver is met",
+   "Does not earn interest",
+   "Bonus excludes current Chase checking customers"
+  ],
+  "highlights": [
+   "$50 overdraft cushion via Chase Overdraft Assist",
+   "Multiple ways to waive the $15 fee, including $500 in electronic deposits",
+   "Large branch and ATM network"
+  ],
+  "officialUrl": "https://www.chase.com/personal/checking/total-checking",
+  "sourceUrls": [
+   "https://www.chase.com/personal/checking/total-checking",
+   "https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf",
+   "https://www.chase.com/personal/offers/chase-total-checking-account-offer"
+  ],
+  "asOf": "Additional Banking Services and Fees effective 11/15/2026; pages checked 2026-11-19",
+  "confidence": "high",
+  "gaps": "Minimum opening deposit not stated on the product page, offer page, or fee schedule opened. Bonus expiration date not shown. Branch count not captured."
+ },
+ {
+  "id": "bank-of-america-advantage-plus-banking",
+  "institution": "Bank of America",
+  "product": "Bank of America Advantage Plus Banking",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "none",
+   "conditions": "Non-interest bearing account"
+  },
+  "annualFee": null,
+  "monthlyFee": "$12 (rising to $15 effective February 19, 2027)",
+  "monthlyFeeWaiver": "Waived with ONE per statement cycle: at least one qualifying direct deposit of $250+ (regular income from employer or other payer); OR minimum daily balance of $1,500+ (lowest balance in the cycle); OR an account owner enrolled in BofA Rewards at the Preferred Plus, Preferred Honors or Premier tier.",
+  "minimumDeposit": "$100",
+  "minimumBalanceForRate": null,
+  "overdraft": "Overdraft Item Fee $10 per item (rising to $15 effective February 19, 2027), max 2 per day. No fee on everyday non-recurring debit card or ATM transactions, on items of $1 or less or that overdraw by $1 or less, on items authorized with sufficient funds, on declined/returned items, or on ACH items labeled RETRY PYMT/REDEPCHECK. Premier-tier BofA Rewards clients have Overdraft Item Fees waived.",
+  "otherFees": [
+   "Non-Bank of America ATM (U.S.): $2.50 per withdrawal/transfer (rising to $3.00 effective Feb 19, 2027), plus operator fees",
+   "Non-Bank of America ATM in a foreign country: $5.00 each",
+   "International Transaction Fee: 3% of the USD amount on foreign-currency debit/ATM card transactions (waived for Premier tier)"
+  ],
+  "insurance": "FDIC member (Bank of America, N.A.)",
+  "access": "Bank of America financial centers and ATMs (no fee at BofA ATMs); online and mobile banking. BofA Rewards Preferred Plus and higher tiers get some non-BofA ATM fee waivers/refunds.",
+  "eligibility": null,
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "Monthly fee and overdraft fee both increase on February 19, 2027",
+   "Non-interest bearing"
+  ],
+  "highlights": [
+   "$250 direct deposit waives the monthly fee",
+   "Low $10 overdraft item fee (until Feb 19, 2027) with 2-per-day cap",
+   "Paper checks available (unlike SafeBalance)"
+  ],
+  "officialUrl": "https://www.bankofamerica.com/deposits/checking/advantage-banking/",
+  "sourceUrls": [
+   "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
+  ],
+  "asOf": "Personal Schedule of Fees effective November 13, 2026; checked 2026-11-19",
+  "confidence": "high",
+  "gaps": "Bank of America product pages did not render via fetch (ZIP prompt / 404), so eligibility, current sign-up bonus and ATM/branch counts were not verified; all figures are from the official Personal Schedule of Fees PDF."
+ },
+ {
+  "id": "bank-of-america-advantage-safebalance-banking",
+  "institution": "Bank of America",
+  "product": "Bank of America Advantage SafeBalance Banking",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "none",
+   "conditions": "Non-interest bearing account"
+  },
+  "annualFee": null,
+  "monthlyFee": "$4.95",
+  "monthlyFeeWaiver": "Waived with ONE per statement cycle: an owner is under age 25 (fiduciary accounts excluded); OR minimum daily balance of $500+; OR an account owner enrolled in BofA Rewards at the Preferred Plus, Preferred Honors or Premier tier.",
+  "minimumDeposit": "$25",
+  "minimumBalanceForRate": null,
+  "overdraft": "No Overdraft Item Fees. Account is set to the Decline All Overdraft Setting (cannot be changed); items without sufficient funds are declined or returned unpaid (merchant may charge a fee). Balance Connect overdraft protection not available.",
+  "otherFees": [
+   "Non-Bank of America ATM (U.S.): $2.50 per withdrawal/transfer (rising to $3.00 effective Feb 19, 2027)",
+   "Non-Bank of America ATM in a foreign country: $5.00 each",
+   "International Transaction Fee: 3% of the USD amount on foreign-currency card transactions"
+  ],
+  "insurance": "FDIC member (Bank of America, N.A.)",
+  "access": "Bank of America financial centers and ATMs; debit card, Zelle, ACH, wires and Online/Mobile Bill Pay.",
+  "eligibility": "Sole ownership for ages 16+ (per fee schedule).",
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "No paper checks; checks presented will not be paid",
+   "Decline All Overdraft Setting cannot be changed",
+   "No Balance Connect overdraft protection"
+  ],
+  "highlights": [
+   "No overdraft fees",
+   "Low $4.95 fee, waived for owners under 25",
+   "$25 to open"
+  ],
+  "officialUrl": "https://www.bankofamerica.com/deposits/checking/advantage-banking/",
+  "sourceUrls": [
+   "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
+  ],
+  "asOf": "Personal Schedule of Fees effective November 13, 2026; checked 2026-11-19",
+  "confidence": "high",
+  "gaps": "Product page not readable via fetch; ATM/branch counts and any promotions not verified."
+ },
+ {
+  "id": "wells-fargo-everyday-checking",
+  "institution": "Wells Fargo",
+  "product": "Wells Fargo Everyday Checking",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "none",
+   "conditions": "No interest stated on product page or fee summary"
+  },
+  "annualFee": null,
+  "monthlyFee": "$15",
+  "monthlyFeeWaiver": "Avoid with ONE each fee period: $500+ in total qualifying electronic deposits; OR $1,500 minimum daily balance; OR $5,000+ in qualifying linked deposit and/or investment balances; OR primary account owner is 17-24 years old; OR a qualifying monthly non-civilian military direct deposit (Worldwide Military Banking).",
+  "minimumDeposit": "$25",
+  "minimumBalanceForRate": null,
+  "overdraft": "$35 per overdraft item, max 3 per business day. No fee on items of $10 or less, or if both ending daily and available balances are overdrawn by $10 or less; no fee on items returned for non-sufficient funds. ATM and everyday debit card transactions are declined at no charge unless you enroll in Debit Card Overdraft Service. Overdraft Protection transfers/advances: $0.",
+  "otherFees": [
+   "Non-Wells Fargo ATM: $3.00 per withdrawal in the U.S./territories; $5.00 outside the U.S. (plus operator fees)",
+   "International purchase transaction fee: 3% of the USD amount on foreign-currency debit purchases"
+  ],
+  "insurance": "FDIC member (Wells Fargo Bank, N.A.)",
+  "access": "Wells Fargo branches and ATMs ($0 at Wells Fargo ATMs); online and mobile banking. No out-of-network ATM fee reimbursement stated.",
+  "eligibility": "Must be 17+ to open; online applicants must be 18+ (17-year-olds open in branch). Requires SSN or ITIN, U.S. physical address and mobile number online; non-permanent U.S. residents must apply in branch.",
+  "creditRequirement": null,
+  "rewards": "$325 new-checking bonus: open with bonus offer code by January 13, 2027 and receive $1,000+ in qualifying electronic deposits within 90 days; paid within 30 days. Excludes customers who received a Wells Fargo consumer checking bonus in the past 12 months, employees, and W-8 non-resident aliens.",
+  "restrictions": [
+   "Debit card overdrafts only with opt-in Debit Card Overdraft Service",
+   "Bonus requires offer code"
+  ],
+  "highlights": [
+   "Age 17-24 waives the monthly fee",
+   "No overdraft fee on items of $10 or less",
+   "$25 to open"
+  ],
+  "officialUrl": "https://www.wellsfargo.com/checking/everyday/",
+  "sourceUrls": [
+   "https://www.wellsfargo.com/checking/everyday/",
+   "https://www.wellsfargo.com/checking/everyday/account-fees-summary/",
+   "https://www.wellsfargo.com/help/checking-savings/open-close-account-faqs/",
+   "https://accountoffers.wellsfargo.com/checkingoffer/"
+  ],
+  "asOf": "Account fees summary CNS2016ED effective 7/28/2026; checked 2026-11-19",
+  "confidence": "high",
+  "gaps": "Opening deposit is from Wells Fargo's general FAQ ($25 for checking/savings) and the offer page, not the product page. Full Consumer Account Fee and Information Schedule PDF not opened (consumer-disclosures host unreachable)."
+ },
+ {
+  "id": "wells-fargo-clear-access-banking",
+  "institution": "Wells Fargo",
+  "product": "Wells Fargo Clear Access Banking",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "none",
+   "conditions": "No interest stated"
+  },
+  "annualFee": null,
+  "monthlyFee": "$5",
+  "monthlyFeeWaiver": "Avoid with ONE each fee period: primary owner is 13-24 years old; OR $250+ in total qualifying electronic deposits; OR a qualifying monthly non-civilian military direct deposit (Worldwide Military Banking).",
+  "minimumDeposit": "$25",
+  "minimumBalanceForRate": null,
+  "overdraft": "No overdraft fees; standard overdraft coverage, Overdraft Protection and Debit Card Overdraft Service are not available. Insufficient-funds transactions are declined; the account can still go negative (e.g., tip adjustments, returned deposits) and must be repaid promptly.",
+  "otherFees": [
+   "Non-Wells Fargo ATM: $3.00 per withdrawal in the U.S./territories; $5.00 outside the U.S.",
+   "International purchase transaction fee: 3% of the USD amount",
+   "Cashier's check $10; money order $5; stop payment $30"
+  ],
+  "insurance": "FDIC member (Wells Fargo Bank, N.A.)",
+  "access": "More than 10,000 Wells Fargo ATMs ($0) and branches; mobile app.",
+  "eligibility": "Age 13+. Ages 13-17 must open in a branch; ages 13-16 need an adult co-owner; online applicants must be 18+. Also offered as second-chance banking for those who can't open a standard account due to past credit or banking history.",
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "Checkless account (no check writing)",
+   "Second-chance accounts can't convert to another account for the first 365 days"
+  ],
+  "highlights": [
+   "No overdraft fees",
+   "Low $5 fee, waived for ages 13-24",
+   "Second-chance banking option"
+  ],
+  "officialUrl": "https://www.wellsfargo.com/checking/clear-access-banking/",
+  "sourceUrls": [
+   "https://www.wellsfargo.com/checking/clear-access-banking/",
+   "https://www.wellsfargo.com/checking/clear-access-banking/account-fees-summary/",
+   "https://www.wellsfargo.com/help/checking-savings/open-close-account-faqs/"
+  ],
+  "asOf": "Account fees summary CNS2020CL effective 7/28/2026; checked 2026-11-19",
+  "confidence": "high",
+  "gaps": "Opening deposit is from Wells Fargo's general FAQ ($25 for any checking/savings), not a product-specific page."
+ },
+ {
+  "id": "citi-regular-checking",
+  "institution": "Citi",
+  "product": "Citi Regular Checking",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "none",
+   "conditions": "No checking interest stated on product page"
+  },
+  "annualFee": null,
+  "monthlyFee": "$15",
+  "monthlyFeeWaiver": "Waived in months you are in a Relationship Tier (Citi Priority, Citigold, Citigold Private Client) OR receive $250+ in Direct Deposits or other qualifying transactions. Starting January 1, 2027 the non-tier threshold rises to $1,000+ per month.",
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": null,
+  "overdraft": "Citi does not charge overdraft or returned item fees. Optional Checking Plus (credit line, subject to approval) and Safety Check (transfers from savings).",
+  "otherFees": [
+   "Non-Citi ATM withdrawal outside the surcharge-free network: $2.50 (waived for Citi Priority/Citigold/Citigold Private Client)",
+   "Foreign exchange fee: 3% on international debit card purchases/ATM withdrawals in non-USD currency outside the U.S. (waived for Relationship Tiers)"
+  ],
+  "insurance": "FDIC member (Citibank, N.A.)",
+  "access": "65,000+ fee-free ATMs (Citibank ATMs plus select Target/CVS/Walgreens/Duane Reade and MoneyPass ATMs); Citibank branches; online and mobile.",
+  "eligibility": "U.S. citizen or resident alien, 18+, with U.S. physical address, date of birth and ID (e.g., SSN or ITIN).",
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "Zero-balance accounts subject to closure after 90 days",
+   "Waiver threshold increases to $1,000 on Jan 1, 2027"
+  ],
+  "highlights": [
+   "No overdraft or returned item fees",
+   "No minimum opening deposit",
+   "Paper checks included"
+  ],
+  "officialUrl": "https://www.citi.com/banking/checking-account",
+  "sourceUrls": [
+   "https://www.citi.com/banking/checking-account",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  ],
+  "asOf": "Consumer Deposit Account Agreement effective November 20, 2025 with amendments through November 10, 2026; checked 2026-11-19",
+  "confidence": "high",
+  "gaps": "No sign-up bonus listed on the page opened."
+ },
+ {
+  "id": "citi-access-checking",
+  "institution": "Citi",
+  "product": "Citi Access Checking",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "none",
+   "conditions": "No checking interest stated"
+  },
+  "annualFee": null,
+  "monthlyFee": "$5",
+  "monthlyFeeWaiver": "Waived in a month with $250+ in Direct Deposits or other qualifying transactions; OR any owner is age 23 or younger; OR in a Relationship Tier (Citi Priority, Citigold, Citigold Private Client).",
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": null,
+  "overdraft": "No overdraft fees; account is designed so transactions that would overdraw are not authorized. Checking Plus and Safety Check not available.",
+  "otherFees": [
+   "Non-Citi ATM withdrawal outside the surcharge-free network: $2.50",
+   "Foreign exchange fee: 3% on international non-USD debit card purchases/ATM withdrawals (waived for Relationship Tiers)"
+  ],
+  "insurance": "FDIC member (Citibank, N.A.)",
+  "access": "65,000+ fee-free ATMs (Citibank, select retail locations, MoneyPass); Citibank branches; online and mobile.",
+  "eligibility": "U.S. citizen or resident alien, 18+, with U.S. physical address, date of birth and ID (SSN or ITIN).",
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "Checkless account: checks cannot be ordered",
+   "Not eligible for Citi Premium Boost",
+   "Zero-balance accounts subject to closure after 90 days"
+  ],
+  "highlights": [
+   "No overdraft fees",
+   "$5 fee waived for owners 23 or younger",
+   "No minimum opening deposit"
+  ],
+  "officialUrl": "https://www.citi.com/banking/access-checking",
+  "sourceUrls": [
+   "https://www.citi.com/banking/access-checking",
+   "https://www.citi.com/banking/checking-account",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  ],
+  "asOf": "Consumer Deposit Account Agreement effective November 20, 2025 with amendments (Access Checking waiver terms effective July 18, 2026); checked 2026-11-19",
+  "confidence": "high",
+  "gaps": null
+ },
+ {
+  "id": "us-bank-smartly-checking",
+  "institution": "U.S. Bank",
+  "product": "U.S. Bank Smartly Checking",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "0.001%-0.005%",
+   "conditions": "Variable; product page shows 0.001% APY on $0-$24,999.99 and 0.005% APY on $25,000+, rates stated 'effective as of 11/24/2025'"
+  },
+  "annualFee": null,
+  "monthlyFee": "$12",
+  "monthlyFeeWaiver": "Waived for the first 2 statement periods; then with ONE of: combined monthly direct deposits of $1,500+; OR average account balance of $1,500+; OR account owner on a U.S. Bank Smartly Visa Signature card; OR account owner on an eligible U.S. Bank small business checking account; OR Smart Rewards Gold tier or higher ($25,000+ combined balances). Product page also lists automatic waivers for ages 13-24, 65+, military, Workplace-Financial Wellness Program and Global Transition Solutions clients, and State Farm Alliance customers with an eligible State Farm credit card.",
+  "minimumDeposit": "$25",
+  "minimumBalanceForRate": null,
+  "overdraft": "Overdraft Paid Fee $36 per item on items of $5.01+, only when the end-of-day available balance is overdrawn by $50.01 or more; max 3 per day. Overdraft Fee Forgiven: fees waived if available balance is brought to $0 or more by 11 p.m. ET the business day the fee is charged (qualifying deposits). Overdraft protection transfers from linked deposit accounts are free.",
+  "otherFees": [
+   "Non-U.S. Bank ATM transaction: $3.00 (domestic or international), plus operator surcharge; Smart Rewards tiers waive some",
+   "International processing fee: 3% of transaction (USD or foreign currency)",
+   "Debit card cash advance: $2.00"
+  ],
+  "insurance": "FDIC member (U.S. Bank National Association)",
+  "access": "U.S. Bank branches and 4,000+ no-fee U.S. Bank ATMs; MoneyPass participation (U.S. Bank transaction fee may still apply); Smart Rewards Silver+ tiers get non-U.S. Bank ATM fee waivers and surcharge reimbursements.",
+  "eligibility": "Individual or joint; teen (13-17) and young adult (18-24) versions offered. Government ID required in branch.",
+  "creditRequirement": null,
+  "rewards": "Product page advertises 'Earn up to $450' new-checking bonus valid through Dec. 30, 2026; required activities are listed only on the offer details page (not verified).",
+  "restrictions": [
+   "Account closes automatically after four consecutive months with zero balance and no activity",
+   "Bonus terms not verified"
+  ],
+  "highlights": [
+   "$50 overdraft cushion plus same-day fee forgiveness",
+   "Many fee-waiver routes including age-based waivers",
+   "Tiered Smart Rewards ATM benefits"
+  ],
+  "officialUrl": "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
+  "sourceUrls": [
+   "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
+   "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/disclosures/consumer-pricing-information.pdf"
+  ],
+  "asOf": "Consumer Pricing Information effective August 10, 2026; product page rates dated 11/24/2025; checked 2026-11-19",
+  "confidence": "medium",
+  "gaps": "APY on product page is dated 11/24/2025 (possibly stale); pricing PDF lists interest tiers but no rates. $450 bonus requirements not opened. Age/military waivers come from the product page, not the pricing PDF's waiver list."
+ },
+ {
+  "id": "pnc-virtual-wallet",
+  "institution": "PNC Bank",
+  "product": "PNC Virtual Wallet (Spend account)",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "none",
+   "conditions": "Spend balance does not earn interest; optional Reserve and Growth accounts earn interest (rates by phone)"
+  },
+  "annualFee": null,
+  "monthlyFee": "$7",
+  "monthlyFeeWaiver": "No charge with ONE of: $500 combined average monthly balance in Spend and/or Reserve; OR $500 in qualifying monthly direct deposits to Spend during the statement period; OR account holder is age 62 or over; OR account holder is a PNC employee.",
+  "minimumDeposit": "$25 ($0 if opened online)",
+  "minimumBalanceForRate": null,
+  "overdraft": "Overdraft Item fee $36 per item, max 1 per day. Fees refunded automatically if overdrawn by $5.00 or less after posting. Extra Time: no fee if available balance is brought to at least $0 before the Extra Time period expires (at least 24 hours, per product page). No returned item (NSF) fee; overdraft protection transfers free.",
+  "otherFees": [
+   "Non-PNC ATM: $3.00 each in U.S./Canada/PR/USVI; $5.00 each in other countries; other banks' surcharges not reimbursed",
+   "International purchases and cash advances: 3% of transaction",
+   "Debit card cash advance at other institutions: $5.00"
+  ],
+  "insurance": "FDIC member (PNC Bank, N.A.)",
+  "access": "PNC branches and ATMs; product page says no ATM fees at PNC and partner ATMs; online and mobile with Low Cash Mode budgeting tools.",
+  "eligibility": null,
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "Linked-account benefits require you to direct PNC to link accounts",
+   "Products and prices may vary by market"
+  ],
+  "highlights": [
+   "Overdraft fees capped at 1 per day with $5 threshold and Extra Time",
+   "$0 to open online",
+   "Fee waived for age 62+"
+  ],
+  "officialUrl": "https://www.pnc.com/en/personal-banking/banking/checking/virtual-wallet.html",
+  "sourceUrls": [
+   "https://www.pnc.com/en/personal-banking/banking/checking/virtual-wallet.html",
+   "https://www.pnc.com/content/dam/pnc-com/pdf/personal/Checking/fees-vw-A.pdf"
+  ],
+  "asOf": "Virtual Wallet Features and Fees RDAOPC12-1026 effective October 25, 2026; checked 2026-11-19",
+  "confidence": "high",
+  "gaps": "Eligibility not stated on pages opened. Higher tiers (Virtual Wallet with Performance Select) not researched. Bonus offers not stated for Virtual Wallet."
+ },
+ {
+  "id": "capital-one-360-checking",
+  "institution": "Capital One",
+  "product": "Capital One 360 Checking",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "0.10%",
+   "conditions": "Variable; same rate for all balance tiers ($0 to $100,000+); effective as of 11/19/2026 per rendered product page"
+  },
+  "annualFee": null,
+  "monthlyFee": "$0",
+  "monthlyFeeWaiver": null,
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": null,
+  "overdraft": "No overdraft fees. Options: Auto-Decline (default), Free Savings Transfer, or opt-in No-Fee Overdraft (requires regular deposits of at least $250 in two of the previous three calendar months). Negative balance for 56 consecutive days may lead to closure.",
+  "otherFees": [
+   "Cashier's check $10 at branch / $20 online expedited",
+   "Outgoing domestic wire $30",
+   "Non-Capital One ATM owners may charge a fee (Capital One charges none)"
+  ],
+  "insurance": "FDIC member (Capital One, N.A.)",
+  "access": "70,000+ fee-free Capital One, Allpoint and MoneyPass ATMs; Capital One branches and Cafés (Cafés offer limited services); cash deposits at participating retailers.",
+  "eligibility": "18+, U.S. citizen or lawful permanent resident with U.S. physical address (50 states/DC) or APO/FPO, valid SSN or ITIN, U.S. mobile number, linked account at a U.S. bank, paperless with valid email; up to three 360 Checking accounts.",
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "Must fund within 60 days of approval",
+   "Daily limits: $5,000 card purchases/withdrawals"
+  ],
+  "highlights": [
+   "No monthly fees, minimums or overdraft fees",
+   "Earns interest on all balances",
+   "Large fee-free ATM network plus branches/Cafés"
+  ],
+  "officialUrl": "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
+  "sourceUrls": [
+   "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
+   "https://www.capitalone.com/bank/checking-accounts/online-checking-account/disclosures/",
+   "https://www.capitalone.com/updates/discover/checking/"
+  ],
+  "asOf": "Rates effective 11/19/2026 (rendered product page); disclosure dated 11/17/2026",
+  "confidence": "high",
+  "gaps": "Foreign transaction fee on debit card not stated on pages opened (disclosure only describes currency conversion). APY was only visible after JavaScript rendering in a browser."
+ },
+ {
+  "id": "ally-spending-account",
+  "institution": "Ally Bank",
+  "product": "Ally Bank Spending Account",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "0.10%-0.25%",
+   "conditions": "Variable; 0.10% APY on balances under $15,000, 0.25% APY on $15,000+; as of 11/18/26"
+  },
+  "annualFee": null,
+  "monthlyFee": "$0",
+  "monthlyFeeWaiver": null,
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": null,
+  "overdraft": "$0 overdraft item fee. Optional CoverDraft (opt-in; typically after 30 days and $100 total deposits) covers up to $100, or up to $250 with qualifying direct deposits, at no charge; transactions beyond the limit are declined with no fee.",
+  "otherFees": [
+   "International transactions: up to 1%",
+   "Expedited debit card delivery $15",
+   "Outgoing domestic wire $20",
+   "Stop payment $15"
+  ],
+  "insurance": "FDIC member (Ally Bank)",
+  "access": "Online/mobile only, no branches; 75,000+ no-fee ATMs nationwide; up to $10 per statement cycle reimbursed for other banks' ATM fees.",
+  "eligibility": "Not formally stated; opening requires personal info including address and SSN.",
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "No branches",
+   "CoverDraft requires opt-in and is not guaranteed"
+  ],
+  "highlights": [
+   "No monthly fees or minimums",
+   "Earns interest",
+   "$10/month out-of-network ATM reimbursement"
+  ],
+  "officialUrl": "https://www.ally.com/bank/interest-checking-account/",
+  "sourceUrls": [
+   "https://www.ally.com/bank/interest-checking-account/"
+  ],
+  "asOf": "Rates as of 11/18/2026; checked 2026-11-19",
+  "confidence": "high",
+  "gaps": "Eligibility (age/residency) not stated on product page; ATM network name not stated."
+ },
+ {
+  "id": "schwab-bank-investor-checking",
+  "institution": "Charles Schwab Bank",
+  "product": "Schwab Bank Investor Checking",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "0.01%",
+   "conditions": "Variable; 0.01% APY shown on Schwab cash-investments page, accurate as of 11/19/2026 with $0.01 minimum balance"
+  },
+  "annualFee": null,
+  "monthlyFee": "$0",
+  "monthlyFeeWaiver": null,
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": null,
+  "overdraft": "No overdraft fees and no fees for checks returned for insufficient funds. Overdraft protection from the linked Schwab One brokerage account (margin sources may create a margin loan with interest).",
+  "otherFees": [
+   "No foreign transaction fees on debit card",
+   "Outgoing domestic wire $25",
+   "Custom checks fee varies"
+  ],
+  "insurance": "FDIC member (Charles Schwab Bank, SSB); linked Schwab One brokerage account is not FDIC-insured",
+  "access": "Unlimited ATM fee rebates on cash withdrawals worldwide with the Schwab Bank Visa Platinum Debit Card; no bank branches stated (Schwab locations via 'Find a Branch'); online and mobile.",
+  "eligibility": "Available only as a linked account with a new or existing Schwab One brokerage account (no minimum balance or funding requirement for Schwab One).",
+  "creditRequirement": null,
+  "rewards": null,
+  "restrictions": [
+   "Requires linked Schwab One brokerage account",
+   "Rebates exclude balance inquiry and dynamic currency conversion fees",
+   "Schwab may modify or discontinue ATM rebates"
+  ],
+  "highlights": [
+   "Unlimited worldwide ATM fee rebates",
+   "No foreign transaction fees",
+   "No monthly or overdraft fees"
+  ],
+  "officialUrl": "https://www.schwab.com/checking",
+  "sourceUrls": [
+   "https://www.schwab.com/checking",
+   "https://www.schwab.com/cash-investments",
+   "https://disclosures.schwab.com/SchwabDashboard/62667/REG30608.pdf"
+  ],
+  "asOf": "Pricing Guide dated January 2026; APY as of 11/19/2026; checked 2026-11-19",
+  "confidence": "high",
+  "gaps": "Minimum opening deposit for the checking account itself not explicitly stated ($0 recorded because the guide lists no minimum and states $0 monthly charge regardless of balance; verify). Age/residency eligibility not stated."
+ },
+ {
+  "id": "sofi-checking",
+  "institution": "SoFi Bank",
+  "product": "SoFi Checking (SoFi Checking and Savings)",
+  "type": "checking",
+  "rate": {
+   "kind": "APY",
+   "value": "0.50%",
+   "conditions": "Variable; on checking balances, no minimum balance; rates current as of 10/20/26"
+  },
+  "annualFee": null,
+  "monthlyFee": "$0",
+  "monthlyFeeWaiver": null,
+  "minimumDeposit": "$0",
+  "minimumBalanceForRate": null,
+  "overdraft": "No overdraft fees. Overdraft Coverage up to $50 on debit card purchases only, for members receiving $1,000+ in eligible direct deposits within a rolling 31-day period; not for P2P, bill pay or checks; at SoFi's discretion.",
+  "otherFees": [
+   "Transaction fees for outgoing wires, Instant Transfers and global remittance transfers (amounts not verified)",
+   "Third-party fees may apply at out-of-network ATMs"
+  ],
+  "insurance": "FDIC member (SoFi Bank, N.A.); access to up to $3M FDIC coverage via program banks",
+  "access": "Online/mobile only; 55,000+ fee-free Allpoint ATMs.",
+  "eligibility": "18+, with SSN or ITIN, primary home address, email and phone; government ID may be required. Checking opens together with a SoFi Savings account (no standalone checking).",
+  "creditRequirement": null,
+  "rewards": "Direct Deposit Bonus for members who have never set up direct deposit with SoFi: $50 for $1,000-$4,999.99 or $400 for $5,000+ in eligible direct deposits within 25 days of the first eligible direct deposit, which must be received by 12/31/27; paid within 7 business days.",
+  "restrictions": [
+   "No standalone checking account",
+   "Overdraft Coverage limited to debit card purchases"
+  ],
+  "highlights": [
+   "0.50% APY on checking with no conditions",
+   "No account fees",
+   "Up to $400 direct deposit bonus"
+  ],
+  "officialUrl": "https://www.sofi.com/banking/checking-account/",
+  "sourceUrls": [
+   "https://www.sofi.com/banking/checking-account/"
+  ],
+  "asOf": "Rates current as of 10/20/2026; checked 2026-11-19",
+  "confidence": "medium",
+  "gaps": "sofi.com blocks automated fetching; product page read in a browser. Fee sheet (sofi.com/legal/banking-fees/) downloads as a file and was not opened, so foreign transaction fee and wire/instant transfer fee amounts are unverified."
+ }
+]

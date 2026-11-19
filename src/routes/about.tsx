@@ -72,8 +72,15 @@ function AboutPage() {
           </p>
           <h2>How we make money</h2>
           <p>
-            No lender pays for placement, ranking or favourable coverage on this site. Where affiliate arrangements exist
-            in future, they will be disclosed clearly on the page concerned and will never influence editorial ordering.
+            {site.name} is funded by display advertising served by Google AdSense. Ads are placed automatically and are
+            clearly separated from our content; advertisers have no say in what we write, how calculators work or how
+            options are ranked. No lender pays for placement, ranking or favourable coverage on this site. Where
+            affiliate arrangements exist in future, they will be disclosed clearly on the page concerned and will never
+            influence editorial ordering. See our{" "}
+            <Link to="/privacy/" hash="advertising" className="text-accent-foreground hover:underline">
+              privacy policy
+            </Link>{" "}
+            for how advertising cookies work.
           </p>
           <h2>Review methodology</h2>
           <ul>

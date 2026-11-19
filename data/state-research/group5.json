@@ -1,0 +1,209 @@
+[
+ {
+  "state": "North Carolina",
+  "transferTax": {
+   "exists": true,
+   "summary": "North Carolina levies a state excise tax on deeds, paid by the seller (transferor) to the county register of deeds before recording. Half the proceeds stay with the county. A few counties add their own land transfer tax.",
+   "rate": "$1 on each $500 or fractional part of the consideration or value of the interest conveyed",
+   "localAddOns": "A few counties, mostly in the northeast, levy a separate local land transfer tax.",
+   "sourceName": "NC Department of Revenue — Table 51, Excise Stamp Tax on Conveyances [G.S. 105 Article 8E]",
+   "sourceUrl": "https://www.ncdor.gov/documents/reports/table-51/open",
+   "asOf": "Document created 2015; the rate in G.S. 105-228.30 is long-standing"
+  },
+  "homestead": {
+   "exists": "no",
+   "summary": "No general homestead exemption for all homeowners. The main statewide relief is the Elderly or Disabled Exclusion; there is also a disabled-veteran exclusion and a circuit-breaker deferment.",
+   "amount": "Excludes the greater of the first $25,000 or 50% of the appraised value of the permanent residence (Elderly or Disabled Exclusion)",
+   "condition": "Age 65+ or totally and permanently disabled; prior-year income at or below $38,800 (2026); file Form AV-9 by June 1.",
+   "sourceName": "NC Department of Revenue — Form AV-9 2026 Application for Property Tax Relief",
+   "sourceUrl": "https://www.ncdor.gov/2026-av-9-securedpdf/open",
+   "asOf": "2026 tax year"
+  },
+  "confidence": "high",
+  "gaps": "The ncleg.gov statute pages were blocked (403), so the rate comes from the NCDOR table (2015) and search summaries of G.S. 105-228.30. I did not confirm the exact list of counties with a local land transfer tax: sources list six or seven (Camden, Chowan, Currituck, Dare, Pasquotank, Perquimans, possibly Washington). I could not open a page saying NC has no general homestead exemption; that conclusion comes from NCDOR's AV-9 form and the AARP Foundation page listing only targeted programs."
+ },
+ {
+  "state": "North Dakota",
+  "transferTax": {
+   "exists": false,
+   "summary": "North Dakota has no state real estate transfer, deed or conveyance tax. Deeds must carry a statement of full consideration (or exemption), which is a reporting requirement, not a tax. Standard county recording fees apply.",
+   "rate": "none",
+   "localAddOns": null,
+   "sourceName": "DeedClaim (secondary) — North Dakota Deed Requirements",
+   "sourceUrl": "https://www.deedclaim.com/north-dakota/deed-requirements/",
+   "asOf": "Page updated March 30, 2023"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "The state Primary Residence Credit reduces property tax on an owner-occupied primary residence, with no age or income limits. 2025 legislation (HB 1176) raised it from $500 to $1,600. A separate homestead credit exists for seniors and people with disabilities.",
+   "amount": "Up to $1,600 per year Primary Residence Credit (up from $500)",
+   "condition": "Own and live in the home as your primary residence; one credit per household; apply online Jan 1–April 1.",
+   "sourceName": "Office of the Governor of North Dakota — North Dakota leaders highlight relief package eliminating property tax bill for 50,000 households",
+   "sourceUrl": "https://www.governor.nd.gov/news/north-dakota-leaders-highlight-relief-package-eliminating-property-tax-bill-50000-households",
+   "asOf": "December 19, 2025 (covers 2025 and 2026 tax years)"
+  },
+  "confidence": "medium",
+  "gaps": "I could not open an official page saying ND has no transfer tax. The Grand Forks County recorder page, which reportedly says ND has no deed or mortgage tax, returned 403. The 'none' answer rests on a secondary deed-forms site and consistent search results. Sources disagree on the PRC application deadline: a March 2025 Tax Commissioner release says March 31, the Governor's December 2025 release says April 1. The Governor's page says lawmakers plan to raise the credit in 2027, so the amount may change."
+ },
+ {
+  "state": "Ohio",
+  "transferTax": {
+   "exists": true,
+   "summary": "Ohio charges a mandatory real property conveyance fee statewide, plus an optional county 'permissive' fee, so the total varies by county. The county auditor collects it when the deed is transferred.",
+   "rate": "State of Ohio Conveyance Fee (mandatory): $1.00 per $1,000 of the sale price (.10 per hundred)",
+   "localAddOns": "Counties may add a permissive conveyance fee under ORC 322.02 (Hamilton County charges $2.00 per $1,000).",
+   "sourceName": "Hamilton County Auditor (Ohio) — Real Property Transfers and Conveyances",
+   "sourceUrl": "https://hamiltoncountyauditor.org/transfercalc/transfer_policies.htm",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Every owner-occupant can get a 2.5% reduction ('rollback') on qualified levies for their primary home. The separate Homestead Exemption, for seniors, disabled owners and some veterans, exempts the taxes on $29,000 of market value, subject to income limits.",
+   "amount": "2.5% owner-occupancy rollback of real property taxes for homesteads; Homestead Exemption for qualifying seniors/disabled: $29,000 reduction in taxable value",
+   "condition": "Own and occupy as principal residence on Jan 1; Homestead Exemption also needs age 65+/disabled and Ohio AGI under $41,000 (2026).",
+   "sourceName": "Ohio Department of Taxation — Property Tax: Real Property (annual report) [2.5% rollback]; Clermont County Auditor — Homestead Exemption brochure 2026 [$29,000 / $41,000]",
+   "sourceUrl": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/communications/publications/property_tax_real_property.pdf",
+   "asOf": "2.5% rollback in effect since tax year 1979 per a roughly 2009 report; homestead figures are for the 2026 application year"
+  },
+  "confidence": "medium",
+  "gaps": "codes.ohio.gov (ORC 319.54 and 322.02) refused connections, so the $1/$1,000 state fee comes from the Hamilton County auditor page, and the $3/$1,000 cap on the county add-on comes only from search summaries. The 2.5% rollback is confirmed only in an older ODT annual report (about 2009). A 2025 LSC analysis of HB 96 refers to the 2.5% credit as still existing, but I did not open a current tax.ohio.gov page. Sources disagree on the exempt amount: most counties say $29,000, while one fiscal-note citation says $29,700 for TY 2026."
+ },
+ {
+  "state": "Oklahoma",
+  "transferTax": {
+   "exists": true,
+   "summary": "Oklahoma imposes a documentary stamp tax on deeds, collected by the county clerk as agent for the Oklahoma Tax Commission. The same rate applies statewide.",
+   "rate": "$0.75 for each $500.00 of the consideration or any fractional part thereof",
+   "localAddOns": null,
+   "sourceName": "Cherokee County Clerk (Oklahoma) — Fees (citing 68 O.S. §3201)",
+   "sourceUrl": "https://cherokee.okcounties.org/fees",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "The standard homestead exemption removes $1,000 from the assessed value of an owner-occupied primary home. The constitution limits annual growth in a homestead's taxable value to 3%. Lower-income households can claim an additional $1,000 exemption, and seniors may qualify for a valuation freeze.",
+   "amount": "Exemption of $1,000 of the assessed valuation of the homestead property",
+   "condition": "Oklahoma legal resident occupying home on Jan 1, no part rented; file with county assessor by March 15.",
+   "sourceName": "AARP Foundation (secondary) — Find Property Tax Relief in Your State: Oklahoma",
+   "sourceUrl": "https://my.aarpfoundation.org/property-taxes/taxpayer-states/oklahoma/",
+   "asOf": null
+  },
+  "confidence": "medium",
+  "gaps": "The Tax Commission rule (OAC 710:30-1-10) on Justia and the Oklahoma County assessor pages returned 403, so the homestead figures come from AARP Foundation, a secondary source. The 3% cap (Okla. Const. Art. 10 §8B) was confirmed only on an Oklahoma Policy Institute page. Voters rejected SQ 847, which would have cut the cap to 1.75%, on Nov 3, 2026, according to a search summary of an OKCFOX report. The 3% cap therefore stands. Who customarily pays the documentary stamp tax was not stated by an official source."
+ },
+ {
+  "state": "Oregon",
+  "transferTax": {
+   "exists": false,
+   "summary": "Oregon has no state real estate transfer tax. State law bars local transfer taxes except those in effect on March 31, 1997, which leaves Washington County's tax as the only one.",
+   "rate": "none",
+   "localAddOns": "State law bars new local transfer taxes; Washington County keeps its own pre-existing tax.",
+   "sourceName": "Oregon Revised Statutes (via oregon.public.law) — ORS 306.815, Tax on transfer of real property prohibited",
+   "sourceUrl": "https://oregon.public.law/statutes/ors_306.815",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "no",
+   "summary": "No general homestead exemption. Instead, Measure 50 limits growth in every property's assessed value to 3% a year, with exceptions such as new construction. Seniors and disabled homeowners may defer property taxes, with 6% interest accruing.",
+   "amount": "No exemption; assessed value growth limited to 3 percent per year (Measure 50)",
+   "condition": "The 3% limit applies automatically to all existing property, with no application needed.",
+   "sourceName": "Oregon Department of Revenue — A Brief History of Oregon Property Taxation (150-303-405)",
+   "sourceUrl": "https://www.oregon.gov/dor/programs/gov-research/Documents/303-405-1.pdf",
+   "asOf": "Rev. 6-09; deferral program figures from DOR page for 2026"
+  },
+  "confidence": "medium",
+  "gaps": "Washington County's own pages (washingtoncountyor.gov) returned 403. The $1/$1,000 rate and the claim that sellers pay come from HomeLight (secondary, April 2025), and other sources say the cost is often split. The DOR history document dates from 2009. It says only deferral programs remain as relief, but I found no current official page saying 'no homestead exemption.' The deferral program (2026 household income limit $70,000, April 15 deadline) is on the DOR deferral page."
+ },
+ {
+  "state": "Pennsylvania",
+  "transferTax": {
+   "exists": true,
+   "summary": "Pennsylvania levies a 1% state realty transfer tax on the property's value. Buyer and seller are jointly and severally liable, and in practice the split is negotiated. Local governments almost always add their own tax, usually 1% but more in some places.",
+   "rate": "1 percent on the value of real estate",
+   "localAddOns": "A local realty transfer tax of 1 percent (more in some localities) is also due; school districts and municipalities often share it.",
+   "sourceName": "Pennsylvania Department of Revenue — Realty Transfer Tax",
+   "sourceUrl": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/realty-transfer-tax",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "local-option",
+   "summary": "Under the Taxpayer Relief Act (Act 1 of 2006), gaming revenue funds a homestead exclusion that lowers the assessed value of a primary residence for school property taxes. The amount varies by school district.",
+   "amount": "Varies by school district (reduction in assessed value; no single statewide amount)",
+   "condition": "Permanent primary residence of a Pennsylvanian; apply to county assessment office by March 1.",
+   "sourceName": "Pennsylvania Department of Education — Property Tax Relief",
+   "sourceUrl": "https://www.pa.gov/agencies/education/programs-and-services/schools/grants-and-funding/property-tax-relief",
+   "asOf": null
+  },
+  "confidence": "high",
+  "gaps": "Neither official page gives an as-of date. The statewide Property Tax/Rent Rebate program for seniors and disabled residents was not researched. Search summaries say the homestead exclusion is capped at 50% of a district's median assessed homestead value; I did not confirm this on an opened page."
+ },
+ {
+  "state": "Rhode Island",
+  "transferTax": {
+   "exists": true,
+   "summary": "Rhode Island's realty conveyance tax rose on October 1, 2025. A second-tier tax at the same rate applies to the part of a residential sale price above $800,000, so that portion is taxed twice. The threshold is inflation-indexed from 2026.",
+   "rate": "$3.75 per $500 (up from $2.30 per $500) on the consideration, effective October 1, 2025; Tier 2 at the same rate on the portion of the sales price over $800,000 for residential properties",
+   "localAddOns": null,
+   "sourceName": "City of Cranston, RI — State Notice of Real Estate Conveyance Tax Rate Change",
+   "sourceUrl": "https://cranstonri.gov/state-notice-of-real-estate-conveyance-tax-change",
+   "asOf": "Effective October 1, 2025"
+  },
+  "homestead": {
+   "exists": "local-option",
+   "summary": "No statewide homestead exemption. Individual cities and towns may adopt a homestead exemption or a lower owner-occupied tax rate under state enabling laws. Amounts and deadlines vary by municipality.",
+   "amount": null,
+   "condition": "Set by each municipality; typically owner-occupied principal residence as of December 31.",
+   "sourceName": "Charlestown Citizens Alliance (secondary) — Homestead Tax Exemption Workshop on September 30",
+   "sourceUrl": "https://charlestowncitizens.org/2025/09/26/homestead-tax-exemption-workshop-on-september-30/",
+   "asOf": "September 2025"
+  },
+  "confidence": "medium",
+  "gaps": "tax.ri.gov pages, the Division's advisories and the RI statute returned 403 or would not connect, so the rate comes from a city notice relaying the state notice. One JD Supra summary gave a July 1, 2026 effective date, which conflicts with the October 1, 2025 date in state and city materials. The 2026 inflation-adjusted Tier 2 threshold ($824,000 per Advisory 2026-01) appears only in search summaries. Who customarily pays (generally the seller/grantor) was not confirmed on an opened page. For the homestead row, I could not open the enabling statutes (RIGL 44-5-11.8, 44-5-60) and used a local civic-group page."
+ },
+ {
+  "state": "South Carolina",
+  "transferTax": {
+   "exists": true,
+   "summary": "South Carolina charges a deed recording fee (a transfer tax) through each county's clerk of court or register of deeds. It has a state portion and a county portion.",
+   "rate": "$1.85 for each $500 of realty value (state portion $1.30; county portion $0.55)",
+   "localAddOns": "County portion of $0.55 per $500 is included in the $1.85 total.",
+   "sourceName": "South Carolina Department of Revenue — Deed Recording Fee",
+   "sourceUrl": "https://dor.sc.gov/tax/deed-recording-fee",
+   "asOf": "Page links the Deed Recording Fee Manual 2024"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "An owner-occupied legal residence is assessed at a 4% ratio instead of 6%, which significantly lowers the tax bill. Owners aged 65+, disabled or legally blind also get a full exemption on the first $50,000 of fair market value.",
+   "amount": "Special 4% assessment ratio for legal residence; plus complete exemption of taxes on the first $50,000 in Fair Market Value for 65+/disabled/blind",
+   "condition": "Primary residence; apply to the county assessor for the 4% ratio (otherwise 6% applies).",
+   "sourceName": "South Carolina Department of Revenue — Exempt Property",
+   "sourceUrl": "https://dor.sc.gov/tax/exempt-property",
+   "asOf": "Mentions a temporary additional homestead exemption for Tax Year 2026"
+  },
+  "confidence": "high",
+  "gaps": "The DOR Homeowner's Guide to Legal Residence PDF is encrypted, so I could not read the exact 4% application deadline. Search summaries say owners must apply before the first penalty date. Who customarily pays the deed recording fee was not stated on the DOR page. The details of the temporary additional 2026 homestead exemption were not given."
+ },
+ {
+  "state": "South Dakota",
+  "transferTax": {
+   "exists": true,
+   "summary": "South Dakota charges a real estate transfer fee, which the seller (grantor) pays when the deed is recorded.",
+   "rate": "fifty cents for each five hundred dollars of value or fraction thereof",
+   "localAddOns": null,
+   "sourceName": "South Dakota Legislature — SDCL 43-4-21, Imposition and amount of real estate transfer fee",
+   "sourceUrl": "https://sdlegislature.gov/api/Statutes/43-4-21.html",
+   "asOf": "Enacted SL 1968, ch 27, § 2; current codified text"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Owner-occupied classification gives any South Dakotan's primary residence a reduced school general fund levy; other levies are unchanged. Once approved, it continues until the home is sold or its use changes. Seniors and disabled owners have separate freeze and deferral programs.",
+   "amount": "Reduced school general fund levy for owner-occupied classification (no fixed dollar amount)",
+   "condition": "Own and occupy as principal residence; submit certificate to county director of equalization by March 15.",
+   "sourceName": "South Dakota Department of Revenue — Owner-Occupied Classification fact sheet",
+   "sourceUrl": "https://dor.sd.gov/media/3tvdp2wl/owner-occupied.pdf",
+   "asOf": "July 2026"
+  },
+  "confidence": "high",
+  "gaps": "The March 15 deadline is from SDCL 10-13-40, which was opened. The fact sheet does not give a dollar value for the levy reduction because it varies by school district."
+ }
+]

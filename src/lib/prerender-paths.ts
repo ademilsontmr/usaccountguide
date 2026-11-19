@@ -3,6 +3,9 @@ import { guides } from "../data/guides";
 import { glossary } from "../data/glossary";
 import { authors } from "../data/site";
 import { getScenarioPaths } from "../data/scenarios";
+import { states } from "../data/states";
+import { comparisonPages, comparisonPath } from "../data/comparisons";
+import { pagedProducts, productPath } from "../data/product-pages";
 import { guidesPageCount } from "../components/guides-listing";
 
 /** All indexable paths — prerendered at build time (scripts/prerender-static.mjs). */
@@ -18,6 +21,10 @@ export function getPrerenderPaths(): string[] {
     "/calculators",
     ...categories.map((c) => `/calculators/${c.id}`),
     ...calculators.map((c) => `/calculators/${c.slug}`),
+    ...states.map((s) => `/calculators/mortgage-calculator/${s.slug}`),
+    ...comparisonPages.map(comparisonPath),
+    "/how-we-compare",
+    ...pagedProducts.map(productPath),
     "/guides",
     ...Array.from({ length: guidesPageCount - 1 }, (_, i) => `/guides/page/${i + 2}`),
     ...guides.map((g) => `/guides/${g.slug}`),

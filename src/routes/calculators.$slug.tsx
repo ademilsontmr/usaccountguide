@@ -10,6 +10,7 @@ import {
 import { guideBySlug } from "@/data/guides";
 import { glossaryBySlug } from "@/data/glossary";
 import { scenariosByCalculator } from "@/data/scenarios";
+import { STATE_TAX_SOURCE, states } from "@/data/states";
 import { authorBySlug, calculatorReviewerSlug } from "@/data/site";
 import { glossarySlugsFromCalculator } from "@/lib/calculator-content";
 import {
@@ -160,6 +161,7 @@ function Page() {
     ...(relatedScenarios.length ? [{ id: "scenarios", label: "Example scenarios" }] : []),
     ...(glossaryTerms.length ? [{ id: "key-terms", label: "Key terms" }] : []),
     ...(calc.guides?.length ? [{ id: "related-guides", label: "Related guides" }] : []),
+    ...(slug === "mortgage-calculator" ? [{ id: "by-state", label: "By state" }] : []),
   ];
 
   return (
@@ -281,6 +283,30 @@ function Page() {
                   </li>
                 );
               })}
+            </ul>
+          </section>
+        ) : null}
+
+        {slug === "mortgage-calculator" ? (
+          <section id="by-state" className="mt-12 scroll-mt-24">
+            <h2 className="font-display text-2xl">Mortgage calculator by state</h2>
+            <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
+              Property tax is often the biggest difference between states. Each page pre-fills the state&apos;s effective
+              property tax rate ({STATE_TAX_SOURCE.dataYear} data) and shows county-level highs and lows.
+            </p>
+            <ul className="mt-5 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+              {states.map((st) => (
+                <li key={st.slug}>
+                  <Link
+                    to="/calculators/mortgage-calculator/$state/"
+                    params={{ state: st.slug }}
+                    className="flex items-center justify-between gap-3 rounded-lg border border-border px-3 py-2 text-sm transition-colors hover:bg-accent"
+                  >
+                    <span className="font-medium">{st.name}</span>
+                    <span className="tabular-nums text-muted-foreground">{st.rate.toFixed(2)}%</span>
+                  </Link>
+                </li>
+              ))}
             </ul>
           </section>
         ) : null}

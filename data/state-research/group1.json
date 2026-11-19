@@ -1,0 +1,209 @@
+[
+ {
+  "state": "Alabama",
+  "transferTax": {
+   "exists": true,
+   "summary": "Alabama charges a deed tax when a deed is recorded, at 50 cents per $500 of value. Mortgages are taxed separately at 15 cents per $100 of debt. Two-thirds goes to the state General Fund and one-third to the county.",
+   "rate": "Deeds – $.50 per $500 of value or fraction thereof",
+   "localAddOns": "No separate local deed tax stated; one-third of the state deed tax is distributed to the county. Separate mortgage tax: $.15 per $100 of indebtedness or fraction thereof.",
+   "sourceName": "Alabama Department of Revenue — Recordation Tax",
+   "sourceUrl": "https://www.revenue.alabama.gov/?p=56784",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Owner-occupied primary homes get a state exemption of up to $4,000 of assessed value and a county exemption of up to $2,000. Local governments may grant up to $4,000 more. Seniors 65+, disabled and blind owners get larger exemptions.",
+   "amount": "State: not more than $4,000 assessed value; County: not more than $2,000 assessed value (local taxing authorities may grant up to $4,000)",
+   "condition": "Single-family owner-occupied primary residence on the first day of the tax year, up to 160 acres; apply at county office.",
+   "sourceName": "Alabama Department of Revenue — Homestead Exemption",
+   "sourceUrl": "https://www.revenue.alabama.gov/property-tax/homestead-exemption/",
+   "asOf": "Page links a 2025 Homestead Exemption Memorandum (2025-2026); no page date"
+  },
+  "confidence": "high",
+  "gaps": "The page does not say who customarily pays the deed tax. The homestead page gives no application deadline (it says to apply at the county office) and does not define the tax-year start date. Statute text (Code §40-22-1) could not be opened (403)."
+ },
+ {
+  "state": "Alaska",
+  "transferTax": {
+   "exists": false,
+   "summary": "Alaska has no state real estate transfer tax. Buyers and sellers pay ordinary recording fees instead.",
+   "rate": "none",
+   "localAddOns": null,
+   "sourceName": "Tax Foundation — Alaska property taxes (2027 State Tax Competitiveness Index data)",
+   "sourceUrl": "https://taxfoundation.org/state-tax-index/states/alaska/property-taxes/",
+   "asOf": "Data as of July 1, 2026"
+  },
+  "homestead": {
+   "exists": "local-option",
+   "summary": "Alaska has no state property tax on homes; boroughs and cities levy it. State law requires them to exempt up to $150,000 of assessed value on the primary residence of seniors 65+ and of disabled veterans. Other homeowner exemptions are up to each locality.",
+   "amount": "Up to $150,000 of assessed value (mandatory Senior Citizen/Disabled Veteran exemption only)",
+   "condition": "Senior 65+ or veteran with 50%+ service-connected disability; owner-occupied permanent residence; apply locally (e.g., Mat-Su: by April 30).",
+   "sourceName": "Matanuska-Susitna Borough — Senior Citizen/Disabled Veteran Exemption",
+   "sourceUrl": "https://www.matsu.gov/services/senior-citizen-disabled-veteran-exemption",
+   "asOf": "2026 (timely applications accepted through April 30, 2026)"
+  },
+  "confidence": "medium",
+  "gaps": "Transfer-tax 'none' comes from a secondary source (Tax Foundation); the state Commerce Department and Legislature statute pages returned 403. The general optional residential exemption (reported as up to $50,000 under AS 29.45.050) could not be confirmed on an official page. Local application deadlines vary by municipality; the April 30 deadline is Mat-Su's."
+ },
+ {
+  "state": "Arizona",
+  "transferTax": {
+   "exists": false,
+   "summary": "Arizona has no real estate transfer tax. County recorders collect a flat $2 fee per deed or contract, and the state constitution bars any new tax on real property sales created after 2007.",
+   "rate": "none (flat fee of two dollars for the deed or contract, collected by the county recorder)",
+   "localAddOns": "Constitution Art. 9 §24 bars state and local governments from imposing new taxes or fees on real property sales or transfers (except those existing on Dec. 31, 2007).",
+   "sourceName": "Arizona Legislature — A.R.S. §11-1132 (real estate transfer fee); Arizona Constitution Art. 9 §24",
+   "sourceUrl": "https://www.azleg.gov/ars/11/01132.htm",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Owner-occupied primary residences (Class 3) get a state-funded homeowner rebate. It covers 50% of the qualifying school district primary tax, up to $600 per parcel.",
+   "amount": "Fifty percent of the qualifying tax rate (from and after Dec. 31, 2021), limited to $600 per parcel",
+   "condition": "Owner-occupied primary residence classified as Class 3 property.",
+   "sourceName": "Arizona Legislature — A.R.S. §15-972 (state limitation on homeowner property taxes)",
+   "sourceUrl": "https://www.azleg.gov/ars/15/00972.htm",
+   "asOf": "Fifty percent rate applies from and after December 31, 2021"
+  },
+  "confidence": "medium",
+  "gaps": "Arizona Department of Revenue pages returned 403, so the statute text is the only official source. How owners establish Class 3 primary-residence status (affidavit / county assessor process) and any deadline were not confirmed. The constitutional 1% cap on homeowner primary taxes was not confirmed on an opened page."
+ },
+ {
+  "state": "Arkansas",
+  "transferTax": {
+   "exists": true,
+   "summary": "Arkansas charges a real property transfer tax of $3.30 per $1,000 of the sale price on deeds for transactions over $100.",
+   "rate": "$3.30 per $1,000 of actual consideration on transactions that exceed $100",
+   "localAddOns": null,
+   "sourceName": "Arkansas Department of Finance and Administration — Real Property Transfer",
+   "sourceUrl": "https://www.dfa.arkansas.gov/office/taxes/excise-tax-administration/miscellaneous-tax/arkansas-miscellaneous-tax-laws/real-property-transfer/",
+   "asOf": "Page current as of 2026 (©2026; forms posted 2025-2026)"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "Homeowners can get a homestead property tax credit, which Act 174 of 2026 raised to $675 for assessment years from 2026. Homestead assessed values can rise no more than 5% a year. Owners 65+ or disabled can freeze their value.",
+   "amount": "$675 credit per homestead each assessment year (Act 174 of 2026; previously $600)",
+   "condition": "Record owner occupying home as homestead; one credit per year; apply with the county assessor.",
+   "sourceName": "Arkansas State Legislature — HB1103 (Act 174 of 2026), 'To Increase the Homestead Property Tax Credit'",
+   "sourceUrl": "https://arkleg.state.ar.us/Bills/Detail?id=HB1103&ddBienniumSession=2025%2F2026F",
+   "asOf": "Effective for assessment years beginning on or after January 1, 2026 (Act dated 5/1/2026)"
+  },
+  "confidence": "medium",
+  "gaps": "CONFLICT: the DFA Property Tax Relief page (https://www.dfa.arkansas.gov/office/arkansas-assessment-coordination-division/real-property/property-tax-relief) still says 'up to $500' and 'Beginning with the 2026 tax bills ... up to $600'. The $675 figure and effective date come from the HB1103 bill text (as filed 4/21/2026), and the arkleg status page shows it became Act 174 on 5/1/2026. I could not open the final enrolled Act PDF. DFA gives no application deadline. Who customarily pays the transfer tax is not stated on DFA's page."
+ },
+ {
+  "state": "California",
+  "transferTax": {
+   "exists": false,
+   "summary": "California has no state transfer tax, but state law lets counties charge a documentary transfer tax of $0.55 per $500 ($1.10 per $1,000). Cities may add their own, and some, such as Los Angeles, charge much more.",
+   "rate": "none at state level (county documentary transfer tax: fifty-five cents ($0.55) for each five hundred dollars ($500) or fractional part thereof)",
+   "localAddOns": "Cities may add one-half the county rate (credited against county tax); charter cities set higher rates, e.g., Los Angeles $2.25 per $500 plus 4%/5.5% on high-value sales, Santa Monica $3.00+ per $1,000.",
+   "sourceName": "Los Angeles County Registrar-Recorder/County Clerk — Documentary Transfer Taxes; RTC §11911 (via california.public.law)",
+   "sourceUrl": "https://www.lavote.gov/home/records/property-document-recording/documentary-transfer-taxes",
+   "asOf": "LA city rates effective 7/1/2025 and 7/1/2026"
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "The homeowners' exemption cuts the taxable value of an owner-occupied primary home by $7,000. File with the county assessor (Form BOE-266) by February 15 for the full exemption.",
+   "amount": "$7,000 reduction in the taxable value",
+   "condition": "Owner's principal residence on the January 1 lien date; file BOE-266 by February 15 for full exemption.",
+   "sourceName": "California State Board of Equalization — Homeowners' Exemption",
+   "sourceUrl": "https://www.boe.ca.gov/proptaxes/homeowners_exemption.htm",
+   "asOf": null
+  },
+  "confidence": "high",
+  "gaps": "The documentary transfer tax is levied by counties under state statute rather than by the state itself, so 'exists' is false at state level. Who customarily pays varies by county and was not confirmed on an official page. The official leginfo statute page returned 403, so the statute text came from california.public.law. The LA County page shows LA County cities only; other counties' city rates differ."
+ },
+ {
+  "state": "Colorado",
+  "transferTax": {
+   "exists": true,
+   "summary": "Colorado charges a small state documentary fee when a deed is recorded: one cent per $100 of the price when the price is over $500 (about $10 per $100,000).",
+   "rate": "$0.01 per $100 consideration if consideration is greater than $500 (C.R.S. 39-13-102)",
+   "localAddOns": null,
+   "sourceName": "El Paso County Clerk and Recorder — Recording Fees",
+   "sourceUrl": "https://clerkandrecorder.elpasoco.com/recording/recording-fees/",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "no",
+   "summary": "Colorado has no homestead exemption for all homeowners. Seniors 65+ who have lived in their home 10 years can exempt 50% of the first $200,000 of its value when the legislature funds it. Funding was reinstated for tax year 2026.",
+   "amount": "Senior exemption only: up to 50% of the first $200,000 of market value (state-funded)",
+   "condition": "Senior: age 65+ by Jan. 1 and owner-occupant for 10 consecutive years; apply by July 15.",
+   "sourceName": "El Paso County Assessor — Senior Property Tax Exemption",
+   "sourceUrl": "https://assessor.elpasoco.com/senior-property-tax-exemption/",
+   "asOf": "Tax year 2026, payable 2027 (funding reinstated)"
+  },
+  "confidence": "medium",
+  "gaps": "The Colorado Division of Property Taxation pages returned 403, so the absence of a general homestead exemption is not confirmed on a state page; sources are county offices. Some home-rule cities and towns (e.g., ski towns) are reported to levy their own real estate transfer taxes, but I did not open a source confirming which. Boulder County's page says its exemption window 'applies to tax year 2027' and states the deadline differently. A Nov. 2026 ballot measure (HCR 25-1001) on portability was reported but not verified."
+ },
+ {
+  "state": "Connecticut",
+  "transferTax": {
+   "exists": true,
+   "summary": "Connecticut charges a state conveyance tax on home sales at marginal rates of 0.75%, 1.25% and 2.25%. Towns add 0.25%, and some targeted investment communities add up to another 0.25%. The seller (grantor) files the return.",
+   "rate": "Residential marginal brackets: 0.75% up to and including $800,000; 1.25% on $800,000.01 to $2,500,000; 2.25% over $2,500,000",
+   "localAddOns": "Municipal conveyance tax 0.25%; target investment communities may add up to 0.25% more.",
+   "sourceName": "Connecticut Department of Revenue Services — Real Estate Conveyance Tax Changes (2019 Legislative Updates)",
+   "sourceUrl": "https://portal.ct.gov/drs/legislative-summaries/2019-legislative-updates/real-estate-conveyance-tax-change",
+   "asOf": "2.25% top rate beginning July 1, 2020"
+  },
+  "homestead": {
+   "exists": "no",
+   "summary": "Connecticut has no general homestead exemption today. Owners 65+ or totally disabled with limited income can get a state Circuit Breaker credit of up to $1,250 (married) or $1,000 (single). A 2026 law creates a local-option homestead exemption starting October 1, 2027.",
+   "amount": "Circuit Breaker credit: up to $1,250 for married couples and $1,000 for single persons (income-tested)",
+   "condition": "Owner-occupant aged 65+ or totally disabled within income limits; apply with assessor Feb. 1–May 15.",
+   "sourceName": "Connecticut Office of Policy and Management — Homeowners Elderly/Disabled Circuit Breaker Tax Relief Program",
+   "sourceUrl": "https://portal.ct.gov/OPM/IGPP/Grants/Tax-Relief-Grants/Homeowners--ElderlyDisabled-Circuit-Breaker-Tax-Relief-Program",
+   "asOf": null
+  },
+  "confidence": "medium",
+  "gaps": "The CT General Assembly site (cga.ct.gov / OLR reports) was unreachable, so the 2026 homestead exemption enactment comes from a law-firm post (Pullman & Comley, May 11, 2026): Senate Bill No. 1, Secs. 224-225, for assessment years on or after Oct. 1, 2027. I could not confirm its terms or that it is a municipal option. The municipal 0.25% rate comes from DRS Special Notice 2011(3), which is old but not contradicted. 'Seller pays' is inferred from the OP-236 instructions requiring the grantor to sign and file the return."
+ },
+ {
+  "state": "Delaware",
+  "transferTax": {
+   "exists": true,
+   "summary": "Delaware's realty transfer tax is usually 4% in total: 2.5% state plus 1.5% county or municipal. It is 3% state-only where there is no local tax. Buyer and seller typically split it equally. First-time buyers get a reduction of up to $2,000.",
+   "rate": "State 2.5% where a local tax is imposed (3% where no local tax); total 4% of value with the 1.5% county/municipal tax",
+   "localAddOns": "County or municipality 1.5%",
+   "sourceName": "Delaware Division of Revenue — First-Time Home Buyer Tax Credit / Realty Transfer Tax; Form RTT-TAX Instructions",
+   "sourceUrl": "https://revenue.delaware.gov/?p=2437",
+   "asOf": "State rate raised from 1.5% to 2.5% effective August 1, 2017"
+  },
+  "homestead": {
+   "exists": "no",
+   "summary": "Delaware has no general homestead exemption. Homeowners 65+ can get a state credit for 50% of regular school property taxes on their primary home, up to $500. Apply by April 30.",
+   "amount": "Senior school tax credit only: 50 percent (up to $500) of regular school property taxes",
+   "condition": "Age 65+, primary residence; new domicile after Jan. 1, 2018 needs 10 consecutive years; apply by April 30.",
+   "sourceName": "Delaware Department of Finance — Senior School Property Tax Relief",
+   "sourceUrl": "https://finance.delaware.gov/senior-relief",
+   "asOf": null
+  },
+  "confidence": "medium",
+  "gaps": "No official page I opened explicitly says Delaware lacks a general homestead exemption; that is inferred from the state listing only the senior school credit. AARP lists a local-option elderly homestead exemption in New Castle County, which I did not verify. The local rate and 4% total come from the RTT-TAX instructions form (2021-02 revision); individual local rates (e.g., Kent/Sussex) were not checked."
+ },
+ {
+  "state": "District of Columbia",
+  "transferTax": {
+   "exists": true,
+   "summary": "DC charges both a deed recordation tax and a deed transfer tax, each at 1.1% for homes under $400,000. Each rises to 1.45% on the entire price at $400,000 or more, so the combined rate is 2.2% or 2.9%.",
+   "rate": "Recordation tax and transfer tax each: 1.1% of consideration or fair market value for residential transfers less than $400,000; 1.45% on the entire amount if $400,000 or greater",
+   "localAddOns": null,
+   "sourceName": "DC Office of Tax and Revenue — Deed Recordation and Transfer Tax rates",
+   "sourceUrl": "https://otr.cfo.dc.gov/node/1794781",
+   "asOf": null
+  },
+  "homestead": {
+   "exists": "yes",
+   "summary": "The Homestead Deduction cuts an owner-occupied home's assessed value by $95,100 for tax year 2027, saving about $808. Taxable assessment increases are also capped at 10% a year. Seniors/disabled under an income limit get 50% off.",
+   "amount": "$95,100 reduction in assessed value for tax year 2027 (about $808.35 saved)",
+   "condition": "Owner-occupied domicile with no more than five units; file Oct. 1–Mar. 31 for full-year benefit.",
+   "sourceName": "DC Office of Tax and Revenue — Real Property Tax Reliefs, Credits and Deductions",
+   "sourceUrl": "https://otr.cfo.dc.gov/page/real-property-tax-reliefs-credits-and-deductions",
+   "asOf": "Tax year 2027 (search snippets showed the prior TY2026 figure of $91,950)"
+  },
+  "confidence": "high",
+  "gaps": "The OTR rate page does not say who customarily pays the recordation versus transfer tax and gives no effective date. A reduced first-time-buyer recordation rate reported by a 2019 secondary source was not confirmed on an OTR page."
+ }
+]

@@ -1,17 +1,15 @@
 import { calculators } from "@/data/calculators";
 import { glossary } from "@/data/glossary";
-import { guides } from "@/data/guides";
+import { guidesNewestFirst } from "@/data/guides";
 import type { Author } from "@/data/site";
 import { authorBySlug, calculatorReviewerSlug, glossaryReviewerSlug } from "@/data/site";
 
-const byNewest = <T extends { updated: string }>(a: T, b: T) => b.updated.localeCompare(a.updated);
-
 export function guidesByAuthor(authorSlug: string) {
-  return guides.filter((g) => g.author === authorSlug).sort(byNewest);
+  return guidesNewestFirst.filter((g) => g.author === authorSlug);
 }
 
 export function guidesReviewedBy(reviewerSlug: string) {
-  return guides.filter((g) => g.reviewer === reviewerSlug).sort(byNewest);
+  return guidesNewestFirst.filter((g) => g.reviewer === reviewerSlug);
 }
 
 export function calculatorsReviewedBy(reviewerSlug: string) {

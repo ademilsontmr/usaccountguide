@@ -1,19 +1,24 @@
 /**
- * Generate 1200×630 Open Graph images for guides that don't have one yet
- * (public/og/guides/<slug>.png). Existing images are never overwritten.
+ * Generate 1200×630 Open Graph images for guides and calculators that don't
+ * have one yet (public/og/{guides,calculators}/<slug>.png). Existing images are never overwritten.
  * Style matches the original OG set: blue background, logo mark, title, excerpt.
  */
 import { existsSync, mkdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import sharp from "sharp";
 
-const OUT_DIR = join("public", "og", "guides");
-const source = readFileSync("src/data/guides.ts", "utf8");
+const guideSource = readFileSync("src/data/guides.ts", "utf8");
+const calcSource = readFileSync("src/data/calculators.ts", "utf8");
 
-/** Pull slug, title and excerpt for each guide from the data file. */
-const guides = [
-  ...source.matchAll(/slug: "([^"]+)",\s*title: "([^"]+)",\s*excerpt:\s*"([^"]+)"/g),
-].map(([, slug, title, excerpt]) => ({ slug, title, excerpt }));
+/** Guides: title + excerpt. Calculators: name + tagline. */
+const targets = [
+  ...[...guideSource.matchAll(/slug: "([^"]+)",\s*title: "([^"]+)",\s*excerpt:\s*"([^"]+)"/g)].map(
+    ([, slug, title, excerpt]) => ({ dir: "guides", slug, title, excerpt }),
+  ),
+  ...[...calcSource.matchAll(/slug: "([^"]+)",\s*name: "([^"]+)",\s*h1: "[^"]+",\s*tagline: "([^"]+)"/g)].map(
+    ([, slug, title, excerpt]) => ({ dir: "calculators", slug, title, excerpt }),
+  ),
+];
 
 const escapeXml = (s) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -73,13 +78,14 @@ function svgFor({ title, excerpt }) {
 </svg>`;
 }
 
-mkdirSync(OUT_DIR, { recursive: true });
 let created = 0;
-for (const guide of guides) {
-  const out = join(OUT_DIR, `${guide.slug}.png`);
+for (const target of targets) {
+  const dir = join("public", "og", target.dir);
+  mkdirSync(dir, { recursive: true });
+  const out = join(dir, `${target.slug}.png`);
   if (existsSync(out)) continue;
-  await sharp(Buffer.from(svgFor(guide))).png().toFile(out);
+  await sharp(Buffer.from(svgFor(target))).png().toFile(out);
   created++;
   console.log(`  ✓ ${out}`);
 }
-console.log(`OG images: ${created} created, ${guides.length - created} already present`);
+console.log(`OG images: ${created} created, ${targets.length - created} already present`);

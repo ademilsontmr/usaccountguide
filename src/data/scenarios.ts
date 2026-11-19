@@ -133,13 +133,14 @@ function enrich(config: (typeof SCENARIO_CONFIGS)[number]): Scenario {
       keywords: [
         `${price} car payment`,
         `auto loan ${rate} percent`,
+        "car loan calculator",
         "car payment calculator",
         `${years} year auto loan`,
       ],
       values: v,
       intro: [
         `Dealer quotes often highlight the monthly payment, not total cost. Financing ${fmtMoney(price)} at ${fmtRate(rate)} over ${years} years adds meaningful interest on top of the sticker price — see the breakdown below.`,
-        `Compare dealer financing with credit union pre-approval using our [[auto loan calculator|/calculators/auto-loan-calculator]].`,
+        `Compare dealer financing with credit union pre-approval using our [[car loan calculator|/calculators/auto-loan-calculator]], and see how your credit tier affects the rate in our guide to [[car loan interest rates|/guides/car-loan-interest-rates]].`,
       ],
       faqs: [
         {
@@ -153,7 +154,7 @@ function enrich(config: (typeof SCENARIO_CONFIGS)[number]): Scenario {
       ],
       related: relatedSlugs(config.slug, kind),
       terms: ["apr", "principal"],
-      guides: ["apr-vs-interest-rate"],
+      guides: ["car-loan-interest-rates", "apr-vs-interest-rate"],
     };
   }
 
