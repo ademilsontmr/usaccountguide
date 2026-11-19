@@ -2,6 +2,7 @@ import { calculators, categories } from "../data/calculators";
 import { guides } from "../data/guides";
 import { glossary } from "../data/glossary";
 import { authors } from "../data/site";
+import { paymentPages } from "../data/payment-pages";
 import { getScenarioPaths } from "../data/scenarios";
 import { states } from "../data/states";
 import { comparisonPages, comparisonPath } from "../data/comparisons";
@@ -37,6 +38,8 @@ export function getPrerenderPaths(): string[] {
     ...glossary.map((g) => `/glossary/${g.slug}`),
     "/authors",
     ...authors.map((a) => `/authors/${a.slug}`),
+    "/payments",
+    ...paymentPages.map((p) => `/payments/${p.slug}`),
     "/scenarios",
     ...getScenarioPaths(),
   ];

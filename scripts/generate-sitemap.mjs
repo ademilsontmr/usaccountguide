@@ -83,6 +83,18 @@ function researchPagePaths() {
   return pages.filter(([, n]) => n >= 3).map(([path]) => path);
 }
 
+/** Payment-table pages (/payments/<amount>-<kind>-payment), from the amount lists in src/data/payment-pages.ts. */
+function paymentPaths() {
+  const src = readFileSync("src/data/payment-pages.ts", "utf8");
+  const amounts = (name) => src.match(new RegExp(`${name} = \\[([^\\]]+)\\]`))[1].split(",").map((x) => x.trim()).filter(Boolean);
+  return [
+    "/payments",
+    ...amounts("MORTGAGE_AMOUNTS").map((a) => `/payments/${a}-mortgage-payment`),
+    ...amounts("AUTO_AMOUNTS").map((a) => `/payments/${a}-car-loan-payment`),
+    ...amounts("PERSONAL_AMOUNTS").map((a) => `/payments/${a}-personal-loan-payment`),
+  ];
+}
+
 const LOAN_TYPES = ["personal-loan", "auto-loan", "mortgage"];
 
 function productData() {
@@ -179,6 +191,7 @@ const entries = [
     priority: "0.5",
     lastmod: LEGAL_DATE,
   })),
+  ...paymentPaths().map((path) => ({ path, changefreq: "monthly", priority: path === "/payments" ? "0.8" : "0.75", lastmod: COMPARISONS_DATE })),
   { path: "/scenarios", changefreq: "weekly", priority: "0.75", lastmod: CONTENT_DATE },
   ...SCENARIO_SLUGS.map((slug) => ({
     path: `/scenarios/${slug}`,

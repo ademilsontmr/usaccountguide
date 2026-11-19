@@ -125,6 +125,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <p className="text-sm font-semibold">Learn</p>
             <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
               <li><Link to="/guides" className="hover:text-foreground">Financial guides</Link></li>
+              <li><a href="/payments/" className="hover:text-foreground">Payment tables by amount</a></li>
               <li><Link to="/scenarios" className="hover:text-foreground">Payment scenarios</Link></li>
               <li><Link to="/best-banks/" className="hover:text-foreground">Best banks</Link></li>
               <li><Link to="/best-credit-cards/" className="hover:text-foreground">Best credit cards</Link></li>

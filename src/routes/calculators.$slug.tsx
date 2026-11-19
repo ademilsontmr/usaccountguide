@@ -1,3 +1,4 @@
+import { PAYMENT_KINDS, paymentSlug, shortUsd, usd, type PaymentKind } from "@/data/payment-pages";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { CalculatorCategoryHub } from "@/components/calculator-category-hub";
 import { SiteShell } from "@/components/site-shell";
@@ -25,6 +26,14 @@ import {
   pageSeo,
 } from "@/lib/seo";
 import { pageOgImage } from "@/lib/og-image";
+
+const PAYMENT_KIND_BY_CALCULATOR: Record<string, PaymentKind | undefined> = {
+  "mortgage-calculator": "mortgage",
+  "amortization-calculator": "mortgage",
+  "auto-loan-calculator": "auto",
+  "personal-loan-calculator": "personal",
+  "loan-calculator": "personal",
+};
 
 export const Route = createFileRoute("/calculators/$slug")({
   loader: ({ params }) => {
@@ -145,6 +154,7 @@ function Page() {
   if (!calc) return null;
 
   const reviewer = authorBySlug(calculatorReviewerSlug(calc.category))!;
+  const paymentKind = PAYMENT_KIND_BY_CALCULATOR[slug];
   const relatedScenarios = scenariosByCalculator(slug).slice(0, 6);
   const glossarySlugs = glossarySlugsFromCalculator(calc);
   const glossaryTerms = glossarySlugs
@@ -210,6 +220,28 @@ function Page() {
         <section id="calculator" className="mt-10 scroll-mt-24">
           <CalculatorView calc={calc} />
         </section>
+
+        {paymentKind ? (
+          <section id="payment-tables" className="mt-12 scroll-mt-24">
+            <h2 className="font-display text-2xl">Payment tables by amount</h2>
+            <p className="mt-2 text-sm text-muted-foreground">
+              Every rate and term for a fixed {PAYMENT_KINDS[paymentKind].noun} amount, with total interest.
+            </p>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {PAYMENT_KINDS[paymentKind].amounts.map((amount) => (
+                <li key={amount}>
+                  <a
+                    href={`/payments/${paymentSlug(paymentKind, amount)}/`}
+                    className="inline-block rounded-full border border-border px-3 py-1.5 text-sm tabular-nums hover:bg-accent"
+                    aria-label={`${usd(amount)} ${PAYMENT_KINDS[paymentKind].noun} payment`}
+                  >
+                    {shortUsd(amount)}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
 
         {relatedScenarios.length > 0 ? (
           <section id="scenarios" className="mt-12 scroll-mt-24">

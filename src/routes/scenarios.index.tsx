@@ -72,7 +72,11 @@ function ScenariosIndex() {
         <p className="mt-3 max-w-3xl text-lg text-muted-foreground">
           {scenarios.length} ready-made examples for the loan amounts, mortgage prices and debt balances
           Americans search most often — each with monthly payment, total interest and a link to the full
-          calculator.
+          calculator. For every rate and term on one page, see the{" "}
+          <a href="/payments/" className="text-accent-foreground hover:underline">
+            payment tables by amount
+          </a>
+          .
         </p>
 
         {KIND_ORDER.map((kind) => {
