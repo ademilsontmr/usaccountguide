@@ -54,7 +54,10 @@ async function prerenderRoute(worker, routePath) {
 
   const outPath = htmlOutputPath(routePath);
   await mkdir(dirname(outPath), { recursive: true });
-  await writeFile(outPath, html, "utf8");
+  // Script chunks are preloaded with low priority so the stylesheet and first
+  // paint are not competing with ~2 MB of JavaScript on slow connections.
+  const output = html.replaceAll('<link rel="modulepreload" href=', '<link rel="modulepreload" fetchpriority="low" href=');
+  await writeFile(outPath, output, "utf8");
   return outPath;
 }
 
