@@ -2,6 +2,7 @@ import { SCENARIO_CONFIGS } from "../../scenario-slugs.mjs";
 
 import { calculatorBySlug, type CalcValues, type Calculator } from "./calculators";
 import { currency, percent } from "@/lib/finance";
+import { CARD_BALANCES, cardSlug } from "./payment-pages";
 
 export type ScenarioKind = "loan" | "mortgage" | "auto" | "debt" | "affordability" | "extra";
 
@@ -184,7 +185,7 @@ function enrich(config: (typeof SCENARIO_CONFIGS)[number]): Scenario {
       values: v,
       intro: [
         `A ${fmtMoney(balance)} balance at ${fmtRate(rate)} APR with ${fmtMoney(payment)} monthly payments accrues interest every day you carry the debt. The timeline below shows when you become debt-free and how much interest you pay along the way.`,
-        `Compare [[snowball vs avalanche|/guides/debt-snowball-vs-avalanche]] strategies or model a higher payment in our [[debt payoff calculator|/calculators/debt-payoff-calculator]].`,
+        `Compare [[snowball vs avalanche|/guides/debt-snowball-vs-avalanche]] strategies or model a higher payment in our [[debt payoff calculator|/calculators/debt-payoff-calculator]].${CARD_BALANCES.includes(balance) ? ` See [[how long to pay off a ${fmtMoney(balance)} credit card|/payments/${cardSlug(balance)}]] at every APR and payment.` : ""}`,
       ],
       faqs: [
         {

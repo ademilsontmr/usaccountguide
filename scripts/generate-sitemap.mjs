@@ -10,6 +10,7 @@ const COMPARISONS_DATE = "2026-11-19";
 const METHODOLOGY_DATE = "2026-11-26";
 const HOUSE_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/HOUSE_PAGES_UPDATED = "([\d-]+)"/)[1];
 const HELOC_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/HELOC_PAGES_UPDATED = "([\d-]+)"/)[1];
+const CARD_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/CARD_PAGES_UPDATED = "([\d-]+)"/)[1];
 const SALARY_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/SALARY_PAGES_UPDATED = "([\d-]+)"/)[1];
 
 /** Read `const UPDATED = "YYYY-MM-DD"` from a data file so sitemap lastmod matches on-page dates. */
@@ -105,6 +106,7 @@ function paymentPaths() {
     ),
     ...amounts("SALARY_INCOMES").map((a) => `/payments/how-much-house-can-i-afford-on-${a / 1000}k-salary`),
     ...amounts("HELOC_AMOUNTS").map((a) => `/payments/heloc-payment-on-${a / 1000}k`),
+    ...amounts("CARD_BALANCES").map((a) => `/payments/how-long-to-pay-off-${a}-credit-card`),
   ];
 }
 
@@ -203,7 +205,9 @@ const entries = [
     changefreq: "monthly",
     priority: path === "/payments" ? "0.8" : "0.75",
     lastmod:
-      path === "/payments" || path.startsWith("/payments/heloc-payment-on-")
+      path === "/payments" || path.endsWith("-credit-card")
+        ? CARD_PAGES_DATE
+        : path.startsWith("/payments/heloc-payment-on-")
         ? HELOC_PAGES_DATE
         : path.endsWith("-salary")
           ? SALARY_PAGES_DATE

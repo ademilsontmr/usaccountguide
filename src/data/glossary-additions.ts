@@ -1482,10 +1482,10 @@ export const glossaryAdditions = [
     ],
     "The minimum trap",
     [
-      "A $5,000 balance at 22% APR with $125 minimum may take 25+ years to retire while paying $8,000+ interest. Our [[debt payoff calculator|/calculators/debt-payoff-calculator]] shows true cost.",
+      "A $5,000 balance at 22% APR on a 1%-plus-interest minimum takes about 16 years and $7,700 of interest to clear — see [[how long to pay off a $5,000 credit card|/payments/how-long-to-pay-off-5000-credit-card]]. Our [[debt payoff calculator|/calculators/debt-payoff-calculator]] shows the true cost for your balance.",
       "Pay more than minimum whenever possible — even $50 extra accelerates freedom. [[Balance transfers|/glossary/balance-transfer]] to lower APR help only with a payoff plan.",
     ],
-    "$8,000 card at 24%: minimum ~$192/month covers mostly interest — $16 principal first month; paying $350 retires debt in ~27 months versus 15+ years at minimum.",
+    "$8,000 card at 24%: a 1%-plus-interest minimum is $240 in the first month, of which $160 is interest and only $80 principal. Paying that minimum takes over 20 years and about $14,400 of interest; a fixed $350 a month retires the debt in about 2 years 7 months with roughly $2,800 of interest.",
     [
       "Minimum payments mostly service interest on high-APR cards.",
       "On-time minimum avoids late fees but not interest charges.",

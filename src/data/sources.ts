@@ -125,7 +125,7 @@ const CALCULATOR_SOURCES: Record<string, Source[]> = {
   "mortgage-points-calculator": [S.cfpbLoanEstimate, S.cfpbAprVsRate, S.irsPub936],
   "apr-calculator": [S.cfpbLoanApr, S.cfpbAprVsRate, S.regZAppJ],
   "compound-interest-calculator": [S.regDD, S.investorCds, S.irsTopic403],
-  "credit-card-payoff-calculator": [S.cfpbCards, S.regZ55, S.annualCreditReport],
+  "credit-card-payoff-calculator": [S.cfpbCards, S.fedG19, S.cfpbConsolidate, S.regZ],
   "balance-transfer-calculator": [S.cfpbCards, S.regZ55],
   "car-loan-interest-deduction-calculator": [S.irsCarInterest, S.cfpbAuto],
   "early-payoff-calculator": [S.cfpbPrepay, S.cfpbLoanApr],

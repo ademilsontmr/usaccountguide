@@ -4,6 +4,7 @@ import { buildPaymentPage, paymentPageBySlug } from "@/data/payment-pages";
 import { buildHousePage, housePageBySlug } from "@/data/house-pages";
 import { buildSalaryPage, salaryPageBySlug } from "@/data/salary-pages";
 import { buildHelocPage, helocPageBySlug } from "@/data/heloc-pages";
+import { buildCardPage, cardPageBySlug } from "@/data/card-pages";
 import { NOT_FOUND_SEO } from "@/lib/seo";
 
 export const Route = createFileRoute("/payments/$slug")({
@@ -30,5 +31,7 @@ function pageData(slug: string) {
   const salary = salaryPageBySlug(slug);
   if (salary) return buildSalaryPage(salary.slug, salary.income);
   const heloc = helocPageBySlug(slug);
-  return heloc ? buildHelocPage(heloc.slug, heloc.amount) : undefined;
+  if (heloc) return buildHelocPage(heloc.slug, heloc.amount);
+  const card = cardPageBySlug(slug);
+  return card ? buildCardPage(card.slug, card.balance) : undefined;
 }

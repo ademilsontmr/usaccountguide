@@ -60,6 +60,7 @@ function paymentPaths() {
     ),
     ...amounts("SALARY_INCOMES").map((a) => `/payments/how-much-house-can-i-afford-on-${a / 1000}k-salary`),
     ...amounts("HELOC_AMOUNTS").map((a) => `/payments/heloc-payment-on-${a / 1000}k`),
+    ...amounts("CARD_BALANCES").map((a) => `/payments/how-long-to-pay-off-${a}-credit-card`),
   ];
 }
 

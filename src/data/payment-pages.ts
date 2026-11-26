@@ -39,6 +39,15 @@ export const HELOC_PAGES_UPDATED = "2026-11-26";
 /** /payments/heloc-payment-on-50k */
 export const helocSlug = (amount: number) => `heloc-payment-on-${amount / 1000}k`;
 
+/** Credit card balances with a "how long to pay off $X credit card" page (built in card-pages.ts). Parsed like the lists above. */
+export const CARD_BALANCES = [1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000, 12000, 15000, 20000, 25000, 30000, 40000, 50000];
+
+/** Content date of the credit card payoff pages; read by scripts/generate-sitemap.mjs. */
+export const CARD_PAGES_UPDATED = "2026-11-26";
+
+/** /payments/how-long-to-pay-off-5000-credit-card */
+export const cardSlug = (balance: number) => `how-long-to-pay-off-${balance}-credit-card`;
+
 export type PaymentKind = "mortgage" | "auto" | "personal";
 
 interface KindConfig {

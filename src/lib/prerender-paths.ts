@@ -2,6 +2,8 @@ import { calculators, categories } from "../data/calculators";
 import { guides } from "../data/guides";
 import { glossary } from "../data/glossary";
 import {
+  CARD_BALANCES,
+  cardSlug,
   HELOC_AMOUNTS,
   helocSlug,
   HOUSE_PRICES,
@@ -49,6 +51,7 @@ export function getPrerenderPaths(): string[] {
     ...HOUSE_PRICES.map((p) => `/payments/${houseSlug(p)}`),
     ...SALARY_INCOMES.map((i) => `/payments/${salarySlug(i)}`),
     ...HELOC_AMOUNTS.map((a) => `/payments/${helocSlug(a)}`),
+    ...CARD_BALANCES.map((b) => `/payments/${cardSlug(b)}`),
     "/scenarios",
     ...getScenarioPaths(),
   ];

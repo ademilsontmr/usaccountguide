@@ -113,6 +113,7 @@ export const FOOTER_COLUMNS: { heading: string; links: { href: string; label: st
       { href: "/calculators/car-loan-interest-deduction-calculator/", label: "Car loan interest deduction" },
       { href: "/payments/30000-car-loan-payment/", label: "$30,000 car loan payment" },
       { href: "/calculators/credit-card-payoff-calculator/", label: "Credit card payoff calculator" },
+      { href: "/payments/how-long-to-pay-off-10000-credit-card/", label: "Pay off $10,000 credit card debt" },
       { href: "/calculators/debt-to-income-calculator/", label: "Debt-to-income calculator" },
       { href: "/calculators/amortization-calculator/", label: "Amortization calculator" },
     ],
@@ -219,6 +220,7 @@ export const CATEGORY_RESOURCES: Record<CategoryId, { href: string; label: strin
     { href: "/guides/how-to-do-a-balance-transfer/", label: "How to do a balance transfer" },
     { href: "/guides/debt-to-income-ratio-explained/", label: "Debt-to-income ratio explained" },
     { href: "/glossary/minimum-payment/", label: "What is a minimum payment?" },
+    { href: "/payments/how-long-to-pay-off-5000-credit-card/", label: "How long to pay off $5,000 of card debt" },
     { href: "/best-credit-cards/balance-transfer/", label: "Compare balance transfer cards" },
   ],
   interest: [

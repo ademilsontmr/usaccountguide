@@ -4,6 +4,8 @@ import { EditorialByline } from "@/components/editorial-byline";
 import { RichParagraph, RichText } from "@/components/rich-text";
 import { Button } from "@/components/ui/button";
 import {
+  CARD_BALANCES,
+  cardSlug,
   HELOC_AMOUNTS,
   helocSlug,
   HOUSE_PRICES,
@@ -292,12 +294,14 @@ export function paymentsHubHead() {
           publisher: organizationRef,
           mainEntity: {
             "@type": "ItemList",
-            numberOfItems: paymentPages.length + HOUSE_PRICES.length + SALARY_INCOMES.length + HELOC_AMOUNTS.length,
+            numberOfItems:
+              paymentPages.length + HOUSE_PRICES.length + SALARY_INCOMES.length + HELOC_AMOUNTS.length + CARD_BALANCES.length,
             itemListElement: [
               ...SALARY_INCOMES.map(salarySlug),
               ...HOUSE_PRICES.map(houseSlug),
               ...paymentPages.map((p) => p.slug),
               ...HELOC_AMOUNTS.map(helocSlug),
+              ...CARD_BALANCES.map(cardSlug),
             ].map((slug, i) => ({
               "@type": "ListItem",
               position: i + 1,
@@ -400,6 +404,27 @@ export function PaymentsHubView() {
                   aria-label={`HELOC payment on ${shortUsd(amount)}`}
                 >
                   {shortUsd(amount)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <section className="mt-10" aria-labelledby="card-h">
+          <h2 id="card-h" className="font-display text-2xl">
+            How long to pay off a credit card, by balance
+          </h2>
+          <p className="mt-1 text-sm text-muted-foreground">
+            Minimum payment, payoff time and interest with minimums or a fixed payment, at every APR from 15% to 30%.
+          </p>
+          <ul className="mt-4 flex flex-wrap gap-2">
+            {CARD_BALANCES.map((b) => (
+              <li key={b}>
+                <a
+                  href={`/payments/${cardSlug(b)}/`}
+                  className="inline-block rounded-full border border-border px-3 py-1.5 text-sm tabular-nums hover:bg-accent"
+                  aria-label={`How long to pay off a ${usd(b)} credit card`}
+                >
+                  {usd(b)}
                 </a>
               </li>
             ))}

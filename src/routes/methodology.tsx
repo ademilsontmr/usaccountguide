@@ -72,6 +72,27 @@ const METHODS: Method[] = [
     ],
   },
   {
+    id: "credit-card-payoff",
+    title: "Credit card payoff and minimum payments",
+    formula:
+      "Each month: interest = balance × APR ÷ 12; minimum = max($35, 1% × balance + interest); balance = balance + interest − payment",
+    body: "Credit card payoff tables simulate the balance month by month with no new purchases or fees. The minimum payment uses the common 1%-plus-interest formula with a $35 floor, and we compare it with 2% and 3% of the balance. Fixed-payment rows keep the same payment until the balance is gone. Balance transfer rows add the transfer fee to the balance and spread it evenly over the 0% period; the personal loan row uses the standard fixed-rate payment formula. Card issuers charge interest daily, so a statement can differ by a few dollars a month.",
+    usedIn: [
+      { label: "Credit card payoff calculator", href: "/calculators/credit-card-payoff-calculator/" },
+      { label: "Credit card payoff by balance", href: "/payments/how-long-to-pay-off-5000-credit-card/" },
+    ],
+    sources: [
+      {
+        label: "CFPB — Regulation Z, 12 CFR 1026 (minimum payment disclosures on statements)",
+        href: "https://www.consumerfinance.gov/rules-policy/regulations/1026/",
+      },
+      {
+        label: "Federal Reserve — G.19 Consumer Credit, credit card interest rates",
+        href: "https://www.federalreserve.gov/releases/g19/current/default.htm",
+      },
+    ],
+  },
+  {
     id: "apr",
     title: "APR with fees",
     formula: "Find APR such that: amount you receive = Σ payment ÷ (1 + APR/12)^k",
@@ -230,6 +251,16 @@ const ASSUMPTIONS: [string, string, string][] = [
     "HELOC structure",
     "10-year draw, 20-year repayment",
     "Interest-only during the draw; many lines differ, so check your agreement.",
+  ],
+  [
+    "Example credit card APR",
+    "22%",
+    "Near the Federal Reserve G.19 average for accounts charged interest (22.36% in Q3 2026); tables show 15%–30%.",
+  ],
+  [
+    "Credit card minimum payment",
+    "1% of balance + interest, $35 floor",
+    "A common issuer formula; your statement shows your card's own.",
   ],
   [
     "Property tax (national examples)",

@@ -1081,6 +1081,7 @@ export const calculators: Calculator[] = [
       "Each month interest is added to the balance, then your payment is applied.",
       "A minimum payment falls as the balance falls, so progress slows the longer you pay it.",
       "A fixed payment stays the same, so more of it goes to principal every month.",
+      "For common balances, see the payoff tables for a [[$3,000|/payments/how-long-to-pay-off-3000-credit-card]], [[$5,000|/payments/how-long-to-pay-off-5000-credit-card]], [[$10,000|/payments/how-long-to-pay-off-10000-credit-card]] or [[$20,000|/payments/how-long-to-pay-off-20000-credit-card]] credit card, with minimum payments and interest at every APR.",
       "Paying the full statement balance by the due date keeps your [[grace period|/glossary/grace-period]] and avoids interest on new purchases.",
     ],
     example:
