@@ -21,9 +21,9 @@ import {
 } from "@/lib/seo";
 
 const TEAM = {
-  card: { author: "priya-raman", reviewer: "elena-marsh", hub: "best-credit-cards", label: "Best Credit Cards" },
-  bank: { author: "elena-marsh", reviewer: "priya-raman", hub: "best-banks", label: "Best Banks" },
-  loan: { author: "elena-marsh", reviewer: "daniel-okafor", hub: "best-loans", label: "Best Loans" },
+  card: { author: "editorial-team", reviewer: "editorial-team", hub: "best-credit-cards", label: "Best Credit Cards" },
+  bank: { author: "editorial-team", reviewer: "editorial-team", hub: "best-banks", label: "Best Banks" },
+  loan: { author: "editorial-team", reviewer: "editorial-team", hub: "best-loans", label: "Best Loans" },
 } as const;
 
 const UPDATED = "2026-11-19";

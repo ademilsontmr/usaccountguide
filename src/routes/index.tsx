@@ -13,7 +13,7 @@ import { jsonLdScript, organizationSchema, pageSeo, websiteSchema } from "@/lib/
 
 const TITLE = "LoanWise365 — Loan & Financial Calculators You Can Trust";
 const DESC =
-  "Free, expert-reviewed loan and financial calculators with full amortization schedules, plain-English guides and a complete borrowing glossary.";
+  "Free loan and financial calculators with published formulas with full amortization schedules, plain-English guides and a complete borrowing glossary.";
 const KEYWORDS = [
   "loan calculator",
   "financial calculator",
@@ -42,7 +42,7 @@ function Index() {
       <section className="hero-surface border-b border-border">
         <div className="mx-auto max-w-6xl px-4 py-20 text-center">
           <p className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-3 py-1 text-xs font-medium text-muted-foreground">
-            <ShieldCheck className="size-3.5" aria-hidden="true" /> Independent · Expert reviewed · No lender payments
+            <ShieldCheck className="size-3.5" aria-hidden="true" /> Independent · Formulas published · No lender payments
           </p>
           <h1 className="mx-auto mt-6 max-w-3xl text-4xl leading-tight sm:text-6xl">
             What would you like to calculate?

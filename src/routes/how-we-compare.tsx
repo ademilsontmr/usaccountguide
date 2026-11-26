@@ -41,7 +41,15 @@ function HowWeCompare() {
           <p>
             No bank, credit union or card issuer pays to appear in our comparisons or to influence their order. We do not
             use affiliate links: every link goes to the institution&apos;s official page, and we earn nothing if you apply or
-            open an account. The site is funded by display advertising, which is kept separate from our picks.
+            open an account. The site is funded by display advertising, which is kept separate from our picks. Our{" "}
+            <a href="/affiliate-disclosure/" className="text-accent-foreground hover:underline">
+              advertising and affiliate disclosure
+            </a>{" "}
+            explains this in full, and our{" "}
+            <a href="/terms/" className="text-accent-foreground hover:underline">
+              terms of use
+            </a>{" "}
+            cover how comparison data may be used.
           </p>
 
           <h2 id="data">The data we collect</h2>
@@ -92,9 +100,9 @@ function HowWeCompare() {
 
           <h2 id="people">Who reviews comparisons</h2>
           <p>
-            Comparisons are written and reviewed by our{" "}
-            <Link to="/authors/" className="text-accent-foreground hover:underline">
-              specialists
+            Comparisons are researched and checked by the{" "}
+            <Link to="/methodology/" className="text-accent-foreground hover:underline">
+              LoanWise365 editorial team
             </Link>{" "}
             under our{" "}
             <Link to="/about/" hash="editorial-policy" className="text-accent-foreground hover:underline">

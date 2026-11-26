@@ -303,7 +303,7 @@ export const glossaryAdditions = [
     "Home Equity Line of Credit",
     "A revolving credit line secured by home equity, with draw and repayment periods.",
     "Mortgage",
-    ["home-equity-loan", "equity", "loan-to-value", "variable-rate"],
+    ["home-equity-loan", "equity", "loan-to-value", "variable-rate", "bridge-loan"],
     ["heloc-calculator", "mortgage-calculator"],
     "Structure of a HELOC",
     [
@@ -339,7 +339,7 @@ export const glossaryAdditions = [
     "Fixed lump-sum against equity",
     "An installment loan secured by home equity, disbursed as a single amount with fixed payments.",
     "Mortgage",
-    ["heloc", "equity", "loan-to-value", "fixed-rate"],
+    ["heloc", "equity", "loan-to-value", "fixed-rate", "bridge-loan"],
     ["heloc-calculator", "loan-calculator", "mortgage-calculator"],
     "How home equity loans differ from HELOCs",
     [
@@ -486,7 +486,7 @@ export const glossaryAdditions = [
     "Above-limit mortgage",
     "A mortgage that exceeds the conforming loan limits set by the FHFA, common in high-cost housing markets.",
     "Mortgage",
-    ["conventional-loan", "down-payment", "credit-score", "appraisal"],
+    ["conventional-loan", "down-payment", "credit-score", "appraisal", "usda-loan"],
     ["mortgage-calculator", "affordability-calculator"],
     "When jumbo loans apply",
     [

@@ -68,6 +68,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "robots", content: ROBOTS_INDEX },
       { name: "googlebot", content: ROBOTS_INDEX },
       ...(site.bingVerification ? [{ name: "msvalidate.01", content: site.bingVerification }] : []),
+      // AdSense site ownership check in the static HTML (the ad script itself loads after hydration).
+      { name: "google-adsense-account", content: site.adsenseClient },
     ],
     links: [
       {

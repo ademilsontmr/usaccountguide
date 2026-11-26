@@ -7,6 +7,7 @@ import { authorBySlug } from "@/data/site";
 import { guideBySlug } from "@/data/guides";
 import { calculatorBySlug } from "@/data/calculators";
 import { glossaryBySlug } from "@/data/glossary";
+import { citationHref } from "@/data/sources";
 import {
   absoluteUrl,
   breadcrumbSchema,
@@ -63,6 +64,7 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
             articleSection: guide.category,
             keywords: guide.keywords.join(", "),
             wordCount: guidePlainText(guide.sections.flatMap((s) => s.body)).split(/\s+/).length,
+            citation: guide.sources.map((s) => citationHref(s) ?? s),
           }
         : {}),
       author: author ? authorPersonSchema(author) : undefined,
@@ -172,9 +174,20 @@ function GuidePage() {
           ))}
           <h2>Sources</h2>
           <ul>
-            {g.sources.map((s) => (
-              <li key={s}>{s}</li>
-            ))}
+            {g.sources.map((s) => {
+              const href = citationHref(s);
+              return (
+                <li key={s}>
+                  {href ? (
+                    <a href={href} rel="noopener noreferrer" target="_blank" className="text-accent-foreground hover:underline">
+                      {s}
+                    </a>
+                  ) : (
+                    s
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
         {g.terms?.length ? (

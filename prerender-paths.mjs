@@ -21,7 +21,6 @@ const guidePagePaths = Array.from(
   (_, i) => `/guides/page/${i + 2}`,
 );
 const stateSlugs = extractSlugs("src/data/states.ts", /slug: "([^"]+)"/g);
-const authorSlugs = extractSlugs("src/data/site.ts", /slug: "([^"]+)"/g);
 
 /** Product pages (picked or with an editorial summary) and institution pages (brands with 2+ products). */
 /** Research-dependent comparison pages: published once 3+ products qualify (mirrors comparisons.ts). */
@@ -56,6 +55,11 @@ function paymentPaths() {
     ...amounts("MORTGAGE_AMOUNTS").map((a) => `/payments/${a}-mortgage-payment`),
     ...amounts("AUTO_AMOUNTS").map((a) => `/payments/${a}-car-loan-payment`),
     ...amounts("PERSONAL_AMOUNTS").map((a) => `/payments/${a}-personal-loan-payment`),
+    ...amounts("HOUSE_PRICES").map((a) =>
+      a >= 1000000 ? `/payments/mortgage-on-${a / 1000000}-million-house` : `/payments/mortgage-on-${a / 1000}k-house`,
+    ),
+    ...amounts("SALARY_INCOMES").map((a) => `/payments/how-much-house-can-i-afford-on-${a / 1000}k-salary`),
+    ...amounts("HELOC_AMOUNTS").map((a) => `/payments/heloc-payment-on-${a / 1000}k`),
   ];
 }
 
@@ -110,14 +114,13 @@ export const PRERENDER_PATHS = [
   ...["cash-back", "travel", "no-annual-fee", "secured", "first-credit-card", "balance-transfer", "airline", "hotel", "business", "everyday-spending"].map((s) => `/best-credit-cards/${s}`),
   ...researchPagePaths(),
   "/how-we-compare",
+  "/methodology",
   ...productPagePaths(),
   "/guides",
   ...guidePagePaths,
   ...guideSlugs.map((slug) => `/guides/${slug}`),
   "/glossary",
   ...glossarySlugs.map((slug) => `/glossary/${slug}`),
-  "/authors",
-  ...authorSlugs.map((slug) => `/authors/${slug}`),
   ...paymentPaths(),
   "/scenarios",
   ...SCENARIO_SLUGS.map((slug) => `/scenarios/${slug}`),

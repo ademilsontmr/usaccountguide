@@ -33,24 +33,20 @@ export function formatDate(iso: string) {
 
 function AuthorLink({ person }: { person: Author }) {
   return (
-    <Link
-      to="/authors/$slug/"
-      params={{ slug: person.slug }}
-      className="font-medium text-foreground underline-offset-2 hover:underline"
-    >
+    <Link to="/methodology/" className="font-medium text-foreground underline-offset-2 hover:underline">
       {person.name}
     </Link>
   );
 }
 
 /**
- * E-E-A-T byline: the named specialist responsible for the page, their
- * credentials, the second reviewer, publish/update dates and what changed.
+ * Byline: who is responsible for the page (the editorial team), how the
+ * figures can be verified, publish/update dates and what changed.
  */
 export function EditorialByline({ author, reviewer, published, updated, changeNote }: EditorialBylineProps) {
   const primary = author ?? reviewer;
   if (!primary) return null;
-  const primaryLabel = author ? "Written by" : "Reviewed by";
+  const primaryLabel = author ? "Written and checked by" : "Checked by";
   const secondReviewer = author && reviewer && reviewer.slug !== author.slug ? reviewer : undefined;
 
   return (
@@ -82,8 +78,12 @@ export function EditorialByline({ author, reviewer, published, updated, changeNo
               Updated <time dateTime={updated}>{formatDate(updated)}</time>
             </p>
           </div>
-          <p className="mt-2 text-sm font-medium text-foreground">{primary.credentials}</p>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{primary.bio}</p>
+          <p className="mt-2 text-sm">
+            <Link to="/methodology/" className="text-accent-foreground underline-offset-2 hover:underline">
+              How we calculate and source our figures
+            </Link>
+          </p>
           {secondReviewer ? (
             <p className="mt-3 border-t border-border pt-3 text-sm text-muted-foreground">
               Reviewed by <AuthorLink person={secondReviewer} />, {secondReviewer.role} ·{" "}

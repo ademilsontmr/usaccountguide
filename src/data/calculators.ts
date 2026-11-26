@@ -80,7 +80,12 @@ export type CalcKey =
   | "education"
   | "finalExpenses"
   | "savings"
-  | "coverage";
+  | "coverage"
+  | "loanMonths"
+  | "filing"
+  | "marginal"
+  | "firstYear"
+  | "firstMonths";
 
 export type CalcValues = Record<CalcKey, number>;
 
@@ -178,7 +183,7 @@ export const categories: {
     ],
     intro: [
       "Whether you are comparing a personal loan, estimating a consolidation offer or checking what a fixed rate actually costs over time, the numbers matter more than the headline APR. Our loan calculators use standard [[amortization|/glossary/amortization]] maths — the same formulas lenders use — so you can see monthly payment, total interest and a full payment schedule before you apply.",
-      "Every calculator in this category includes live results, CSV export, published formulas and expert-reviewed methodology. Adjust amount, rate and term and watch how small changes in rate or term length compound into thousands of dollars over the life of the loan.",
+      "Every calculator in this category includes live results, CSV export, published formulas and a sourced methodology. Adjust amount, rate and term and watch how small changes in rate or term length compound into thousands of dollars over the life of the loan.",
     ],
     faqs: [
       {
@@ -725,7 +730,7 @@ export const calculators: Calculator[] = [
         a: "Compare them numerically. Discount the rebate against the interest you would pay at your best alternative rate; on shorter terms the rebate often wins.",
       },
     ],
-    related: ["loan-calculator", "early-payoff-calculator", "balloon-payment-calculator", "apr-calculator"],
+    related: ["car-loan-interest-deduction-calculator", "loan-calculator", "early-payoff-calculator", "balloon-payment-calculator", "apr-calculator"],
     updated: UPDATED,
     featured: true,
   },
@@ -1700,6 +1705,7 @@ export const calculators: Calculator[] = [
       "The 43% DTI ceiling is the common qualified-mortgage threshold; many lenders prefer lower.",
       "Clearing a car loan can lift your buying power by tens of thousands.",
       "What you qualify for and what is comfortable are different numbers.",
+      "For ready-made figures by income, see [[how much house you can afford on a $100K salary|/payments/how-much-house-can-i-afford-on-100k-salary]] and the other salaries from $40K to $300K.",
     ],
     example:
       "On $95,000 income with $600 of monthly debts and $60,000 down at 6.35%, most lenders would support a home price in the mid-$300,000s.",
@@ -1718,8 +1724,12 @@ export const calculators: Calculator[] = [
         q: "How much should I actually spend on housing?",
         a: "A common guideline caps total housing costs at 28% of gross income, well below the 43% maximum, leaving room for savings and maintenance.",
       },
+      {
+        q: "How much house can I afford on my salary?",
+        a: "See the ready-made tables for salaries from $40,000 to $300,000 — for example [[how much house you can afford on a $100K salary|/payments/how-much-house-can-i-afford-on-100k-salary]] — with home prices by down payment, other debts and mortgage rate.",
+      },
     ],
-    related: ["mortgage-calculator", "debt-to-income-calculator", "loan-calculator", "heloc-calculator"],
+    related: ["mortgage-calculator", "debt-to-income-calculator", "loan-calculator", "heloc-calculator", "life-insurance-calculator"],
     guides: ["first-time-buyer-mortgage-guide", "how-much-house-can-i-afford", "debt-to-income-ratio-explained"],
     updated: UPDATED,
     featured: true,
@@ -2116,6 +2126,7 @@ export const calculators: Calculator[] = [
       "A draw period of roughly 10 years allows interest-only payments.",
       "The repayment period then amortizes the balance, often doubling the payment.",
       "Your home secures the line, so default risk is severe.",
+      "For ready-made figures, see the [[HELOC payment on $50K|/payments/heloc-payment-on-50k]] or [[$100K|/payments/heloc-payment-on-100k]] tables, with home equity loan payments by term.",
     ],
     example:
       "On a $520,000 home with a $295,000 mortgage and an 85% CLTV cap, about $147,000 of credit is available. Drawing $60,000 at 8.6% costs $430 a month interest-only.",
@@ -2842,7 +2853,7 @@ export const calculators: Calculator[] = [
         a: "It lowers the payment but costs more interest and keeps you underwater on the car for longer. Compare terms in our [[car loan calculator|/calculators/auto-loan-calculator]].",
       },
     ],
-    related: ["auto-loan-calculator", "lease-vs-buy-calculator", "debt-to-income-calculator", "loan-comparison-calculator"],
+    related: ["auto-loan-calculator", "lease-vs-buy-calculator", "debt-to-income-calculator", "car-loan-interest-deduction-calculator"],
     guides: ["car-loan-interest-rates", "debt-to-income-ratio-explained"],
     updated: "2026-11-19",
   },
@@ -2929,9 +2940,140 @@ export const calculators: Calculator[] = [
         a: "Yes. The capitalized cost (price), money factor and fees are all negotiable, and they set your payment.",
       },
     ],
-    related: ["auto-loan-calculator", "car-affordability-calculator", "loan-comparison-calculator", "balloon-payment-calculator"],
+    related: ["auto-loan-calculator", "car-affordability-calculator", "loan-comparison-calculator", "car-loan-interest-deduction-calculator"],
     guides: ["car-loan-interest-rates", "apr-vs-interest-rate"],
     updated: "2026-11-19",
+  },
+  {
+    slug: "car-loan-interest-deduction-calculator",
+    name: "Car Loan Interest Deduction Calculator",
+    h1: "Car Loan Interest Deduction Calculator (2025–2028)",
+    tagline: "How much of your new-car loan interest you can deduct, and what it saves.",
+    description:
+      "Estimate your deductible car loan interest under the 2025–2028 'no tax on car loan interest' rule, with the income phase-out and tax savings by year.",
+    category: "auto",
+    keywords: [
+      "car loan interest deduction calculator",
+      "is car loan interest tax deductible",
+      "interest on car payments tax deductible",
+      "no tax on car loan interest",
+      "auto loan interest deduction 2026",
+      "vehicle loan interest deduction phase out",
+    ],
+    fields: [
+      { id: "amount", label: "Amount financed", type: "currency", min: 5000, max: 150000, step: 500, default: 45000, help: "New vehicle only, excluding any negative equity rolled in from a trade-in." },
+      { id: "rate", label: "Loan APR", type: "percent", min: 0, max: 25, step: 0.1, default: 7 },
+      { id: "loanMonths", label: "Loan term", type: "months", min: 24, max: 96, step: 12, default: 72 },
+      { id: "income", label: "Modified adjusted gross income (MAGI)", type: "currency", min: 0, max: 500000, step: 1000, default: 90000, help: "For most people this is the AGI on Form 1040." },
+      { id: "filing", label: "Filing status (1 = single or other, 2 = married filing jointly)", type: "number", min: 1, max: 2, step: 1, default: 1 },
+      { id: "marginal", label: "Federal tax bracket", type: "percent", min: 10, max: 37, step: 1, default: 22, help: "Your top federal income tax rate: 10%, 12%, 22%, 24%, 32%, 35% or 37%." },
+      { id: "firstYear", label: "Year of first payment", type: "number", min: 2025, max: 2028, step: 1, default: 2026 },
+      { id: "firstMonths", label: "Payments made in that first year", type: "number", min: 1, max: 12, step: 1, default: 12, help: "12 if payments started in January; 3 if they started in October." },
+    ],
+    compute: (v) => {
+      const schedule = buildSchedule(v.amount, v.rate, v.loanMonths);
+      const threshold = v.filing >= 2 ? 200000 : 100000;
+      const over = Math.max(v.income - threshold, 0);
+      // $200 for each $1,000 (or fraction of $1,000) of MAGI over the threshold.
+      const reduction = 200 * Math.ceil(over / 1000);
+      const firstMonths = Math.min(Math.max(Math.round(v.firstMonths), 1), 12);
+      const years: { year: number; interest: number; deduction: number; saved: number }[] = [];
+      let start = 0;
+      for (let year = Math.round(v.firstYear); year <= 2028 && start < schedule.length; year++) {
+        const count = year === Math.round(v.firstYear) ? firstMonths : 12;
+        const interest = schedule.slice(start, start + count).reduce((s, r) => s + r.interest, 0);
+        const deduction = Math.max(Math.min(interest, 10000) - reduction, 0);
+        years.push({ year, interest, deduction, saved: (deduction * v.marginal) / 100 });
+        start += count;
+      }
+      const first = years[0] ?? { year: v.firstYear, interest: 0, deduction: 0, saved: 0 };
+      const totalSaved = years.reduce((s, y) => s + y.saved, 0);
+      const totalDeduction = years.reduce((s, y) => s + y.deduction, 0);
+      const t = totals(schedule);
+      // Any MAGI more than $49,000 over the threshold removes the full $10,000.
+      const fullOut = threshold + 49000;
+      return {
+        metrics: [
+          { label: `Tax saved for ${first.year}`, value: currency(first.saved), emphasis: true, hint: `${currency(first.deduction)} deduction × ${v.marginal}%` },
+          { label: "Total tax saved through 2028", value: currency(totalSaved), hint: `${currency(totalDeduction)} deducted over ${years.length} tax year${years.length === 1 ? "" : "s"}` },
+          { label: `Interest paid in ${first.year}`, value: currency(first.interest) },
+          {
+            label: "Income phase-out",
+            value: reduction ? `−${currency(reduction)} a year` : "None",
+            hint: reduction
+              ? `MAGI is ${currency(over)} over ${currency(threshold)}; no deduction above ${currency(fullOut)}`
+              : `Starts above ${currency(threshold)} of MAGI`,
+          },
+          ...years.slice(1).map((y) => ({ label: `${y.year} deduction`, value: currency(y.deduction), hint: `${currency(y.interest)} interest, saves ${currency(y.saved)}` })),
+          { label: "Monthly payment", value: currency2(monthlyPayment(v.amount, v.rate, v.loanMonths)) },
+        ],
+        schedule,
+        breakdown: [
+          { name: "Tax saved (2025–2028)", value: Math.round(totalSaved) },
+          { name: "Interest cost after tax savings", value: Math.round(Math.max(t.interest - totalSaved, 0)) },
+        ],
+        note: "Assumes your MAGI and tax bracket stay the same each year and the loan qualifies (new U.S.-assembled vehicle for personal use, bought with a loan taken out after December 31, 2024). State taxes are not included. This is an estimate, not tax advice.",
+      };
+    },
+    formula: "Deduction = min(interest paid in the year, $10,000) − $200 × ⌈(MAGI − $100,000) ÷ $1,000⌉   ($200,000 for joint returns; never below $0)",
+    formulaNote:
+      "The 2025 tax law lets you deduct up to $10,000 a year of interest on a qualifying new-car loan for 2025 through 2028, whether you itemize or not. The allowed amount falls by $200 for every $1,000 (or part of $1,000) of modified AGI above $100,000, or $200,000 for married couples filing jointly. Tax saved is the deduction times your top federal tax rate.",
+    howItWorks: [
+      "Only interest counts, not principal — and interest is highest in the first years of the loan, which is when the deduction is worth most.",
+      "The vehicle must be new (original use starts with you), for personal use, under 14,000 lbs and with final assembly in the United States. Cars, SUVs, vans, pickups and motorcycles qualify; leases and used cars do not.",
+      "The loan must be taken out after December 31, 2024 to buy the vehicle and be secured by it. A later refinance of a qualifying loan can still count, up to the original balance.",
+      "You claim it on Schedule 1-A of Form 1040 with the vehicle's VIN. For loans with $600 or more of interest, lenders report the yearly amount to you.",
+      "It is a deduction, not a credit: it lowers taxable income, so the cash value depends on your tax bracket.",
+    ],
+    example:
+      "A single filer finances $45,000 for a new U.S.-assembled SUV at 7% over 72 months, with payments starting January 2026. Interest paid in 2026 is $2,952, all deductible at $90,000 of MAGI — worth $649 in the 22% bracket. Through 2028 about $7,466 of interest is deductible, saving roughly $1,643. With $110,000 of MAGI the phase-out removes $2,000 a year, leaving a $952 deduction for 2026.",
+    pros: [
+      "Shows the deduction year by year until the rule ends in 2028.",
+      "Applies the income phase-out the same way Schedule 1-A does.",
+      "Turns the deduction into actual dollars saved at your tax rate.",
+    ],
+    cons: [
+      "Federal income tax only — state treatment varies.",
+      "Assumes income and tax bracket stay level.",
+      "Cannot confirm whether a specific vehicle had final assembly in the U.S. — check the VIN.",
+    ],
+    faqs: [
+      {
+        q: "Is car loan interest tax deductible?",
+        a: "For tax years 2025 through 2028, yes — up to $10,000 a year of interest on a loan used to buy a new, U.S.-assembled car, SUV, van, pickup or motorcycle for personal use. Interest on used cars, leases and business vehicles is not covered by this deduction.",
+      },
+      {
+        q: "Do I need to itemize to deduct car loan interest?",
+        a: "No. The deduction is taken on Schedule 1-A and is available whether you take the standard deduction or itemize. It reduces taxable income, not adjusted gross income.",
+      },
+      {
+        q: "How does the income phase-out work?",
+        a: "The deduction drops by $200 for every $1,000, or part of $1,000, of modified AGI above $100,000 ($200,000 for joint filers). A single filer with $120,000 of MAGI loses $4,000, so $10,000 of interest becomes a $6,000 deduction. Above $149,000 ($249,000 joint) nothing is left.",
+      },
+      {
+        q: "How much will the car loan interest deduction save me?",
+        a: "Multiply the deduction by your top federal tax rate. A $3,000 deduction saves $360 in the 12% bracket, $660 in the 22% bracket and $720 in the 24% bracket.",
+      },
+      {
+        q: "Does a used car or a lease qualify?",
+        a: "No. The vehicle's original use must begin with you, so used vehicles are excluded, and lease payments are not loan interest.",
+      },
+      {
+        q: "How do I know if my car was assembled in the United States?",
+        a: "The final assembly location is printed on the window sticker (Monroney label), and NHTSA's VIN decoder shows the plant of manufacture. A VIN beginning with 1, 4 or 5 indicates a U.S. manufacturer, but the plant is what counts.",
+      },
+      {
+        q: "What if I refinance my car loan?",
+        a: "Interest on a refinanced loan can still qualify if the original loan did and the new loan does not exceed the balance being refinanced. Cash-out amounts and rolled-in negative equity do not count.",
+      },
+      {
+        q: "When does the deduction end?",
+        a: "It applies to interest paid in tax years 2025, 2026, 2027 and 2028. Interest paid in 2029 or later is not deductible unless Congress extends the rule.",
+      },
+    ],
+    related: ["auto-loan-calculator", "car-affordability-calculator", "lease-vs-buy-calculator", "loan-comparison-calculator"],
+    guides: ["new-vs-used-car-financing", "car-loan-interest-rates", "how-to-refinance-an-auto-loan"],
+    updated: "2026-11-25",
   },
   {
     slug: "life-insurance-calculator",

@@ -1,7 +1,6 @@
 import { calculators, categories } from "@/data/calculators";
 import { guides } from "@/data/guides";
 import { glossary } from "@/data/glossary";
-import { authors } from "@/data/site";
 import { absoluteUrl } from "@/lib/seo";
 
 export interface SitemapEntry {
@@ -53,13 +52,6 @@ export function getSitemapEntries(): SitemapEntry[] {
       changefreq: "monthly" as const,
       priority: "0.6",
       lastmod: CONTENT_DATE,
-    })),
-    { path: "/authors", changefreq: "monthly", priority: "0.5", lastmod: LEGAL_DATE },
-    ...authors.map((a) => ({
-      path: `/authors/${a.slug}`,
-      changefreq: "monthly" as const,
-      priority: "0.5",
-      lastmod: LEGAL_DATE,
     })),
   ];
 }

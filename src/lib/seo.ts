@@ -190,15 +190,19 @@ export function breadcrumbSchema(items: { name: string; path: string }[]) {
   };
 }
 
+/**
+ * Author / reviewer entity. Pages are signed by the editorial team, so this is
+ * an Organization (a department of the publisher) pointing at the methodology
+ * page, not a Person.
+ */
 export function authorPersonSchema(author: Author) {
   return {
-    "@type": "Person",
-    "@id": absoluteUrl(`/authors/${author.slug}`),
+    "@type": "Organization",
+    "@id": `${SITE_URL}/#editorial-team`,
     name: author.name,
-    jobTitle: author.role,
     description: author.bio,
-    url: absoluteUrl(`/authors/${author.slug}`),
-    worksFor: organizationRef,
+    url: absoluteUrl("/methodology"),
+    parentOrganization: organizationRef,
     knowsAbout: author.expertise,
     ...(author.sameAs?.length ? { sameAs: author.sameAs } : {}),
   };

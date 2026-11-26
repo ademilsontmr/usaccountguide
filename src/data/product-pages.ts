@@ -56,14 +56,20 @@ export function featuredIn(productId: string): { page: ComparisonPage; pick: Pro
 
 /** Other picked products of the same type from the same institution or category. */
 export function similarProducts(product: FinancialProduct, limit = 4) {
-  return pagedProducts
-    .filter((p) => p.id !== product.id && p.type === product.type)
-    .sort(
-      (a, b) =>
-        Number(b.category === product.category) - Number(a.category === product.category) ||
-        Number(b.institution === product.institution) - Number(a.institution === product.institution),
-    )
-    .slice(0, limit);
+  // Circular neighbours in a list of same-type products grouped by category: the nearest
+  // ones share the category, and every product (even one alone in its category) is linked
+  // from the pages next to it instead of every page linking to the first few.
+  const ring = pagedProducts
+    .filter((p) => p.type === product.type)
+    .sort((a, b) => (a.category ?? "").localeCompare(b.category ?? ""));
+  const i = ring.findIndex((p) => p.id === product.id);
+  const out: FinancialProduct[] = [];
+  for (let step = 1; step < ring.length && out.length < limit; step++) {
+    const offset = step % 2 ? Math.ceil(step / 2) : -Math.ceil(step / 2);
+    const p = ring[(((i + offset) % ring.length) + ring.length) % ring.length];
+    if (p && p.id !== product.id && !out.includes(p)) out.push(p);
+  }
+  return out;
 }
 
 export const allProducts = products;

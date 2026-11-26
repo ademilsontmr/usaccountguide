@@ -62,7 +62,7 @@ function GlossaryIndex() {
         <h1 className="text-4xl">Financial glossary</h1>
         <p className="mt-3 max-w-2xl text-muted-foreground">{DESC}</p>
         <p className="mt-2 text-sm text-muted-foreground">
-          {glossary.length} terms · Expert-reviewed · Updated regularly
+          {glossary.length} terms · Sourced definitions · Updated regularly
         </p>
 
         <div className="mt-8">

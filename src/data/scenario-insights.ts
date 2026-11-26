@@ -22,6 +22,7 @@ import {
   type InsightTable,
 } from "@/lib/insights";
 import type { Scenario } from "./scenarios";
+import { HOUSE_PRICES, houseSlug, shortUsd } from "./payment-pages";
 
 export type { InsightTable };
 
@@ -504,6 +505,13 @@ function affordabilityInsights(v: Values): Omit<ScenarioInsights, "assumptions">
     `Every extra $100/month of car, card or student-loan payments cuts your price range by about **${usd(base.price - minus100.price)}**.`,
     `A rate 1 point lower (${pct(rate - 1)}) raises buying power by about **${usd(minus1pt.price - base.price)}**.`,
   ];
+  // Nearest home-price page at or below the comfortable budget, for the full monthly cost breakdown.
+  const near = [...HOUSE_PRICES].reverse().find((p) => p <= comfortable.price);
+  if (near) {
+    takeaways.push(
+      `See the full monthly cost — tax, insurance and PMI by down payment — of a [[mortgage on a ${shortUsd(near)} house|/payments/${houseSlug(near)}]].`,
+    );
+  }
 
   const tables: InsightTable[] = [
     {

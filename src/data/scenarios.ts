@@ -38,8 +38,23 @@ function buildCalcValues(calc: Calculator, overrides: Record<string, number>): C
 }
 
 function relatedSlugs(slug: string, kind: ScenarioKind, limit = 4): string[] {
-  const sameKind = SCENARIO_CONFIGS.filter((s) => s.kind === kind && s.slug !== slug);
-  return sameKind.slice(0, limit).map((s) => s.slug);
+  // Nearest neighbours by input values (log distance), so every scenario is linked
+  // from the ones closest to it instead of everyone linking to the first few.
+  type Config = { slug: string; kind: string; values: Record<string, number> };
+  const configs = SCENARIO_CONFIGS as Config[];
+  const vals = configs.find((s) => s.slug === slug)?.values ?? {};
+  const dist = (o: Record<string, number>) =>
+    Object.keys(vals).reduce((d, k) => {
+      const a = vals[k] ?? 0;
+      const b = o[k] ?? 0;
+      return a > 0 && b > 0 ? d + Math.abs(Math.log(a / b)) : d;
+    }, 0);
+  return configs
+    .filter((s) => s.kind === kind && s.slug !== slug)
+    .map((s) => ({ slug: s.slug, d: dist(s.values) }))
+    .sort((x, y) => x.d - y.d)
+    .slice(0, limit)
+    .map((s) => s.slug);
 }
 
 function enrich(config: (typeof SCENARIO_CONFIGS)[number]): Scenario {
@@ -277,6 +292,32 @@ export function computeScenario(slug: string) {
   const values = buildCalcValues(calc, scenario.values);
   const output = calc.compute(values);
   return { scenario, calc, values, output };
+}
+
+/**
+ * Search-result title with the answer in it ("…: $333.67/Month"), so the
+ * result shows the number the searcher wants. The on-page H1 keeps the long form.
+ */
+export function scenarioSeoTitle(s: Scenario, primary: string | undefined): string {
+  const v = s.values as Partial<
+    Record<"amount" | "rate" | "years" | "price" | "balance" | "payment" | "extra", number>
+  >;
+  const { amount = 0, rate: r = 0, years = 0, price = 0, balance = 0, payment = 0, extra = 0 } = v;
+  const money = (n: number) => `$${n.toLocaleString("en-US")}`;
+  const rate = (n: number) => `${Number(n.toFixed(2))}%`;
+  if (!primary) return s.title;
+  switch (s.kind) {
+    case "loan":
+      return `${money(amount)} Loan at ${rate(r)} for ${years} Years: ${primary}/Month`;
+    case "auto":
+      return `${money(price)} Car Loan at ${rate(r)}, ${years} Years: ${primary}/Month`;
+    case "debt":
+      return `Pay Off ${money(balance)} at ${rate(r)}, $${payment}/Mo: Debt-Free in ${primary}`;
+    case "extra":
+      return `$${extra} Extra on a ${money(amount)} Mortgage Saves ${primary}`;
+    default:
+      return s.title;
+  }
 }
 
 export const scenariosByKind = (kind: ScenarioKind) => scenarios.filter((s) => s.kind === kind);

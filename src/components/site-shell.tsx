@@ -3,7 +3,7 @@ import { ChevronDown, Menu, TrendingUp } from "lucide-react";
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { CALCULATOR_CATEGORY_LINKS, NAV } from "@/data/nav-menu";
+import { CALCULATOR_CATEGORY_LINKS, FOOTER_COLUMNS, FOOTER_COMPANY_LINKS, NAV } from "@/data/nav-menu";
 import { site } from "@/data/site";
 
 const nav = NAV;
@@ -97,60 +97,62 @@ export function SiteShell({ children }: { children: ReactNode }) {
         {children}
       </main>
       <footer className="border-t border-border bg-surface">
-        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-5">
           <div>
             <p className="font-display text-lg">{site.name}</p>
             <p className="mt-2 text-sm text-muted-foreground">{site.tagline}</p>
+            <p className="mt-4 text-sm text-muted-foreground">
+              Every figure is calculated from published formulas and sources —{" "}
+              <a href="/methodology/" className="text-foreground underline-offset-2 hover:underline">
+                see how
+              </a>
+              .
+            </p>
           </div>
-          <div>
-            <p className="text-sm font-semibold">Calculators</p>
-            <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
-              <li><Link to="/calculators/loan-calculator" className="hover:text-foreground">Loan Calculator</Link></li>
-              <li><Link to="/calculators/mortgage-calculator" className="hover:text-foreground">Mortgage Calculator</Link></li>
-              <li><Link to="/calculators/auto-loan-calculator" className="hover:text-foreground">Car Loan Calculator</Link></li>
-              <li><Link to="/calculators" className="hover:text-foreground">All calculators</Link></li>
-            </ul>
-            <ul className="mt-4 grid gap-2 text-sm text-muted-foreground">
-              {CALCULATOR_CATEGORY_LINKS.map((c) => (
-                <li key={c.id}>
-                  <Link to="/calculators/$slug" params={{ slug: c.id }} className="hover:text-foreground">
-                    {c.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <p className="text-sm font-semibold">Learn</p>
-            <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
-              <li><Link to="/guides" className="hover:text-foreground">Financial guides</Link></li>
-              <li><a href="/payments/" className="hover:text-foreground">Payment tables by amount</a></li>
-              <li><Link to="/scenarios" className="hover:text-foreground">Payment scenarios</Link></li>
-              <li><Link to="/best-banks/" className="hover:text-foreground">Best banks</Link></li>
-              <li><Link to="/best-credit-cards/" className="hover:text-foreground">Best credit cards</Link></li>
-              <li><a href="/best-loans/" className="hover:text-foreground">Best loans</a></li>
-              <li><a href="/best-credit-cards/cards/" className="hover:text-foreground">All credit cards</a></li>
-              <li><a href="/best-banks/accounts/" className="hover:text-foreground">All bank accounts</a></li>
-              <li><a href="/institutions/" className="hover:text-foreground">Banks & issuers</a></li>
-              <li><Link to="/glossary" className="hover:text-foreground">Glossary</Link></li>
-              <li><Link to="/authors" className="hover:text-foreground">Our experts</Link></li>
-            </ul>
-          </div>
-          <div>
-            <p className="text-sm font-semibold">Trust</p>
-            <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
-              <li><Link to="/about" className="hover:text-foreground">About & editorial policy</Link></li>
-              <li><Link to="/how-we-compare/" className="hover:text-foreground">How we compare</Link></li>
-              <li><Link to="/contact" className="hover:text-foreground">Contact</Link></li>
-              <li><Link to="/privacy" className="hover:text-foreground">Privacy policy</Link></li>
-              <li><Link to="/terms" className="hover:text-foreground">Terms of use</Link></li>
-              <li><Link to="/disclaimer" className="hover:text-foreground">Disclaimer</Link></li>
-              <li><Link to="/affiliate-disclosure" className="hover:text-foreground">Affiliate disclosure</Link></li>
-            </ul>
-          </div>
+          {FOOTER_COLUMNS.map((col) => (
+            <nav key={col.heading} aria-label={`Footer: ${col.heading}`}>
+              <p className="text-sm font-semibold">{col.heading}</p>
+              <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
+                {col.links.map((l) => (
+                  <li key={l.href}>
+                    <a href={l.href} className="hover:text-foreground">
+                      {l.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
         </div>
-        <div className="border-t border-border px-4 py-6 text-center text-xs text-muted-foreground">
-          © {new Date().getFullYear()} {site.name}. Educational information only — not financial advice.
+        <nav aria-label="Footer: calculator topics" className="mx-auto max-w-6xl px-4 pb-8">
+          <p className="text-sm font-semibold">Calculators by topic</p>
+          <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted-foreground">
+            {CALCULATOR_CATEGORY_LINKS.map((c) => (
+              <li key={c.id}>
+                <a href={`/calculators/${c.id}/`} className="hover:text-foreground">
+                  {c.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <div className="border-t border-border">
+          <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+            <p>
+              © {new Date().getFullYear()} {site.name}. Educational information only — not financial advice.
+            </p>
+            <nav aria-label="Footer: company and legal">
+              <ul className="flex flex-wrap gap-x-4 gap-y-2">
+                {FOOTER_COMPANY_LINKS.map((l) => (
+                  <li key={l.href}>
+                    <a href={l.href} className="hover:text-foreground">
+                      {l.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </div>
         </div>
       </footer>
     </div>

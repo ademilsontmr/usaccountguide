@@ -6,8 +6,8 @@ const UPDATED = "2026-11-19";
 
 const picks = (key: string): ProductPick[] => COMPARISON_PICKS[key] ?? [];
 
-const BANK_TEAM = { author: "elena-marsh", reviewer: "priya-raman", published: PUBLISHED, updated: UPDATED };
-const CARD_TEAM = { author: "priya-raman", reviewer: "elena-marsh", published: PUBLISHED, updated: UPDATED };
+const BANK_TEAM = { author: "editorial-team", reviewer: "editorial-team", published: PUBLISHED, updated: UPDATED };
+const CARD_TEAM = { author: "editorial-team", reviewer: "editorial-team", published: PUBLISHED, updated: UPDATED };
 
 /** Comparison pages added after the original twelve. Appended to comparisonPages in comparisons.ts. */
 export const moreComparisonPages: ComparisonPage[] = [

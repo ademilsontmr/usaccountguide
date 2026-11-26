@@ -3,7 +3,7 @@ import { SiteShell } from "@/components/site-shell";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { RichListItem, RichParagraph } from "@/components/rich-text";
-import { computeScenario, scenarioBySlug } from "@/data/scenarios";
+import { computeScenario, scenarioBySlug, scenarioSeoTitle } from "@/data/scenarios";
 import { scenarioInsights } from "@/data/scenario-insights";
 import { InsightTableView } from "@/components/insight-table";
 import { guideBySlug } from "@/data/guides";
@@ -21,6 +21,9 @@ import {
 } from "@/lib/seo";
 import { authorBySlug, calculatorReviewerSlug } from "@/data/site";
 import { calculatorBySlug } from "@/data/calculators";
+import { SourcesList } from "@/components/sources-list";
+import { sourcesForCalculator } from "@/data/sources";
+import { AUTO_AMOUNTS, MORTGAGE_AMOUNTS, PERSONAL_AMOUNTS } from "@/data/payment-pages";
 
 export const Route = createFileRoute("/scenarios/$slug")({
   loader: ({ params }) => {
@@ -36,13 +39,15 @@ function loadData(params: { slug: string }) {
   if (!s) throw notFound();
   const result = computeScenario(params.slug);
   if (!result) throw notFound();
+  const primaryMetric =
+    result.output.metrics.find((m) => m.emphasis)?.value ?? result.output.metrics[0]?.value;
   return {
     title: s.title,
+    seoTitle: scenarioSeoTitle(s, primaryMetric),
     description: s.description,
     h1: s.h1,
     calculatorSlug: s.calculatorSlug,
-    primaryMetric:
-      result.output.metrics.find((m) => m.emphasis)?.value ?? result.output.metrics[0]?.value,
+    primaryMetric,
   };
 }
 
@@ -55,7 +60,12 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
 
   return {
     ...pageSeo({
-      title: fitTitle(`${loaderData.title} | LoanWise365`, loaderData.title),
+      title: fitTitle(
+        `${loaderData.seoTitle} | LoanWise365`,
+        loaderData.seoTitle,
+        `${loaderData.title} | LoanWise365`,
+        loaderData.title,
+      ),
       description: loaderData.description,
       path,
       keywords: scenario.keywords,
@@ -192,6 +202,16 @@ function ScenarioPage() {
           ))}
         </section>
 
+        <SourcesList sources={sourcesForCalculator(calc.slug, calc.category)} />
+
+        {tableLink(scenario.kind, scenario.values) ? (
+          <p className="mt-6 text-sm">
+            <a href={tableLink(scenario.kind, scenario.values)!.href} className="font-medium text-accent-foreground hover:underline">
+              {tableLink(scenario.kind, scenario.values)!.label} →
+            </a>
+          </p>
+        ) : null}
+
         <div className="mt-10 grid gap-8 sm:grid-cols-2">
           <div>
             <h2 className="font-display text-lg">Related terms</h2>
@@ -246,3 +266,16 @@ function ScenarioPage() {
   );
 }
 
+/** The payment table for the same amount, when one exists, so readers can compare every rate and term. */
+function tableLink(kind: string, v: Record<string, number | undefined>): { href: string; label: string } | null {
+  const fmt = (n: number) => `$${n.toLocaleString("en-US")}`;
+  const { amount = 0, price = 0 } = v;
+  if (kind === "loan" && PERSONAL_AMOUNTS.includes(amount))
+    return { href: `/payments/${amount}-personal-loan-payment/`, label: `${fmt(amount)} personal loan payments at every rate and term` };
+  if (kind === "auto" && AUTO_AMOUNTS.includes(price))
+    return { href: `/payments/${price}-car-loan-payment/`, label: `${fmt(price)} car loan payments at every rate and term` };
+  if (kind === "extra" && MORTGAGE_AMOUNTS.includes(amount))
+    return { href: `/payments/${amount}-mortgage-payment/`, label: `${fmt(amount)} mortgage payments at every rate and term` };
+  if (kind === "debt") return { href: "/calculators/credit-card-payoff-calculator/", label: "Try your own balance in the credit card payoff calculator" };
+  return null;
+}

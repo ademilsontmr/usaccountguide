@@ -1,0 +1,51 @@
+# Merged pages: 301 to the page that now covers them (see scenario-slugs.mjs).
+/scenarios/mortgage-250000-home-20-down-6-percent-30-years /payments/mortgage-on-250k-house/ 301
+/scenarios/mortgage-250000-home-20-down-6-percent-30-years/ /payments/mortgage-on-250k-house/ 301
+/scenarios/mortgage-250000-home-20-down-6-5-percent-30-years /payments/mortgage-on-250k-house/ 301
+/scenarios/mortgage-250000-home-20-down-6-5-percent-30-years/ /payments/mortgage-on-250k-house/ 301
+/scenarios/mortgage-250000-home-20-down-7-percent-30-years /payments/mortgage-on-250k-house/ 301
+/scenarios/mortgage-250000-home-20-down-7-percent-30-years/ /payments/mortgage-on-250k-house/ 301
+/scenarios/mortgage-300000-home-20-down-6-percent-30-years /payments/mortgage-on-300k-house/ 301
+/scenarios/mortgage-300000-home-20-down-6-percent-30-years/ /payments/mortgage-on-300k-house/ 301
+/scenarios/mortgage-300000-home-20-down-6-25-percent-30-years /payments/mortgage-on-300k-house/ 301
+/scenarios/mortgage-300000-home-20-down-6-25-percent-30-years/ /payments/mortgage-on-300k-house/ 301
+/scenarios/mortgage-300000-home-20-down-6-5-percent-30-years /payments/mortgage-on-300k-house/ 301
+/scenarios/mortgage-300000-home-20-down-6-5-percent-30-years/ /payments/mortgage-on-300k-house/ 301
+/scenarios/mortgage-300000-home-20-down-7-percent-30-years /payments/mortgage-on-300k-house/ 301
+/scenarios/mortgage-300000-home-20-down-7-percent-30-years/ /payments/mortgage-on-300k-house/ 301
+/scenarios/mortgage-350000-home-20-down-6-percent-30-years /payments/mortgage-on-350k-house/ 301
+/scenarios/mortgage-350000-home-20-down-6-percent-30-years/ /payments/mortgage-on-350k-house/ 301
+/scenarios/mortgage-350000-home-20-down-6-5-percent-30-years /payments/mortgage-on-350k-house/ 301
+/scenarios/mortgage-350000-home-20-down-6-5-percent-30-years/ /payments/mortgage-on-350k-house/ 301
+/scenarios/mortgage-350000-home-20-down-7-percent-30-years /payments/mortgage-on-350k-house/ 301
+/scenarios/mortgage-350000-home-20-down-7-percent-30-years/ /payments/mortgage-on-350k-house/ 301
+/scenarios/mortgage-400000-home-20-down-6-5-percent-30-years /payments/mortgage-on-400k-house/ 301
+/scenarios/mortgage-400000-home-20-down-6-5-percent-30-years/ /payments/mortgage-on-400k-house/ 301
+/scenarios/mortgage-400000-home-20-down-7-percent-30-years /payments/mortgage-on-400k-house/ 301
+/scenarios/mortgage-400000-home-20-down-7-percent-30-years/ /payments/mortgage-on-400k-house/ 301
+/scenarios/mortgage-450000-home-20-down-6-5-percent-30-years /payments/mortgage-on-450k-house/ 301
+/scenarios/mortgage-450000-home-20-down-6-5-percent-30-years/ /payments/mortgage-on-450k-house/ 301
+/scenarios/mortgage-500000-home-20-down-6-5-percent-30-years /payments/mortgage-on-500k-house/ 301
+/scenarios/mortgage-500000-home-20-down-6-5-percent-30-years/ /payments/mortgage-on-500k-house/ 301
+/scenarios/mortgage-500000-home-20-down-7-percent-30-years /payments/mortgage-on-500k-house/ 301
+/scenarios/mortgage-500000-home-20-down-7-percent-30-years/ /payments/mortgage-on-500k-house/ 301
+# Affordability scenarios merged into the salary pages (scenario-slugs.mjs).
+/scenarios/home-affordability-60000-income-6-35-percent-rate /payments/how-much-house-can-i-afford-on-60k-salary/ 301
+/scenarios/home-affordability-60000-income-6-35-percent-rate/ /payments/how-much-house-can-i-afford-on-60k-salary/ 301
+/scenarios/home-affordability-75000-income-6-35-percent-rate /payments/how-much-house-can-i-afford-on-75k-salary/ 301
+/scenarios/home-affordability-75000-income-6-35-percent-rate/ /payments/how-much-house-can-i-afford-on-75k-salary/ 301
+/scenarios/home-affordability-85000-income-6-35-percent-rate /payments/how-much-house-can-i-afford-on-85k-salary/ 301
+/scenarios/home-affordability-85000-income-6-35-percent-rate/ /payments/how-much-house-can-i-afford-on-85k-salary/ 301
+/scenarios/home-affordability-95000-income-6-35-percent-rate /payments/how-much-house-can-i-afford-on-95k-salary/ 301
+/scenarios/home-affordability-95000-income-6-35-percent-rate/ /payments/how-much-house-can-i-afford-on-95k-salary/ 301
+/scenarios/home-affordability-100000-income-6-35-percent-rate /payments/how-much-house-can-i-afford-on-100k-salary/ 301
+/scenarios/home-affordability-100000-income-6-35-percent-rate/ /payments/how-much-house-can-i-afford-on-100k-salary/ 301
+/scenarios/home-affordability-120000-income-6-35-percent-rate /payments/how-much-house-can-i-afford-on-120k-salary/ 301
+/scenarios/home-affordability-120000-income-6-35-percent-rate/ /payments/how-much-house-can-i-afford-on-120k-salary/ 301
+/scenarios/home-affordability-150000-income-6-35-percent-rate /payments/how-much-house-can-i-afford-on-150k-salary/ 301
+/scenarios/home-affordability-150000-income-6-35-percent-rate/ /payments/how-much-house-can-i-afford-on-150k-salary/ 301
+
+# Named author profiles replaced by the editorial team and methodology page.
+/authors /methodology/ 301
+/authors/ /methodology/ 301
+/authors/* /methodology/ 301

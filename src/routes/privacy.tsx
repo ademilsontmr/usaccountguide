@@ -31,7 +31,7 @@ function PrivacyPage() {
     <SiteShell>
       <div className="mx-auto max-w-3xl px-4 py-14">
         <h1 className="text-4xl">Privacy Policy</h1>
-        <p className="mt-3 text-sm text-muted-foreground">Last updated: November 19, 2026</p>
+        <p className="mt-3 text-sm text-muted-foreground">Last updated: November 26, 2026</p>
         <div className="prose-content mt-8">
           <p>
             {site.name} ("we", "us") operates {site.domain}. This policy explains what information we collect when you
@@ -103,6 +103,30 @@ function PrivacyPage() {
             Switzerland — we ask for your consent before personalised advertising cookies are used, and you can change
             your choice at any time.
           </p>
+          <h2 id="cookies">Cookies used on this site</h2>
+          <ul>
+            <li>
+              <strong>Essential:</strong> small technical cookies or storage the site needs to load and stay secure. They
+              do not identify you.
+            </li>
+            <li>
+              <strong>Advertising:</strong> cookies set by Google and its partners (including the DoubleClick cookie) to
+              show, limit and measure ads, and — where allowed — to personalise them.
+            </li>
+            <li>
+              <strong>Analytics:</strong> none. Cloudflare Web Analytics counts visits without cookies.
+            </li>
+          </ul>
+          <p>
+            You can block or delete cookies in your browser settings at any time. Blocking advertising cookies does not
+            stop you using any calculator; you will still see ads, but they will not be personalised.
+          </p>
+          <h2 id="service-providers">Service providers</h2>
+          <p>
+            We use a small number of providers to run the site: Cloudflare (hosting, content delivery, security and
+            cookie-free analytics) and Google (advertising through AdSense). They process data on our behalf or as
+            independent controllers under their own privacy policies.
+          </p>
           <h2>How we use information</h2>
           <ul>
             <li>Operate, secure and improve the website</li>
@@ -119,7 +143,15 @@ function PrivacyPage() {
           <h2>Third-party links</h2>
           <p>
             Our guides may reference external sources. Those sites have their own privacy policies; we are not
-            responsible for their practices.
+            responsible for their practices. See the{" "}
+            <a href="/terms/" className="text-accent-foreground hover:underline">
+              terms of use
+            </a>{" "}
+            and our{" "}
+            <a href="/affiliate-disclosure/" className="text-accent-foreground hover:underline">
+              advertising disclosure
+            </a>
+            .
           </p>
           <h2>Your rights</h2>
           <p>
@@ -129,6 +161,35 @@ function PrivacyPage() {
               {site.contactEmail}
             </a>{" "}
             to make a request.
+          </p>
+          <h2 id="us-state-rights">US state privacy rights</h2>
+          <p>
+            Residents of California and other states with consumer privacy laws may have the right to know what personal
+            information we hold, to correct or delete it, and to opt out of its "sale" or "sharing" for cross-context
+            behavioural advertising. We do not sell personal information for money. Showing personalised ads through
+            Google may count as "sharing" under some of these laws; you can opt out through{" "}
+            <a
+              href="https://adssettings.google.com"
+              rel="noopener noreferrer"
+              target="_blank"
+              className="text-accent-foreground hover:underline"
+            >
+              Google Ads Settings
+            </a>
+            , your browser's cookie controls, or by emailing us. We will not treat you differently for exercising these
+            rights.
+          </p>
+          <h2 id="children">Children's privacy</h2>
+          <p>
+            {site.name} is written for adults making financial decisions and is not directed to children under 13. We do
+            not knowingly collect personal information from children. If you believe a child has sent us personal
+            information, contact us and we will delete it.
+          </p>
+          <h2 id="retention">Data retention and security</h2>
+          <p>
+            We keep emails you send us only as long as needed to answer them and keep a record of corrections, then
+            delete them. Server and security logs are kept by our hosting provider for a limited period under its own
+            retention policy. The site is served only over HTTPS, and we do not store calculator inputs.
           </p>
           <h2>Changes</h2>
           <p>We may update this policy from time to time. Material changes will be noted on this page with a revised date.</p>

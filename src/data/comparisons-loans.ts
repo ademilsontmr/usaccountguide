@@ -6,9 +6,9 @@ const UPDATED = "2026-11-19";
 
 const picks = (key: string): ProductPick[] => COMPARISON_PICKS[key] ?? [];
 
-const LOAN_TEAM = { author: "elena-marsh", reviewer: "daniel-okafor", published: PUBLISHED, updated: UPDATED };
-const HOME_TEAM = { author: "daniel-okafor", reviewer: "elena-marsh", published: PUBLISHED, updated: UPDATED };
-const BANK_TEAM = { author: "elena-marsh", reviewer: "priya-raman", published: PUBLISHED, updated: UPDATED };
+const LOAN_TEAM = { author: "editorial-team", reviewer: "editorial-team", published: PUBLISHED, updated: UPDATED };
+const HOME_TEAM = { author: "editorial-team", reviewer: "editorial-team", published: PUBLISHED, updated: UPDATED };
+const BANK_TEAM = { author: "editorial-team", reviewer: "editorial-team", published: PUBLISHED, updated: UPDATED };
 
 /**
  * Loan comparisons (hub "best-loans") plus the bank pages that depend on the

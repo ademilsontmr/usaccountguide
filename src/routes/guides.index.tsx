@@ -5,7 +5,7 @@ import { breadcrumbSchema, itemListSchema, jsonLdScript, pageSeo } from "@/lib/s
 
 const TITLE = "Financial Guides — Borrowing Explained | LoanWise365";
 const DESC =
-  "Expert-reviewed guides on loan payments, APR, mortgages, refinancing, debt-to-income, credit scores and debt payoff strategy.";
+  "Plain-English guides on loan payments, APR, mortgages, refinancing, debt-to-income, credit scores and debt payoff strategy.";
 const KEYWORDS = [
   "financial guides",
   "loan guides",

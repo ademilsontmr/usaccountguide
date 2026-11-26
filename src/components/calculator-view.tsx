@@ -12,6 +12,8 @@ import { RichListItem, RichParagraph, RichText } from "@/components/rich-text";
 import { toCSV, currency2 } from "@/lib/finance";
 import type { Calculator, CalcValues } from "@/data/calculators";
 import { calculatorBySlug } from "@/data/calculators";
+import { SourcesList } from "@/components/sources-list";
+import { sourcesForCalculator } from "@/data/sources";
 
 export function CalculatorView({ calc }: { calc: Calculator }) {
   const [values, setValues] = useState<CalcValues>(
@@ -23,6 +25,24 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
   const chartData = (out.schedule ?? [])
     .filter((_, i) => i % Math.max(1, Math.round((out.schedule?.length ?? 1) / 60)) === 0)
     .map((r) => ({ month: r.period, Balance: Math.round(r.balance), Interest: Math.round(r.interest) }));
+
+  // Yearly totals of the schedule: a compact, always-visible table (the monthly
+  // schedule sits in a tab and is not part of the prerendered HTML).
+  const yearly = useMemo(() => {
+    const rows: { year: number; interest: number; principal: number; balance: number }[] = [];
+    for (const r of out.schedule ?? []) {
+      const year = Math.ceil(r.period / 12);
+      const last = rows[rows.length - 1];
+      if (last && last.year === year) {
+        last.interest += r.interest;
+        last.principal += r.principal;
+        last.balance = r.balance;
+      } else {
+        rows.push({ year, interest: r.interest, principal: r.principal, balance: r.balance });
+      }
+    }
+    return rows;
+  }, [out.schedule]);
 
   const download = () => {
     const blob = new Blob([toCSV(out.schedule ?? [])], { type: "text/csv" });
@@ -61,6 +81,7 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
                 step={f.step}
                 onValueChange={([n]) => set(f.id, n ?? f.default)}
               />
+              {f.help ? <p className="text-xs text-muted-foreground">{f.help}</p> : null}
             </div>
           ))}
         </div>
@@ -137,6 +158,36 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
           <p className="rounded-lg bg-muted p-4 font-mono text-sm text-foreground">{calc.formula}</p>
           <p><RichText text={calc.formulaNote} /></p>
           <ul>{calc.howItWorks.map((h) => <RichListItem key={h} text={h} />)}</ul>
+          {yearly.length > 1 ? (
+            <section id="yearly-summary" className="scroll-mt-24" aria-labelledby="yearly-summary-h">
+              <h3 id="yearly-summary-h">Year-by-year summary</h3>
+              <div className="not-prose overflow-x-auto rounded-lg border border-border">
+                <table className="w-full text-left text-sm">
+                  <caption className="border-b border-border bg-muted px-3 py-2 text-left text-sm text-muted-foreground">
+                    Interest, principal and balance each year for the numbers entered above
+                  </caption>
+                  <thead className="bg-muted">
+                    <tr>
+                      <th scope="col" className="p-2 font-medium">Year</th>
+                      <th scope="col" className="p-2 font-medium">Interest paid</th>
+                      <th scope="col" className="p-2 font-medium">Principal paid</th>
+                      <th scope="col" className="p-2 font-medium">Balance at year end</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {yearly.map((y) => (
+                      <tr key={y.year} className="border-t border-border">
+                        <th scope="row" className="p-2 font-medium">{y.year}</th>
+                        <td className="p-2 tabular-nums">{currency2(y.interest)}</td>
+                        <td className="p-2 tabular-nums">{currency2(y.principal)}</td>
+                        <td className="p-2 tabular-nums">{currency2(y.balance)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          ) : null}
           <section id="example" className="scroll-mt-24">
             <h3>Worked example</h3>
             <RichParagraph text={calc.example} />
@@ -167,6 +218,10 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
               </AccordionItem>
             ))}
           </Accordion>
+        </Card>
+
+        <Card className="p-6 shadow-card">
+          <SourcesList sources={sourcesForCalculator(calc.slug, calc.category)} className="" />
         </Card>
 
         <Card id="related-calculators" className="p-6 shadow-card scroll-mt-24">

@@ -31,7 +31,7 @@ function TermsPage() {
     <SiteShell>
       <div className="mx-auto max-w-3xl px-4 py-14">
         <h1 className="text-4xl">Terms of Use</h1>
-        <p className="mt-3 text-sm text-muted-foreground">Last updated: August 7, 2026</p>
+        <p className="mt-3 text-sm text-muted-foreground">Last updated: November 26, 2026</p>
         <div className="prose-content mt-8">
           <p>
             By using {site.name} ({site.domain}), you agree to these terms. If you do not agree, please do not use the
@@ -66,6 +66,12 @@ function TermsPage() {
           <p>
             We do not accept payment from lenders for placement or ranking. If affiliate relationships are introduced in
             future, they will be disclosed on the relevant page and will not influence editorial ordering.
+          </p>
+          <h2>Advertising and third-party sites</h2>
+          <p>
+            The site shows ads served by Google AdSense and links to banks, lenders, regulators and other third-party
+            websites. We do not control those ads or sites and are not responsible for their content, products or
+            privacy practices; any agreement you make with a lender or advertiser is between you and them.
           </p>
           <h2>Limitation of liability</h2>
           <p>

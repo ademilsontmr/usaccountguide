@@ -84,22 +84,7 @@ export const SCENARIO_CONFIGS = [
   loan(50000, 7, 5),
   loan(50000, 10, 7),
 
-  // Mortgages — price × rate matrix (20% down, 30yr)
-  mortgage(250000, 6),
-  mortgage(250000, 6.5),
-  mortgage(250000, 7),
-  mortgage(300000, 6),
-  mortgage(300000, 6.25),
-  mortgage(300000, 6.5),
-  mortgage(300000, 7),
-  mortgage(350000, 6),
-  mortgage(350000, 6.5),
-  mortgage(350000, 7),
-  mortgage(400000, 6.5),
-  mortgage(400000, 7),
-  mortgage(450000, 6.5),
-  mortgage(500000, 6.5),
-  mortgage(500000, 7),
+  // Mortgages by home price live on /payments/mortgage-on-<price>-house (see RETIRED_SCENARIO_REDIRECTS).
 
   // Auto loans
   auto(20000, 5.9, 5),
@@ -120,14 +105,8 @@ export const SCENARIO_CONFIGS = [
   debt(15000, 20, 400),
   debt(20000, 16, 500),
 
-  // Home affordability by income
-  afford(60000, 400, 30000),
-  afford(75000, 500, 40000),
-  afford(85000, 600, 50000),
-  afford(95000, 600, 60000),
-  afford(100000, 700, 65000),
-  afford(120000, 800, 80000),
-  afford(150000, 1000, 100000),
+  // Home affordability by income lives on /payments/how-much-house-can-i-afford-on-<salary>-salary
+  // (see RETIRED_AFFORDABILITY_SCENARIOS).
 
   // Extra mortgage payments
   extra(280000, 6.25, 27, 250),
@@ -135,7 +114,45 @@ export const SCENARIO_CONFIGS = [
   extra(400000, 7, 29, 500),
 ];
 
+/**
+ * Mortgage scenarios (one page per price × rate) were merged into the home-price
+ * pages, which show every rate and down payment together. public/_redirects sends
+ * each old URL there with a 301; keep this list and that file in sync.
+ */
+export const RETIRED_MORTGAGE_SCENARIOS = [
+  [250000, 6],
+  [250000, 6.5],
+  [250000, 7],
+  [300000, 6],
+  [300000, 6.25],
+  [300000, 6.5],
+  [300000, 7],
+  [350000, 6],
+  [350000, 6.5],
+  [350000, 7],
+  [400000, 6.5],
+  [400000, 7],
+  [450000, 6.5],
+  [500000, 6.5],
+  [500000, 7],
+].map(([price, rate]) => ({ from: mortgage(price, rate).slug, price }));
+
+/**
+ * Affordability scenarios (one income each, with fixed debts and down payment) were
+ * merged into the salary pages, which compare down payments, debt levels and rates.
+ * public/_redirects sends each old URL there with a 301; keep both in sync.
+ */
+export const RETIRED_AFFORDABILITY_SCENARIOS = [
+  [60000, 400, 30000],
+  [75000, 500, 40000],
+  [85000, 600, 50000],
+  [95000, 600, 60000],
+  [100000, 700, 65000],
+  [120000, 800, 80000],
+  [150000, 1000, 100000],
+].map(([income, debts, down]) => ({ from: afford(income, debts, down).slug, income }));
+
 /** Last content change to scenario pages (sitemap lastmod). Bump when they change. */
-export const SCENARIOS_UPDATED = "2026-11-25";
+export const SCENARIOS_UPDATED = "2026-11-26";
 
 export const SCENARIO_SLUGS = SCENARIO_CONFIGS.map((s) => s.slug);

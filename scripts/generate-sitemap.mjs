@@ -3,9 +3,14 @@ import { SCENARIO_SLUGS, SCENARIOS_UPDATED } from "../scenario-slugs.mjs";
 import { GLOSSARY_INSIGHT_SLUGS, GLOSSARY_INSIGHTS_UPDATED } from "../glossary-insight-slugs.mjs";
 
 const DOMAIN = "loanwise365.com";
-const LEGAL_DATE = "2026-08-07";
+const LEGAL_DATE = "2026-11-26";
 /** Keep in sync with UPDATED in src/data/comparisons.ts. */
 const COMPARISONS_DATE = "2026-11-19";
+/** Keep in sync with UPDATED in src/routes/methodology.tsx. */
+const METHODOLOGY_DATE = "2026-11-26";
+const HOUSE_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/HOUSE_PAGES_UPDATED = "([\d-]+)"/)[1];
+const HELOC_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/HELOC_PAGES_UPDATED = "([\d-]+)"/)[1];
+const SALARY_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/SALARY_PAGES_UPDATED = "([\d-]+)"/)[1];
 
 /** Read `const UPDATED = "YYYY-MM-DD"` from a data file so sitemap lastmod matches on-page dates. */
 function readUpdated(file) {
@@ -61,7 +66,6 @@ const GUIDES_PER_PAGE = 6;
 const guidePageCount = Math.max(1, Math.ceil(guideSlugs.length / GUIDES_PER_PAGE));
 const stateSlugs = extractSlugs("src/data/states.ts", /slug: "([^"]+)"/g);
 const STATE_DATE = readFileSync("src/data/states.ts", "utf8").match(/updated: "(\d{4}-\d{2}-\d{2})"/)[1];
-const authorSlugs = extractSlugs("src/data/site.ts", /slug: "([^"]+)"/g);
 
 /** Product pages (picked or with an editorial summary) and institution pages (brands with 2+ products). */
 /** Research-dependent comparison pages: published once 3+ products qualify (mirrors comparisons.ts). */
@@ -96,6 +100,11 @@ function paymentPaths() {
     ...amounts("MORTGAGE_AMOUNTS").map((a) => `/payments/${a}-mortgage-payment`),
     ...amounts("AUTO_AMOUNTS").map((a) => `/payments/${a}-car-loan-payment`),
     ...amounts("PERSONAL_AMOUNTS").map((a) => `/payments/${a}-personal-loan-payment`),
+    ...amounts("HOUSE_PRICES").map((a) =>
+      a >= 1000000 ? `/payments/mortgage-on-${a / 1000000}-million-house` : `/payments/mortgage-on-${a / 1000}k-house`,
+    ),
+    ...amounts("SALARY_INCOMES").map((a) => `/payments/how-much-house-can-i-afford-on-${a / 1000}k-salary`),
+    ...amounts("HELOC_AMOUNTS").map((a) => `/payments/heloc-payment-on-${a / 1000}k`),
   ];
 }
 
@@ -167,6 +176,7 @@ const entries = [
   ].map((path) => ({ path, changefreq: "weekly", priority: path.split("/").length === 2 ? "0.9" : "0.85", lastmod: COMPARISONS_DATE })),
   ...researchPagePaths().map((path) => ({ path, changefreq: "weekly", priority: "0.8", lastmod: COMPARISONS_DATE })),
   { path: "/how-we-compare", changefreq: "monthly", priority: "0.4", lastmod: COMPARISONS_DATE },
+  { path: "/methodology", changefreq: "monthly", priority: "0.5", lastmod: METHODOLOGY_DATE },
   ...productPagePaths().map((path) => ({ path, changefreq: "weekly", priority: "0.7", lastmod: COMPARISONS_DATE })),
   { path: "/guides", changefreq: "weekly", priority: "0.8", lastmod: GUIDES_DATE },
   ...Array.from({ length: guidePageCount - 1 }, (_, i) => ({
@@ -188,14 +198,19 @@ const entries = [
     priority: "0.6",
     lastmod: glossaryEnriched.has(slug) ? GLOSSARY_INSIGHTS_UPDATED : GLOSSARY_BASE_DATE,
   })),
-  { path: "/authors", changefreq: "monthly", priority: "0.5", lastmod: LEGAL_DATE },
-  ...authorSlugs.map((slug) => ({
-    path: `/authors/${slug}`,
+  ...paymentPaths().map((path) => ({
+    path,
     changefreq: "monthly",
-    priority: "0.5",
-    lastmod: LEGAL_DATE,
+    priority: path === "/payments" ? "0.8" : "0.75",
+    lastmod:
+      path === "/payments" || path.startsWith("/payments/heloc-payment-on-")
+        ? HELOC_PAGES_DATE
+        : path.endsWith("-salary")
+          ? SALARY_PAGES_DATE
+          : path.endsWith("-house")
+          ? HOUSE_PAGES_DATE
+          : COMPARISONS_DATE,
   })),
-  ...paymentPaths().map((path) => ({ path, changefreq: "monthly", priority: path === "/payments" ? "0.8" : "0.75", lastmod: COMPARISONS_DATE })),
   { path: "/scenarios", changefreq: "weekly", priority: "0.75", lastmod: CONTENT_DATE },
   ...SCENARIO_SLUGS.map((slug) => ({
     path: `/scenarios/${slug}`,

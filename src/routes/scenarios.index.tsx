@@ -7,7 +7,7 @@ import {
   scenariosByKind,
   type ScenarioKind,
 } from "@/data/scenarios";
-import { absoluteUrl, itemListSchema, jsonLdScript, pageSeo } from "@/lib/seo";
+import { absoluteUrl, breadcrumbSchema, itemListSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 
 const TITLE = "Loan Payment Scenarios & Examples | LoanWise365";
 const DESC =
@@ -25,7 +25,7 @@ export const Route = createFileRoute("/scenarios/")({
           "mortgage payment calculator",
           "personal loan payment",
           "debt payoff timeline",
-          "home affordability by income",
+          "loan payoff examples",
         ],
       }),
       scripts: [
@@ -42,6 +42,10 @@ export const Route = createFileRoute("/scenarios/")({
             "Loan Payment Scenarios",
             scenarios.map((s) => ({ name: s.title, path: `/scenarios/${s.slug}` })),
           ),
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Scenarios", path: "/scenarios" },
+          ]),
         ]),
       ],
     },
@@ -78,6 +82,14 @@ function ScenariosIndex() {
           calculator. For every rate and term on one page, see the{" "}
           <a href="/payments/" className="text-accent-foreground hover:underline">
             payment tables by amount
+          </a>
+          ; for the full monthly cost of a home at a given price, see{" "}
+          <a href="/payments/mortgage-on-400k-house/" className="text-accent-foreground hover:underline">
+            mortgage by house price
+          </a>
+          ; for the home price a salary supports, see{" "}
+          <a href="/payments/how-much-house-can-i-afford-on-100k-salary/" className="text-accent-foreground hover:underline">
+            how much house you can afford by salary
           </a>
           .
         </p>

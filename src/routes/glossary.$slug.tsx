@@ -10,6 +10,8 @@ import { glossaryInsights } from "@/data/glossary-insights";
 import { InsightTableView } from "@/components/insight-table";
 import { calculatorBySlug } from "@/data/calculators";
 import { guideBySlug } from "@/data/guides";
+import { SourcesList } from "@/components/sources-list";
+import { sourcesForTerm } from "@/data/sources";
 import {
   absoluteUrl,
   breadcrumbSchema,
@@ -38,13 +40,16 @@ function loadData(params: { slug: string }) {
 }
 
 function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: string }) {
+  // Question form matches "what is …" / "… meaning" searches; plural terms take "are".
+  const verb = /[^s]s$/i.test(loaderData.term) ? "Are" : "Is";
+  const q = `What ${verb} ${loaderData.term}?`;
   const title = fitTitle(
-    `${loaderData.term} — Definition, Examples & FAQs | LoanWise365`,
-    `${loaderData.term} — Definition & Examples | LoanWise365`,
-    `${loaderData.term}: Definition, Examples & FAQs`,
-    `${loaderData.term} — Definition | LoanWise365`,
-    `${loaderData.term}: Definition & Examples`,
-    `${loaderData.term} Definition`,
+    `${q} Meaning, Example & FAQs | LoanWise365`,
+    `${q} Meaning & Example | LoanWise365`,
+    `${q} Meaning, Example & FAQs`,
+    `${q} Meaning & Example`,
+    `${q} Meaning`,
+    `${loaderData.term} Meaning`,
   );
   const path = `/glossary/${params.slug}`;
   const term = glossaryBySlug(params.slug)!;
@@ -203,6 +208,16 @@ function TermPage() {
             ))}
           </section>
         </div>
+
+        <SourcesList
+          sources={sourcesForTerm(
+            g.slug,
+            g.calculators.flatMap((c) => {
+              const calc = calculatorBySlug(c);
+              return calc ? [{ slug: calc.slug, category: calc.category }] : [];
+            }),
+          )}
+        />
 
         {g.guides?.length ? (
           <section className="mt-10">

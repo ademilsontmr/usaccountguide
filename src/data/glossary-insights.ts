@@ -851,7 +851,7 @@ function equityAccessTable(): InsightTable[] {
       id: "equity-borrowing-cost",
       title: "Monthly cost of borrowing $50,000 against your home",
       intro:
-        "Fully amortizing payments; a HELOC in its draw period may allow interest-only payments instead.",
+        "Fully amortizing payments; a HELOC in its draw period may allow interest-only payments instead — see the [[HELOC payment on $50K|/payments/heloc-payment-on-50k]] tables for both.",
       columns: ["Rate", "10-year term", "15-year term", "20-year term"],
       rows: [7, 8, 9, 10].map((r) => [
         pct(r),

@@ -3,7 +3,7 @@ import { SiteShell } from "@/components/site-shell";
 import { site } from "@/data/site";
 import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
 
-const TITLE = "Disclaimer | LoanWise365";
+const TITLE = "Disclaimer: Educational Estimates, Not Advice | LoanWise365";
 const DESC =
   "Important disclaimer: LoanWise365 provides educational information only, not financial, legal or tax advice.";
 const KEYWORDS = ["financial disclaimer", "not financial advice", "loanwise365 disclaimer", "calculator disclaimer"];

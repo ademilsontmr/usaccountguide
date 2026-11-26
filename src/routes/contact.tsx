@@ -81,6 +81,57 @@ function ContactPage() {
             <li>For guide corrections, link to the specific page and section</li>
             <li>We do not accept paid placement or lender partnership pitches through this channel</li>
           </ul>
+          <h2 id="privacy-requests">Privacy requests</h2>
+          <p>
+            To ask what personal data we hold, or to have it corrected or deleted, email{" "}
+            <a
+              href={`mailto:${site.contactEmail}?subject=LoanWise365%20privacy%20request`}
+              className="text-accent-foreground hover:underline"
+            >
+              {site.contactEmail}
+            </a>{" "}
+            with "Privacy request" in the subject. Because calculators run in your browser, we do not hold your calculator
+            inputs. See the{" "}
+            <Link to="/privacy/" className="text-accent-foreground hover:underline">
+              privacy policy
+            </Link>{" "}
+            for how to opt out of personalised ads.
+          </p>
+          <h2>Common questions</h2>
+          <h3>Can you help with my loan application or tell me which lender to choose?</h3>
+          <p>
+            No — we are a publisher, not a lender or adviser, and cannot review individual applications. The{" "}
+            <a href="/calculators/" className="text-accent-foreground hover:underline">
+              calculators
+            </a>{" "}
+            and{" "}
+            <a href="/guides/" className="text-accent-foreground hover:underline">
+              guides
+            </a>{" "}
+            are designed to help you compare offers yourself.
+          </p>
+          <h3>Can I advertise on {site.name}?</h3>
+          <p>
+            Ads on the site are served by Google AdSense; we do not sell ad space, sponsored posts or rankings directly.
+            See our{" "}
+            <a href="/affiliate-disclosure/" className="text-accent-foreground hover:underline">
+              advertising disclosure
+            </a>{" "}
+            and{" "}
+            <a href="/terms/" className="text-accent-foreground hover:underline">
+              terms of use
+            </a>
+            .
+          </p>
+          <h3>A calculator result differs from my lender's figure. Why?</h3>
+          <p>
+            Lenders may add fees, round differently or use a different first-payment date. Each calculator shows its
+            formula and the{" "}
+            <Link to="/methodology/" className="text-accent-foreground hover:underline">
+              methodology page
+            </Link>{" "}
+            lists our assumptions; if you still think our figure is wrong, send us your inputs and we will check it.
+          </p>
         </div>
         <p className="mt-8 text-sm text-muted-foreground">
           Learn more about our standards on the{" "}

@@ -84,3 +84,159 @@ export const CALCULATOR_CATEGORY_LINKS: { id: CategoryId; name: string }[] = [
   { id: "interest", name: "Interest & Rates" },
   { id: "insurance", name: "Insurance & Protection" },
 ];
+
+/**
+ * Footer link columns: the pages that answer the biggest searches (calculators,
+ * payment tables) first, then comparisons and guides. Plain hrefs with trailing
+ * slashes, the canonical form served by the host. Every href must be prerendered.
+ */
+export const FOOTER_COLUMNS: { heading: string; links: { href: string; label: string }[] }[] = [
+  {
+    heading: "Mortgage & home",
+    links: [
+      { href: "/calculators/mortgage-calculator/", label: "Mortgage calculator" },
+      { href: "/calculators/affordability-calculator/", label: "Home affordability calculator" },
+      { href: "/payments/how-much-house-can-i-afford-on-100k-salary/", label: "How much house on a $100K salary" },
+      { href: "/payments/mortgage-on-400k-house/", label: "Mortgage on a $400K house" },
+      { href: "/payments/300000-mortgage-payment/", label: "$300,000 mortgage payment" },
+      { href: "/calculators/refinancing-calculator/", label: "Refinance calculator" },
+      { href: "/calculators/heloc-calculator/", label: "HELOC calculator" },
+      { href: "/payments/heloc-payment-on-50k/", label: "HELOC payment on $50K" },
+    ],
+  },
+  {
+    heading: "Loans & debt",
+    links: [
+      { href: "/calculators/loan-calculator/", label: "Loan calculator" },
+      { href: "/calculators/personal-loan-calculator/", label: "Personal loan calculator" },
+      { href: "/calculators/auto-loan-calculator/", label: "Car loan calculator" },
+      { href: "/calculators/car-loan-interest-deduction-calculator/", label: "Car loan interest deduction" },
+      { href: "/payments/30000-car-loan-payment/", label: "$30,000 car loan payment" },
+      { href: "/calculators/credit-card-payoff-calculator/", label: "Credit card payoff calculator" },
+      { href: "/calculators/debt-to-income-calculator/", label: "Debt-to-income calculator" },
+      { href: "/calculators/amortization-calculator/", label: "Amortization calculator" },
+    ],
+  },
+  {
+    heading: "Compare",
+    links: [
+      { href: "/best-banks/high-yield-savings-accounts/", label: "High-yield savings accounts" },
+      { href: "/best-banks/cd-rates/", label: "CD rates" },
+      { href: "/best-banks/checking-accounts/", label: "Checking accounts" },
+      { href: "/best-credit-cards/cash-back/", label: "Cash back credit cards" },
+      { href: "/best-credit-cards/balance-transfer/", label: "Balance transfer cards" },
+      { href: "/best-loans/personal-loans/", label: "Personal loans" },
+      { href: "/best-loans/auto-loans/", label: "Auto loan rates" },
+      { href: "/best-loans/mortgage-lenders/", label: "Mortgage lenders" },
+    ],
+  },
+  {
+    heading: "Learn",
+    links: [
+      { href: "/payments/", label: "Payment tables by amount" },
+      { href: "/guides/how-much-house-can-i-afford/", label: "The 28/36 affordability rule" },
+      { href: "/guides/apr-vs-interest-rate/", label: "APR vs interest rate" },
+      { href: "/guides/debt-snowball-vs-avalanche/", label: "Debt snowball vs avalanche" },
+      { href: "/guides/", label: "All guides" },
+      { href: "/scenarios/", label: "Payment scenarios" },
+      { href: "/glossary/", label: "Glossary" },
+      { href: "/calculators/", label: "All calculators" },
+    ],
+  },
+];
+
+/** Bottom-bar links: who we are and the legal pages. */
+export const FOOTER_COMPANY_LINKS: { href: string; label: string }[] = [
+  { href: "/about/", label: "About" },
+  { href: "/methodology/", label: "Methodology & sources" },
+  { href: "/how-we-compare/", label: "How we compare" },
+  { href: "/contact/", label: "Contact" },
+  { href: "/privacy/", label: "Privacy" },
+  { href: "/terms/", label: "Terms" },
+  { href: "/disclaimer/", label: "Disclaimer" },
+  { href: "/affiliate-disclosure/", label: "Affiliate disclosure" },
+];
+
+/**
+ * "Keep exploring" links on each calculator category hub: payment tables,
+ * guides and glossary terms for the same topic. Static (like the lists above)
+ * so the hub does not import guide or glossary content.
+ */
+export const CATEGORY_RESOURCES: Record<CategoryId, { href: string; label: string }[]> = {
+  loans: [
+    { href: "/payments/10000-personal-loan-payment/", label: "$10,000 personal loan payment table" },
+    { href: "/payments/25000-personal-loan-payment/", label: "$25,000 personal loan payment table" },
+    { href: "/guides/how-to-calculate-loan-payment/", label: "How to calculate a loan payment" },
+    { href: "/guides/how-loan-interest-works/", label: "How loan interest works" },
+    { href: "/guides/apr-vs-interest-rate/", label: "APR vs interest rate" },
+    { href: "/glossary/amortization/", label: "What is amortization?" },
+    { href: "/glossary/origination-fee/", label: "What is an origination fee?" },
+    { href: "/best-loans/personal-loans/", label: "Compare personal loan lenders" },
+  ],
+  mortgage: [
+    { href: "/payments/how-much-house-can-i-afford-on-100k-salary/", label: "How much house on a $100K salary" },
+    { href: "/payments/mortgage-on-400k-house/", label: "Mortgage on a $400K house" },
+    { href: "/payments/300000-mortgage-payment/", label: "$300,000 mortgage payment table" },
+    { href: "/payments/heloc-payment-on-50k/", label: "HELOC payment on $50K" },
+    { href: "/guides/how-much-house-can-i-afford/", label: "The 28/36 affordability rule" },
+    { href: "/guides/15-vs-30-year-mortgage/", label: "15-year vs 30-year mortgage" },
+    { href: "/guides/mortgage-refinance-break-even/", label: "Refinance break-even point" },
+    { href: "/glossary/pmi/", label: "What is PMI?" },
+  ],
+  auto: [
+    { href: "/payments/30000-car-loan-payment/", label: "$30,000 car loan payment table" },
+    { href: "/payments/45000-car-loan-payment/", label: "$45,000 car loan payment table" },
+    { href: "/guides/car-loan-interest-rates/", label: "Car loan rates by credit score" },
+    { href: "/guides/new-vs-used-car-financing/", label: "New vs used car financing" },
+    { href: "/guides/how-to-refinance-an-auto-loan/", label: "How to refinance an auto loan" },
+    { href: "/glossary/repossession/", label: "What is repossession?" },
+    { href: "/best-loans/auto-loans/", label: "Compare auto loan rates" },
+  ],
+  student: [
+    { href: "/guides/how-loan-interest-works/", label: "How loan interest works" },
+    { href: "/guides/debt-snowball-vs-avalanche/", label: "Debt snowball vs avalanche" },
+    { href: "/guides/credit-score-and-borrowing-costs/", label: "What your credit score is worth" },
+    { href: "/glossary/deferment/", label: "What is deferment?" },
+    { href: "/glossary/forbearance/", label: "What is forbearance?" },
+    { href: "/glossary/grace-period/", label: "What is a grace period?" },
+    { href: "/glossary/loan-servicer/", label: "What is a loan servicer?" },
+    { href: "/calculators/extra-payment-calculator/", label: "Extra payment calculator" },
+  ],
+  business: [
+    { href: "/guides/how-to-calculate-loan-payment/", label: "How to calculate a loan payment" },
+    { href: "/guides/apr-vs-interest-rate/", label: "APR vs interest rate" },
+    { href: "/glossary/collateral/", label: "What is collateral?" },
+    { href: "/glossary/balloon-payment/", label: "What is a balloon payment?" },
+    { href: "/glossary/line-of-credit/", label: "What is a line of credit?" },
+    { href: "/glossary/prime-rate/", label: "What is the prime rate?" },
+    { href: "/best-banks/small-business-banks/", label: "Compare small business banks" },
+    { href: "/best-credit-cards/business/", label: "Compare business credit cards" },
+  ],
+  debt: [
+    { href: "/guides/debt-snowball-vs-avalanche/", label: "Debt snowball vs avalanche" },
+    { href: "/guides/debt-consolidation-loan-guide/", label: "When debt consolidation saves money" },
+    { href: "/guides/credit-card-interest-explained/", label: "How credit card interest works" },
+    { href: "/guides/how-to-do-a-balance-transfer/", label: "How to do a balance transfer" },
+    { href: "/guides/debt-to-income-ratio-explained/", label: "Debt-to-income ratio explained" },
+    { href: "/glossary/minimum-payment/", label: "What is a minimum payment?" },
+    { href: "/best-credit-cards/balance-transfer/", label: "Compare balance transfer cards" },
+  ],
+  interest: [
+    { href: "/guides/how-loan-interest-works/", label: "How loan interest works" },
+    { href: "/guides/cd-ladder-guide/", label: "CDs and CD ladders explained" },
+    { href: "/guides/fdic-insurance-explained/", label: "FDIC insurance limits" },
+    { href: "/glossary/apy/", label: "What is APY?" },
+    { href: "/glossary/compound-interest/", label: "What is compound interest?" },
+    { href: "/glossary/simple-interest/", label: "What is simple interest?" },
+    { href: "/best-banks/high-yield-savings-accounts/", label: "Compare high-yield savings" },
+    { href: "/best-banks/cd-rates/", label: "Compare CD rates" },
+  ],
+  insurance: [
+    { href: "/glossary/homeowners-insurance/", label: "What is homeowners insurance?" },
+    { href: "/glossary/pmi/", label: "What is PMI?" },
+    { href: "/glossary/escrow/", label: "What is escrow?" },
+    { href: "/glossary/piti/", label: "What is PITI?" },
+    { href: "/guides/first-time-buyer-mortgage-guide/", label: "First-time buyer's mortgage guide" },
+    { href: "/calculators/mortgage-calculator/", label: "Mortgage calculator with insurance" },
+  ],
+};

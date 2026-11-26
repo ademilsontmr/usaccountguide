@@ -4,10 +4,16 @@ import { EditorialByline } from "@/components/editorial-byline";
 import { RichParagraph, RichText } from "@/components/rich-text";
 import { Button } from "@/components/ui/button";
 import {
+  HELOC_AMOUNTS,
+  helocSlug,
+  HOUSE_PRICES,
+  houseSlug,
   KIND_HUB,
   PAYMENT_KINDS,
   paymentPages,
   paymentSlug,
+  SALARY_INCOMES,
+  salarySlug,
   shortUsd,
   usd,
   type PaymentKind,
@@ -15,6 +21,9 @@ import {
   type PaymentTable,
 } from "@/data/payment-pages";
 import { authorBySlug } from "@/data/site";
+import { SourcesList } from "@/components/sources-list";
+import { sourcesForCalculator } from "@/data/sources";
+import { SCENARIO_CONFIGS } from "../../scenario-slugs.mjs";
 import {
   absoluteUrl,
   authorPersonSchema,
@@ -43,7 +52,7 @@ export function paymentHead(data: PaymentPageData) {
           url: absoluteUrl(path),
           name: title,
           description: data.description,
-          dateModified: UPDATED,
+          dateModified: data.updated ?? UPDATED,
           publisher: organizationRef,
           ...(reviewer ? { reviewedBy: authorPersonSchema(reviewer) } : {}),
         },
@@ -99,8 +108,32 @@ function DataTable({ table }: { table: PaymentTable }) {
   );
 }
 
+const KIND_CATEGORY = { mortgage: "mortgage", auto: "auto", personal: "loans" } as const;
+
+const pct = (n: number | undefined) => `${n}%`;
+
+/** Worked scenarios that use this exact amount (personal and car loans, mortgage extra payments). */
+function scenarioLinks(data: PaymentPageData): { href: string; label: string }[] {
+  if (data.crumb) return [];
+  const amount = data.amount;
+  type V = { amount?: number; price?: number; rate?: number; years?: number; extra?: number };
+  const configs = SCENARIO_CONFIGS as { slug: string; kind: string; values: V }[];
+  return configs.flatMap((s) => {
+    const { amount: a, price, rate, years, extra } = s.values;
+    const href = `/scenarios/${s.slug}/`;
+    if (data.kind === "personal" && s.kind === "loan" && a === amount)
+      return [{ href, label: `${usd(amount)} at ${pct(rate)} for ${years} years` }];
+    if (data.kind === "auto" && s.kind === "auto" && price === amount)
+      return [{ href, label: `${usd(amount)} car at ${pct(rate)} for ${years} years, 10% down` }];
+    if (data.kind === "mortgage" && s.kind === "extra" && a === amount)
+      return [{ href, label: `Paying $${extra} extra a month on ${usd(amount)} at ${pct(rate)}` }];
+    return [];
+  });
+}
+
 export function PaymentPageView({ data }: { data: PaymentPageData }) {
   const { config } = data;
+  const worked = scenarioLinks(data);
   return (
     <SiteShell>
       <article className="mx-auto max-w-4xl px-4 py-12">
@@ -113,24 +146,24 @@ export function PaymentPageView({ data }: { data: PaymentPageData }) {
             Payment tables
           </a>
           <span className="px-2">/</span>
-          <span className="text-foreground">{usd(data.amount)}</span>
+          <span className="text-foreground">{data.crumb ?? usd(data.amount)}</span>
         </nav>
 
-        <h1 className="mt-4 text-3xl capitalize sm:text-4xl">{data.h1}</h1>
+        <h1 className={`mt-4 text-3xl sm:text-4xl ${data.crumb ? "" : "capitalize"}`}>{data.h1}</h1>
 
         <dl className="mt-6 grid gap-3 sm:grid-cols-3">
           <div className="rounded-xl bg-primary-soft p-4 sm:col-span-1">
             <dt className="text-xs text-muted-foreground">
-              Monthly payment at {data.headline.rate}, {data.headline.term}
+              {data.headline.labels?.[0] ?? `Monthly payment at ${data.headline.rate}, ${data.headline.term}`}
             </dt>
             <dd className="mt-1 font-display text-3xl text-accent-foreground">{data.headline.payment}</dd>
           </div>
           <div className="rounded-xl border border-border p-4">
-            <dt className="text-xs text-muted-foreground">Total interest</dt>
+            <dt className="text-xs text-muted-foreground">{data.headline.labels?.[1] ?? "Total interest"}</dt>
             <dd className="mt-1 font-display text-2xl">{data.headline.totalInterest}</dd>
           </div>
           <div className="rounded-xl border border-border p-4">
-            <dt className="text-xs text-muted-foreground">Total repaid</dt>
+            <dt className="text-xs text-muted-foreground">{data.headline.labels?.[2] ?? "Total repaid"}</dt>
             <dd className="mt-1 font-display text-2xl">{data.headline.totalPaid}</dd>
           </div>
         </dl>
@@ -141,7 +174,7 @@ export function PaymentPageView({ data }: { data: PaymentPageData }) {
           ))}
         </div>
 
-        <EditorialByline author={authorBySlug(config.author)} reviewer={authorBySlug(config.reviewer)} updated={UPDATED} />
+        <EditorialByline author={authorBySlug(config.author)} reviewer={authorBySlug(config.reviewer)} updated={data.updated ?? UPDATED} />
 
         <nav aria-label="On this page" className="mt-6 rounded-xl border border-border p-5">
           <h2 className="text-sm font-semibold">On this page</h2>
@@ -199,10 +232,31 @@ export function PaymentPageView({ data }: { data: PaymentPageData }) {
           </p>
         </section>
 
+        {worked.length ? (
+          <section className="prose-content mt-10" aria-labelledby="worked-h">
+            <h2 id="worked-h">Worked examples for this amount</h2>
+            <p>
+              Each example shows the full amortization schedule, payoff date and what a different rate or term would
+              change.
+            </p>
+            <ul>
+              {worked.map((w) => (
+                <li key={w.href}>
+                  <a href={w.href} className="text-accent-foreground hover:underline">
+                    {w.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
+
+        <SourcesList sources={sourcesForCalculator(config.calculator, KIND_CATEGORY[data.kind])} />
+
         {data.neighbors.length ? (
           <section className="mt-10" aria-labelledby="other-amounts">
             <h2 id="other-amounts" className="font-display text-2xl">
-              Other amounts
+              {data.neighborsHeading ?? "Other amounts"}
             </h2>
             <ul className="mt-4 flex flex-wrap gap-2">
               {data.neighbors.map((n) => (
@@ -222,7 +276,7 @@ export function PaymentPageView({ data }: { data: PaymentPageData }) {
 
 const HUB_TITLE = "Loan Payment Tables by Amount | LoanWise365";
 const HUB_DESC =
-  "Monthly payment tables for mortgages, car loans and personal loans by amount — every rate and term on one page, with total interest and income needed.";
+  "Monthly payment tables for mortgages, car and personal loans by amount — every rate and term, total interest, income needed and home price by salary.";
 
 export function paymentsHubHead() {
   return {
@@ -238,8 +292,17 @@ export function paymentsHubHead() {
           publisher: organizationRef,
           mainEntity: {
             "@type": "ItemList",
-            numberOfItems: paymentPages.length,
-            itemListElement: paymentPages.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: absoluteUrl(`/payments/${p.slug}`) })),
+            numberOfItems: paymentPages.length + HOUSE_PRICES.length + SALARY_INCOMES.length + HELOC_AMOUNTS.length,
+            itemListElement: [
+              ...SALARY_INCOMES.map(salarySlug),
+              ...HOUSE_PRICES.map(houseSlug),
+              ...paymentPages.map((p) => p.slug),
+              ...HELOC_AMOUNTS.map(helocSlug),
+            ].map((slug, i) => ({
+              "@type": "ListItem",
+              position: i + 1,
+              url: absoluteUrl(`/payments/${slug}`),
+            })),
           },
         },
         breadcrumbSchema([
@@ -257,6 +320,48 @@ export function PaymentsHubView() {
       <div className="mx-auto max-w-5xl px-4 py-14">
         <h1 className="text-4xl">Loan payment tables by amount</h1>
         <p className="mt-3 max-w-3xl text-lg text-muted-foreground">{HUB_DESC}</p>
+        <section className="mt-10" aria-labelledby="salary-h">
+          <h2 id="salary-h" className="font-display text-2xl">
+            How much house you can afford by salary
+          </h2>
+          <p className="mt-1 text-sm text-muted-foreground">
+            Home price at the 28%, 36% and 43% debt-to-income guidelines, by down payment, other debts and rate.
+          </p>
+          <ul className="mt-4 flex flex-wrap gap-2">
+            {SALARY_INCOMES.map((income) => (
+              <li key={income}>
+                <a
+                  href={`/payments/${salarySlug(income)}/`}
+                  className="inline-block rounded-full border border-border px-3 py-1.5 text-sm tabular-nums hover:bg-accent"
+                  aria-label={`How much house can I afford on a ${shortUsd(income)} salary`}
+                >
+                  {shortUsd(income)} salary
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <section className="mt-10" aria-labelledby="house-h">
+          <h2 id="house-h" className="font-display text-2xl">
+            Mortgage on a house by price
+          </h2>
+          <p className="mt-1 text-sm text-muted-foreground">
+            Full monthly cost by down payment — with property tax, insurance and PMI — plus income needed and cash to close.
+          </p>
+          <ul className="mt-4 flex flex-wrap gap-2">
+            {HOUSE_PRICES.map((price) => (
+              <li key={price}>
+                <a
+                  href={`/payments/${houseSlug(price)}/`}
+                  className="inline-block rounded-full border border-border px-3 py-1.5 text-sm tabular-nums hover:bg-accent"
+                  aria-label={`Mortgage on a ${shortUsd(price)} house`}
+                >
+                  {shortUsd(price)} house
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
         {(Object.keys(PAYMENT_KINDS) as PaymentKind[]).map((kind) => (
           <section key={kind} className="mt-10" aria-labelledby={`${kind}-h`}>
             <h2 id={`${kind}-h`} className="font-display text-2xl">
@@ -278,6 +383,28 @@ export function PaymentsHubView() {
             </ul>
           </section>
         ))}
+        <section className="mt-10" aria-labelledby="heloc-h">
+          <h2 id="heloc-h" className="font-display text-2xl">
+            HELOC and home equity loan payments by amount
+          </h2>
+          <p className="mt-1 text-sm text-muted-foreground">
+            Interest-only and repayment payments from 6% to 11%, fixed home equity loans over 5 to 30 years, and the home
+            value you need.
+          </p>
+          <ul className="mt-4 flex flex-wrap gap-2">
+            {HELOC_AMOUNTS.map((amount) => (
+              <li key={amount}>
+                <a
+                  href={`/payments/${helocSlug(amount)}/`}
+                  className="inline-block rounded-full border border-border px-3 py-1.5 text-sm tabular-nums hover:bg-accent"
+                  aria-label={`HELOC payment on ${shortUsd(amount)}`}
+                >
+                  {shortUsd(amount)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
         <p className="mt-10 text-sm text-muted-foreground">
           Need a different amount or rate? Use the{" "}
           <a href="/calculators/" className="text-accent-foreground hover:underline">

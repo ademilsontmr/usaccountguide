@@ -24,85 +24,38 @@ export interface Author {
   initials: string;
   /** Topics for schema.org knowsAbout (subjects, not credentials). */
   expertise: string[];
-  /**
-   * Public profiles that verify this person (LinkedIn, CFA Institute directory,
-   * licensing register…). Emitted as schema.org sameAs and shown on the profile.
-   */
+  /** Public profiles that verify this author. Emitted as schema.org sameAs. */
   sameAs?: string[];
 }
 
+/**
+ * Pages are signed by the editorial team rather than by named individuals:
+ * every figure is computed from formulas and sources published on /methodology,
+ * so readers can verify the work instead of relying on a byline.
+ */
+export const EDITORIAL_TEAM_SLUG = "editorial-team";
+
 export const authors: Author[] = [
   {
-    slug: "elena-marsh",
-    name: "Elena Marsh",
-    role: "Head of Lending Research",
-    credentials: "CFA, 14 years in consumer credit underwriting",
-    bio: "Elena spent a decade building risk and pricing models for retail lenders before joining LoanWise365. She leads our calculator methodology and rate research.",
-    initials: "EM",
-    expertise: ["Consumer credit", "Loan pricing", "Credit risk", "Personal loans", "Loan calculators"],
-  },
-  {
-    slug: "daniel-okafor",
-    name: "Daniel Okafor",
-    role: "Senior Mortgage Analyst",
-    credentials: "Licensed mortgage adviser, 11 years in residential lending",
-    bio: "Daniel advised homebuyers through two rate cycles before moving into research. He reviews all mortgage, refinance and home equity content.",
-    initials: "DO",
-    expertise: ["Mortgages", "Refinancing", "Home equity", "Homebuying", "Home insurance"],
-  },
-  {
-    slug: "priya-raman",
-    name: "Priya Raman",
-    role: "Consumer Debt Editor",
-    credentials: "Accredited financial counsellor, former debt charity caseworker",
-    bio: "Priya has worked with thousands of households on payoff strategy. She edits our debt, consolidation and credit content for accuracy and practical usefulness.",
-    initials: "PR",
-    expertise: ["Debt repayment", "Debt consolidation", "Credit scores", "Student loans", "Household budgeting"],
+    slug: EDITORIAL_TEAM_SLUG,
+    name: "LoanWise365 Editorial Team",
+    role: "Research & calculations",
+    credentials: "Formulas and sources published on our methodology page",
+    bio: "We build every calculator and table from standard amortization math and primary sources — the CFPB, IRS, Freddie Mac, the VA and the Tax Foundation — and show the formula on the page so you can check the result yourself.",
+    initials: "LW",
+    expertise: ["Loan calculations", "Mortgages", "Auto loans", "Personal loans", "Debt repayment", "Credit"],
   },
 ];
 
-/**
- * Who reviews each calculator category (and its pre-calculated scenarios),
- * matched to the specialist's field. Unlisted categories fall back to the
- * head of lending research.
- */
-const DEFAULT_REVIEWER = "elena-marsh";
-
-export const CALCULATOR_REVIEWER_BY_CATEGORY: Record<string, string> = {
-  loans: "elena-marsh",
-  auto: "elena-marsh",
-  business: "elena-marsh",
-  interest: "elena-marsh",
-  mortgage: "daniel-okafor",
-  debt: "priya-raman",
-  student: "priya-raman",
-  insurance: "priya-raman",
-};
-
-/** Who reviews each glossary category. */
-export const GLOSSARY_REVIEWER_BY_CATEGORY: Record<string, string> = {
-  "Loan mechanics": "elena-marsh",
-  Fundamentals: "elena-marsh",
-  Rates: "elena-marsh",
-  Fees: "elena-marsh",
-  Mortgage: "daniel-okafor",
-  Insurance: "daniel-okafor",
-  Credit: "priya-raman",
-  Debt: "priya-raman",
-  Legal: "priya-raman",
-};
-
-export const calculatorReviewerSlug = (category: string) =>
-  CALCULATOR_REVIEWER_BY_CATEGORY[category] ?? DEFAULT_REVIEWER;
-
-export const glossaryReviewerSlug = (category: string) =>
-  GLOSSARY_REVIEWER_BY_CATEGORY[category] ?? DEFAULT_REVIEWER;
+/** Kept for call sites that look up a reviewer by category; everything is reviewed by the team. */
+export const calculatorReviewerSlug = (_category: string) => EDITORIAL_TEAM_SLUG;
+export const glossaryReviewerSlug = (_category: string) => EDITORIAL_TEAM_SLUG;
 
 export const authorBySlug = (slug: string) => authors.find((a) => a.slug === slug);
 
 export const trustSignals = [
   { label: "Independent", detail: "No lender pays for placement or ranking." },
-  { label: "Expert reviewed", detail: "Every calculator checked by a credentialed analyst." },
+  { label: "Sourced", detail: "Every formula and assumption is linked to its source on our methodology page." },
   { label: "Transparent maths", detail: "Every formula is published on the page." },
   { label: "No data selling", detail: "We never sell or broker your personal information." },
 ];

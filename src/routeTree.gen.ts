@@ -16,10 +16,9 @@ import { Route as AffiliateDisclosureRouteImport } from './routes/affiliate-disc
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DisclaimerRouteImport } from './routes/disclaimer'
 import { Route as HowWeCompareRouteImport } from './routes/how-we-compare'
+import { Route as MethodologyRouteImport } from './routes/methodology'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as TermsRouteImport } from './routes/terms'
-import { Route as AuthorsIndexRouteImport } from './routes/authors.index'
-import { Route as AuthorsSlugRouteImport } from './routes/authors.$slug'
 import { Route as BestBanksIndexRouteImport } from './routes/best-banks.index'
 import { Route as BestBanksSlugRouteImport } from './routes/best-banks.$slug'
 import { Route as BestCreditCardsIndexRouteImport } from './routes/best-credit-cards.index'
@@ -82,6 +81,11 @@ const HowWeCompareRoute = HowWeCompareRouteImport.update({
   path: '/how-we-compare',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MethodologyRoute = MethodologyRouteImport.update({
+  id: '/methodology',
+  path: '/methodology',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PrivacyRoute = PrivacyRouteImport.update({
   id: '/privacy',
   path: '/privacy',
@@ -90,16 +94,6 @@ const PrivacyRoute = PrivacyRouteImport.update({
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthorsIndexRoute = AuthorsIndexRouteImport.update({
-  id: '/authors/',
-  path: '/authors/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthorsSlugRoute = AuthorsSlugRouteImport.update({
-  id: '/authors/$slug',
-  path: '/authors/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BestBanksIndexRoute = BestBanksIndexRouteImport.update({
@@ -243,9 +237,9 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/disclaimer': typeof DisclaimerRoute
   '/how-we-compare': typeof HowWeCompareRoute
+  '/methodology': typeof MethodologyRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
-  '/authors/$slug': typeof AuthorsSlugRoute
   '/best-banks/$slug': typeof BestBanksSlugRoute
   '/best-credit-cards/$slug': typeof BestCreditCardsSlugRoute
   '/best-loans/$slug': typeof BestLoansSlugRoute
@@ -255,7 +249,6 @@ export interface FileRoutesByFullPath {
   '/institutions/$slug': typeof InstitutionsSlugRoute
   '/payments/$slug': typeof PaymentsSlugRoute
   '/scenarios/$slug': typeof ScenariosSlugRoute
-  '/authors/': typeof AuthorsIndexRoute
   '/best-banks/': typeof BestBanksIndexRoute
   '/best-credit-cards/': typeof BestCreditCardsIndexRoute
   '/best-loans/': typeof BestLoansIndexRoute
@@ -282,9 +275,9 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/disclaimer': typeof DisclaimerRoute
   '/how-we-compare': typeof HowWeCompareRoute
+  '/methodology': typeof MethodologyRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
-  '/authors/$slug': typeof AuthorsSlugRoute
   '/best-banks/$slug': typeof BestBanksSlugRoute
   '/best-credit-cards/$slug': typeof BestCreditCardsSlugRoute
   '/best-loans/$slug': typeof BestLoansSlugRoute
@@ -294,7 +287,6 @@ export interface FileRoutesByTo {
   '/institutions/$slug': typeof InstitutionsSlugRoute
   '/payments/$slug': typeof PaymentsSlugRoute
   '/scenarios/$slug': typeof ScenariosSlugRoute
-  '/authors': typeof AuthorsIndexRoute
   '/best-banks': typeof BestBanksIndexRoute
   '/best-credit-cards': typeof BestCreditCardsIndexRoute
   '/best-loans': typeof BestLoansIndexRoute
@@ -322,9 +314,9 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/disclaimer': typeof DisclaimerRoute
   '/how-we-compare': typeof HowWeCompareRoute
+  '/methodology': typeof MethodologyRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
-  '/authors/$slug': typeof AuthorsSlugRoute
   '/best-banks/$slug': typeof BestBanksSlugRoute
   '/best-credit-cards/$slug': typeof BestCreditCardsSlugRoute
   '/best-loans/$slug': typeof BestLoansSlugRoute
@@ -334,7 +326,6 @@ export interface FileRoutesById {
   '/institutions/$slug': typeof InstitutionsSlugRoute
   '/payments/$slug': typeof PaymentsSlugRoute
   '/scenarios/$slug': typeof ScenariosSlugRoute
-  '/authors/': typeof AuthorsIndexRoute
   '/best-banks/': typeof BestBanksIndexRoute
   '/best-credit-cards/': typeof BestCreditCardsIndexRoute
   '/best-loans/': typeof BestLoansIndexRoute
@@ -363,9 +354,9 @@ export interface FileRouteTypes {
     | '/contact'
     | '/disclaimer'
     | '/how-we-compare'
+    | '/methodology'
     | '/privacy'
     | '/terms'
-    | '/authors/$slug'
     | '/best-banks/$slug'
     | '/best-credit-cards/$slug'
     | '/best-loans/$slug'
@@ -375,7 +366,6 @@ export interface FileRouteTypes {
     | '/institutions/$slug'
     | '/payments/$slug'
     | '/scenarios/$slug'
-    | '/authors/'
     | '/best-banks/'
     | '/best-credit-cards/'
     | '/best-loans/'
@@ -402,9 +392,9 @@ export interface FileRouteTypes {
     | '/contact'
     | '/disclaimer'
     | '/how-we-compare'
+    | '/methodology'
     | '/privacy'
     | '/terms'
-    | '/authors/$slug'
     | '/best-banks/$slug'
     | '/best-credit-cards/$slug'
     | '/best-loans/$slug'
@@ -414,7 +404,6 @@ export interface FileRouteTypes {
     | '/institutions/$slug'
     | '/payments/$slug'
     | '/scenarios/$slug'
-    | '/authors'
     | '/best-banks'
     | '/best-credit-cards'
     | '/best-loans'
@@ -441,9 +430,9 @@ export interface FileRouteTypes {
     | '/contact'
     | '/disclaimer'
     | '/how-we-compare'
+    | '/methodology'
     | '/privacy'
     | '/terms'
-    | '/authors/$slug'
     | '/best-banks/$slug'
     | '/best-credit-cards/$slug'
     | '/best-loans/$slug'
@@ -453,7 +442,6 @@ export interface FileRouteTypes {
     | '/institutions/$slug'
     | '/payments/$slug'
     | '/scenarios/$slug'
-    | '/authors/'
     | '/best-banks/'
     | '/best-credit-cards/'
     | '/best-loans/'
@@ -481,9 +469,9 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   DisclaimerRoute: typeof DisclaimerRoute
   HowWeCompareRoute: typeof HowWeCompareRoute
+  MethodologyRoute: typeof MethodologyRoute
   PrivacyRoute: typeof PrivacyRoute
   TermsRoute: typeof TermsRoute
-  AuthorsSlugRoute: typeof AuthorsSlugRoute
   BestBanksSlugRoute: typeof BestBanksSlugRoute
   BestCreditCardsSlugRoute: typeof BestCreditCardsSlugRoute
   BestLoansSlugRoute: typeof BestLoansSlugRoute
@@ -493,7 +481,6 @@ export interface RootRouteChildren {
   InstitutionsSlugRoute: typeof InstitutionsSlugRoute
   PaymentsSlugRoute: typeof PaymentsSlugRoute
   ScenariosSlugRoute: typeof ScenariosSlugRoute
-  AuthorsIndexRoute: typeof AuthorsIndexRoute
   BestBanksIndexRoute: typeof BestBanksIndexRoute
   BestCreditCardsIndexRoute: typeof BestCreditCardsIndexRoute
   BestLoansIndexRoute: typeof BestLoansIndexRoute
@@ -564,6 +551,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HowWeCompareRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/methodology': {
+      id: '/methodology'
+      path: '/methodology'
+      fullPath: '/methodology'
+      preLoaderRoute: typeof MethodologyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/privacy': {
       id: '/privacy'
       path: '/privacy'
@@ -576,20 +570,6 @@ declare module '@tanstack/react-router' {
       path: '/terms'
       fullPath: '/terms'
       preLoaderRoute: typeof TermsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/authors/': {
-      id: '/authors/'
-      path: '/authors'
-      fullPath: '/authors/'
-      preLoaderRoute: typeof AuthorsIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/authors/$slug': {
-      id: '/authors/$slug'
-      path: '/authors/$slug'
-      fullPath: '/authors/$slug'
-      preLoaderRoute: typeof AuthorsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/best-banks/': {
@@ -785,9 +765,9 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   DisclaimerRoute: DisclaimerRoute,
   HowWeCompareRoute: HowWeCompareRoute,
+  MethodologyRoute: MethodologyRoute,
   PrivacyRoute: PrivacyRoute,
   TermsRoute: TermsRoute,
-  AuthorsSlugRoute: AuthorsSlugRoute,
   BestBanksSlugRoute: BestBanksSlugRoute,
   BestCreditCardsSlugRoute: BestCreditCardsSlugRoute,
   BestLoansSlugRoute: BestLoansSlugRoute,
@@ -797,7 +777,6 @@ const rootRouteChildren: RootRouteChildren = {
   InstitutionsSlugRoute: InstitutionsSlugRoute,
   PaymentsSlugRoute: PaymentsSlugRoute,
   ScenariosSlugRoute: ScenariosSlugRoute,
-  AuthorsIndexRoute: AuthorsIndexRoute,
   BestBanksIndexRoute: BestBanksIndexRoute,
   BestCreditCardsIndexRoute: BestCreditCardsIndexRoute,
   BestLoansIndexRoute: BestLoansIndexRoute,

@@ -9,8 +9,8 @@ const UPDATED = "2026-11-19";
 
 const picks = (key: string): ProductPick[] => COMPARISON_PICKS[key] ?? [];
 
-const BANK_TEAM = { author: "elena-marsh", reviewer: "priya-raman" };
-const CARD_TEAM = { author: "priya-raman", reviewer: "elena-marsh" };
+const BANK_TEAM = { author: "editorial-team", reviewer: "editorial-team" };
+const CARD_TEAM = { author: "editorial-team", reviewer: "editorial-team" };
 
 const basePages: ComparisonPage[] = [
   {

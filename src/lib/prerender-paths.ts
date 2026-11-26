@@ -1,8 +1,15 @@
 import { calculators, categories } from "../data/calculators";
 import { guides } from "../data/guides";
 import { glossary } from "../data/glossary";
-import { authors } from "../data/site";
-import { paymentPages } from "../data/payment-pages";
+import {
+  HELOC_AMOUNTS,
+  helocSlug,
+  HOUSE_PRICES,
+  houseSlug,
+  paymentPages,
+  SALARY_INCOMES,
+  salarySlug,
+} from "../data/payment-pages";
 import { getScenarioPaths } from "../data/scenarios";
 import { states } from "../data/states";
 import { comparisonPages, comparisonPath } from "../data/comparisons";
@@ -25,6 +32,7 @@ export function getPrerenderPaths(): string[] {
     ...states.map((s) => `/calculators/mortgage-calculator/${s.slug}`),
     ...comparisonPages.map(comparisonPath),
     "/how-we-compare",
+    "/methodology",
     "/best-credit-cards/cards",
     ...(pagedProducts.some((p) => productKind(p) === "loan") ? ["/best-loans/lenders"] : []),
     "/best-banks/accounts",
@@ -36,10 +44,11 @@ export function getPrerenderPaths(): string[] {
     ...guides.map((g) => `/guides/${g.slug}`),
     "/glossary",
     ...glossary.map((g) => `/glossary/${g.slug}`),
-    "/authors",
-    ...authors.map((a) => `/authors/${a.slug}`),
     "/payments",
     ...paymentPages.map((p) => `/payments/${p.slug}`),
+    ...HOUSE_PRICES.map((p) => `/payments/${houseSlug(p)}`),
+    ...SALARY_INCOMES.map((i) => `/payments/${salarySlug(i)}`),
+    ...HELOC_AMOUNTS.map((a) => `/payments/${helocSlug(a)}`),
     "/scenarios",
     ...getScenarioPaths(),
   ];

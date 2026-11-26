@@ -70,7 +70,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
       "The total yearly cost of borrowing expressed as a percentage, including the interest rate plus mandatory fees.",
     category: "Rates",
     updated: UPDATED,
-    related: ["apy", "interest", "origination-fee"],
+    related: ["apy", "interest", "origination-fee", "mortgage-points"],
     calculators: ["apr-calculator", "loan-comparison-calculator"],
     guides: ["apr-vs-interest-rate", "how-loan-interest-works"],
     sections: [
@@ -129,7 +129,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
       "The effective annual return on savings once compounding is taken into account.",
     category: "Rates",
     updated: UPDATED,
-    related: ["apr", "interest", "amortization"],
+    related: ["apr", "interest", "amortization", "yield"],
     calculators: ["compound-interest-calculator", "interest-calculator"],
     sections: [
       {
@@ -243,7 +243,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
     definition: "The charge a lender makes for the use of money, expressed as a percentage rate.",
     category: "Loan mechanics",
     updated: UPDATED,
-    related: ["apr", "principal", "amortization"],
+    related: ["apr", "principal", "amortization", "promissory-note"],
     calculators: ["interest-calculator", "simple-interest-calculator"],
     sections: [
       {
@@ -301,7 +301,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
       "Insurance that protects the lender when a borrower puts down less than 20% on a home.",
     category: "Mortgage",
     updated: UPDATED,
-    related: ["loan-to-value", "equity", "amortization"],
+    related: ["loan-to-value", "equity", "amortization", "usda-loan"],
     calculators: ["mortgage-calculator", "affordability-calculator"],
     guides: ["first-time-buyer-mortgage-guide"],
     sections: [
@@ -474,7 +474,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
       "A statistical score, typically 300–850, predicting how likely you are to repay borrowed money on time.",
     category: "Credit",
     updated: UPDATED,
-    related: ["debt-to-income", "default", "debt"],
+    related: ["debt-to-income", "default", "debt", "cosigner"],
     calculators: ["personal-loan-calculator", "loan-comparison-calculator"],
     guides: ["credit-score-and-borrowing-costs", "apr-vs-interest-rate"],
     sections: [
@@ -533,7 +533,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
       "Total monthly debt payments divided by gross monthly income, expressed as a percentage.",
     category: "Credit",
     updated: UPDATED,
-    related: ["credit-score", "debt", "loan-to-value"],
+    related: ["credit-score", "debt", "loan-to-value", "hoa-fees"],
     calculators: ["debt-to-income-calculator", "affordability-calculator"],
     guides: ["first-time-buyer-mortgage-guide", "credit-score-and-borrowing-costs"],
     sections: [
@@ -591,7 +591,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
     definition: "The loan amount as a percentage of the value of the asset securing it.",
     category: "Mortgage",
     updated: UPDATED,
-    related: ["pmi", "equity", "collateral"],
+    related: ["pmi", "equity", "collateral", "jumbo-loan"],
     calculators: ["mortgage-calculator", "heloc-calculator"],
     sections: [
       {
@@ -707,7 +707,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
       "The process of repaying a loan through regular level payments that cover interest and gradually retire the principal.",
     category: "Loan mechanics",
     updated: UPDATED,
-    related: ["principal", "interest", "balloon-payment"],
+    related: ["principal", "interest", "balloon-payment", "negative-amortization"],
     calculators: ["loan-calculator", "mortgage-calculator", "extra-payment-calculator"],
     guides: ["how-loan-interest-works"],
     sections: [
@@ -765,7 +765,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
     definition: "An asset a borrower pledges that the lender can seize if the loan defaults.",
     category: "Fundamentals",
     updated: UPDATED,
-    related: ["default", "equity", "loan-to-value"],
+    related: ["default", "equity", "loan-to-value", "short-sale"],
     calculators: ["heloc-calculator", "auto-loan-calculator"],
     sections: [
       {
@@ -822,7 +822,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
     definition: "An interest rate that does not change for a defined period or the life of the loan.",
     category: "Rates",
     updated: UPDATED,
-    related: ["variable-rate", "apr", "refinancing"],
+    related: ["variable-rate", "apr", "refinancing", "rate-lock"],
     calculators: ["mortgage-calculator", "loan-calculator"],
     sections: [
       {
@@ -880,7 +880,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
       "An interest rate that changes over time, tracking a reference rate set by a central bank or market index.",
     category: "Rates",
     updated: UPDATED,
-    related: ["fixed-rate", "apr", "collateral"],
+    related: ["fixed-rate", "apr", "collateral", "rate-cap"],
     calculators: ["heloc-calculator", "refinancing-calculator"],
     sections: [
       {
@@ -996,7 +996,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
       "The failure to make required payments or otherwise comply with the terms of a credit agreement.",
     category: "Fundamentals",
     updated: UPDATED,
-    related: ["collateral", "credit-score", "debt"],
+    related: ["collateral", "credit-score", "debt", "charge-off"],
     calculators: ["debt-payoff-calculator", "debt-consolidation-calculator"],
     sections: [
       {
@@ -1054,7 +1054,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
       "The difference between an asset's market value and the debt secured against it.",
     category: "Mortgage",
     updated: UPDATED,
-    related: ["loan-to-value", "principal", "collateral"],
+    related: ["loan-to-value", "principal", "collateral", "bridge-loan"],
     calculators: ["heloc-calculator", "mortgage-calculator"],
     sections: [
       {

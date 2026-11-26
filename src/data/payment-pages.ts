@@ -11,6 +11,33 @@ import { monthlyPayment } from "@/lib/finance";
 export const MORTGAGE_AMOUNTS = [100000, 125000, 150000, 175000, 200000, 225000, 250000, 275000, 300000, 325000, 350000, 375000, 400000, 425000, 450000, 475000, 500000, 550000, 600000, 650000, 700000, 750000, 800000, 900000, 1000000, 1250000, 1500000, 2000000];
 export const AUTO_AMOUNTS = [10000, 15000, 20000, 25000, 30000, 35000, 40000, 45000, 50000, 60000, 70000, 80000];
 export const PERSONAL_AMOUNTS = [3000, 5000, 10000, 15000, 20000, 25000, 30000, 40000, 50000, 75000, 100000];
+/** Home prices with a "mortgage on a $X house" page (built in house-pages.ts). Parsed like the lists above. */
+export const HOUSE_PRICES = [150000, 200000, 250000, 300000, 350000, 400000, 450000, 500000, 550000, 600000, 650000, 700000, 750000, 800000, 900000, 1000000];
+
+/** Content date of the house-price pages; read by scripts/generate-sitemap.mjs. */
+export const HOUSE_PAGES_UPDATED = "2026-11-25";
+
+/** /payments/mortgage-on-400k-house, /payments/mortgage-on-1-million-house */
+export const houseSlug = (price: number) =>
+  price >= 1_000_000 ? `mortgage-on-${price / 1_000_000}-million-house` : `mortgage-on-${price / 1000}k-house`;
+
+/** Gross salaries with a "how much house can I afford on $X salary" page (built in salary-pages.ts). Parsed like the lists above. */
+export const SALARY_INCOMES = [40000, 50000, 60000, 70000, 75000, 80000, 85000, 90000, 95000, 100000, 110000, 120000, 125000, 130000, 140000, 150000, 175000, 200000, 250000, 300000];
+
+/** Content date of the salary pages; read by scripts/generate-sitemap.mjs. */
+export const SALARY_PAGES_UPDATED = "2026-11-26";
+
+/** /payments/how-much-house-can-i-afford-on-100k-salary */
+export const salarySlug = (income: number) => `how-much-house-can-i-afford-on-${income / 1000}k-salary`;
+
+/** HELOC / home equity loan amounts with a "HELOC payment on $X" page (built in heloc-pages.ts). Parsed like the lists above. */
+export const HELOC_AMOUNTS = [10000, 15000, 20000, 25000, 30000, 35000, 40000, 50000, 60000, 75000, 100000, 125000, 150000, 200000, 250000];
+
+/** Content date of the HELOC pages; read by scripts/generate-sitemap.mjs. */
+export const HELOC_PAGES_UPDATED = "2026-11-26";
+
+/** /payments/heloc-payment-on-50k */
+export const helocSlug = (amount: number) => `heloc-payment-on-${amount / 1000}k`;
 
 export type PaymentKind = "mortgage" | "auto" | "personal";
 
@@ -44,8 +71,8 @@ export const PAYMENT_KINDS: Record<PaymentKind, KindConfig> = {
     refRate: 6.5,
     refTerm: 360,
     calculator: "mortgage-calculator",
-    author: "daniel-okafor",
-    reviewer: "elena-marsh",
+    author: "editorial-team",
+    reviewer: "editorial-team",
   },
   auto: {
     kind: "auto",
@@ -57,8 +84,8 @@ export const PAYMENT_KINDS: Record<PaymentKind, KindConfig> = {
     refRate: 7,
     refTerm: 60,
     calculator: "auto-loan-calculator",
-    author: "elena-marsh",
-    reviewer: "daniel-okafor",
+    author: "editorial-team",
+    reviewer: "editorial-team",
   },
   personal: {
     kind: "personal",
@@ -70,8 +97,8 @@ export const PAYMENT_KINDS: Record<PaymentKind, KindConfig> = {
     refRate: 12,
     refTerm: 60,
     calculator: "personal-loan-calculator",
-    author: "elena-marsh",
-    reviewer: "priya-raman",
+    author: "editorial-team",
+    reviewer: "editorial-team",
   },
 };
 
@@ -141,9 +168,23 @@ export interface PaymentPageData extends PaymentPage {
   config: KindConfig;
   title: string;
   h1: string;
+  /** Breadcrumb label; defaults to the amount. */
+  crumb?: string;
+  /** Overrides the shared content date of the payment tables. */
+  updated?: string;
+  /** Heading above the neighbour links; defaults to "Other amounts". */
+  neighborsHeading?: string;
   description: string;
   keywords: string[];
-  headline: { payment: string; rate: string; term: string; totalInterest: string; totalPaid: string };
+  headline: {
+    payment: string;
+    rate: string;
+    term: string;
+    totalInterest: string;
+    totalPaid: string;
+    /** Labels for the three headline figures when they are not payment / interest / total repaid. */
+    labels?: [string, string, string];
+  };
   intro: string[];
   tables: PaymentTable[];
   notes: { heading: string; items: string[] };
@@ -220,7 +261,7 @@ export function buildPaymentPage(page: PaymentPage): PaymentPageData {
 
   if (page.kind === "mortgage") {
     const pay15 = pay(amount, refRate, 180);
-    title = `${A} Mortgage Payment: Monthly Cost by Rate`;
+    title = `${A} Mortgage Payment: ${usd(refPay)}/Month at ${rateLabel(refRate)}`;
     description = `A ${A} mortgage costs ${usd2(refPay)} a month at ${rateLabel(refRate)} over 30 years. See payments from ${rateLabel(lowRate)} to ${rateLabel(highRate)} for 30, 20 and 15 years.`;
     keywords = [`${plain} mortgage payment`, `${short.replace("$", "")} mortgage payment`, `monthly payment on ${plain} mortgage`, `${plain} mortgage at ${refRate} percent`, `${plain} mortgage 30 years`, `income needed for ${plain} mortgage`];
     intro = [
@@ -259,6 +300,9 @@ export function buildPaymentPage(page: PaymentPage): PaymentPageData {
         "**Mortgage insurance** — PMI on conventional loans under 20% down ([[PMI calculator|/calculators/pmi-calculator]]), or FHA premiums ([[FHA loan calculator|/calculators/fha-loan-calculator]]).",
         "**HOA or condo dues**, where they apply.",
         "**Closing costs and points** — compare with the [[mortgage points calculator|/calculators/mortgage-points-calculator]].",
+        ...(HOUSE_PRICES.includes(amount)
+          ? [`**Is ${A} the home price?** See [[how much a mortgage on a ${short} house costs|/payments/${houseSlug(amount)}]] with down payment, taxes, PMI and income needed.`]
+          : []),
       ],
     };
     const p20 = pay(amount, refRate, 240);
@@ -270,7 +314,7 @@ export function buildPaymentPage(page: PaymentPage): PaymentPageData {
       { q: `Is a 15-year or 30-year term better for ${A}?`, a: `The 15-year payment is ${usd2(pay15 - refPay)} higher at ${rateLabel(refRate)} but saves ${usd(refInterest - interest(amount, refRate, 180))} in interest. Choose the shortest term whose payment you can comfortably sustain.` },
     );
   } else if (page.kind === "auto") {
-    title = `${A} Car Loan Payment: Monthly Cost by Rate`;
+    title = `${A} Car Loan Payment: ${usd(refPay)}/Month at ${rateLabel(refRate)}`;
     description = `A ${A} car loan costs ${usd2(refPay)} a month at ${rateLabel(refRate)} over 60 months. See payments from ${rateLabel(lowRate)} to ${rateLabel(highRate)} for 36 to 84 months.`;
     keywords = [`${plain} car loan payment`, `${short.replace("$", "")} car payment`, `monthly payment on ${plain} car loan`, `${plain} auto loan 60 months`, `${plain} car loan 72 months`];
     intro = [
@@ -308,6 +352,7 @@ export function buildPaymentPage(page: PaymentPage): PaymentPageData {
         "**Check negative equity** — on long terms the car can be worth less than you owe. See [[new vs used car financing|/guides/new-vs-used-car-financing]].",
         "**Already have a loan?** See [[how to refinance an auto loan|/guides/how-to-refinance-an-auto-loan]].",
         "**Leasing instead?** Compare with the [[lease vs buy calculator|/calculators/lease-vs-buy-calculator]].",
+        "**Buying new and U.S.-assembled?** For 2025–2028 up to $10,000 a year of the interest may be tax deductible — estimate it with the [[car loan interest deduction calculator|/calculators/car-loan-interest-deduction-calculator]].",
       ],
     };
     const p72 = pay(amount, refRate, 72);
@@ -320,7 +365,7 @@ export function buildPaymentPage(page: PaymentPage): PaymentPageData {
     );
   } else {
     const cardRate = 24;
-    title = `${A} Personal Loan Payment: Cost by Rate`;
+    title = `${A} Personal Loan Payment: ${usd(refPay)}/Month at ${rateLabel(refRate)}`;
     description = `A ${A} personal loan costs ${usd2(refPay)} a month at ${rateLabel(refRate)} APR over 5 years. See payments from ${rateLabel(lowRate)} to ${rateLabel(highRate)} for 2 to 7 years.`;
     keywords = [`${plain} personal loan payment`, `${short.replace("$", "")} loan payment`, `monthly payment on ${plain} loan`, `${plain} loan 5 years`, `${plain} personal loan interest`];
     intro = [

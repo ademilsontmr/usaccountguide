@@ -35,6 +35,46 @@ const PAYMENT_KIND_BY_CALCULATOR: Record<string, PaymentKind | undefined> = {
   "loan-calculator": "personal",
 };
 
+/**
+ * What each calculator answers, shown after its name in the <title> so the
+ * search result says what you get (kept short: name + hook ≤ 60 characters).
+ */
+const TITLE_HOOKS: Record<string, string> = {
+  "mortgage-calculator": "Payment With Taxes, PMI & Schedule",
+  "affordability-calculator": "How Much House Can I Afford?",
+  "auto-loan-calculator": "Monthly Payment & Total Cost",
+  "personal-loan-calculator": "Monthly Payment & Interest",
+  "loan-calculator": "Monthly Payment & Amortization",
+  "amortization-calculator": "Full Schedule by Month & Year",
+  "apr-calculator": "True Cost of a Loan With Fees",
+  "heloc-calculator": "Credit Line & Monthly Payment",
+  "refinancing-calculator": "Break-Even & Monthly Savings",
+  "cash-out-refinance-calculator": "Cash, New Payment & Costs",
+  "extra-payment-calculator": "Interest & Years Saved",
+  "early-payoff-calculator": "Payoff Date & Interest Saved",
+  "pmi-calculator": "Monthly PMI & When It Ends",
+  "mortgage-points-calculator": "Break-Even on Points",
+  "fha-loan-calculator": "Payment With FHA MIP",
+  "va-loan-calculator": "Payment With Funding Fee",
+  "debt-to-income-calculator": "Check Your DTI Ratio",
+  "credit-card-payoff-calculator": "Payoff Date & Interest",
+  "debt-payoff-calculator": "Debt-Free Date & Interest",
+  "debt-consolidation-calculator": "Savings vs Your Debts",
+  "balance-transfer-calculator": "Savings After the Fee",
+  "car-affordability-calculator": "Car Price That Fits",
+  "lease-vs-buy-calculator": "Total Cost Compared",
+  "car-loan-interest-deduction-calculator": "Your Tax Savings",
+  "student-loan-calculator": "Payment & Payoff Date",
+  "business-loan-calculator": "Payment & Total Cost",
+  "sba-loan-calculator": "7(a) & 504 Loan Payments",
+  "loan-comparison-calculator": "Compare Two Loans",
+  "compound-interest-calculator": "Growth by Year",
+  "simple-interest-calculator": "Interest & Formula",
+  "interest-calculator": "Interest Earned or Owed",
+  "balloon-payment-calculator": "Payment & Final Balloon",
+  "life-insurance-calculator": "How Much Coverage You Need",
+};
+
 export const Route = createFileRoute("/calculators/$slug")({
   loader: ({ params }) => {
     const loaderData = loadData(params);
@@ -102,9 +142,9 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
 
   const calc = calculatorBySlug(params.slug);
   const reviewer = authorBySlug(calculatorReviewerSlug(calc?.category ?? ""))!;
+  const hook = TITLE_HOOKS[params.slug];
   const title = fitTitle(
-    `${loaderData.name} — Free & Expert Reviewed | LoanWise365`,
-    `Free ${loaderData.name} — Expert Reviewed`,
+    ...(hook ? [`${loaderData.name}: ${hook} | LoanWise365`, `${loaderData.name}: ${hook}`] : []),
     `Free ${loaderData.name} | LoanWise365`,
     `${loaderData.name} | LoanWise365`,
     loaderData.name,
@@ -203,11 +243,11 @@ function Page() {
         <p className="mt-3 max-w-3xl text-lg text-muted-foreground">{calc.tagline}</p>
         <p className="mt-4 max-w-3xl text-foreground">{calc.description}</p>
         <p className="mt-3 text-sm text-muted-foreground">
-          Reviewed by{" "}
-          <Link to="/authors/$slug" params={{ slug: reviewer.slug }} className="text-accent-foreground hover:underline">
+          By the{" "}
+          <Link to="/methodology/" className="text-accent-foreground hover:underline">
             {reviewer.name}
-          </Link>
-          , {reviewer.role} · Updated {calc.updated}
+          </Link>{" "}
+          · Formula and sources published · Updated {calc.updated}
         </p>
 
         <nav aria-label="Table of contents" className="mt-8 rounded-xl border border-border p-5">

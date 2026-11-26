@@ -6,6 +6,7 @@ import {
   type CategoryId,
   categoryById,
 } from "@/data/calculators";
+import { CATEGORY_RESOURCES } from "@/data/nav-menu";
 
 export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }) {
   const category = categoryById(categoryId)!;
@@ -49,6 +50,29 @@ export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }
           ))}
         </div>
       </section>
+
+      {CATEGORY_RESOURCES[categoryId].length > 0 ? (
+        <section className="mt-14" aria-labelledby="resources-h">
+          <h2 id="resources-h" className="font-display text-2xl">
+            Keep exploring {category.name.toLowerCase()}
+          </h2>
+          <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
+            Ready-made payment tables, plain-English guides and definitions for the same topic.
+          </p>
+          <ul className="mt-5 grid gap-2 sm:grid-cols-2">
+            {CATEGORY_RESOURCES[categoryId].map((r) => (
+              <li key={r.href}>
+                <a
+                  href={r.href}
+                  className="block rounded-lg border border-border px-4 py-3 text-sm hover:bg-accent"
+                >
+                  {r.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       {category.faqs.length > 0 ? (
         <section className="mt-14">
