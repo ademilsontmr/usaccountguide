@@ -156,14 +156,9 @@ export function websiteSchema(description: string) {
     url: absoluteUrl("/"),
     description,
     publisher: organizationRef,
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${absoluteUrl("/glossary")}?q={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
+    // No SearchAction: Google retired the sitelinks search box, and the
+    // template URL (/glossary/?q={search_term_string}) was being crawled
+    // as a page.
   };
 }
 
