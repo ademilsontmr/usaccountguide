@@ -22,67 +22,76 @@ import {
 
 export const Route = createFileRoute("/authors/$slug")({
   loader: ({ params }) => {
-    const author = authorBySlug(params.slug);
-    if (!author) throw notFound();
-    return { name: author.name, role: author.role, bio: author.bio };
+    const loaderData = loadData(params);
+    return { ...loaderData, head: buildHead(loaderData, params) };
   },
-  head: ({ loaderData, params }) => {
-    if (!loaderData) return NOT_FOUND_SEO;
-    const path = `/authors/${params.slug}`;
-    const author = authorBySlug(params.slug)!;
-    const written = guidesByAuthor(params.slug);
-    const reviewed = guidesReviewedBy(params.slug);
-    const title = fitTitle(
-      `${loaderData.name} — ${loaderData.role} | LoanWise365`,
-      `${loaderData.name}, ${loaderData.role}`,
-      `${loaderData.name} | LoanWise365`,
-    );
-    const lastActivity = [...written, ...reviewed].map((g) => g.updated).sort().at(-1);
-
-    return {
-      ...pageSeo({
-        title,
-        description: loaderData.bio,
-        path,
-        keywords: [author.name, author.role, ...author.expertise, "loanwise365 expert"],
-      }),
-      scripts: [
-        jsonLdScript([
-          {
-            "@context": "https://schema.org",
-            "@type": "ProfilePage",
-            url: absoluteUrl(path),
-            name: title,
-            ...(lastActivity ? { dateModified: lastActivity } : {}),
-            mainEntity: authorPersonSchema(author),
-          },
-          ...(written.length
-            ? [
-                {
-                  "@context": "https://schema.org",
-                  "@type": "ItemList",
-                  name: `Articles by ${author.name}`,
-                  numberOfItems: written.length,
-                  itemListElement: written.map((g, i) => ({
-                    "@type": "ListItem",
-                    position: i + 1,
-                    url: absoluteUrl(`/guides/${g.slug}`),
-                    name: g.title,
-                  })),
-                },
-              ]
-            : []),
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Our experts", path: "/authors" },
-            { name: author.name, path },
-          ]),
-        ]),
-      ],
-    };
-  },
+  head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: AuthorPage,
 });
+
+function loadData(params: { slug: string }) {
+  const author = authorBySlug(params.slug);
+  if (!author) throw notFound();
+  return { name: author.name, role: author.role, bio: author.bio };
+}
+
+function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: string }) {
+  const path = `/authors/${params.slug}`;
+  const author = authorBySlug(params.slug)!;
+  const written = guidesByAuthor(params.slug);
+  const reviewed = guidesReviewedBy(params.slug);
+  const title = fitTitle(
+    `${loaderData.name} — ${loaderData.role} | LoanWise365`,
+    `${loaderData.name}, ${loaderData.role}`,
+    `${loaderData.name} | LoanWise365`,
+  );
+  const lastActivity = [...written, ...reviewed]
+    .map((g) => g.updated)
+    .sort()
+    .at(-1);
+
+  return {
+    ...pageSeo({
+      title,
+      description: loaderData.bio,
+      path,
+      keywords: [author.name, author.role, ...author.expertise, "loanwise365 expert"],
+    }),
+    scripts: [
+      jsonLdScript([
+        {
+          "@context": "https://schema.org",
+          "@type": "ProfilePage",
+          url: absoluteUrl(path),
+          name: title,
+          ...(lastActivity ? { dateModified: lastActivity } : {}),
+          mainEntity: authorPersonSchema(author),
+        },
+        ...(written.length
+          ? [
+              {
+                "@context": "https://schema.org",
+                "@type": "ItemList",
+                name: `Articles by ${author.name}`,
+                numberOfItems: written.length,
+                itemListElement: written.map((g, i) => ({
+                  "@type": "ListItem",
+                  position: i + 1,
+                  url: absoluteUrl(`/guides/${g.slug}`),
+                  name: g.title,
+                })),
+              },
+            ]
+          : []),
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Our experts", path: "/authors" },
+          { name: author.name, path },
+        ]),
+      ]),
+    ],
+  };
+}
 
 function GuideList({ items }: { items: ReturnType<typeof guidesByAuthor> }) {
   return (

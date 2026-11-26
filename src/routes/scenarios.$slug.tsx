@@ -22,63 +22,66 @@ import { calculatorBySlug } from "@/data/calculators";
 
 export const Route = createFileRoute("/scenarios/$slug")({
   loader: ({ params }) => {
-    const s = scenarioBySlug(params.slug);
-    if (!s) throw notFound();
-    const result = computeScenario(params.slug);
-    if (!result) throw notFound();
-    return {
-      title: s.title,
-      description: s.description,
-      h1: s.h1,
-      calculatorSlug: s.calculatorSlug,
-      primaryMetric: result.output.metrics.find((m) => m.emphasis)?.value ?? result.output.metrics[0]?.value,
-    };
+    const loaderData = loadData(params);
+    return { ...loaderData, head: buildHead(loaderData, params) };
   },
-  head: ({ loaderData, params }) => {
-    if (!loaderData) return NOT_FOUND_SEO;
-    const path = `/scenarios/${params.slug}`;
-    const scenario = scenarioBySlug(params.slug)!;
-    const reviewer = authorBySlug(
-      calculatorReviewerSlug(calculatorBySlug(loaderData.calculatorSlug)?.category ?? ""),
-    )!;
-
-    return {
-      ...pageSeo({
-        title: fitTitle(`${loaderData.title} | LoanWise365`, loaderData.title),
-        description: loaderData.description,
-        path,
-        keywords: scenario.keywords,
-        ogType: "article",
-      }),
-      scripts: [
-        jsonLdScript([
-          {
-            "@context": "https://schema.org",
-            "@type": "WebApplication",
-            name: loaderData.h1,
-            description: loaderData.description,
-            url: absoluteUrl(path),
-            applicationCategory: "FinanceApplication",
-            offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-            publisher: organizationRef,
-            author: authorPersonSchema(reviewer),
-          },
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Scenarios", path: "/scenarios" },
-            { name: loaderData.h1, path },
-          ]),
-          ...(scenario.faqs.length
-            ? [
-                faqPageSchema(scenario.faqs),
-              ]
-            : []),
-        ]),
-      ],
-    };
-  },
+  head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: ScenarioPage,
 });
+
+function loadData(params: { slug: string }) {
+  const s = scenarioBySlug(params.slug);
+  if (!s) throw notFound();
+  const result = computeScenario(params.slug);
+  if (!result) throw notFound();
+  return {
+    title: s.title,
+    description: s.description,
+    h1: s.h1,
+    calculatorSlug: s.calculatorSlug,
+    primaryMetric:
+      result.output.metrics.find((m) => m.emphasis)?.value ?? result.output.metrics[0]?.value,
+  };
+}
+
+function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: string }) {
+  const path = `/scenarios/${params.slug}`;
+  const scenario = scenarioBySlug(params.slug)!;
+  const reviewer = authorBySlug(
+    calculatorReviewerSlug(calculatorBySlug(loaderData.calculatorSlug)?.category ?? ""),
+  )!;
+
+  return {
+    ...pageSeo({
+      title: fitTitle(`${loaderData.title} | LoanWise365`, loaderData.title),
+      description: loaderData.description,
+      path,
+      keywords: scenario.keywords,
+      ogType: "article",
+    }),
+    scripts: [
+      jsonLdScript([
+        {
+          "@context": "https://schema.org",
+          "@type": "WebApplication",
+          name: loaderData.h1,
+          description: loaderData.description,
+          url: absoluteUrl(path),
+          applicationCategory: "FinanceApplication",
+          offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+          publisher: organizationRef,
+          author: authorPersonSchema(reviewer),
+        },
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Scenarios", path: "/scenarios" },
+          { name: loaderData.h1, path },
+        ]),
+        ...(scenario.faqs.length ? [faqPageSchema(scenario.faqs)] : []),
+      ]),
+    ],
+  };
+}
 
 function ScenarioPage() {
   const { slug } = Route.useParams();

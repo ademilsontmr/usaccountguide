@@ -22,29 +22,32 @@ const KEYWORDS = [
 ];
 
 export const Route = createFileRoute("/about")({
-  head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/about", keywords: KEYWORDS }),
-    scripts: [
-      jsonLdScript([
-        {
-          "@context": "https://schema.org",
-          "@type": "AboutPage",
-          "@id": absoluteUrl("/about"),
-          url: absoluteUrl("/about"),
-          name: TITLE,
-          description: DESC,
-          publisher: organizationRef,
-          about: organizationRef,
-          mainEntity: organizationRef,
-        },
-        organizationSchema,
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "About", path: "/about" },
+  loader: () => ({
+    head: {
+      ...pageSeo({ title: TITLE, description: DESC, path: "/about", keywords: KEYWORDS }),
+      scripts: [
+        jsonLdScript([
+          {
+            "@context": "https://schema.org",
+            "@type": "AboutPage",
+            "@id": absoluteUrl("/about"),
+            url: absoluteUrl("/about"),
+            name: TITLE,
+            description: DESC,
+            publisher: organizationRef,
+            about: organizationRef,
+            mainEntity: organizationRef,
+          },
+          organizationSchema,
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "About", path: "/about" },
+          ]),
         ]),
-      ]),
-    ],
+      ],
+    },
   }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: AboutPage,
 });
 

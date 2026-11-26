@@ -5,13 +5,11 @@ import { NOT_FOUND_SEO } from "@/lib/seo";
 
 export const Route = createFileRoute("/payments/$slug")({
   loader: ({ params }) => {
-    if (!paymentPageBySlug(params.slug)) throw notFound();
-    return { slug: params.slug };
+    const page = paymentPageBySlug(params.slug);
+    if (!page) throw notFound();
+    return { slug: params.slug, head: paymentHead(buildPaymentPage(page)) };
   },
-  head: ({ loaderData }) => {
-    const page = loaderData ? paymentPageBySlug(loaderData.slug) : undefined;
-    return page ? paymentHead(buildPaymentPage(page)) : NOT_FOUND_SEO;
-  },
+  head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: PaymentRoute,
 });
 

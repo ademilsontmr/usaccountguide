@@ -71,63 +71,69 @@ function stateFaqs(s: StateTaxData) {
 
 export const Route = createFileRoute("/calculators/mortgage-calculator/$state")({
   loader: ({ params }) => {
-    const s = stateBySlug(params.state);
-    if (!s) throw notFound();
-    return { name: s.name, rate: s.rate };
+    const loaderData = loadData(params);
+    return { ...loaderData, head: buildHead(loaderData, params) };
   },
-  head: ({ loaderData, params }) => {
-    if (!loaderData) return NOT_FOUND_SEO;
-    const s = stateBySlug(params.state)!;
-    const path = `/calculators/mortgage-calculator/${s.slug}`;
-    const ex = example(s);
-    const reviewer = authorBySlug(calculatorReviewerSlug("mortgage"))!;
-    const title = fitTitle(
-      `${s.name} Mortgage Calculator with Property Taxes | LoanWise365`,
-      `${s.name} Mortgage Calculator with Property Taxes`,
-      `${s.name} Mortgage Calculator | LoanWise365`,
-      `${s.name} Mortgage Calculator`,
-    );
-    const description = `${s.name} mortgage calculator with the ${pct(s.rate)} state property tax rate built in: about ${currency(ex.monthlyTax)}/mo of tax on a $350,000 home.`;
-    return {
-      ...pageSeo({
-        title,
-        description,
-        path,
-        keywords: [
-          `${s.name} mortgage calculator`,
-          `mortgage calculator ${s.name}`,
-          `${s.abbr} mortgage calculator`,
-          `${s.name} property tax rate`,
-          `${s.name} property tax calculator`,
-        ],
-      }),
-      scripts: [
-        jsonLdScript([
-          {
-            "@context": "https://schema.org",
-            "@type": "WebPage",
-            "@id": absoluteUrl(path),
-            url: absoluteUrl(path),
-            name: title,
-            description,
-            dateModified: STATE_TAX_SOURCE.updated,
-            reviewedBy: authorPersonSchema(reviewer),
-            publisher: organizationRef,
-            about: { "@type": "State", name: s.name },
-          },
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Calculators", path: "/calculators" },
-            { name: "Mortgage Calculator", path: "/calculators/mortgage-calculator" },
-            { name: s.name, path },
-          ]),
-          faqPageSchema(stateFaqs(s)),
-        ]),
-      ],
-    };
-  },
+  head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: StateMortgagePage,
 });
+
+function loadData(params: { state: string }) {
+  const s = stateBySlug(params.state);
+  if (!s) throw notFound();
+  return { name: s.name, rate: s.rate };
+}
+
+function buildHead(loaderData: ReturnType<typeof loadData>, params: { state: string }) {
+  const s = stateBySlug(params.state)!;
+  const path = `/calculators/mortgage-calculator/${s.slug}`;
+  const ex = example(s);
+  const reviewer = authorBySlug(calculatorReviewerSlug("mortgage"))!;
+  const title = fitTitle(
+    `${s.name} Mortgage Calculator with Property Taxes | LoanWise365`,
+    `${s.name} Mortgage Calculator with Property Taxes`,
+    `${s.name} Mortgage Calculator | LoanWise365`,
+    `${s.name} Mortgage Calculator`,
+  );
+  const description = `${s.name} mortgage calculator with the ${pct(s.rate)} state property tax rate built in: about ${currency(ex.monthlyTax)}/mo of tax on a $350,000 home.`;
+  return {
+    ...pageSeo({
+      title,
+      description,
+      path,
+      keywords: [
+        `${s.name} mortgage calculator`,
+        `mortgage calculator ${s.name}`,
+        `${s.abbr} mortgage calculator`,
+        `${s.name} property tax rate`,
+        `${s.name} property tax calculator`,
+      ],
+    }),
+    scripts: [
+      jsonLdScript([
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": absoluteUrl(path),
+          url: absoluteUrl(path),
+          name: title,
+          description,
+          dateModified: STATE_TAX_SOURCE.updated,
+          reviewedBy: authorPersonSchema(reviewer),
+          publisher: organizationRef,
+          about: { "@type": "State", name: s.name },
+        },
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Calculators", path: "/calculators" },
+          { name: "Mortgage Calculator", path: "/calculators/mortgage-calculator" },
+          { name: s.name, path },
+        ]),
+        faqPageSchema(stateFaqs(s)),
+      ]),
+    ],
+  };
+}
 
 function RuleCard({ title, fact }: { title: string; fact: SourcedFact }) {
   return (

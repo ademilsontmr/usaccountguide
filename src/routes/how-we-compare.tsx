@@ -8,17 +8,25 @@ const DESC =
   "Our methodology for comparing bank accounts and credit cards: the data we collect, how we choose picks, how often we check terms and how we stay independent.";
 
 export const Route = createFileRoute("/how-we-compare")({
-  head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/how-we-compare", keywords: ["methodology", "how we rate banks", "credit card comparison methodology"] }),
-    scripts: [
-      jsonLdScript(
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "How we compare", path: "/how-we-compare" },
-        ]),
-      ),
-    ],
+  loader: () => ({
+    head: {
+      ...pageSeo({
+        title: TITLE,
+        description: DESC,
+        path: "/how-we-compare",
+        keywords: ["methodology", "how we rate banks", "credit card comparison methodology"],
+      }),
+      scripts: [
+        jsonLdScript(
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "How we compare", path: "/how-we-compare" },
+          ]),
+        ),
+      ],
+    },
   }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: HowWeCompare,
 });
 

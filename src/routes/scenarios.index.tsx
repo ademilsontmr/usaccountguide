@@ -14,36 +14,39 @@ const DESC =
   "Pre-calculated loan, mortgage, auto and debt payoff scenarios for common US amounts and rates, with monthly payments, total interest and full calculators.";
 
 export const Route = createFileRoute("/scenarios/")({
-  head: () => ({
-    ...pageSeo({
-      title: TITLE,
-      description: DESC,
-      path: "/scenarios",
-      keywords: [
-        "loan payment examples",
-        "mortgage payment calculator",
-        "personal loan payment",
-        "debt payoff timeline",
-        "home affordability by income",
+  loader: () => ({
+    head: {
+      ...pageSeo({
+        title: TITLE,
+        description: DESC,
+        path: "/scenarios",
+        keywords: [
+          "loan payment examples",
+          "mortgage payment calculator",
+          "personal loan payment",
+          "debt payoff timeline",
+          "home affordability by income",
+        ],
+      }),
+      scripts: [
+        jsonLdScript([
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            name: "Loan Payment Scenarios",
+            description: DESC,
+            url: absoluteUrl("/scenarios"),
+            numberOfItems: scenarios.length,
+          },
+          itemListSchema(
+            "Loan Payment Scenarios",
+            scenarios.map((s) => ({ name: s.title, path: `/scenarios/${s.slug}` })),
+          ),
+        ]),
       ],
-    }),
-    scripts: [
-      jsonLdScript([
-        {
-          "@context": "https://schema.org",
-          "@type": "CollectionPage",
-          name: "Loan Payment Scenarios",
-          description: DESC,
-          url: absoluteUrl("/scenarios"),
-          numberOfItems: scenarios.length,
-        },
-        itemListSchema(
-          "Loan Payment Scenarios",
-          scenarios.map((s) => ({ name: s.title, path: `/scenarios/${s.slug}` })),
-        ),
-      ]),
-    ],
+    },
   }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: ScenariosIndex,
 });
 

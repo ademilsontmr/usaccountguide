@@ -23,30 +23,33 @@ const glossarySearchSchema = z.object({
 
 export const Route = createFileRoute("/glossary/")({
   validateSearch: glossarySearchSchema,
-  head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/glossary", keywords: KEYWORDS }),
-    scripts: [
-      jsonLdScript([
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Glossary", path: "/glossary" },
+  loader: () => ({
+    head: {
+      ...pageSeo({ title: TITLE, description: DESC, path: "/glossary", keywords: KEYWORDS }),
+      scripts: [
+        jsonLdScript([
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Glossary", path: "/glossary" },
+          ]),
+          {
+            "@context": "https://schema.org",
+            "@type": "DefinedTermSet",
+            name: "LoanWise365 Financial Glossary",
+            description: DESC,
+            url: absoluteUrl("/glossary"),
+            hasDefinedTerm: glossary.map((g) => ({
+              "@type": "DefinedTerm",
+              name: g.term,
+              description: g.definition,
+              url: absoluteUrl(`/glossary/${g.slug}`),
+            })),
+          },
         ]),
-        {
-          "@context": "https://schema.org",
-          "@type": "DefinedTermSet",
-          name: "LoanWise365 Financial Glossary",
-          description: DESC,
-          url: absoluteUrl("/glossary"),
-          hasDefinedTerm: glossary.map((g) => ({
-            "@type": "DefinedTerm",
-            name: g.term,
-            description: g.definition,
-            url: absoluteUrl(`/glossary/${g.slug}`),
-          })),
-        },
-      ]),
-    ],
+      ],
+    },
   }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: GlossaryIndex,
 });
 

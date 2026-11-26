@@ -9,6 +9,15 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 export default defineConfig({
   tanstackStart: {
     server: { entry: "server" },
+    // Route `head` functions always ship in the main client bundle; loaders do
+    // not when split. Routes therefore build their head inside `loader` and
+    // `head` only reads loaderData, so page data (product catalog, glossary,
+    // guides…) stays in per-route chunks instead of loading on every page.
+    router: {
+      codeSplittingOptions: {
+        defaultBehavior: [["loader"], ["component"], ["errorComponent"], ["notFoundComponent"]],
+      },
+    },
     // TanStack prerender targets dist/server — incompatible with Nitro cloudflare-module.
     // Post-build prerender: scripts/prerender-static.mjs writes HTML to .output/public.
     spa: { enabled: false },

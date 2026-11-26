@@ -3,6 +3,8 @@
  * comparison data) so product data is not pulled into every page's bundle.
  * Every href must exist as a prerendered page — the build audit checks links.
  */
+import type { CategoryId } from "@/data/calculators";
+
 export interface NavItem {
   to: string;
   label: string;
@@ -65,4 +67,20 @@ export const NAV: NavItem[] = [
   { to: "/guides", label: "Guides" },
   { to: "/glossary", label: "Glossary" },
   { to: "/about", label: "About" },
+];
+
+/**
+ * Footer links to the calculator category hubs. Mirrors the `id`/`name` of
+ * `categories` in data/calculators.ts, kept here so the site shell (rendered
+ * on every page) does not pull all calculator content into the main bundle.
+ */
+export const CALCULATOR_CATEGORY_LINKS: { id: CategoryId; name: string }[] = [
+  { id: "loans", name: "Loans" },
+  { id: "mortgage", name: "Mortgage & Home" },
+  { id: "auto", name: "Auto" },
+  { id: "student", name: "Student" },
+  { id: "business", name: "Business" },
+  { id: "debt", name: "Debt Payoff" },
+  { id: "interest", name: "Interest & Rates" },
+  { id: "insurance", name: "Insurance & Protection" },
 ];

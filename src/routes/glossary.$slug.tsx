@@ -22,71 +22,77 @@ import {
 
 export const Route = createFileRoute("/glossary/$slug")({
   loader: ({ params }) => {
-    const g = glossaryBySlug(params.slug);
-    if (!g) throw notFound();
-    return { term: g.term, definition: g.definition, updated: g.updated };
+    const loaderData = loadData(params);
+    return { ...loaderData, head: buildHead(loaderData, params) };
   },
-  head: ({ loaderData, params }) => {
-    if (!loaderData) return NOT_FOUND_SEO;
-    const title = fitTitle(
-      `${loaderData.term} — Definition, Examples & FAQs | LoanWise365`,
-      `${loaderData.term} — Definition & Examples | LoanWise365`,
-      `${loaderData.term}: Definition, Examples & FAQs`,
-      `${loaderData.term} — Definition | LoanWise365`,
-      `${loaderData.term}: Definition & Examples`,
-      `${loaderData.term} Definition`,
-    );
-    const path = `/glossary/${params.slug}`;
-    const term = glossaryBySlug(params.slug)!;
-    const schemas: Record<string, unknown>[] = [
-      {
-        "@context": "https://schema.org",
-        "@type": "DefinedTerm",
-        name: loaderData.term,
-        description: loaderData.definition,
-        url: absoluteUrl(path),
-        inDefinedTermSet: {
-          "@type": "DefinedTermSet",
-          name: "LoanWise365 Financial Glossary",
-          url: absoluteUrl("/glossary"),
-        },
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "@id": absoluteUrl(path),
-        url: absoluteUrl(path),
-        name: loaderData.term,
-        dateModified: loaderData.updated,
-        lastReviewed: loaderData.updated,
-        reviewedBy: authorPersonSchema(glossaryReviewer(term.category)),
-        publisher: organizationRef,
-        mainEntity: { "@type": "DefinedTerm", name: loaderData.term, url: absoluteUrl(path) },
-      },
-      breadcrumbSchema([
-        { name: "Home", path: "/" },
-        { name: "Glossary", path: "/glossary" },
-        { name: loaderData.term, path },
-      ]),
-    ];
-
-    if (term.faqs.length) {
-      schemas.push(faqPageSchema(term.faqs));
-    }
-
-    return {
-      ...pageSeo({
-        title,
-        description: loaderData.definition,
-        path,
-        keywords: term.keywords,
-        ogType: "article",
-      }),
-      scripts: [jsonLdScript(schemas)],
-    };
-  },
+  head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: TermPage,
 });
+
+function loadData(params: { slug: string }) {
+  const g = glossaryBySlug(params.slug);
+  if (!g) throw notFound();
+  return { term: g.term, definition: g.definition, updated: g.updated };
+}
+
+function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: string }) {
+  const title = fitTitle(
+    `${loaderData.term} — Definition, Examples & FAQs | LoanWise365`,
+    `${loaderData.term} — Definition & Examples | LoanWise365`,
+    `${loaderData.term}: Definition, Examples & FAQs`,
+    `${loaderData.term} — Definition | LoanWise365`,
+    `${loaderData.term}: Definition & Examples`,
+    `${loaderData.term} Definition`,
+  );
+  const path = `/glossary/${params.slug}`;
+  const term = glossaryBySlug(params.slug)!;
+  const schemas: Record<string, unknown>[] = [
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTerm",
+      name: loaderData.term,
+      description: loaderData.definition,
+      url: absoluteUrl(path),
+      inDefinedTermSet: {
+        "@type": "DefinedTermSet",
+        name: "LoanWise365 Financial Glossary",
+        url: absoluteUrl("/glossary"),
+      },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": absoluteUrl(path),
+      url: absoluteUrl(path),
+      name: loaderData.term,
+      dateModified: loaderData.updated,
+      lastReviewed: loaderData.updated,
+      reviewedBy: authorPersonSchema(glossaryReviewer(term.category)),
+      publisher: organizationRef,
+      mainEntity: { "@type": "DefinedTerm", name: loaderData.term, url: absoluteUrl(path) },
+    },
+    breadcrumbSchema([
+      { name: "Home", path: "/" },
+      { name: "Glossary", path: "/glossary" },
+      { name: loaderData.term, path },
+    ]),
+  ];
+
+  if (term.faqs.length) {
+    schemas.push(faqPageSchema(term.faqs));
+  }
+
+  return {
+    ...pageSeo({
+      title,
+      description: loaderData.definition,
+      path,
+      keywords: term.keywords,
+      ogType: "article",
+    }),
+    scripts: [jsonLdScript(schemas)],
+  };
+}
 
 function TermPage() {
   const { slug } = Route.useParams();

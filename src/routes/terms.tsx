@@ -9,17 +9,20 @@ const DESC =
 const KEYWORDS = ["terms of use", "loanwise365 terms", "website terms", "financial disclaimer terms"];
 
 export const Route = createFileRoute("/terms")({
-  head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/terms", keywords: KEYWORDS }),
-    scripts: [
-      jsonLdScript(
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Terms of Use", path: "/terms" },
-        ]),
-      ),
-    ],
+  loader: () => ({
+    head: {
+      ...pageSeo({ title: TITLE, description: DESC, path: "/terms", keywords: KEYWORDS }),
+      scripts: [
+        jsonLdScript(
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Terms of Use", path: "/terms" },
+          ]),
+        ),
+      ],
+    },
   }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: TermsPage,
 });
 

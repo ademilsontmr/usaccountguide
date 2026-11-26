@@ -9,17 +9,20 @@ const DESC =
 const KEYWORDS = ["financial disclaimer", "not financial advice", "loanwise365 disclaimer", "calculator disclaimer"];
 
 export const Route = createFileRoute("/disclaimer")({
-  head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/disclaimer", keywords: KEYWORDS }),
-    scripts: [
-      jsonLdScript(
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Disclaimer", path: "/disclaimer" },
-        ]),
-      ),
-    ],
+  loader: () => ({
+    head: {
+      ...pageSeo({ title: TITLE, description: DESC, path: "/disclaimer", keywords: KEYWORDS }),
+      scripts: [
+        jsonLdScript(
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Disclaimer", path: "/disclaimer" },
+          ]),
+        ),
+      ],
+    },
   }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: DisclaimerPage,
 });
 

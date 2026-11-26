@@ -5,6 +5,7 @@ import { pageBy } from "@/data/comparisons";
 const page = pageBy("best-credit-cards", "")!;
 
 export const Route = createFileRoute("/best-credit-cards/")({
-  head: () => comparisonHead(page),
+  loader: () => ({ head: comparisonHead(page) }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: () => <ComparisonPageView page={page} />,
 });

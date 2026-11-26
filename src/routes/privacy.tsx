@@ -9,17 +9,20 @@ const DESC =
 const KEYWORDS = ["privacy policy", "loanwise365 privacy", "data protection", "calculator privacy"];
 
 export const Route = createFileRoute("/privacy")({
-  head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/privacy", keywords: KEYWORDS }),
-    scripts: [
-      jsonLdScript(
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Privacy Policy", path: "/privacy" },
-        ]),
-      ),
-    ],
+  loader: () => ({
+    head: {
+      ...pageSeo({ title: TITLE, description: DESC, path: "/privacy", keywords: KEYWORDS }),
+      scripts: [
+        jsonLdScript(
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Privacy Policy", path: "/privacy" },
+          ]),
+        ),
+      ],
+    },
   }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: PrivacyPage,
 });
 

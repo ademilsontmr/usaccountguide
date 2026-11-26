@@ -16,34 +16,37 @@ const KEYWORDS = [
 ];
 
 export const Route = createFileRoute("/authors/")({
-  head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/authors", keywords: KEYWORDS }),
-    scripts: [
-      jsonLdScript([
-        {
-          "@context": "https://schema.org",
-          "@type": "CollectionPage",
-          name: TITLE,
-          description: DESC,
-          url: absoluteUrl("/authors"),
-          publisher: organizationRef,
-          mainEntity: {
-            "@type": "ItemList",
-            numberOfItems: authors.length,
-            itemListElement: authors.map((a, i) => ({
-              "@type": "ListItem",
-              position: i + 1,
-              item: authorPersonSchema(a),
-            })),
+  loader: () => ({
+    head: {
+      ...pageSeo({ title: TITLE, description: DESC, path: "/authors", keywords: KEYWORDS }),
+      scripts: [
+        jsonLdScript([
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            name: TITLE,
+            description: DESC,
+            url: absoluteUrl("/authors"),
+            publisher: organizationRef,
+            mainEntity: {
+              "@type": "ItemList",
+              numberOfItems: authors.length,
+              itemListElement: authors.map((a, i) => ({
+                "@type": "ListItem",
+                position: i + 1,
+                item: authorPersonSchema(a),
+              })),
+            },
           },
-        },
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Our experts", path: "/authors" },
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Our experts", path: "/authors" },
+          ]),
         ]),
-      ]),
-    ],
+      ],
+    },
   }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: AuthorsIndex,
 });
 

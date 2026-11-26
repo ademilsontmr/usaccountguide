@@ -24,12 +24,13 @@ const KEYWORDS = [
 ];
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/", keywords: KEYWORDS }),
-    scripts: [
-      jsonLdScript([websiteSchema(DESC), organizationSchema]),
-    ],
+  loader: () => ({
+    head: {
+      ...pageSeo({ title: TITLE, description: DESC, path: "/", keywords: KEYWORDS }),
+      scripts: [jsonLdScript([websiteSchema(DESC), organizationSchema])],
+    },
   }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: Index,
 });
 

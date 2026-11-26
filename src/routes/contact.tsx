@@ -15,18 +15,21 @@ const KEYWORDS = [
 ];
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/contact", keywords: KEYWORDS }),
-    scripts: [
-      jsonLdScript([
-        organizationSchema,
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Contact", path: "/contact" },
+  loader: () => ({
+    head: {
+      ...pageSeo({ title: TITLE, description: DESC, path: "/contact", keywords: KEYWORDS }),
+      scripts: [
+        jsonLdScript([
+          organizationSchema,
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Contact", path: "/contact" },
+          ]),
         ]),
-      ]),
-    ],
+      ],
+    },
   }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: ContactPage,
 });
 

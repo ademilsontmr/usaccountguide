@@ -37,107 +37,113 @@ const PAYMENT_KIND_BY_CALCULATOR: Record<string, PaymentKind | undefined> = {
 
 export const Route = createFileRoute("/calculators/$slug")({
   loader: ({ params }) => {
-    if (isCategoryId(params.slug)) {
-      const category = categoryById(params.slug)!;
-      return {
-        kind: "category" as const,
-        name: category.name,
-        title: category.title,
-        description: category.description,
-      };
-    }
-
-    const calc = calculatorBySlug(params.slug);
-    if (!calc) throw notFound();
-    return {
-      kind: "calculator" as const,
-      name: calc.name,
-      description: calc.description,
-    };
+    const loaderData = loadData(params);
+    return { ...loaderData, head: buildHead(loaderData, params) };
   },
-  head: ({ loaderData, params }) => {
-    if (!loaderData) return NOT_FOUND_SEO;
-    const path = `/calculators/${params.slug}`;
+  head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
+  component: Page,
+});
 
-    if (loaderData.kind === "category") {
-      const category = categoryById(params.slug)!;
-      const schemas: Record<string, unknown>[] = [
-        {
-          "@context": "https://schema.org",
-          "@type": "CollectionPage",
-          name: category.title,
-          description: category.description,
-          url: absoluteUrl(path),
-          publisher: organizationRef,
-        },
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Calculators", path: "/calculators" },
-          { name: category.name, path },
-        ]),
-      ];
+function loadData(params: { slug: string }) {
+  if (isCategoryId(params.slug)) {
+    const category = categoryById(params.slug)!;
+    return {
+      kind: "category" as const,
+      name: category.name,
+      title: category.title,
+      description: category.description,
+    };
+  }
 
-      if (category.faqs.length) {
-        schemas.push(faqPageSchema(category.faqs));
-      }
+  const calc = calculatorBySlug(params.slug);
+  if (!calc) throw notFound();
+  return {
+    kind: "calculator" as const,
+    name: calc.name,
+    description: calc.description,
+  };
+}
 
-      return {
-        ...pageSeo({
-          title: fitTitle(`${category.title} | LoanWise365`, category.title),
-          description: category.description,
-          path,
-          keywords: category.keywords,
-        }),
-        scripts: [jsonLdScript(schemas)],
-      };
-    }
+function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: string }) {
+  const path = `/calculators/${params.slug}`;
 
-    const calc = calculatorBySlug(params.slug);
-    const reviewer = authorBySlug(calculatorReviewerSlug(calc?.category ?? ""))!;
-    const title = fitTitle(
-      `${loaderData.name} — Free & Expert Reviewed | LoanWise365`,
-      `Free ${loaderData.name} — Expert Reviewed`,
-      `Free ${loaderData.name} | LoanWise365`,
-      `${loaderData.name} | LoanWise365`,
-      loaderData.name,
-    );
+  if (loaderData.kind === "category") {
+    const category = categoryById(params.slug)!;
     const schemas: Record<string, unknown>[] = [
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        name: loaderData.name,
+        "@type": "CollectionPage",
+        name: category.title,
+        description: category.description,
         url: absoluteUrl(path),
-        applicationCategory: "FinanceApplication",
-        operatingSystem: "Web",
-        offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-        description: loaderData.description,
         publisher: organizationRef,
-        author: authorPersonSchema(reviewer),
       },
       breadcrumbSchema([
         { name: "Home", path: "/" },
         { name: "Calculators", path: "/calculators" },
-        { name: loaderData.name, path },
+        { name: category.name, path },
       ]),
     ];
 
-    if (calc?.faqs?.length) {
-      schemas.push(faqPageSchema(calc.faqs));
+    if (category.faqs.length) {
+      schemas.push(faqPageSchema(category.faqs));
     }
 
     return {
       ...pageSeo({
-        title,
-        description: loaderData.description,
+        title: fitTitle(`${category.title} | LoanWise365`, category.title),
+        description: category.description,
         path,
-        keywords: calc.keywords,
-        ogImage: pageOgImage(path),
+        keywords: category.keywords,
       }),
       scripts: [jsonLdScript(schemas)],
     };
-  },
-  component: Page,
-});
+  }
+
+  const calc = calculatorBySlug(params.slug);
+  const reviewer = authorBySlug(calculatorReviewerSlug(calc?.category ?? ""))!;
+  const title = fitTitle(
+    `${loaderData.name} — Free & Expert Reviewed | LoanWise365`,
+    `Free ${loaderData.name} — Expert Reviewed`,
+    `Free ${loaderData.name} | LoanWise365`,
+    `${loaderData.name} | LoanWise365`,
+    loaderData.name,
+  );
+  const schemas: Record<string, unknown>[] = [
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      name: loaderData.name,
+      url: absoluteUrl(path),
+      applicationCategory: "FinanceApplication",
+      operatingSystem: "Web",
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      description: loaderData.description,
+      publisher: organizationRef,
+      author: authorPersonSchema(reviewer),
+    },
+    breadcrumbSchema([
+      { name: "Home", path: "/" },
+      { name: "Calculators", path: "/calculators" },
+      { name: loaderData.name, path },
+    ]),
+  ];
+
+  if (calc?.faqs?.length) {
+    schemas.push(faqPageSchema(calc.faqs));
+  }
+
+  return {
+    ...pageSeo({
+      title,
+      description: loaderData.description,
+      path,
+      keywords: calc.keywords,
+      ogImage: pageOgImage(path),
+    }),
+    scripts: [jsonLdScript(schemas)],
+  };
+}
 
 function Page() {
   const { slug } = Route.useParams();

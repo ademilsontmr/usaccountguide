@@ -5,13 +5,11 @@ import { NOT_FOUND_SEO } from "@/lib/seo";
 
 export const Route = createFileRoute("/best-loans/")({
   loader: () => {
-    if (!pageBy("best-loans", "")) throw notFound();
-    return {};
-  },
-  head: () => {
     const page = pageBy("best-loans", "");
-    return page ? comparisonHead(page) : NOT_FOUND_SEO;
+    if (!page) throw notFound();
+    return { head: comparisonHead(page) };
   },
+  head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: LoansHub,
 });
 

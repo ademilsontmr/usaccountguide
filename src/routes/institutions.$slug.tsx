@@ -5,13 +5,11 @@ import { NOT_FOUND_SEO } from "@/lib/seo";
 
 export const Route = createFileRoute("/institutions/$slug")({
   loader: ({ params }) => {
-    if (!institutionBySlug(params.slug)) throw notFound();
-    return { slug: params.slug };
+    const group = institutionBySlug(params.slug);
+    if (!group) throw notFound();
+    return { slug: params.slug, head: institutionHead(group) };
   },
-  head: ({ loaderData }) => {
-    const group = loaderData ? institutionBySlug(loaderData.slug) : undefined;
-    return group ? institutionHead(group) : NOT_FOUND_SEO;
-  },
+  head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: InstitutionRoute,
 });
 

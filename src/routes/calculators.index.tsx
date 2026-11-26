@@ -17,21 +17,24 @@ const KEYWORDS = [
 ];
 
 export const Route = createFileRoute("/calculators/")({
-  head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/calculators", keywords: KEYWORDS }),
-    scripts: [
-      jsonLdScript([
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Calculators", path: "/calculators" },
+  loader: () => ({
+    head: {
+      ...pageSeo({ title: TITLE, description: DESC, path: "/calculators", keywords: KEYWORDS }),
+      scripts: [
+        jsonLdScript([
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Calculators", path: "/calculators" },
+          ]),
+          itemListSchema(
+            "LoanWise365 Calculators",
+            calculators.map((c) => ({ name: c.name, path: `/calculators/${c.slug}` })),
+          ),
         ]),
-        itemListSchema(
-          "LoanWise365 Calculators",
-          calculators.map((c) => ({ name: c.name, path: `/calculators/${c.slug}` })),
-        ),
-      ]),
-    ],
+      ],
+    },
   }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: Page,
 });
 

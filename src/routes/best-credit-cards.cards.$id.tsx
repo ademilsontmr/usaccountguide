@@ -9,12 +9,9 @@ export const Route = createFileRoute("/best-credit-cards/cards/$id")({
   loader: ({ params }) => {
     const product = pagedProductById(params.id);
     if (!product || isCardProduct(product) !== wantCard) throw notFound();
-    return { id: product.id };
+    return { id: product.id, head: productHead(product) };
   },
-  head: ({ loaderData }) => {
-    const product = loaderData ? pagedProductById(loaderData.id) : undefined;
-    return product ? productHead(product) : NOT_FOUND_SEO;
-  },
+  head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: ProductRoute,
 });
 

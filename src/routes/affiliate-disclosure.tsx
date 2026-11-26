@@ -14,17 +14,25 @@ const KEYWORDS = [
 ];
 
 export const Route = createFileRoute("/affiliate-disclosure")({
-  head: () => ({
-    ...pageSeo({ title: TITLE, description: DESC, path: "/affiliate-disclosure", keywords: KEYWORDS }),
-    scripts: [
-      jsonLdScript(
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Affiliate Disclosure", path: "/affiliate-disclosure" },
-        ]),
-      ),
-    ],
+  loader: () => ({
+    head: {
+      ...pageSeo({
+        title: TITLE,
+        description: DESC,
+        path: "/affiliate-disclosure",
+        keywords: KEYWORDS,
+      }),
+      scripts: [
+        jsonLdScript(
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Affiliate Disclosure", path: "/affiliate-disclosure" },
+          ]),
+        ),
+      ],
+    },
   }),
+  head: ({ loaderData }) => loaderData?.head ?? {},
   component: AffiliatePage,
 });
 

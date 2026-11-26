@@ -22,80 +22,86 @@ import { pageOgImage } from "@/lib/og-image";
 
 export const Route = createFileRoute("/guides/$slug")({
   loader: ({ params }) => {
-    const g = guideBySlug(params.slug);
-    if (!g) throw notFound();
-    return {
-      title: g.title,
-      excerpt: g.excerpt,
-      updated: g.updated,
-      published: g.published,
-      author: g.author,
-      reviewer: g.reviewer,
-    };
+    const loaderData = loadData(params);
+    return { ...loaderData, head: buildHead(loaderData, params) };
   },
-  head: ({ loaderData, params }) => {
-    if (!loaderData) return NOT_FOUND_SEO;
-    const title = fitTitle(`${loaderData.title} | LoanWise365`, loaderData.title);
-    const path = `/guides/${params.slug}`;
-    const guide = guideBySlug(params.slug);
-    const author = authorBySlug(loaderData.author);
-    const reviewer = authorBySlug(loaderData.reviewer);
-    const schemas: Record<string, unknown>[] = [
-      {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        headline: loaderData.title,
-        description: loaderData.excerpt,
-        url: absoluteUrl(path),
-        image: pageOgImage(path),
-        datePublished: loaderData.published,
-        dateModified: loaderData.updated,
-        ...(guide
-          ? {
-              articleSection: guide.category,
-              keywords: guide.keywords.join(", "),
-              wordCount: guidePlainText(guide.sections.flatMap((s) => s.body)).split(/\s+/).length,
-            }
-          : {}),
-        author: author ? authorPersonSchema(author) : undefined,
-        publisher: organizationRef,
-        mainEntityOfPage: absoluteUrl(path),
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "@id": absoluteUrl(path),
-        url: absoluteUrl(path),
-        name: loaderData.title,
-        lastReviewed: loaderData.updated,
-        reviewedBy: reviewer ? authorPersonSchema(reviewer) : undefined,
-        publisher: organizationRef,
-      },
-      breadcrumbSchema([
-        { name: "Home", path: "/" },
-        { name: "Guides", path: "/guides" },
-        { name: loaderData.title, path },
-      ]),
-    ];
-
-    if (guide?.faqs?.length) {
-      schemas.push(faqPageSchema(guide.faqs));
-    }
-
-    return {
-      ...pageSeo({
-        title,
-        description: loaderData.excerpt,
-        path,
-        keywords: guide?.keywords,
-        ogType: "article",
-        ogImage: pageOgImage(path),
-      }),
-      scripts: [jsonLdScript(schemas)],
-    };
-  },
+  head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: GuidePage,
 });
+
+function loadData(params: { slug: string }) {
+  const g = guideBySlug(params.slug);
+  if (!g) throw notFound();
+  return {
+    title: g.title,
+    excerpt: g.excerpt,
+    updated: g.updated,
+    published: g.published,
+    author: g.author,
+    reviewer: g.reviewer,
+  };
+}
+
+function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: string }) {
+  const title = fitTitle(`${loaderData.title} | LoanWise365`, loaderData.title);
+  const path = `/guides/${params.slug}`;
+  const guide = guideBySlug(params.slug);
+  const author = authorBySlug(loaderData.author);
+  const reviewer = authorBySlug(loaderData.reviewer);
+  const schemas: Record<string, unknown>[] = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: loaderData.title,
+      description: loaderData.excerpt,
+      url: absoluteUrl(path),
+      image: pageOgImage(path),
+      datePublished: loaderData.published,
+      dateModified: loaderData.updated,
+      ...(guide
+        ? {
+            articleSection: guide.category,
+            keywords: guide.keywords.join(", "),
+            wordCount: guidePlainText(guide.sections.flatMap((s) => s.body)).split(/\s+/).length,
+          }
+        : {}),
+      author: author ? authorPersonSchema(author) : undefined,
+      publisher: organizationRef,
+      mainEntityOfPage: absoluteUrl(path),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": absoluteUrl(path),
+      url: absoluteUrl(path),
+      name: loaderData.title,
+      lastReviewed: loaderData.updated,
+      reviewedBy: reviewer ? authorPersonSchema(reviewer) : undefined,
+      publisher: organizationRef,
+    },
+    breadcrumbSchema([
+      { name: "Home", path: "/" },
+      { name: "Guides", path: "/guides" },
+      { name: loaderData.title, path },
+    ]),
+  ];
+
+  if (guide?.faqs?.length) {
+    schemas.push(faqPageSchema(guide.faqs));
+  }
+
+  return {
+    ...pageSeo({
+      title,
+      description: loaderData.excerpt,
+      path,
+      keywords: guide?.keywords,
+      ogType: "article",
+      ogImage: pageOgImage(path),
+    }),
+    scripts: [jsonLdScript(schemas)],
+  };
+}
 
 function GuidePage() {
   const { slug } = Route.useParams();

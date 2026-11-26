@@ -3,8 +3,7 @@ import { ChevronDown, Menu, TrendingUp } from "lucide-react";
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { categories } from "@/data/calculators";
-import { NAV } from "@/data/nav-menu";
+import { CALCULATOR_CATEGORY_LINKS, NAV } from "@/data/nav-menu";
 import { site } from "@/data/site";
 
 const nav = NAV;
@@ -112,7 +111,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
               <li><Link to="/calculators" className="hover:text-foreground">All calculators</Link></li>
             </ul>
             <ul className="mt-4 grid gap-2 text-sm text-muted-foreground">
-              {categories.map((c) => (
+              {CALCULATOR_CATEGORY_LINKS.map((c) => (
                 <li key={c.id}>
                   <Link to="/calculators/$slug" params={{ slug: c.id }} className="hover:text-foreground">
                     {c.name}
