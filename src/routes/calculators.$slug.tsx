@@ -8,10 +8,6 @@ import {
   categoryById,
   isCategoryId,
 } from "@/data/calculators";
-import { guideBySlug } from "@/data/guides";
-import { glossaryBySlug } from "@/data/glossary";
-import { scenariosByCalculator } from "@/data/scenarios";
-import { STATE_TAX_SOURCE, states } from "@/data/states";
 import { authorBySlug, calculatorReviewerSlug } from "@/data/site";
 import { glossarySlugsFromCalculator } from "@/lib/calculator-content";
 import {
@@ -76,9 +72,9 @@ const TITLE_HOOKS: Record<string, string> = {
 };
 
 export const Route = createFileRoute("/calculators/$slug")({
-  loader: ({ params }) => {
+  loader: async ({ params }) => {
     const loaderData = loadData(params);
-    return { ...loaderData, head: buildHead(loaderData, params) };
+    return { ...loaderData, related: await loadRelated(params.slug), head: buildHead(loaderData, params) };
   },
   head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: Page,
@@ -101,6 +97,39 @@ function loadData(params: { slug: string }) {
     kind: "calculator" as const,
     name: calc.name,
     description: calc.description,
+  };
+}
+
+/**
+ * Scenarios, glossary terms, guides and states shown below the calculator. Their data
+ * modules are imported dynamically: the prerendered HTML carries this summary, so a
+ * first visit downloads only the calculator code, not every guide and glossary term.
+ */
+async function loadRelated(slug: string) {
+  const calc = calculatorBySlug(slug);
+  if (!calc) return null;
+  const [{ scenariosByCalculator }, { glossaryBySlug }, { guideBySlug }, { STATE_TAX_SOURCE, states }] =
+    await Promise.all([
+      import("@/data/scenarios"),
+      import("@/data/glossary"),
+      import("@/data/guides"),
+      import("@/data/states"),
+    ]);
+  return {
+    scenarios: scenariosByCalculator(slug)
+      .slice(0, 6)
+      .map((s) => ({ slug: s.slug, title: s.title, description: s.description })),
+    terms: glossarySlugsFromCalculator(calc).flatMap((t) => {
+      const term = glossaryBySlug(t);
+      return term ? [{ slug: term.slug, term: term.term, short: term.short }] : [];
+    }),
+    guides: (calc.guides ?? []).flatMap((g) => {
+      const guide = guideBySlug(g);
+      return guide ? [{ slug: g, title: guide.title, excerpt: guide.excerpt }] : [];
+    }),
+    states:
+      slug === "mortgage-calculator" ? states.map((st) => ({ slug: st.slug, name: st.name, rate: st.rate })) : [],
+    stateDataYear: STATE_TAX_SOURCE.dataYear,
   };
 }
 
@@ -201,11 +230,11 @@ function Page() {
 
   const reviewer = authorBySlug(calculatorReviewerSlug(calc.category))!;
   const paymentKind = PAYMENT_KIND_BY_CALCULATOR[slug];
-  const relatedScenarios = scenariosByCalculator(slug).slice(0, 6);
-  const glossarySlugs = glossarySlugsFromCalculator(calc);
-  const glossaryTerms = glossarySlugs
-    .map((termSlug) => glossaryBySlug(termSlug))
-    .filter((t): t is NonNullable<typeof t> => Boolean(t));
+  const related = Route.useLoaderData().related;
+  const relatedScenarios = related?.scenarios ?? [];
+  const glossaryTerms = related?.terms ?? [];
+  const relatedGuides = related?.guides ?? [];
+  const states = related?.states ?? [];
 
   const tocItems = [
     { id: "calculator", label: "Calculator" },
@@ -216,7 +245,7 @@ function Page() {
     { id: "related-calculators", label: "Related calculators" },
     ...(relatedScenarios.length ? [{ id: "scenarios", label: "Example scenarios" }] : []),
     ...(glossaryTerms.length ? [{ id: "key-terms", label: "Key terms" }] : []),
-    ...(calc.guides?.length ? [{ id: "related-guides", label: "Related guides" }] : []),
+    ...(relatedGuides.length ? [{ id: "related-guides", label: "Related guides" }] : []),
     ...(slug === "mortgage-calculator" ? [{ id: "by-state", label: "By state" }] : []),
   ];
 
@@ -341,18 +370,16 @@ function Page() {
           </section>
         ) : null}
 
-        {calc.guides?.length ? (
+        {relatedGuides.length ? (
           <section id="related-guides" className="mt-12 scroll-mt-24">
             <h2 className="font-display text-2xl">Related guides</h2>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-              {calc.guides.map((g) => {
-                const guide = guideBySlug(g);
-                if (!guide) return null;
+              {relatedGuides.map((guide) => {
                 return (
-                  <li key={g}>
+                  <li key={guide.slug}>
                     <Link
                       to="/guides/$slug"
-                      params={{ slug: g }}
+                      params={{ slug: guide.slug }}
                       className="block rounded-xl border border-border p-4 hover:bg-accent"
                     >
                       <span className="font-medium">{guide.title}</span>
@@ -370,7 +397,7 @@ function Page() {
             <h2 className="font-display text-2xl">Mortgage calculator by state</h2>
             <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
               Property tax is often the biggest difference between states. Each page pre-fills the state&apos;s effective
-              property tax rate ({STATE_TAX_SOURCE.dataYear} data) and shows county-level highs and lows.
+              property tax rate ({related?.stateDataYear} data) and shows county-level highs and lows.
             </p>
             <ul className="mt-5 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
               {states.map((st) => (

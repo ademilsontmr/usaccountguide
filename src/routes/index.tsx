@@ -4,10 +4,6 @@ import { ArrowRight, ShieldCheck } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { calculators, categories } from "@/data/calculators";
-import { guidesNewestFirst } from "@/data/guides";
-import { glossary } from "@/data/glossary";
-import { scenarios } from "@/data/scenarios";
 import { site, trustSignals } from "@/data/site";
 import { jsonLdScript, organizationSchema, pageSeo, websiteSchema } from "@/lib/seo";
 
@@ -23,8 +19,41 @@ const KEYWORDS = [
   "free loan calculator",
 ];
 
+/**
+ * The homepage shows a handful of calculators, guides and glossary terms. The data
+ * modules behind them are large (~140 KB gzipped together), so they are imported
+ * dynamically here and reduced to the few fields the page renders. The prerendered
+ * HTML carries this summary as loader data, so the first visit never downloads them;
+ * they load only on a client-side navigation back to the homepage.
+ */
+async function homeSummary() {
+  const [{ calculators, categories }, { guidesNewestFirst }, { glossary }, { scenarios }] = await Promise.all([
+    import("@/data/calculators"),
+    import("@/data/guides"),
+    import("@/data/glossary"),
+    import("@/data/scenarios"),
+  ]);
+  const card = (c: (typeof calculators)[number]) => ({ slug: c.slug, name: c.name, tagline: c.tagline });
+  return {
+    categories: categories.map((c) => ({ id: c.id, name: c.name })),
+    featured: calculators.filter((c) => c.featured).map(card),
+    trending: calculators.filter((c) => c.trending).map(card),
+    calculatorCount: calculators.length,
+    scenarioCount: scenarios.length,
+    guides: guidesNewestFirst.slice(0, 4).map((g) => ({
+      slug: g.slug,
+      title: g.title,
+      excerpt: g.excerpt,
+      category: g.category,
+      readTime: g.readTime,
+    })),
+    terms: glossary.slice(0, 12).map((g) => ({ slug: g.slug, term: g.term })),
+  };
+}
+
 export const Route = createFileRoute("/")({
-  loader: () => ({
+  loader: async () => ({
+    home: await homeSummary(),
     head: {
       ...pageSeo({ title: TITLE, description: DESC, path: "/", keywords: KEYWORDS }),
       scripts: [jsonLdScript([websiteSchema(DESC), organizationSchema])],
@@ -35,8 +64,7 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
-  const featured = calculators.filter((c) => c.featured);
-  const trending = calculators.filter((c) => c.trending);
+  const { categories, featured, trending, calculatorCount, scenarioCount, guides, terms } = Route.useLoaderData().home;
   return (
     <SiteShell>
       <section className="hero-surface border-b border-border">
@@ -80,10 +108,10 @@ function Index() {
         </div>
         <div className="mt-8 flex flex-wrap gap-3">
           <Button asChild variant="outline">
-            <Link to="/calculators">Browse all {calculators.length} calculators</Link>
+            <Link to="/calculators">Browse all {calculatorCount} calculators</Link>
           </Button>
           <Button asChild variant="outline">
-            <Link to="/scenarios">{scenarios.length} payment scenarios</Link>
+            <Link to="/scenarios">{scenarioCount} payment scenarios</Link>
           </Button>
         </div>
       </section>
@@ -136,7 +164,7 @@ function Index() {
         <div>
           <h2 className="font-display text-3xl">Latest guides</h2>
           <ul className="mt-6 grid gap-4">
-            {guidesNewestFirst.slice(0, 4).map((g) => (
+            {guides.map((g) => (
               <li key={g.slug}>
                 <Link to="/guides/$slug" params={{ slug: g.slug }} className="block rounded-xl border border-border p-5 hover:bg-accent">
                   <p className="text-xs uppercase tracking-wide text-muted-foreground">{g.category} · {g.readTime}</p>
@@ -161,7 +189,7 @@ function Index() {
           </ul>
           <h2 className="mt-10 font-display text-3xl">Glossary</h2>
           <div className="mt-4 flex flex-wrap gap-2">
-            {glossary.slice(0, 12).map((g) => (
+            {terms.map((g) => (
               <Link key={g.slug} to="/glossary/$slug" params={{ slug: g.slug }} className="rounded-full border border-border px-3 py-1.5 text-sm hover:bg-accent">
                 {g.term}
               </Link>

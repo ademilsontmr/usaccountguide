@@ -4,9 +4,7 @@ import { RichParagraph, RichText } from "@/components/rich-text";
 import { GuideContentBlocks, guidePlainText } from "@/components/guide-blocks";
 import { EditorialByline } from "@/components/editorial-byline";
 import { authorBySlug } from "@/data/site";
-import { guideBySlug } from "@/data/guides";
-import { calculatorBySlug } from "@/data/calculators";
-import { glossaryBySlug } from "@/data/glossary";
+import type { Guide } from "@/data/guides";
 import { citationHref } from "@/data/sources";
 import {
   absoluteUrl,
@@ -22,31 +20,45 @@ import {
 import { pageOgImage } from "@/lib/og-image";
 
 export const Route = createFileRoute("/guides/$slug")({
-  loader: ({ params }) => {
-    const loaderData = loadData(params);
-    return { ...loaderData, head: buildHead(loaderData, params) };
+  // Data modules are imported dynamically: the prerendered HTML carries the result,
+  // so a first visit never downloads every guide, glossary term and calculator.
+  loader: async ({ params }) => {
+    const data = await loadData(params);
+    return { ...data, head: buildHead(data.g, params) };
   },
   head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: GuidePage,
 });
 
-function loadData(params: { slug: string }) {
+async function loadData(params: { slug: string }) {
+  const [{ guideBySlug }, { calculatorBySlug }, { glossaryBySlug }] = await Promise.all([
+    import("@/data/guides"),
+    import("@/data/calculators"),
+    import("@/data/glossary"),
+  ]);
   const g = guideBySlug(params.slug);
   if (!g) throw notFound();
   return {
-    title: g.title,
-    excerpt: g.excerpt,
-    updated: g.updated,
-    published: g.published,
-    author: g.author,
-    reviewer: g.reviewer,
+    g,
+    terms: (g.terms ?? []).flatMap((t) => {
+      const term = glossaryBySlug(t);
+      return term ? [{ slug: t, term: term.term }] : [];
+    }),
+    calcs: g.calculators.flatMap((c) => {
+      const calc = calculatorBySlug(c);
+      return calc ? [{ slug: c, name: calc.name, tagline: calc.tagline }] : [];
+    }),
+    related: g.related.flatMap((r) => {
+      const guide = guideBySlug(r);
+      return guide ? [{ slug: r, title: guide.title, excerpt: guide.excerpt }] : [];
+    }),
   };
 }
 
-function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: string }) {
+function buildHead(guide: Guide, params: { slug: string }) {
+  const loaderData = guide;
   const title = fitTitle(`${loaderData.title} | LoanWise365`, loaderData.title);
   const path = `/guides/${params.slug}`;
-  const guide = guideBySlug(params.slug);
   const author = authorBySlug(loaderData.author);
   const reviewer = authorBySlug(loaderData.reviewer);
   const schemas: Record<string, unknown>[] = [
@@ -106,9 +118,7 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
 }
 
 function GuidePage() {
-  const { slug } = Route.useParams();
-  const g = guideBySlug(slug);
-  if (!g) return null;
+  const { g, terms, calcs, related } = Route.useLoaderData();
   return (
     <SiteShell>
       <article className="mx-auto max-w-3xl px-4 py-12">
@@ -190,18 +200,16 @@ function GuidePage() {
             })}
           </ul>
         </div>
-        {g.terms?.length ? (
+        {terms.length ? (
           <section className="mt-10">
             <h2 className="font-display text-2xl">Related glossary terms</h2>
             <ul className="mt-4 flex flex-wrap gap-2">
-              {g.terms.map((t) => {
-                const term = glossaryBySlug(t);
-                if (!term) return null;
+              {terms.map((term) => {
                 return (
-                  <li key={t}>
+                  <li key={term.slug}>
                     <Link
                       to="/glossary/$slug"
-                      params={{ slug: t }}
+                      params={{ slug: term.slug }}
                       className="rounded-full border border-border px-3 py-1 text-sm text-accent-foreground hover:bg-accent"
                     >
                       {term.term}
@@ -215,12 +223,10 @@ function GuidePage() {
         <section className="mt-10">
           <h2 className="font-display text-2xl">Use the calculators</h2>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-            {g.calculators.map((c) => {
-              const calc = calculatorBySlug(c);
-              if (!calc) return null;
+            {calcs.map((calc) => {
               return (
-                <li key={c}>
-                  <Link to="/calculators/$slug" params={{ slug: c }} className="block rounded-xl border border-border p-4 hover:bg-accent">
+                <li key={calc.slug}>
+                  <Link to="/calculators/$slug" params={{ slug: calc.slug }} className="block rounded-xl border border-border p-4 hover:bg-accent">
                     <span className="font-medium">{calc.name}</span>
                     <span className="block text-sm text-muted-foreground">{calc.tagline}</span>
                   </Link>
@@ -229,16 +235,14 @@ function GuidePage() {
             })}
           </ul>
         </section>
-        {g.related.length ? (
+        {related.length ? (
           <section className="mt-10">
             <h2 className="font-display text-2xl">Related guides</h2>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-              {g.related.map((r) => {
-                const related = guideBySlug(r);
-                if (!related) return null;
+              {related.map((related) => {
                 return (
-                  <li key={r}>
-                    <Link to="/guides/$slug" params={{ slug: r }} className="block rounded-xl border border-border p-4 hover:bg-accent">
+                  <li key={related.slug}>
+                    <Link to="/guides/$slug" params={{ slug: related.slug }} className="block rounded-xl border border-border p-4 hover:bg-accent">
                       <span className="font-medium">{related.title}</span>
                       <span className="block text-sm text-muted-foreground">{related.excerpt}</span>
                     </Link>

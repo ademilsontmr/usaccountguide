@@ -5,11 +5,8 @@ import { EditorialByline } from "@/components/editorial-byline";
 import { authorBySlug, glossaryReviewerSlug } from "@/data/site";
 
 const glossaryReviewer = (category: string) => authorBySlug(glossaryReviewerSlug(category))!;
-import { glossaryBySlug } from "@/data/glossary";
-import { glossaryInsights } from "@/data/glossary-insights";
+import type { GlossaryTerm } from "@/data/glossary";
 import { InsightTableView } from "@/components/insight-table";
-import { calculatorBySlug } from "@/data/calculators";
-import { guideBySlug } from "@/data/guides";
 import { SourcesList } from "@/components/sources-list";
 import { sourcesForTerm } from "@/data/sources";
 import {
@@ -25,21 +22,44 @@ import {
 } from "@/lib/seo";
 
 export const Route = createFileRoute("/glossary/$slug")({
-  loader: ({ params }) => {
-    const loaderData = loadData(params);
-    return { ...loaderData, head: buildHead(loaderData, params) };
+  // Data modules are imported dynamically: the prerendered HTML carries the result,
+  // so a first visit never downloads the whole glossary, calculator and guide data.
+  loader: async ({ params }) => {
+    const data = await loadData(params);
+    return { ...data, head: buildHead(data.g, params) };
   },
   head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: TermPage,
 });
 
-function loadData(params: { slug: string }) {
+async function loadData(params: { slug: string }) {
+  const [{ glossaryBySlug }, { glossaryInsights }, { calculatorBySlug }, { guideBySlug }] = await Promise.all([
+    import("@/data/glossary"),
+    import("@/data/glossary-insights"),
+    import("@/data/calculators"),
+    import("@/data/guides"),
+  ]);
   const g = glossaryBySlug(params.slug);
   if (!g) throw notFound();
-  return { term: g.term, definition: g.definition, updated: g.updated };
+  const calcs = g.calculators.flatMap((c) => {
+    const calc = calculatorBySlug(c);
+    return calc ? [{ slug: calc.slug, name: calc.name, tagline: calc.tagline, category: calc.category }] : [];
+  });
+  return {
+    g,
+    tables: glossaryInsights(g.slug),
+    calcs,
+    related: g.related.map((r) => ({ slug: r, term: glossaryBySlug(r)?.term ?? r })),
+    guides: (g.guides ?? []).flatMap((slug) => {
+      const guide = guideBySlug(slug);
+      return guide ? [{ slug, title: guide.title, excerpt: guide.excerpt }] : [];
+    }),
+    sources: sourcesForTerm(g.slug, calcs),
+  };
 }
 
-function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: string }) {
+function buildHead(term: GlossaryTerm, params: { slug: string }) {
+  const loaderData = term;
   // Question form matches "what is …" / "… meaning" searches; plural terms take "are".
   const verb = /[^s]s$/i.test(loaderData.term) ? "Are" : "Is";
   const q = `What ${verb} ${loaderData.term}?`;
@@ -52,7 +72,6 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
     `${loaderData.term} Meaning`,
   );
   const path = `/glossary/${params.slug}`;
-  const term = glossaryBySlug(params.slug)!;
   const schemas: Record<string, unknown>[] = [
     {
       "@context": "https://schema.org",
@@ -102,10 +121,7 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
 }
 
 function TermPage() {
-  const { slug } = Route.useParams();
-  const g = glossaryBySlug(slug);
-  if (!g) return null;
-  const tables = glossaryInsights(g.slug);
+  const { g, tables, calcs, related, guides, sources } = Route.useLoaderData();
 
   return (
     <SiteShell>
@@ -209,23 +225,13 @@ function TermPage() {
           </section>
         </div>
 
-        <SourcesList
-          sources={sourcesForTerm(
-            g.slug,
-            g.calculators.flatMap((c) => {
-              const calc = calculatorBySlug(c);
-              return calc ? [{ slug: calc.slug, category: calc.category }] : [];
-            }),
-          )}
-        />
+        <SourcesList sources={sources} />
 
-        {g.guides?.length ? (
+        {guides.length ? (
           <section className="mt-10">
             <h2 className="font-display text-xl">Related guides</h2>
             <ul className="mt-3 grid gap-3">
-              {g.guides.map((slug) => {
-                const guide = guideBySlug(slug);
-                if (!guide) return null;
+              {guides.map(({ slug, ...guide }) => {
                 return (
                   <li key={slug}>
                     <Link
@@ -247,14 +253,14 @@ function TermPage() {
           <div>
             <h2 className="font-display text-xl">Related terms</h2>
             <ul className="mt-3 grid gap-2 text-sm">
-              {g.related.map((r) => (
-                <li key={r}>
+              {related.map((r) => (
+                <li key={r.slug}>
                   <Link
                     to="/glossary/$slug"
-                    params={{ slug: r }}
+                    params={{ slug: r.slug }}
                     className="text-accent-foreground hover:underline"
                   >
-                    {glossaryBySlug(r)?.term ?? r}
+                    {r.term}
                   </Link>
                 </li>
               ))}
@@ -263,21 +269,18 @@ function TermPage() {
           <div>
             <h2 className="font-display text-xl">Related calculators</h2>
             <ul className="mt-3 grid gap-2 text-sm">
-              {g.calculators.map((c) => {
-                const calc = calculatorBySlug(c);
-                return (
-                  <li key={c}>
-                    <Link
-                      to="/calculators/$slug"
-                      params={{ slug: c }}
-                      className="text-accent-foreground hover:underline"
-                    >
-                      {calc?.name ?? c}
-                    </Link>
-                    {calc ? <span className="mt-0.5 block text-muted-foreground">{calc.tagline}</span> : null}
-                  </li>
-                );
-              })}
+              {calcs.map((calc) => (
+                <li key={calc.slug}>
+                  <Link
+                    to="/calculators/$slug"
+                    params={{ slug: calc.slug }}
+                    className="text-accent-foreground hover:underline"
+                  >
+                    {calc.name}
+                  </Link>
+                  <span className="mt-0.5 block text-muted-foreground">{calc.tagline}</span>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

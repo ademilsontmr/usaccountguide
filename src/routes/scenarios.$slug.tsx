@@ -3,11 +3,8 @@ import { SiteShell } from "@/components/site-shell";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { RichListItem, RichParagraph } from "@/components/rich-text";
-import { computeScenario, scenarioBySlug, scenarioSeoTitle } from "@/data/scenarios";
-import { scenarioInsights } from "@/data/scenario-insights";
+import type { Scenario } from "@/data/scenarios";
 import { InsightTableView } from "@/components/insight-table";
-import { guideBySlug } from "@/data/guides";
-import { glossaryBySlug } from "@/data/glossary";
 import {
   absoluteUrl,
   authorPersonSchema,
@@ -20,43 +17,59 @@ import {
   pageSeo,
 } from "@/lib/seo";
 import { authorBySlug, calculatorReviewerSlug } from "@/data/site";
-import { calculatorBySlug } from "@/data/calculators";
 import { SourcesList } from "@/components/sources-list";
 import { sourcesForCalculator } from "@/data/sources";
 import { AUTO_AMOUNTS, MORTGAGE_AMOUNTS, PERSONAL_AMOUNTS } from "@/data/payment-pages";
 
 export const Route = createFileRoute("/scenarios/$slug")({
-  loader: ({ params }) => {
-    const loaderData = loadData(params);
-    return { ...loaderData, head: buildHead(loaderData, params) };
+  // Data modules are imported dynamically: the prerendered HTML carries the computed
+  // result, so a first visit never downloads every calculator, guide and glossary term.
+  loader: async ({ params }) => {
+    const data = await loadData(params);
+    return { ...data, head: buildHead(data, params) };
   },
   head: ({ loaderData }) => loaderData?.head ?? NOT_FOUND_SEO,
   component: ScenarioPage,
 });
 
-function loadData(params: { slug: string }) {
-  const s = scenarioBySlug(params.slug);
-  if (!s) throw notFound();
+async function loadData(params: { slug: string }) {
+  const [{ computeScenario, scenarioBySlug, scenarioSeoTitle }, { scenarioInsights }, { guideBySlug }, { glossaryBySlug }] =
+    await Promise.all([
+      import("@/data/scenarios"),
+      import("@/data/scenario-insights"),
+      import("@/data/guides"),
+      import("@/data/glossary"),
+    ]);
   const result = computeScenario(params.slug);
   if (!result) throw notFound();
-  const primaryMetric =
-    result.output.metrics.find((m) => m.emphasis)?.value ?? result.output.metrics[0]?.value;
+  const { scenario, calc, output } = result;
+  const primaryMetric = output.metrics.find((m) => m.emphasis)?.value ?? output.metrics[0]?.value;
+  const insights = scenarioInsights(scenario);
   return {
-    title: s.title,
-    seoTitle: scenarioSeoTitle(s, primaryMetric),
-    description: s.description,
-    h1: s.h1,
-    calculatorSlug: s.calculatorSlug,
-    primaryMetric,
+    scenario,
+    seoTitle: scenarioSeoTitle(scenario, primaryMetric),
+    calc: { slug: calc.slug, name: calc.name, category: calc.category },
+    // The schedule is not shown on scenario pages; keep the serialized data small.
+    output: { metrics: output.metrics, note: output.note },
+    insights,
+    faqs: [...insights.faqs, ...scenario.faqs],
+    terms: scenario.terms.map((t) => ({ slug: t, term: glossaryBySlug(t)?.term ?? t })),
+    guides: scenario.guides.map((g) => ({ slug: g, title: guideBySlug(g)?.title ?? g })),
+    related: scenario.related.flatMap((r) => {
+      const other = scenarioBySlug(r);
+      return other ? [{ slug: r, title: other.title }] : [];
+    }),
   };
 }
 
-function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: string }) {
+function buildHead(
+  data: { scenario: Scenario; seoTitle: string; calc: { category: string }; faqs: { q: string; a: string }[] },
+  params: { slug: string },
+) {
   const path = `/scenarios/${params.slug}`;
-  const scenario = scenarioBySlug(params.slug)!;
-  const reviewer = authorBySlug(
-    calculatorReviewerSlug(calculatorBySlug(loaderData.calculatorSlug)?.category ?? ""),
-  )!;
+  const { scenario } = data;
+  const loaderData = { ...scenario, seoTitle: data.seoTitle };
+  const reviewer = authorBySlug(calculatorReviewerSlug(data.calc.category))!;
 
   return {
     ...pageSeo({
@@ -89,20 +102,14 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
           { name: "Scenarios", path: "/scenarios" },
           { name: loaderData.h1, path },
         ]),
-        faqPageSchema([...scenarioInsights(scenario).faqs, ...scenario.faqs]),
+        faqPageSchema(data.faqs),
       ]),
     ],
   };
 }
 
 function ScenarioPage() {
-  const { slug } = Route.useParams();
-  const result = computeScenario(slug);
-  if (!result) return null;
-
-  const { scenario, calc, output } = result;
-  const insights = scenarioInsights(scenario);
-  const faqs = [...insights.faqs, ...scenario.faqs];
+  const { scenario, calc, output, insights, faqs, terms, guides, related } = Route.useLoaderData();
 
   return (
     <SiteShell>
@@ -216,10 +223,10 @@ function ScenarioPage() {
           <div>
             <h2 className="font-display text-lg">Related terms</h2>
             <ul className="mt-3 grid gap-2 text-sm">
-              {scenario.terms.map((t) => (
-                <li key={t}>
-                  <Link to="/glossary/$slug" params={{ slug: t }} className="text-accent-foreground hover:underline">
-                    {glossaryBySlug(t)?.term ?? t}
+              {terms.map((t) => (
+                <li key={t.slug}>
+                  <Link to="/glossary/$slug" params={{ slug: t.slug }} className="text-accent-foreground hover:underline">
+                    {t.term}
                   </Link>
                 </li>
               ))}
@@ -228,10 +235,10 @@ function ScenarioPage() {
           <div>
             <h2 className="font-display text-lg">Related guides</h2>
             <ul className="mt-3 grid gap-2 text-sm">
-              {scenario.guides.map((g) => (
-                <li key={g}>
-                  <Link to="/guides/$slug" params={{ slug: g }} className="text-accent-foreground hover:underline">
-                    {guideBySlug(g)?.title ?? g}
+              {guides.map((g) => (
+                <li key={g.slug}>
+                  <Link to="/guides/$slug" params={{ slug: g.slug }} className="text-accent-foreground hover:underline">
+                    {g.title}
                   </Link>
                 </li>
               ))}
@@ -239,18 +246,16 @@ function ScenarioPage() {
           </div>
         </div>
 
-        {scenario.related.length ? (
+        {related.length ? (
           <section className="mt-10">
             <h2 className="font-display text-xl">Similar scenarios</h2>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-              {scenario.related.map((r) => {
-                const related = scenarioBySlug(r);
-                if (!related) return null;
+              {related.map((related) => {
                 return (
-                  <li key={r}>
+                  <li key={related.slug}>
                     <Link
                       to="/scenarios/$slug"
-                      params={{ slug: r }}
+                      params={{ slug: related.slug }}
                       className="block rounded-xl border border-border p-4 hover:bg-accent"
                     >
                       <span className="font-medium">{related.title}</span>
