@@ -6,6 +6,8 @@ import { authorBySlug, glossaryReviewerSlug } from "@/data/site";
 
 const glossaryReviewer = (category: string) => authorBySlug(glossaryReviewerSlug(category))!;
 import { glossaryBySlug } from "@/data/glossary";
+import { glossaryInsights } from "@/data/glossary-insights";
+import { InsightTableView } from "@/components/insight-table";
 import { calculatorBySlug } from "@/data/calculators";
 import { guideBySlug } from "@/data/guides";
 import {
@@ -98,6 +100,7 @@ function TermPage() {
   const { slug } = Route.useParams();
   const g = glossaryBySlug(slug);
   if (!g) return null;
+  const tables = glossaryInsights(g.slug);
 
   return (
     <SiteShell>
@@ -136,6 +139,13 @@ function TermPage() {
                 </a>
               </li>
             ) : null}
+            {tables.map((t) => (
+              <li key={t.id}>
+                <a href={`#${t.id}`} className="hover:text-foreground">
+                  {t.title}
+                </a>
+              </li>
+            ))}
             <li>
               <a href="#key-takeaways" className="hover:text-foreground">
                 Key takeaways
@@ -167,8 +177,14 @@ function TermPage() {
               </p>
             </section>
           ) : null}
+        </div>
 
-          <section id="key-takeaways" className="mt-8">
+        {tables.map((t) => (
+          <InsightTableView key={t.id} table={t} />
+        ))}
+
+        <div className="prose-content mt-8">
+          <section id="key-takeaways">
             <h2>Key takeaways</h2>
             <ul>
               {g.keyTakeaways.map((item) => (

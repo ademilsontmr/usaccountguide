@@ -135,4 +135,7 @@ export const SCENARIO_CONFIGS = [
   extra(400000, 7, 29, 500),
 ];
 
+/** Last content change to scenario pages (sitemap lastmod). Bump when they change. */
+export const SCENARIOS_UPDATED = "2026-11-25";
+
 export const SCENARIO_SLUGS = SCENARIO_CONFIGS.map((s) => s.slug);

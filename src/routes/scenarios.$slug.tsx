@@ -2,8 +2,10 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { RichParagraph } from "@/components/rich-text";
+import { RichListItem, RichParagraph } from "@/components/rich-text";
 import { computeScenario, scenarioBySlug } from "@/data/scenarios";
+import { scenarioInsights } from "@/data/scenario-insights";
+import { InsightTableView } from "@/components/insight-table";
 import { guideBySlug } from "@/data/guides";
 import { glossaryBySlug } from "@/data/glossary";
 import {
@@ -77,7 +79,7 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
           { name: "Scenarios", path: "/scenarios" },
           { name: loaderData.h1, path },
         ]),
-        ...(scenario.faqs.length ? [faqPageSchema(scenario.faqs)] : []),
+        faqPageSchema([...scenarioInsights(scenario).faqs, ...scenario.faqs]),
       ]),
     ],
   };
@@ -89,6 +91,8 @@ function ScenarioPage() {
   if (!result) return null;
 
   const { scenario, calc, output } = result;
+  const insights = scenarioInsights(scenario);
+  const faqs = [...insights.faqs, ...scenario.faqs];
 
   return (
     <SiteShell>
@@ -145,46 +149,42 @@ function ScenarioPage() {
           </div>
         </Card>
 
-        {output.schedule && output.schedule.length > 0 ? (
-          <section className="mt-10">
-            <h2 className="font-display text-xl">Payment snapshot</h2>
-            <p className="mt-2 text-sm text-muted-foreground">
-              First and final payments from the full amortization schedule ({output.schedule.length} months).
-            </p>
-            <div className="mt-4 overflow-x-auto rounded-xl border border-border">
-              <table className="w-full text-sm">
-                <thead className="bg-muted text-left">
-                  <tr>
-                    <th className="p-3 font-medium">Period</th>
-                    <th className="p-3 font-medium">Payment</th>
-                    <th className="p-3 font-medium">Principal</th>
-                    <th className="p-3 font-medium">Interest</th>
-                    <th className="p-3 font-medium">Balance</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[output.schedule[0], output.schedule[output.schedule.length - 1]]
-                    .filter(Boolean)
-                    .map((row, i) => (
-                      <tr key={i} className="border-t border-border">
-                        <td className="p-3 text-muted-foreground">
-                          {i === 0 ? `Month ${row!.period} (first)` : `Month ${row!.period} (last)`}
-                        </td>
-                        <td className="p-3">{row!.payment.toFixed(2)}</td>
-                        <td className="p-3">{row!.principal.toFixed(2)}</td>
-                        <td className="p-3">{row!.interest.toFixed(2)}</td>
-                        <td className="p-3">{row!.balance.toFixed(2)}</td>
-                      </tr>
-                    ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
-        ) : null}
+        <section className="mt-10" aria-labelledby="takeaways">
+          <h2 id="takeaways" className="font-display text-xl">
+            Key takeaways
+          </h2>
+          <ul className="prose-content mt-4 list-disc space-y-2 pl-5">
+            {insights.takeaways.map((t) => (
+              <RichListItem key={t.slice(0, 48)} text={t} />
+            ))}
+          </ul>
+        </section>
+
+        {insights.tables.map((t) => (
+          <InsightTableView key={t.id} table={t} />
+        ))}
+
+        <section className="mt-10 rounded-xl border border-border bg-muted/40 p-5" aria-labelledby="assumptions">
+          <h2 id="assumptions" className="font-display text-lg">
+            Assumptions behind these numbers
+          </h2>
+          <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-muted-foreground">
+            {insights.assumptions.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+          <p className="mt-3 text-sm text-muted-foreground">
+            Figures use the same formulas as our{" "}
+            <Link to="/calculators/$slug" params={{ slug: calc.slug }} className="text-accent-foreground hover:underline">
+              {calc.name}
+            </Link>
+            . They are estimates for comparison, not a loan offer.
+          </p>
+        </section>
 
         <section className="prose-content mt-10">
           <h2>Frequently asked questions</h2>
-          {scenario.faqs.map((f) => (
+          {faqs.map((f) => (
             <div key={f.q}>
               <h3>{f.q}</h3>
               <RichParagraph text={f.a} />
@@ -245,3 +245,4 @@ function ScenarioPage() {
     </SiteShell>
   );
 }
+

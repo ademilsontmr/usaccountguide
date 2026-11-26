@@ -69,10 +69,6 @@ function enrich(config: (typeof SCENARIO_CONFIGS)[number]): Scenario {
       ],
       faqs: [
         {
-          q: `What is the monthly payment on a $${amount.toLocaleString("en-US")} loan at ${fmtRate(rate)}?`,
-          a: "See the highlighted monthly payment above — it assumes fixed-rate amortization with no fees deducted from proceeds.",
-        },
-        {
           q: "Does this include origination fees?",
           a: "No. Up-front fees raise your true [[APR|/glossary/apr]]. Use our [[APR calculator|/calculators/apr-calculator]] if fees apply.",
         },
@@ -105,10 +101,6 @@ function enrich(config: (typeof SCENARIO_CONFIGS)[number]): Scenario {
         `Planning a purchase? Read our [[first-time buyer guide|/guides/first-time-buyer-mortgage-guide]] and check [[debt-to-income|/glossary/debt-to-income]] limits before you apply.`,
       ],
       faqs: [
-        {
-          q: `How much is the payment on a $${price.toLocaleString("en-US")} house?`,
-          a: "The total monthly figure includes P&I plus estimated escrow and PMI. Adjust taxes and insurance in the full mortgage calculator for your county.",
-        },
         {
           q: "Is 20% down required?",
           a: "No, but less than 20% typically triggers PMI until you reach 80% loan-to-value.",

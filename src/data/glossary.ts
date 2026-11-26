@@ -1,3 +1,4 @@
+import { GLOSSARY_INSIGHT_SLUGS, GLOSSARY_INSIGHTS_UPDATED } from "../../glossary-insight-slugs.mjs";
 import type { ChangeNote } from "@/components/editorial-byline";
 
 export interface GlossarySection {
@@ -1107,7 +1108,15 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
 
 import { glossaryAdditions } from "./glossary-additions";
 
-export const glossary: GlossaryTerm[] = [...glossaryEntries, ...glossaryAdditions].map(attachKeywords);
+const enriched = new Set<string>(GLOSSARY_INSIGHT_SLUGS);
+
+/** Terms that gained computed tables carry the date of that update. */
+const withInsightDate = (g: GlossaryTerm): GlossaryTerm =>
+  enriched.has(g.slug) ? { ...g, updated: GLOSSARY_INSIGHTS_UPDATED } : g;
+
+export const glossary: GlossaryTerm[] = [...glossaryEntries, ...glossaryAdditions]
+  .map(attachKeywords)
+  .map(withInsightDate);
 
 export const glossaryBySlug = (slug: string) => glossary.find((g) => g.slug === slug);
 
