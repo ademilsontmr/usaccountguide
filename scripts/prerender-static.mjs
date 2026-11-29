@@ -38,6 +38,34 @@ function requestUrl(routePath) {
   return `${ORIGIN}${routePath.replace(/\/+$/, "")}/`;
 }
 
+const MODULEPRELOAD_RE = /<link rel="modulepreload" href="([^"]+)"\/>/g;
+const ENTRY_SCRIPT_RE = /<script type="module" async="" src="([^"]+)"><\/script>/;
+
+/**
+ * Start downloading the client JavaScript only after the page has painted.
+ *
+ * The HTML is fully prerendered, so the page is readable without JS. When the
+ * entry script and its modulepreloads sit in the HTML, ~160 KB of JavaScript
+ * downloads alongside the stylesheet and delays first paint on slow mobile
+ * connections. Instead, an inline loader waits for `load` plus one frame,
+ * then adds the same preloads and entry script, and React hydrates as before.
+ */
+function deferClientScripts(html) {
+  const preloads = [...html.matchAll(MODULEPRELOAD_RE)].map((m) => m[1]);
+  const entry = html.match(ENTRY_SCRIPT_RE);
+  if (!entry) throw new Error("entry module script not found");
+
+  const loader =
+    "<script>(function(){var p=" +
+    JSON.stringify(preloads) +
+    ",e=" +
+    JSON.stringify(entry[1]) +
+    ';function go(){p.forEach(function(h){var l=document.createElement("link");l.rel="modulepreload";l.href=h;document.head.appendChild(l)});var s=document.createElement("script");s.type="module";s.src=e;document.body.appendChild(s)}' +
+    'function later(){requestAnimationFrame(function(){setTimeout(go,0)})}document.readyState==="complete"?later():addEventListener("load",later)})()</script>';
+
+  return html.replace(MODULEPRELOAD_RE, "").replace(ENTRY_SCRIPT_RE, loader);
+}
+
 async function prerenderRoute(worker, routePath) {
   const response = await worker.fetch(new Request(requestUrl(routePath)), env, ctx);
   if (!response.ok) {
@@ -54,10 +82,7 @@ async function prerenderRoute(worker, routePath) {
 
   const outPath = htmlOutputPath(routePath);
   await mkdir(dirname(outPath), { recursive: true });
-  // Script chunks are preloaded with low priority so the stylesheet and first
-  // paint are not competing with ~2 MB of JavaScript on slow connections.
-  const output = html.replaceAll('<link rel="modulepreload" href=', '<link rel="modulepreload" fetchpriority="low" href=');
-  await writeFile(outPath, output, "utf8");
+  await writeFile(outPath, deferClientScripts(html), "utf8");
   return outPath;
 }
 
