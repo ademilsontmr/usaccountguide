@@ -24,6 +24,11 @@ export default defineConfig({
     prerender: { enabled: false },
   },
   nitro: {
+    // Pin the preset: on Cloudflare Pages (CF_PAGES=1) Nitro would otherwise
+    // auto-detect `cloudflare-pages`, emit a _worker.js and skip the
+    // .output/server bundle that the prerender step needs. The deployed site
+    // is the static .output/public either way.
+    preset: "cloudflare-module",
     cloudflare: {
       wrangler: {
         assets: {
