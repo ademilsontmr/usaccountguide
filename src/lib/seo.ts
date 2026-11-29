@@ -35,6 +35,11 @@ interface PageSeoOptions {
   ogType?: "website" | "article";
   ogImage?: string;
   noindex?: boolean;
+  /** ISO dates for article:published_time / article:modified_time (articles only). */
+  published?: string | undefined;
+  modified?: string | undefined;
+  /** article:section (articles only). */
+  section?: string | undefined;
 }
 
 /** First candidate that fits in a Google SERP title (~60 chars), else the shortest. */
@@ -54,6 +59,9 @@ export function pageSeo({
   ogType = "website",
   ogImage = OG_IMAGE,
   noindex = false,
+  published,
+  modified,
+  section,
 }: PageSeoOptions) {
   const url = absoluteUrl(path);
 
@@ -72,6 +80,9 @@ export function pageSeo({
       { property: "og:image:height", content: "630" },
       { property: "og:image:alt", content: title },
       { property: "og:locale", content: "en_US" },
+      ...(ogType === "article" && published ? [{ property: "article:published_time", content: published }] : []),
+      ...(ogType === "article" && modified ? [{ property: "article:modified_time", content: modified }] : []),
+      ...(ogType === "article" && section ? [{ property: "article:section", content: section }] : []),
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
@@ -267,3 +278,37 @@ export const NOT_FOUND_SEO = pageSeo({
   path: "/404",
   noindex: true,
 });
+
+/** Most recent of several ISO dates (YYYY-MM-DD), for a listing's dateModified. */
+export function latestDate(dates: string[]): string {
+  return dates.reduce((a, b) => (b > a ? b : a), "");
+}
+
+/** "2026-11-29" → "November 29, 2026" (UTC, so the day never shifts). */
+export function displayDate(iso: string): string {
+  return new Date(`${iso.slice(0, 10)}T12:00:00Z`).toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    timeZone: "UTC",
+  });
+}
+
+/**
+ * Keep a meta description in the 110–160 character range Google shows in
+ * full: append the first suffix that fits when the text is short, and cut at
+ * a word boundary when it is long.
+ */
+export function fitDescription(text: string, ...suffixes: string[]): string {
+  let out = stripRichText(text).replace(/\s+/g, " ").trim();
+  for (const suffix of suffixes) {
+    if (out.length >= 110) break;
+    const next = `${out.replace(/[.\s]*$/, ".")} ${suffix}`;
+    if (next.length <= 160) out = next;
+  }
+  if (out.length > 160) {
+    const cut = out.slice(0, 157);
+    out = `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:.\s]+$/, "")}…`;
+  }
+  return out;
+}

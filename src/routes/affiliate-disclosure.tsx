@@ -1,16 +1,23 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { site } from "@/data/site";
-import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
+import { breadcrumbSchema, jsonLdScript, pageSeo, webPageSchema } from "@/lib/seo";
+import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
 const TITLE = "Affiliate Disclosure | LoanWise365";
 const DESC =
-  "How LoanWise365 handles affiliate relationships, sponsored links and editorial independence.";
+  "How LoanWise365 is funded, why we use no affiliate or sponsored links, how Google AdSense ads work here and how we keep our rankings independent.";
 const KEYWORDS = [
   "affiliate disclosure",
   "editorial independence",
   "sponsored links disclosure",
   "loanwise365 affiliates",
+];
+
+const UPDATED = "2026-11-26";
+const CRUMBS = [
+  { name: "Home", path: "/" },
+  { name: "Affiliate Disclosure", path: "/affiliate-disclosure" },
 ];
 
 export const Route = createFileRoute("/affiliate-disclosure")({
@@ -23,12 +30,10 @@ export const Route = createFileRoute("/affiliate-disclosure")({
         keywords: KEYWORDS,
       }),
       scripts: [
-        jsonLdScript(
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Affiliate Disclosure", path: "/affiliate-disclosure" },
-          ]),
-        ),
+        jsonLdScript([
+          webPageSchema({ path: "/affiliate-disclosure", name: TITLE, description: DESC, updated: UPDATED, type: "WebPage" }),
+          breadcrumbSchema(CRUMBS),
+        ]),
       ],
     },
   }),
@@ -40,8 +45,9 @@ function AffiliatePage() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-3xl px-4 py-14">
-        <h1 className="text-4xl">Affiliate disclosure</h1>
-        <p className="mt-3 text-sm text-muted-foreground">Last updated: November 26, 2026</p>
+        <PageBreadcrumb items={CRUMBS} />
+        <h1 className="mt-4 text-4xl">Affiliate disclosure</h1>
+        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>November 26, 2026</time></p>
         <div className="prose-content mt-8">
           <p>
             Transparency about how {site.name} earns revenue is part of our editorial commitment. This page explains

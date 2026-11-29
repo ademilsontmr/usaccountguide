@@ -18,7 +18,9 @@ import {
   fitTitle,
   jsonLdScript,
   organizationRef,
+  OG_IMAGE,
   pageSeo,
+  WEBSITE_ID,
 } from "@/lib/seo";
 
 const HUB_LABEL = { "best-banks": "Best Banks", "best-credit-cards": "Best Credit Cards", "best-loans": "Best Loans" } as const;
@@ -86,15 +88,27 @@ export function comparisonHead(page: ComparisonPage) {
   const picks = resolvePicks(page.picks);
   const title = fitTitle(`${page.title} | LoanWise365`, page.title);
   return {
-    ...pageSeo({ title, description: page.description, path, keywords: page.keywords, ogType: "article" }),
+    ...pageSeo({
+      title,
+      description: page.description,
+      path,
+      keywords: page.keywords,
+      ogType: "article",
+      published: page.published,
+      modified: page.updated,
+    }),
     scripts: [
       jsonLdScript([
         {
           "@context": "https://schema.org",
           "@type": "Article",
+          "@id": `${absoluteUrl(path)}#article`,
           headline: page.h1,
           description: page.description,
           url: absoluteUrl(path),
+          image: { "@type": "ImageObject", url: OG_IMAGE, width: 1200, height: 630 },
+          inLanguage: "en-US",
+          isPartOf: { "@id": WEBSITE_ID },
           datePublished: page.published,
           dateModified: page.updated,
           ...(author ? { author: authorPersonSchema(author) } : {}),
@@ -107,7 +121,13 @@ export function comparisonHead(page: ComparisonPage) {
           "@id": absoluteUrl(path),
           url: absoluteUrl(path),
           name: title,
+          description: page.description,
+          inLanguage: "en-US",
+          isPartOf: { "@id": WEBSITE_ID },
+          publisher: organizationRef,
+          dateModified: page.updated,
           lastReviewed: page.updated,
+          mainEntity: { "@id": `${absoluteUrl(path)}#article` },
           ...(reviewer ? { reviewedBy: authorPersonSchema(reviewer) } : {}),
         },
         ...(picks.length

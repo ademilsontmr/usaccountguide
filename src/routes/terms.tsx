@@ -1,24 +1,29 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { site } from "@/data/site";
-import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
+import { breadcrumbSchema, jsonLdScript, pageSeo, webPageSchema } from "@/lib/seo";
+import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const TITLE = "Terms of Use | LoanWise365";
+const TITLE = "Terms of Use for Calculators & Guides | LoanWise365";
 const DESC =
   "Terms governing use of LoanWise365 calculators, guides and glossary. Educational content only — not financial advice.";
 const KEYWORDS = ["terms of use", "loanwise365 terms", "website terms", "financial disclaimer terms"];
+
+const UPDATED = "2026-11-26";
+const CRUMBS = [
+  { name: "Home", path: "/" },
+  { name: "Terms of Use", path: "/terms" },
+];
 
 export const Route = createFileRoute("/terms")({
   loader: () => ({
     head: {
       ...pageSeo({ title: TITLE, description: DESC, path: "/terms", keywords: KEYWORDS }),
       scripts: [
-        jsonLdScript(
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Terms of Use", path: "/terms" },
-          ]),
-        ),
+        jsonLdScript([
+          webPageSchema({ path: "/terms", name: TITLE, description: DESC, updated: UPDATED, type: "WebPage" }),
+          breadcrumbSchema(CRUMBS),
+        ]),
       ],
     },
   }),
@@ -30,8 +35,9 @@ function TermsPage() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-3xl px-4 py-14">
-        <h1 className="text-4xl">Terms of Use</h1>
-        <p className="mt-3 text-sm text-muted-foreground">Last updated: November 26, 2026</p>
+        <PageBreadcrumb items={CRUMBS} />
+        <h1 className="mt-4 text-4xl">Terms of Use</h1>
+        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>November 26, 2026</time></p>
         <div className="prose-content mt-8">
           <p>
             By using {site.name} ({site.domain}), you agree to these terms. If you do not agree, please do not use the

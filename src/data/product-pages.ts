@@ -108,3 +108,5 @@ export const institutions: InstitutionGroup[] = Object.values(
 export const institutionBySlug = (slug: string) => institutions.find((g) => g.slug === slug);
 
 export const institutionFor = (p: Pick<FinancialProduct, "brand">) => institutionBySlug(brandSlug(p.brand));
+
+export { PRODUCT_PAGES_UPDATED } from "@/data/site";

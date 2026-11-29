@@ -30,12 +30,15 @@ import {
   absoluteUrl,
   authorPersonSchema,
   breadcrumbSchema,
+  displayDate,
   faqPageSchema,
   fitTitle,
   jsonLdScript,
   organizationRef,
   pageSeo,
+  WEBSITE_ID,
 } from "@/lib/seo";
+import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
 const UPDATED = "2026-11-19";
 
@@ -280,6 +283,11 @@ const HUB_TITLE = "Loan Payment Tables by Amount | LoanWise365";
 const HUB_DESC =
   "Monthly payment tables for mortgages, car and personal loans by amount — every rate and term, total interest, income needed and home price by salary.";
 
+const HUB_CRUMBS = [
+  { name: "Home", path: "/" },
+  { name: "Payment tables", path: "/payments" },
+];
+
 export function paymentsHubHead() {
   return {
     ...pageSeo({ title: HUB_TITLE, description: HUB_DESC, path: "/payments", keywords: ["loan payment table", "mortgage payment chart", "car payment chart", "monthly payment by loan amount"] }),
@@ -288,12 +296,18 @@ export function paymentsHubHead() {
         {
           "@context": "https://schema.org",
           "@type": "CollectionPage",
+          "@id": absoluteUrl("/payments"),
           name: HUB_TITLE,
           description: HUB_DESC,
           url: absoluteUrl("/payments"),
+          inLanguage: "en-US",
+          isPartOf: { "@id": WEBSITE_ID },
+          dateModified: UPDATED,
+          lastReviewed: UPDATED,
           publisher: organizationRef,
           mainEntity: {
             "@type": "ItemList",
+            name: "Loan payment tables by amount",
             numberOfItems:
               paymentPages.length + HOUSE_PRICES.length + SALARY_INCOMES.length + HELOC_AMOUNTS.length + CARD_BALANCES.length,
             itemListElement: [
@@ -309,10 +323,7 @@ export function paymentsHubHead() {
             })),
           },
         },
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Payment tables", path: "/payments" },
-        ]),
+        breadcrumbSchema(HUB_CRUMBS),
       ]),
     ],
   };
@@ -322,8 +333,12 @@ export function PaymentsHubView() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-5xl px-4 py-14">
-        <h1 className="text-4xl">Loan payment tables by amount</h1>
+        <PageBreadcrumb items={HUB_CRUMBS} />
+        <h1 className="mt-4 text-4xl">Loan payment tables by amount</h1>
         <p className="mt-3 max-w-3xl text-lg text-muted-foreground">{HUB_DESC}</p>
+        <p className="mt-2 text-sm text-muted-foreground">
+          Updated <time dateTime={UPDATED}>{displayDate(UPDATED)}</time>
+        </p>
         <section className="mt-10" aria-labelledby="salary-h">
           <h2 id="salary-h" className="font-display text-2xl">
             How much house you can afford by salary

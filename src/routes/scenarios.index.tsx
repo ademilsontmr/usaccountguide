@@ -7,11 +7,13 @@ import {
   scenariosByKind,
   type ScenarioKind,
 } from "@/data/scenarios";
-import { absoluteUrl, breadcrumbSchema, itemListSchema, jsonLdScript, pageSeo } from "@/lib/seo";
+import { absoluteUrl, breadcrumbSchema, displayDate, itemListSchema, jsonLdScript, pageSeo, webPageSchema } from "@/lib/seo";
 
 const TITLE = "Loan Payment Scenarios & Examples | LoanWise365";
 const DESC =
   "Pre-calculated loan, mortgage, auto and debt payoff scenarios for common US amounts and rates, with monthly payments, total interest and full calculators.";
+
+const UPDATED = "2026-11-26";
 
 export const Route = createFileRoute("/scenarios/")({
   loader: () => ({
@@ -30,18 +32,21 @@ export const Route = createFileRoute("/scenarios/")({
       }),
       scripts: [
         jsonLdScript([
-          {
-            "@context": "https://schema.org",
-            "@type": "CollectionPage",
-            name: "Loan Payment Scenarios",
+          webPageSchema({
+            path: "/scenarios",
+            name: TITLE,
             description: DESC,
-            url: absoluteUrl("/scenarios"),
-            numberOfItems: scenarios.length,
+            updated: UPDATED,
+            type: "CollectionPage",
+            mainEntityId: `${absoluteUrl("/scenarios")}#list`,
+          }),
+          {
+            ...itemListSchema(
+              "Loan Payment Scenarios",
+              scenarios.map((s) => ({ name: s.title, path: `/scenarios/${s.slug}` })),
+            ),
+            "@id": `${absoluteUrl("/scenarios")}#list`,
           },
-          itemListSchema(
-            "Loan Payment Scenarios",
-            scenarios.map((s) => ({ name: s.title, path: `/scenarios/${s.slug}` })),
-          ),
           breadcrumbSchema([
             { name: "Home", path: "/" },
             { name: "Scenarios", path: "/scenarios" },
@@ -76,6 +81,9 @@ function ScenariosIndex() {
         </nav>
 
         <h1 className="mt-4 text-4xl">Pre-calculated payment scenarios</h1>
+        <p className="mt-2 text-sm text-muted-foreground">
+          Updated <time dateTime={UPDATED}>{displayDate(UPDATED)}</time>
+        </p>
         <p className="mt-3 max-w-3xl text-lg text-muted-foreground">
           {scenarios.length} ready-made examples for the loan amounts, mortgage prices and debt balances
           Americans search most often — each with monthly payment, total interest and a link to the full

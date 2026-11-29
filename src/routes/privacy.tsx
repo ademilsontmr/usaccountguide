@@ -1,24 +1,29 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { site } from "@/data/site";
-import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
+import { breadcrumbSchema, jsonLdScript, pageSeo, webPageSchema } from "@/lib/seo";
+import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const TITLE = "Privacy Policy | LoanWise365";
+const TITLE = "Privacy Policy: Cookies, Ads & Your Data | LoanWise365";
 const DESC =
   "How LoanWise365 collects, uses and protects your information, including advertising cookies from Google AdSense and how to opt out.";
 const KEYWORDS = ["privacy policy", "loanwise365 privacy", "data protection", "calculator privacy"];
+
+const UPDATED = "2026-11-26";
+const CRUMBS = [
+  { name: "Home", path: "/" },
+  { name: "Privacy Policy", path: "/privacy" },
+];
 
 export const Route = createFileRoute("/privacy")({
   loader: () => ({
     head: {
       ...pageSeo({ title: TITLE, description: DESC, path: "/privacy", keywords: KEYWORDS }),
       scripts: [
-        jsonLdScript(
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Privacy Policy", path: "/privacy" },
-          ]),
-        ),
+        jsonLdScript([
+          webPageSchema({ path: "/privacy", name: TITLE, description: DESC, updated: UPDATED, type: "WebPage" }),
+          breadcrumbSchema(CRUMBS),
+        ]),
       ],
     },
   }),
@@ -30,8 +35,9 @@ function PrivacyPage() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-3xl px-4 py-14">
-        <h1 className="text-4xl">Privacy Policy</h1>
-        <p className="mt-3 text-sm text-muted-foreground">Last updated: November 26, 2026</p>
+        <PageBreadcrumb items={CRUMBS} />
+        <h1 className="mt-4 text-4xl">Privacy Policy</h1>
+        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>November 26, 2026</time></p>
         <div className="prose-content mt-8">
           <p>
             {site.name} ("we", "us") operates {site.domain}. This policy explains what information we collect when you

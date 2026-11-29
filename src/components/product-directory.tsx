@@ -2,10 +2,18 @@ import { Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { ComparisonLink } from "@/components/comparison-page";
 import { EditorialDisclosure } from "@/components/product-comparison";
-import { KIND, displayName, productPath, productsOfKind, type ProductKind } from "@/data/product-pages";
+import { KIND, displayName, productPath, productsOfKind, type ProductKind, PRODUCT_PAGES_UPDATED } from "@/data/product-pages";
 import type { FinancialProduct } from "@/data/product-types";
 import { PRODUCTS_CHECKED } from "@/data/products.generated";
-import { absoluteUrl, breadcrumbSchema, jsonLdScript, organizationRef, pageSeo } from "@/lib/seo";
+import {
+  absoluteUrl,
+  breadcrumbSchema,
+  displayDate,
+  jsonLdScript,
+  organizationRef,
+  pageSeo,
+  WEBSITE_ID,
+} from "@/lib/seo";
 
 const COPY = {
   card: {
@@ -77,9 +85,14 @@ export function directoryHead(kind: ProductKind) {
           url: absoluteUrl(path),
           name: copy.title,
           description: copy.description,
+          inLanguage: "en-US",
+          isPartOf: { "@id": WEBSITE_ID },
+          dateModified: PRODUCT_PAGES_UPDATED,
+          lastReviewed: PRODUCT_PAGES_UPDATED,
           publisher: organizationRef,
           mainEntity: {
             "@type": "ItemList",
+            name: copy.h1,
             numberOfItems: all.length,
             itemListElement: all.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: displayName(p), url: absoluteUrl(productPath(p)) })),
           },
@@ -119,6 +132,9 @@ export function ProductDirectoryView({ kind }: { kind: ProductKind }) {
           {total} {KIND[kind].plural} with terms copied from each institution&apos;s official pages in {PRODUCTS_CHECKED}. Select a
           name for the full review: rates, fees, pros, cons, requirements and the official link.
         </p>
+        <p className="mt-2 text-sm text-muted-foreground">
+          Last reviewed <time dateTime={PRODUCT_PAGES_UPDATED}>{displayDate(PRODUCT_PAGES_UPDATED)}</time>
+        </p>
         <EditorialDisclosure />
 
         <nav aria-label="Jump to type" className="mt-6">
@@ -140,6 +156,7 @@ export function ProductDirectoryView({ kind }: { kind: ProductKind }) {
             </h2>
             <div className="mt-4 overflow-x-auto rounded-xl border border-border">
               <table className="w-full min-w-[520px] text-left text-sm">
+                <caption className="sr-only">{g.label}: products compared</caption>
                 <thead className="bg-muted">
                   <tr>
                     {cols.map((c) => (

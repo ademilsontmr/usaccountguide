@@ -59,3 +59,6 @@ export const trustSignals = [
   { label: "Transparent maths", detail: "Every formula is published on the page." },
   { label: "No data selling", detail: "We never sell or broker your personal information." },
 ];
+
+/** ISO date the product pages, directories and institution pages were last reviewed against official terms. */
+export const PRODUCT_PAGES_UPDATED = "2026-11-29";

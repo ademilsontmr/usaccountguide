@@ -11,14 +11,16 @@ import { SourcesList } from "@/components/sources-list";
 import { sourcesForTerm } from "@/data/sources";
 import {
   absoluteUrl,
-  breadcrumbSchema,
   authorPersonSchema,
+  breadcrumbSchema,
   faqPageSchema,
+  fitDescription,
   fitTitle,
   jsonLdScript,
   NOT_FOUND_SEO,
   organizationRef,
   pageSeo,
+  WEBSITE_ID,
 } from "@/lib/seo";
 
 export const Route = createFileRoute("/glossary/$slug")({
@@ -72,15 +74,23 @@ function buildHead(term: GlossaryTerm, params: { slug: string }) {
     `${loaderData.term} Meaning`,
   );
   const path = `/glossary/${params.slug}`;
+  const description = fitDescription(
+    loaderData.definition,
+    `What ${loaderData.term} means, a worked example and answers to common questions.`,
+    "Plain-English definition with an example and FAQs.",
+    "With an example and FAQs.",
+  );
   const schemas: Record<string, unknown>[] = [
     {
       "@context": "https://schema.org",
       "@type": "DefinedTerm",
+      "@id": `${absoluteUrl(path)}#term`,
       name: loaderData.term,
       description: loaderData.definition,
       url: absoluteUrl(path),
       inDefinedTermSet: {
         "@type": "DefinedTermSet",
+        "@id": `${absoluteUrl("/glossary")}#terms`,
         name: "LoanWise365 Financial Glossary",
         url: absoluteUrl("/glossary"),
       },
@@ -90,12 +100,15 @@ function buildHead(term: GlossaryTerm, params: { slug: string }) {
       "@type": "WebPage",
       "@id": absoluteUrl(path),
       url: absoluteUrl(path),
-      name: loaderData.term,
+      name: title,
+      description,
+      inLanguage: "en-US",
+      isPartOf: { "@id": WEBSITE_ID },
       dateModified: loaderData.updated,
       lastReviewed: loaderData.updated,
       reviewedBy: authorPersonSchema(glossaryReviewer(term.category)),
       publisher: organizationRef,
-      mainEntity: { "@type": "DefinedTerm", name: loaderData.term, url: absoluteUrl(path) },
+      mainEntity: { "@id": `${absoluteUrl(path)}#term` },
     },
     breadcrumbSchema([
       { name: "Home", path: "/" },
@@ -111,7 +124,7 @@ function buildHead(term: GlossaryTerm, params: { slug: string }) {
   return {
     ...pageSeo({
       title,
-      description: loaderData.definition,
+      description,
       path,
       keywords: term.keywords,
       ogType: "article",

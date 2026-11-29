@@ -4,7 +4,7 @@ import { ArrowRight, ShieldCheck } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { site, trustSignals } from "@/data/site";
+import { PRODUCT_PAGES_UPDATED, site, trustSignals } from "@/data/site";
 import { itemListSchema, jsonLdScript, organizationSchema, pageSeo, webPageSchema, websiteSchema } from "@/lib/seo";
 
 const TITLE = "LoanWise365 — Loan & Financial Calculators You Can Trust";
@@ -62,7 +62,7 @@ export const Route = createFileRoute("/")({
           jsonLdScript([
             websiteSchema(DESC),
             organizationSchema,
-            webPageSchema({ path: "/", name: TITLE, description: DESC }),
+            webPageSchema({ path: "/", name: TITLE, description: DESC, updated: PRODUCT_PAGES_UPDATED }),
             itemListSchema(
               "Featured loan and financial calculators",
               home.featured.map((c) => ({ name: c.name, path: `/calculators/${c.slug}` })),

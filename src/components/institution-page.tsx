@@ -7,12 +7,24 @@ import {
   displayName,
   featuredIn,
   institutions,
+  PRODUCT_PAGES_UPDATED,
   productPath,
   type InstitutionGroup,
 } from "@/data/product-pages";
 import type { FinancialProduct } from "@/data/product-types";
 import { PRODUCTS_CHECKED } from "@/data/products.generated";
-import { absoluteUrl, breadcrumbSchema, faqPageSchema, fitTitle, jsonLdScript, organizationRef, pageSeo } from "@/lib/seo";
+import {
+  absoluteUrl,
+  breadcrumbSchema,
+  displayDate,
+  faqPageSchema,
+  fitTitle,
+  jsonLdScript,
+  organizationRef,
+  pageSeo,
+  WEBSITE_ID,
+} from "@/lib/seo";
+import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
 const TYPE_LABEL: Record<FinancialProduct["type"], string> = {
   savings: "Savings",
@@ -76,6 +88,18 @@ function institutionFaqs(g: InstitutionGroup) {
           },
         ]
       : []),
+    ...(g.loans.length
+      ? [
+          {
+            q: `What loans from ${g.brand} does LoanWise365 cover?`,
+            a: `We cover ${g.loans.map((p) => `${displayName(p)} (${p.rate.value})`).join(", ")}. Your rate depends on credit, amount and term — confirm on ${g.brand}'s official page.`,
+          },
+        ]
+      : []),
+    {
+      q: `How current are the ${g.brand} rates and fees on this page?`,
+      a: `Every rate, fee and requirement was copied from ${g.brand}'s official pages in ${PRODUCTS_CHECKED}. Terms can change at any time, so confirm them on ${g.brand}'s site before you apply or open an account.`,
+    },
   ];
 }
 
@@ -105,10 +129,15 @@ export function institutionHead(g: InstitutionGroup) {
           url: absoluteUrl(path),
           name: title,
           description,
+          inLanguage: "en-US",
+          isPartOf: { "@id": WEBSITE_ID },
+          dateModified: PRODUCT_PAGES_UPDATED,
+          lastReviewed: PRODUCT_PAGES_UPDATED,
           publisher: organizationRef,
-          about: { "@type": "BankOrCreditUnion", name: g.brand, ...(officialSite(g) ? { url: officialSite(g) } : {}) },
+          about: { "@id": `${absoluteUrl(path)}#institution` },
           mainEntity: {
             "@type": "ItemList",
+            name: `${g.brand} products we compare`,
             numberOfItems: everything(g).length,
             itemListElement: everything(g).map((p, i) => ({
               "@type": "ListItem",
@@ -117,6 +146,17 @@ export function institutionHead(g: InstitutionGroup) {
               url: absoluteUrl(productPath(p)),
             })),
           },
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BankOrCreditUnion",
+          "@id": `${absoluteUrl(path)}#institution`,
+          name: g.brand,
+          ...(officialSite(g) ? { url: officialSite(g) } : {}),
+          makesOffer: everything(g).map((p) => ({
+            "@type": "Offer",
+            itemOffered: { "@id": `${absoluteUrl(productPath(p))}#product`, name: displayName(p) },
+          })),
         },
         breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -207,6 +247,9 @@ export function InstitutionPageView({ group }: { group: InstitutionGroup }) {
         <p className="mt-3 text-lg text-muted-foreground">
           Rates, fees and requirements for the {summary(group)} we cover from {group.brand}, copied from its official pages in{" "}
           {PRODUCTS_CHECKED}.
+        </p>
+        <p className="mt-2 text-sm text-muted-foreground">
+          Last reviewed <time dateTime={PRODUCT_PAGES_UPDATED}>{displayDate(PRODUCT_PAGES_UPDATED)}</time>
         </p>
 
         <dl className="mt-6 grid gap-3 sm:grid-cols-3">
@@ -353,6 +396,11 @@ const INDEX_TITLE = "Banks & Card Issuers We Compare | LoanWise365";
 const INDEX_DESC =
   "Browse every bank, credit union and card issuer we compare, with their accounts, credit cards, rates, fees and official links.";
 
+const INDEX_CRUMBS = [
+  { name: "Home", path: "/" },
+  { name: "Institutions", path: "/institutions" },
+];
+
 export function institutionsIndexHead() {
   return {
     ...pageSeo({ title: INDEX_TITLE, description: INDEX_DESC, path: "/institutions", keywords: ["banks", "credit card issuers", "bank reviews", "credit unions"] }),
@@ -361,15 +409,28 @@ export function institutionsIndexHead() {
         {
           "@context": "https://schema.org",
           "@type": "CollectionPage",
+          "@id": absoluteUrl("/institutions"),
           name: INDEX_TITLE,
           description: INDEX_DESC,
           url: absoluteUrl("/institutions"),
+          inLanguage: "en-US",
+          isPartOf: { "@id": WEBSITE_ID },
+          dateModified: PRODUCT_PAGES_UPDATED,
+          lastReviewed: PRODUCT_PAGES_UPDATED,
           publisher: organizationRef,
+          mainEntity: {
+            "@type": "ItemList",
+            name: "Banks, credit unions and card issuers we compare",
+            numberOfItems: institutions.length,
+            itemListElement: institutions.map((g, i) => ({
+              "@type": "ListItem",
+              position: i + 1,
+              name: g.brand,
+              url: absoluteUrl(`/institutions/${g.slug}`),
+            })),
+          },
         },
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Institutions", path: "/institutions" },
-        ]),
+        breadcrumbSchema(INDEX_CRUMBS),
       ]),
     ],
   };
@@ -379,8 +440,13 @@ export function InstitutionsIndexView() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-5xl px-4 py-14">
-        <h1 className="text-4xl">Banks and card issuers we compare</h1>
+        <PageBreadcrumb items={INDEX_CRUMBS} />
+        <h1 className="mt-4 text-4xl">Banks and card issuers we compare</h1>
         <p className="mt-3 max-w-2xl text-lg text-muted-foreground">{INDEX_DESC}</p>
+        <p className="mt-2 text-sm text-muted-foreground">
+          {institutions.length} institutions · Last reviewed{" "}
+          <time dateTime={PRODUCT_PAGES_UPDATED}>{displayDate(PRODUCT_PAGES_UPDATED)}</time>
+        </p>
         <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {institutions.map((g) => (
             <li key={g.slug}>

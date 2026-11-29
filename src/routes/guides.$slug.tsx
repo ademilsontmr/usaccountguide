@@ -8,12 +8,13 @@ import type { Guide } from "@/data/guides";
 import { citationHref } from "@/data/sources";
 import {
   absoluteUrl,
+  authorPersonSchema,
   breadcrumbSchema,
   faqPageSchema,
+  fitDescription,
   fitTitle,
   jsonLdScript,
   NOT_FOUND_SEO,
-  authorPersonSchema,
   organizationRef,
   pageSeo,
 } from "@/lib/seo";
@@ -107,11 +108,18 @@ function buildHead(guide: Guide, params: { slug: string }) {
   return {
     ...pageSeo({
       title,
-      description: loaderData.excerpt,
+      description: fitDescription(
+        loaderData.excerpt,
+        "A plain-English guide with worked examples, FAQs and cited sources.",
+        "With worked examples and cited sources.",
+      ),
       path,
       keywords: guide?.keywords,
       ogType: "article",
       ogImage: pageOgImage(path),
+      published: loaderData.published,
+      modified: loaderData.updated,
+      section: guide?.category,
     }),
     scripts: [jsonLdScript(schemas)],
   };

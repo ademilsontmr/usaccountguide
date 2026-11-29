@@ -6,7 +6,7 @@ import { ComparisonLink } from "@/components/comparison-page";
 import { EditorialDisclosure, ProductCard } from "@/components/product-comparison";
 import { RichText } from "@/components/rich-text";
 import type { FinancialProduct } from "@/data/product-types";
-import { KIND, displayName, featuredIn, institutionFor, isCardProduct, productKind, productPath, similarProducts } from "@/data/product-pages";
+import { KIND, PRODUCT_PAGES_UPDATED, displayName, featuredIn, institutionFor, isCardProduct, productKind, productPath, similarProducts } from "@/data/product-pages";
 import { PRODUCTS_CHECKED } from "@/data/products.generated";
 import { authorBySlug } from "@/data/site";
 import {
@@ -14,10 +14,12 @@ import {
   authorPersonSchema,
   breadcrumbSchema,
   faqPageSchema,
+  fitDescription,
   fitTitle,
   jsonLdScript,
   organizationRef,
   pageSeo,
+  WEBSITE_ID,
 } from "@/lib/seo";
 
 const TEAM = {
@@ -26,7 +28,7 @@ const TEAM = {
   loan: { author: "editorial-team", reviewer: "editorial-team", hub: "best-loans", label: "Best Loans" },
 } as const;
 
-const UPDATED = "2026-11-19";
+const UPDATED = PRODUCT_PAGES_UPDATED;
 
 function productFaqs(p: FinancialProduct) {
   const card = isCardProduct(p);
@@ -66,6 +68,68 @@ function productFaqs(p: FinancialProduct) {
   ];
 }
 
+const SCHEMA_TYPE: Record<FinancialProduct["type"], string> = {
+  savings: "DepositAccount",
+  checking: "DepositAccount",
+  "money-market": "DepositAccount",
+  cd: "DepositAccount",
+  "credit-card": "CreditCard",
+  "personal-loan": "LoanOrCredit",
+  "auto-loan": "LoanOrCredit",
+  mortgage: "MortgageLoan",
+};
+
+/** First percentage in a published rate string ("4.20% APY" → 4.2). */
+function firstPercent(value: string): number | undefined {
+  const m = value.match(/(\d+(?:\.\d+)?)\s*%/);
+  return m ? Number(m[1]) : undefined;
+}
+
+/**
+ * The product itself as a schema.org FinancialProduct subtype, with the
+ * published rate, fees and provider, so the page's subject is machine-readable.
+ */
+function productSchema(p: FinancialProduct, id: string) {
+  const institution = institutionFor(p);
+  const rate = firstPercent(p.rate.value);
+  const fees = [
+    p.annualFee && `Annual fee: ${p.annualFee}`,
+    p.monthlyFee && `Monthly fee: ${p.monthlyFee}`,
+    p.originationFee && `Origination fee: ${p.originationFee}`,
+    p.balanceTransferFee && `Balance transfer fee: ${p.balanceTransferFee}`,
+    p.foreignTransactionFee && `Foreign transaction fee: ${p.foreignTransactionFee}`,
+    p.earlyWithdrawalPenalty && `Early withdrawal penalty: ${p.earlyWithdrawalPenalty}`,
+    ...p.otherFees,
+  ].filter(Boolean);
+  return {
+    "@context": "https://schema.org",
+    "@type": SCHEMA_TYPE[p.type],
+    "@id": id,
+    name: p.product,
+    description:
+      p.highlights
+        .slice(0, 3)
+        .map((h) => h.trim().replace(/[.;]?$/, "."))
+        .join(" ") || `${p.product} from ${p.institution}.`,
+    url: p.officialUrl,
+    category: p.category ?? p.type,
+    provider: {
+      "@type": "BankOrCreditUnion",
+      name: p.institution,
+      ...(institution ? { url: absoluteUrl(`/institutions/${institution.slug}`) } : {}),
+    },
+    ...(rate !== undefined
+      ? p.rate.kind === "APR"
+        ? { annualPercentageRate: rate }
+        : { interestRate: { "@type": "QuantitativeValue", value: rate, unitText: "APY %" } }
+      : {}),
+    ...(fees.length ? { feesAndCommissionsSpecification: fees.join(". ") } : {}),
+    ...(p.minimumDeposit ? { amount: { "@type": "MonetaryAmount", currency: "USD", description: `Minimum deposit: ${p.minimumDeposit}` } } : {}),
+    ...(p.loanAmount ? { amount: { "@type": "MonetaryAmount", currency: "USD", description: p.loanAmount } } : {}),
+    ...(p.loanTerms ? { loanTerm: { "@type": "QuantitativeValue", description: p.loanTerms } } : {}),
+  };
+}
+
 export function productHead(p: FinancialProduct) {
   const card = isCardProduct(p);
   const kind = productKind(p);
@@ -79,14 +143,21 @@ export function productHead(p: FinancialProduct) {
     `${name} | LoanWise365`,
     name,
   );
-  const description = `${displayName(p)}: ${p.rate.kind} ${p.rate.value}, ${
+  const base = `${displayName(p)}: ${p.rate.kind} ${p.rate.value}, ${
     loan
       ? `amounts ${p.loanAmount ?? "not stated"}`
       : card
         ? `annual fee ${p.annualFee ?? "not stated"}`
         : `monthly fee ${p.monthlyFee ?? "not stated"}`
-  }. Conditions, fees, eligibility and who it suits.`.slice(0, 158);
+  }.`;
+  const description = fitDescription(
+    base,
+    "Conditions, fees, eligibility, pros, cons and who it suits, from official terms.",
+    "Conditions, fees, eligibility and who it suits.",
+    "Fees, pros and cons.",
+  );
   const reviewer = authorBySlug(team.reviewer);
+  const productId = `${absoluteUrl(path)}#product`;
   return {
     ...pageSeo({
       title,
@@ -103,16 +174,15 @@ export function productHead(p: FinancialProduct) {
           url: absoluteUrl(path),
           name: title,
           description,
+          inLanguage: "en-US",
+          isPartOf: { "@id": WEBSITE_ID },
           dateModified: UPDATED,
+          lastReviewed: UPDATED,
           ...(reviewer ? { reviewedBy: authorPersonSchema(reviewer) } : {}),
           publisher: organizationRef,
-          about: {
-            "@type": loan ? "LoanOrCredit" : card ? "CreditCard" : "BankAccount",
-            name: p.product,
-            provider: { "@type": "BankOrCreditUnion", name: p.institution },
-            url: p.officialUrl,
-          },
+          mainEntity: { "@id": productId },
         },
+        productSchema(p, productId),
         breadcrumbSchema([
           { name: "Home", path: "/" },
           { name: team.label, path: `/${team.hub}` },

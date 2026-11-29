@@ -2,16 +2,22 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Mail, MessageSquare } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
 import { site } from "@/data/site";
-import { breadcrumbSchema, jsonLdScript, organizationSchema, pageSeo } from "@/lib/seo";
+import { breadcrumbSchema, jsonLdScript, ORGANIZATION_ID, organizationSchema, pageSeo, webPageSchema } from "@/lib/seo";
+import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
 const TITLE = "Contact LoanWise365 — Editorial & Feedback";
 const DESC =
-  "Get in touch with the LoanWise365 editorial team for corrections, methodology questions or general feedback.";
+  "Contact the LoanWise365 editorial team to report a correction, ask about a calculator formula or methodology, or send general feedback.";
 const KEYWORDS = [
   "contact loanwise365",
   "editorial feedback",
   "calculator correction",
   "financial content contact",
+];
+
+const CRUMBS = [
+  { name: "Home", path: "/" },
+  { name: "Contact", path: "/contact" },
 ];
 
 export const Route = createFileRoute("/contact")({
@@ -20,11 +26,16 @@ export const Route = createFileRoute("/contact")({
       ...pageSeo({ title: TITLE, description: DESC, path: "/contact", keywords: KEYWORDS }),
       scripts: [
         jsonLdScript([
+          webPageSchema({
+            path: "/contact",
+            name: TITLE,
+            description: DESC,
+            updated: "2026-11-26",
+            type: "ContactPage",
+            mainEntityId: ORGANIZATION_ID,
+          }),
           organizationSchema,
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Contact", path: "/contact" },
-          ]),
+          breadcrumbSchema(CRUMBS),
         ]),
       ],
     },
@@ -37,7 +48,11 @@ function ContactPage() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-3xl px-4 py-14">
-        <h1 className="text-4xl">Contact us</h1>
+        <PageBreadcrumb items={CRUMBS} />
+        <h1 className="mt-4 text-4xl">Contact us</h1>
+        <p className="mt-2 text-sm text-muted-foreground">
+          Last updated: <time dateTime="2026-11-26">November 26, 2026</time>
+        </p>
         <p className="mt-3 text-lg text-muted-foreground">
           We welcome corrections, methodology questions and feedback on how we can improve {site.name}.
         </p>

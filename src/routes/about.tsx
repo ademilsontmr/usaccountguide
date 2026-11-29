@@ -1,14 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { site, trustSignals } from "@/data/site";
-import {
-  absoluteUrl,
-  breadcrumbSchema,
-  jsonLdScript,
-  organizationRef,
-  organizationSchema,
-  pageSeo,
-} from "@/lib/seo";
+import { absoluteUrl, breadcrumbSchema, jsonLdScript, organizationRef, organizationSchema, pageSeo, WEBSITE_ID } from "@/lib/seo";
+import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
 const TITLE = "About LoanWise365 — Editorial Policy & Methodology";
 const DESC =
@@ -19,6 +13,12 @@ const KEYWORDS = [
   "calculator methodology",
   "financial editorial standards",
   "loan calculator reviews",
+];
+
+const UPDATED = "2026-11-26";
+const CRUMBS = [
+  { name: "Home", path: "/" },
+  { name: "About", path: "/about" },
 ];
 
 export const Route = createFileRoute("/about")({
@@ -34,15 +34,16 @@ export const Route = createFileRoute("/about")({
             url: absoluteUrl("/about"),
             name: TITLE,
             description: DESC,
+            inLanguage: "en-US",
+            isPartOf: { "@id": WEBSITE_ID },
+            dateModified: UPDATED,
+            lastReviewed: UPDATED,
             publisher: organizationRef,
             about: organizationRef,
             mainEntity: organizationRef,
           },
           organizationSchema,
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "About", path: "/about" },
-          ]),
+          breadcrumbSchema(CRUMBS),
         ]),
       ],
     },
@@ -55,7 +56,11 @@ function AboutPage() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-3xl px-4 py-14">
-        <h1 className="text-4xl">About {site.name}</h1>
+        <PageBreadcrumb items={CRUMBS} />
+        <h1 className="mt-4 text-4xl">About {site.name}</h1>
+        <p className="mt-3 text-sm text-muted-foreground">
+          Last updated: <time dateTime={UPDATED}>November 26, 2026</time>
+        </p>
         <div className="prose-content mt-6">
           <p>
             {site.name} is an independent, free resource for people in the United States who are deciding how to

@@ -5,6 +5,7 @@ import { SiteShell } from "@/components/site-shell";
 import { CalculatorView } from "@/components/calculator-view";
 import {
   calculatorBySlug,
+  calculatorsByCategory,
   categoryById,
   isCategoryId,
 } from "@/data/calculators";
@@ -15,8 +16,11 @@ import {
   authorPersonSchema,
   breadcrumbSchema,
   faqPageSchema,
+  fitDescription,
   fitTitle,
+  itemListSchema,
   jsonLdScript,
+  latestDate,
   NOT_FOUND_SEO,
   organizationRef,
   pageSeo,
@@ -139,14 +143,23 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
 
   if (loaderData.kind === "category") {
     const category = categoryById(params.slug)!;
+    const items = calculatorsByCategory(category.id);
+    const listId = `${absoluteUrl(path)}#list`;
     const schemas: Record<string, unknown>[] = [
-      {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
+      webPageSchema({
+        path,
         name: category.title,
         description: category.description,
-        url: absoluteUrl(path),
-        publisher: organizationRef,
+        updated: latestDate(items.map((c) => c.updated)),
+        type: "CollectionPage",
+        mainEntityId: listId,
+      }),
+      {
+        ...itemListSchema(
+          `${category.name} calculators`,
+          items.map((c) => ({ name: c.name, path: `/calculators/${c.slug}` })),
+        ),
+        "@id": listId,
       },
       breadcrumbSchema([
         { name: "Home", path: "/" },
@@ -218,7 +231,11 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
   return {
     ...pageSeo({
       title,
-      description: loaderData.description,
+      description: fitDescription(
+        loaderData.description,
+        "Free, with a full amortization schedule and the formula published.",
+        "Free, with the formula published.",
+      ),
       path,
       keywords: calc.keywords,
       ogImage: pageOgImage(path),

@@ -161,6 +161,9 @@ export function ProductCard({
             </dt>
             <dd className="mt-1 sm:mt-0">
               <table className="w-full text-sm">
+                <caption className="sr-only">
+                  {product.product} {product.type === "cd" ? "terms and APYs" : loan ? "published rates" : "rate tiers"}
+                </caption>
                 <tbody>
                   {product.rateTable.map((row) => (
                     <tr key={row.label} className="border-b border-border/50 last:border-0">

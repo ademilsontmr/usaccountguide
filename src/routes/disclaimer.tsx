@@ -1,24 +1,29 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { site } from "@/data/site";
-import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
+import { breadcrumbSchema, jsonLdScript, pageSeo, webPageSchema } from "@/lib/seo";
+import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
 const TITLE = "Disclaimer: Educational Estimates, Not Advice | LoanWise365";
 const DESC =
-  "Important disclaimer: LoanWise365 provides educational information only, not financial, legal or tax advice.";
+  "LoanWise365 provides educational estimates only, not financial, legal or tax advice. Read how to use our calculators, rates and guides responsibly.";
 const KEYWORDS = ["financial disclaimer", "not financial advice", "loanwise365 disclaimer", "calculator disclaimer"];
+
+const UPDATED = "2026-08-07";
+const CRUMBS = [
+  { name: "Home", path: "/" },
+  { name: "Disclaimer", path: "/disclaimer" },
+];
 
 export const Route = createFileRoute("/disclaimer")({
   loader: () => ({
     head: {
       ...pageSeo({ title: TITLE, description: DESC, path: "/disclaimer", keywords: KEYWORDS }),
       scripts: [
-        jsonLdScript(
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Disclaimer", path: "/disclaimer" },
-          ]),
-        ),
+        jsonLdScript([
+          webPageSchema({ path: "/disclaimer", name: TITLE, description: DESC, updated: UPDATED, type: "WebPage" }),
+          breadcrumbSchema(CRUMBS),
+        ]),
       ],
     },
   }),
@@ -30,8 +35,9 @@ function DisclaimerPage() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-3xl px-4 py-14">
-        <h1 className="text-4xl">Disclaimer</h1>
-        <p className="mt-3 text-sm text-muted-foreground">Last updated: August 7, 2026</p>
+        <PageBreadcrumb items={CRUMBS} />
+        <h1 className="mt-4 text-4xl">Disclaimer</h1>
+        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>August 7, 2026</time></p>
         <div className="prose-content mt-8">
           <p>
             {site.name} publishes free financial calculators, guides and glossary definitions to help you understand

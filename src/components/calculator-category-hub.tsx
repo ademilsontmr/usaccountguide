@@ -7,10 +7,12 @@ import {
   categoryById,
 } from "@/data/calculators";
 import { CATEGORY_RESOURCES } from "@/data/nav-menu";
+import { displayDate, latestDate } from "@/lib/seo";
 
 export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }) {
   const category = categoryById(categoryId)!;
   const items = calculatorsByCategory(categoryId);
+  const updated = latestDate(items.map((c) => c.updated));
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-14">
@@ -28,6 +30,10 @@ export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }
 
       <h1 className="mt-4 text-4xl">{category.title}</h1>
       <p className="mt-3 max-w-3xl text-lg text-muted-foreground">{category.description}</p>
+      <p className="mt-2 text-sm text-muted-foreground">
+        {items.length} calculator{items.length === 1 ? "" : "s"} · Formulas published · Updated{" "}
+        <time dateTime={updated}>{displayDate(updated)}</time>
+      </p>
 
       <div className="prose prose-neutral mt-8 max-w-3xl dark:prose-invert">
         {category.intro.map((paragraph) => (

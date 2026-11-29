@@ -1,11 +1,18 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { PRODUCTS_CHECKED } from "@/data/products.generated";
-import { breadcrumbSchema, jsonLdScript, pageSeo } from "@/lib/seo";
+import { breadcrumbSchema, jsonLdScript, pageSeo, webPageSchema } from "@/lib/seo";
+import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
 const TITLE = "How We Compare Banks and Credit Cards | LoanWise365";
 const DESC =
   "Our methodology for comparing bank accounts and credit cards: the data we collect, how we choose picks, how often we check terms and how we stay independent.";
+
+const UPDATED = "2026-11-26";
+const CRUMBS = [
+  { name: "Home", path: "/" },
+  { name: "How we compare", path: "/how-we-compare" },
+];
 
 export const Route = createFileRoute("/how-we-compare")({
   loader: () => ({
@@ -17,12 +24,10 @@ export const Route = createFileRoute("/how-we-compare")({
         keywords: ["methodology", "how we rate banks", "credit card comparison methodology"],
       }),
       scripts: [
-        jsonLdScript(
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "How we compare", path: "/how-we-compare" },
-          ]),
-        ),
+        jsonLdScript([
+          webPageSchema({ path: "/how-we-compare", name: TITLE, description: DESC, updated: UPDATED, type: "AboutPage" }),
+          breadcrumbSchema(CRUMBS),
+        ]),
       ],
     },
   }),
@@ -34,7 +39,9 @@ function HowWeCompare() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-3xl px-4 py-14">
-        <h1 className="text-4xl">How we compare banks and credit cards</h1>
+        <PageBreadcrumb items={CRUMBS} />
+        <h1 className="mt-4 text-4xl">How we compare banks and credit cards</h1>
+        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>November 26, 2026</time></p>
         <p className="mt-3 text-lg text-muted-foreground">{DESC}</p>
         <div className="prose-content mt-8">
           <h2 id="independence">Independence</h2>

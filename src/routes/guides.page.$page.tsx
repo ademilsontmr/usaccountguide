@@ -1,7 +1,8 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { GuidesList, GuidesPagination, guidesForPage, guidesPageCount, sortedGuides } from "@/components/guides-listing";
-import { breadcrumbSchema, itemListSchema, jsonLdScript, NOT_FOUND_SEO, pageSeo } from "@/lib/seo";
+import { absoluteUrl, breadcrumbSchema, itemListSchema, jsonLdScript, latestDate, NOT_FOUND_SEO, pageSeo, webPageSchema } from "@/lib/seo";
+import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
 /** Paginated guide archive: /guides/page/2/ onwards. Page 1 lives at /guides/. */
 export const Route = createFileRoute("/guides/page/$page")({
@@ -37,18 +38,33 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { page: stri
     }),
     scripts: [
       jsonLdScript([
-        itemListSchema(
-          `Financial guides — page ${page}`,
-          guidesForPage(page).map((g) => ({ name: g.title, path: `/guides/${g.slug}` })),
-        ),
-        breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Guides", path: "/guides" },
-          { name: `Page ${page}`, path },
-        ]),
+        webPageSchema({
+          path,
+          name: `Financial Guides — Page ${page} of ${guidesPageCount}`,
+          description: `Page ${page} of our borrowing guides: mortgages, refinancing, loan payments, debt-to-income and debt payoff strategy.`,
+          updated: latestDate(guidesForPage(page).map((g) => g.updated)),
+          type: "CollectionPage",
+          mainEntityId: `${absoluteUrl(path)}#list`,
+        }),
+        {
+          ...itemListSchema(
+            `Financial guides — page ${page}`,
+            guidesForPage(page).map((g) => ({ name: g.title, path: `/guides/${g.slug}` })),
+          ),
+          "@id": `${absoluteUrl(path)}#list`,
+        },
+        breadcrumbSchema(crumbs(page)),
       ]),
     ],
   };
+}
+
+function crumbs(page: number) {
+  return [
+    { name: "Home", path: "/" },
+    { name: "Guides", path: "/guides" },
+    { name: `Page ${page}`, path: `/guides/page/${page}` },
+  ];
 }
 
 function GuidesPage() {
@@ -56,7 +72,8 @@ function GuidesPage() {
   return (
     <SiteShell>
       <div className="mx-auto max-w-5xl px-4 py-14">
-        <h1 className="text-4xl">Financial guides — page {page}</h1>
+        <PageBreadcrumb items={crumbs(page)} />
+        <h1 className="mt-4 text-4xl">Financial guides — page {page}</h1>
         <p className="mt-3 text-sm text-muted-foreground">
           {sortedGuides.length} guides · Page {page} of {guidesPageCount}
         </p>
