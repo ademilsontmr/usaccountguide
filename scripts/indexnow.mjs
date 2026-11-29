@@ -7,6 +7,7 @@
  *   npm run indexnow -- --dry-run        # print what would be sent
  *   npm run indexnow -- --all            # resend every URL (avoid: Bing flags bulk "batch mode")
  *   npm run indexnow -- --mark-submitted # record the sitemap as sent without sending
+ *   npm run indexnow -- --urls list.txt  # send these URLs (markup changed, lastmod did not)
  *
  * Bing Webmaster Tools warns against "batch mode" (re-submitting the whole
  * site at once). This script therefore remembers what it sent, per URL and
@@ -52,7 +53,24 @@ if (markOnly) {
   process.exit(0);
 }
 
-const urls = entries.filter(({ loc, lastmod }) => all || state[loc] !== lastmod).map(({ loc }) => loc);
+// --urls <file>: send exactly these URLs (one per line), e.g. pages whose markup
+// changed without a new lastmod. Each must be in the sitemap.
+const urlsFileIndex = args.indexOf("--urls");
+const listed =
+  urlsFileIndex >= 0
+    ? readFileSync(args[urlsFileIndex + 1], "utf8")
+        .split("\n")
+        .map((l) => l.trim())
+        .filter(Boolean)
+    : null;
+if (listed) {
+  const known = new Set(entries.map((e) => e.loc));
+  const unknown = listed.filter((u) => !known.has(u));
+  if (unknown.length) throw new Error(`Not in the sitemap: ${unknown.slice(0, 5).join(", ")}`);
+}
+
+const urls =
+  listed ?? entries.filter(({ loc, lastmod }) => all || state[loc] !== lastmod).map(({ loc }) => loc);
 
 if (!urls.length) {
   console.log("No new or changed URLs to submit.");
