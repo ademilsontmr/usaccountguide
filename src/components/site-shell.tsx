@@ -1,5 +1,14 @@
 import { Link } from "@tanstack/react-router";
-import { ChevronDown, Menu, TrendingUp } from "lucide-react";
+import {
+  ArrowRight,
+  ArrowUp,
+  BadgeCheck,
+  Calculator,
+  ChevronDown,
+  Menu,
+  ShieldCheck,
+  TrendingUp,
+} from "lucide-react";
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
@@ -96,26 +105,68 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <main id="main-content" tabIndex={-1} className="flex-1 focus:outline-none">
         {children}
       </main>
-      <footer className="border-t border-border bg-surface">
-        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-5">
+      <SiteFooter />
+    </div>
+  );
+}
+
+const FOOTER_BADGES = [
+  { icon: BadgeCheck, label: "Free, no sign-up" },
+  { icon: Calculator, label: "Formulas published" },
+  { icon: ShieldCheck, label: "No paid rankings" },
+];
+
+function SiteFooter() {
+  return (
+    <footer className="border-t border-border bg-surface">
+      <div className="mx-auto max-w-6xl px-4">
+        {/* Brand band */}
+        <div className="grid gap-6 border-b border-border py-10 lg:grid-cols-[1.4fr_1fr] lg:items-center">
           <div>
-            <p className="font-display text-lg">{site.name}</p>
-            <p className="mt-2 text-sm text-muted-foreground">{site.tagline}</p>
-            <p className="mt-4 text-sm text-muted-foreground">
-              Every figure is calculated from published formulas and sources —{" "}
-              <a href="/methodology/" className="text-foreground underline-offset-2 hover:underline">
-                see how
-              </a>
-              .
+            <a href="/" className="inline-flex items-center gap-2 font-semibold">
+              <span className="grid size-8 place-items-center rounded-lg bg-primary text-primary-foreground">
+                <TrendingUp className="size-4" aria-hidden="true" />
+              </span>
+              <span className="font-display text-lg tracking-tight">{site.name}</span>
+            </a>
+            <p className="mt-3 max-w-md text-sm text-muted-foreground">
+              {site.tagline}. Independent calculators, payment tables and plain-English guides, with every formula and
+              source published.
             </p>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {FOOTER_BADGES.map(({ icon: Icon, label }) => (
+                <li
+                  key={label}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-border bg-background px-3 py-1 text-xs font-medium text-foreground"
+                >
+                  <Icon className="size-3.5 text-primary" aria-hidden="true" />
+                  {label}
+                </li>
+              ))}
+            </ul>
           </div>
+          <div className="flex flex-wrap gap-3 lg:justify-end">
+            <Button asChild>
+              <a href="/calculators/loan-calculator/">
+                Calculate now
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </a>
+            </Button>
+            <Button asChild variant="outline">
+              <a href="/methodology/">How we calculate</a>
+            </Button>
+          </div>
+        </div>
+
+        {/* Link columns: two per row on phones, four on desktop */}
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 py-10 lg:grid-cols-4">
           {FOOTER_COLUMNS.map((col) => (
             <nav key={col.heading} aria-label={`Footer: ${col.heading}`}>
-              <p className="text-sm font-semibold">{col.heading}</p>
-              <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
+              <p className="text-xs font-semibold uppercase tracking-wide text-foreground">{col.heading}</p>
+              <ul className="mt-4 grid gap-2.5 text-sm text-muted-foreground">
                 {col.links.map((l) => (
                   <li key={l.href}>
-                    <a href={l.href} className="hover:text-foreground">
+                    <a href={l.href} className="transition-colors hover:text-foreground">
                       {l.label}
                     </a>
                   </li>
@@ -124,37 +175,72 @@ export function SiteShell({ children }: { children: ReactNode }) {
             </nav>
           ))}
         </div>
-        <nav aria-label="Footer: calculator topics" className="mx-auto max-w-6xl px-4 pb-8">
-          <p className="text-sm font-semibold">Calculators by topic</p>
-          <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted-foreground">
+
+        {/* Topic chips */}
+        <nav aria-label="Footer: calculator topics" className="border-t border-border py-8">
+          <p className="text-xs font-semibold uppercase tracking-wide text-foreground">Calculators by topic</p>
+          <ul className="mt-4 flex flex-wrap gap-2">
             {CALCULATOR_CATEGORY_LINKS.map((c) => (
               <li key={c.id}>
-                <a href={`/calculators/${c.id}/`} className="hover:text-foreground">
+                <a
+                  href={`/calculators/${c.id}/`}
+                  className="inline-block rounded-full border border-border bg-background px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground"
+                >
                   {c.name}
                 </a>
               </li>
             ))}
           </ul>
         </nav>
-        <div className="border-t border-border">
-          <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-            <p>
-              © {new Date().getFullYear()} {site.name}. Educational information only — not financial advice.
-            </p>
-            <nav aria-label="Footer: company and legal">
-              <ul className="flex flex-wrap gap-x-4 gap-y-2">
-                {FOOTER_COMPANY_LINKS.map((l) => (
-                  <li key={l.href}>
-                    <a href={l.href} className="hover:text-foreground">
-                      {l.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          </div>
+
+        {/* Disclosure */}
+        <div className="rounded-xl border border-border bg-background p-5 text-xs leading-relaxed text-muted-foreground">
+          <p>
+            <span className="font-semibold text-foreground">Educational information, not financial advice.</span>{" "}
+            {site.name} is not a lender and does not make credit decisions. Results are estimates from published formulas;
+            your actual rate, payment and terms come from the lender. Products and rates on comparison pages can change
+            after our last review, so confirm them with the institution.
+          </p>
+          <p className="mt-2">
+            The site is funded by display ads from Google AdSense. No bank, card issuer or lender pays for placement or
+            ranking — see our{" "}
+            <a href="/affiliate-disclosure/" className="text-foreground underline underline-offset-2">
+              advertising and affiliate disclosure
+            </a>{" "}
+            and{" "}
+            <a href="/how-we-compare/" className="text-foreground underline underline-offset-2">
+              how we compare
+            </a>
+            .
+          </p>
         </div>
-      </footer>
-    </div>
+      </div>
+
+      {/* Bottom bar */}
+      <div className="mt-8 border-t border-border">
+        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 text-xs text-muted-foreground lg:flex-row lg:items-center lg:justify-between">
+          <p>
+            © {new Date().getFullYear()} {site.name}. All rights reserved.
+          </p>
+          <nav aria-label="Footer: company and legal">
+            <ul className="flex flex-wrap gap-x-4 gap-y-2">
+              {FOOTER_COMPANY_LINKS.map((l) => (
+                <li key={l.href}>
+                  <a href={l.href} className="transition-colors hover:text-foreground">
+                    {l.label}
+                  </a>
+                </li>
+              ))}
+              <li>
+                <a href="#main-content" className="inline-flex items-center gap-1 font-medium text-foreground">
+                  Back to top
+                  <ArrowUp className="size-3.5" aria-hidden="true" />
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </footer>
   );
 }
