@@ -303,7 +303,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
     updated: UPDATED,
     related: ["loan-to-value", "equity", "amortization", "usda-loan"],
     calculators: ["mortgage-calculator", "affordability-calculator"],
-    guides: ["first-time-buyer-mortgage-guide"],
+    guides: ["first-time-buyer-mortgage-guide", "how-to-get-rid-of-pmi"],
     sections: [
       {
         id: "why-pmi-exists",

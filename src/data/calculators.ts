@@ -2346,7 +2346,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["mortgage-calculator", "affordability-calculator", "fha-loan-calculator", "extra-payment-calculator"],
-    guides: ["first-time-buyer-mortgage-guide", "how-much-house-can-i-afford"],
+    guides: ["how-to-get-rid-of-pmi", "first-time-buyer-mortgage-guide", "how-much-house-can-i-afford"],
     updated: "2026-11-19",
     trending: true,
   },

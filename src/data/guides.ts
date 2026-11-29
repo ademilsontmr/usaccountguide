@@ -3344,6 +3344,254 @@ export const guides: Guide[] = [
     related: ["car-loan-interest-rates", "new-vs-used-car-financing", "how-to-build-credit-score"],
     terms: ["apr", "refinancing"],
   },
+  {
+    slug: "how-to-get-rid-of-pmi",
+    title: "What Is PMI and How to Get Rid of It Sooner",
+    excerpt:
+      "What private mortgage insurance costs, the 80% and 78% rules that end it, and a worked example on a $360,000 loan showing how extra payments or a new appraisal can drop PMI years early.",
+    category: "Mortgages",
+    keywords: [
+      "how to get rid of pmi",
+      "what is pmi",
+      "remove pmi",
+      "when does pmi go away",
+      "pmi cancellation 80 percent",
+      "how much is pmi",
+      "fha mip removal",
+    ],
+    readTime: "9 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-11-29",
+    updated: "2026-11-29",
+    keyTakeaways: [
+      "PMI protects the lender, not you, and is usually required on a conventional loan with less than 20% down.",
+      "Freddie Mac puts the typical cost at about $30 to $70 a month for every $100,000 borrowed.",
+      "You can ask to cancel PMI once the balance reaches 80% of the home's original value; it ends automatically at 78%.",
+      "On a $360,000 loan at 6.5%, an extra $200 a month reaches 80% about 2.5 years sooner and saves roughly $4,650 in PMI.",
+      "FHA mortgage insurance follows different rules and often lasts for the life of the loan unless you refinance.",
+    ],
+    sections: [
+      {
+        id: "what-is-pmi",
+        heading: "What PMI is and why lenders require it",
+        body: [
+          "Private mortgage insurance ([[PMI|/glossary/pmi]]) is a policy that repays the lender part of its loss if a borrower defaults. Lenders require it on most [[conventional loans|/glossary/conventional-loan]] when the [[down payment|/glossary/down-payment]] is under 20%, because a smaller equity cushion means a bigger loss in a foreclosure.",
+          "You pay the premium, but the coverage is for the lender. It does not protect you if you lose your job or fall behind, and it adds nothing to your equity. That is why removing it as soon as the rules allow is one of the simplest ways to lower a housing payment.",
+          {
+            type: "callout",
+            tone: "info",
+            title: "PMI is not homeowners insurance",
+            text: "[[Homeowners insurance|/glossary/homeowners-insurance]] covers damage to the house and is required for as long as you have a mortgage. PMI covers the lender's credit risk and is meant to be temporary.",
+          },
+        ],
+      },
+      {
+        id: "how-much",
+        heading: "How much PMI costs",
+        body: [
+          "PMI is priced as an annual percentage of the loan amount and billed monthly with your mortgage payment. Freddie Mac estimates about $30 to $70 a month per $100,000 borrowed, which works out to roughly 0.36% to 0.84% a year. The rate you are quoted depends mainly on your credit score and your [[loan-to-value ratio|/glossary/loan-to-value]].",
+          {
+            type: "table",
+            caption: "Monthly PMI on a $360,000 loan at different annual rates",
+            columns: ["Annual PMI rate", "Monthly cost", "Yearly cost"],
+            rows: [
+              ["0.30%", "$90", "$1,080"],
+              ["0.50%", "$150", "$1,800"],
+              ["0.80%", "$240", "$2,880"],
+              ["1.20%", "$360", "$4,320"],
+            ],
+            note: "Illustrative rates. Your quote appears on the Loan Estimate, page 1 (Projected Payments) and page 2.",
+          },
+          {
+            type: "formula",
+            expression: "Monthly PMI = loan amount × annual PMI rate ÷ 12",
+            legend: [
+              { symbol: "Loan amount", meaning: "The amount borrowed, not the home price" },
+              { symbol: "Annual PMI rate", meaning: "Set by the mortgage insurer from your credit score, LTV and loan type" },
+            ],
+          },
+          "Estimate your own premium in the [[PMI calculator|/calculators/pmi-calculator]] and see it alongside principal, interest, taxes and insurance in the [[mortgage calculator|/calculators/mortgage-calculator]].",
+        ],
+      },
+      {
+        id: "ways-to-pay",
+        heading: "The four ways PMI can be paid",
+        body: [
+          {
+            type: "table",
+            caption: "PMI payment structures",
+            columns: ["Type", "How it works", "Can it be cancelled?"],
+            rows: [
+              ["Borrower-paid monthly", "Added to each mortgage payment", "Yes, under the 80% and 78% rules"],
+              ["Single premium", "Paid once at closing, in cash or financed", "Nothing to cancel; usually no refund if you sell or refinance early"],
+              ["Split premium", "Part upfront, a smaller amount monthly", "The monthly part can be cancelled"],
+              ["Lender-paid (LPMI)", "No PMI line; you accept a higher interest rate", "No: the higher rate stays until you refinance or pay off"],
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Lender-paid PMI can cost more in the long run",
+            text: "A rate even 0.25 percentage point higher lasts for the whole loan, while borrower-paid PMI normally ends within a decade. Compare both offers over the years you expect to keep the loan.",
+          },
+        ],
+      },
+      {
+        id: "when-it-ends",
+        heading: "When PMI ends: the 80% and 78% rules",
+        body: [
+          "For borrower-paid PMI on a single-family primary residence financed on or after July 29, 1999, the federal Homeowners Protection Act sets three dates. All of them are measured against the home's original value, which is the lower of the purchase price and the appraised value at closing.",
+          {
+            type: "table",
+            caption: "Homeowners Protection Act milestones",
+            columns: ["Milestone", "When it happens", "What you need"],
+            rows: [
+              ["Cancellation on request", "Balance reaches 80% of original value (on schedule, or sooner with extra payments)", "Written request, a good payment history, no second liens, and possibly proof the value has not fallen"],
+              ["Automatic termination", "Balance is scheduled to reach 78% of original value", "Being current on payments"],
+              ["Final termination", "The midpoint of the loan term (after 15 years on a 30-year loan)", "Being current on payments"],
+            ],
+            note: "Loans the lender classes as high-risk can follow different dates, which must be disclosed to you at closing.",
+          },
+          "\"Good payment history\" means no payment 30 or more days late in the past 12 months and none 60 or more days late in the past 24 months. Your servicer must tell you the date the balance is scheduled to reach 80% on your PMI disclosure, and it appears on your annual escrow statement.",
+        ],
+      },
+      {
+        id: "worked-example",
+        heading: "Worked example: a $400,000 home with 10% down",
+        body: [
+          {
+            type: "example",
+            title: "$360,000 loan, 30-year fixed at 6.5%, PMI at 0.5% a year",
+            rows: [
+              { label: "Principal and interest", value: "$2,275.44 a month" },
+              { label: "PMI", value: "$150 a month" },
+              { label: "80% of original value", value: "Balance of $320,000" },
+              { label: "Reached on schedule", value: "Month 95 (7 years 11 months) · about $14,250 of PMI paid" },
+              { label: "78% automatic end", value: "Balance of $312,000, month 109 (9 years 1 month) · about $16,350 paid" },
+            ],
+            text: "Asking for cancellation at 80% instead of waiting for the automatic date saves 14 payments, about $2,100. Check the [[amortization schedule|/calculators/amortization-calculator]] for your own loan to find the month.",
+          },
+          "Extra principal payments move the 80% date forward, because the request rule uses your actual balance. The automatic 78% date does not move: it is fixed by the original schedule.",
+          {
+            type: "table",
+            caption: "Months to reach a $320,000 balance (80% of original value)",
+            columns: ["Extra principal each month", "Time to 80%", "PMI paid", "PMI saved"],
+            rows: [
+              ["$0", "7 years 11 months", "$14,250", "—"],
+              ["$200", "5 years 4 months", "$9,600", "$4,650"],
+              ["$500", "3 years 8 months", "$6,600", "$7,650"],
+            ],
+            note: "Same loan as above. Extra payments also cut interest; see the [[extra payment calculator|/calculators/extra-payment-calculator]].",
+          },
+        ],
+      },
+      {
+        id: "new-appraisal",
+        heading: "Using a higher home value to drop PMI",
+        body: [
+          "If your home has gained value, you may not need to wait for the original-value dates. Most conventional loans are sold to Fannie Mae or Freddie Mac, and their servicing rules let you remove PMI based on a new valuation once the loan has seasoned. Servicers set the details, so ask yours for its requirements in writing.",
+          {
+            type: "table",
+            caption: "Typical Fannie Mae and Freddie Mac thresholds based on current value",
+            columns: ["Loan age", "Maximum loan-to-value", "Usual conditions"],
+            rows: [
+              ["Under 2 years", "Generally not allowed on value alone", "Unless the value rose because of substantial improvements"],
+              ["2 to 5 years", "75%", "Good payment history; appraisal ordered through the servicer"],
+              ["More than 5 years", "80%", "Good payment history; appraisal ordered through the servicer"],
+            ],
+          },
+          {
+            type: "example",
+            title: "Same loan, three years later",
+            rows: [
+              { label: "Balance after 36 payments", value: "$347,102" },
+              { label: "New appraisal at $460,000", value: "LTV 75.5% — just misses the 75% limit" },
+              { label: "New appraisal at $470,000", value: "LTV 73.9% — qualifies" },
+            ],
+            text: "A small principal prepayment can close the gap: paying the balance down to $345,000 brings the LTV at $460,000 to exactly 75%. An appraisal usually costs a few hundred dollars and is not refunded if the value comes in low, so check recent nearby sales first.",
+          },
+        ],
+      },
+      {
+        id: "steps",
+        heading: "How to request PMI removal",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Find your numbers", text: "Get the current principal balance from your statement and the original value from your closing documents or PMI disclosure." },
+              { title: "Calculate your LTV", text: "Divide the balance by the original value (or by an estimated current value if you plan to use an appraisal)." },
+              { title: "Call the servicer first", text: "Ask which rule applies, whether an appraisal is required and who orders it, and what form the request must take." },
+              { title: "Send a written request", text: "Use the servicer's form or a dated letter, and keep a copy. Mention the Homeowners Protection Act if you are at 80% of original value." },
+              { title: "Check the next statements", text: "Confirm the PMI line is gone and that your escrow payment was recalculated. Premiums paid after the termination date must be refunded within 45 days." },
+            ],
+          },
+        ],
+      },
+      {
+        id: "fha-va-usda",
+        heading: "FHA, VA and USDA loans work differently",
+        body: [
+          {
+            type: "table",
+            caption: "Government-backed loan insurance and fees",
+            columns: ["Loan", "What you pay", "How long it lasts"],
+            rows: [
+              ["FHA", "1.75% upfront premium plus an annual MIP (0.50% to 0.55% on most 30-year loans)", "Life of the loan with under 10% down; 11 years with 10% or more"],
+              ["VA", "One-time funding fee (waived for some veterans); no monthly mortgage insurance", "Paid once at closing"],
+              ["USDA", "1% upfront guarantee fee plus a 0.35% annual fee", "Life of the loan"],
+            ],
+          },
+          "The Homeowners Protection Act does not apply to FHA mortgage insurance premiums. For an [[FHA loan|/glossary/fha-loan]] with less than 10% down, the usual way out is refinancing into a conventional loan once you have at least 20% equity. Weigh the closing costs against the premium you would stop paying with the [[refinance break-even guide|/guides/mortgage-refinance-break-even]], and compare programs in the [[FHA loan calculator|/calculators/fha-loan-calculator]].",
+        ],
+      },
+      {
+        id: "avoid-pmi",
+        heading: "Ways to avoid PMI from the start",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Put 20% down.** The cleanest option, but compare the cost of waiting to save against a few years of PMI.",
+              "**Use a VA loan** if you are eligible: there is no monthly mortgage insurance.",
+              "**Piggyback (80-10-10).** A first mortgage for 80% plus a second loan or [[HELOC|/glossary/heloc]] for 10%. The second loan usually has a higher, often variable, rate.",
+              "**Lender-paid PMI.** No monthly premium, but a permanently higher rate; best if you expect to sell or refinance within a few years.",
+              "**Lender or state programs.** Some banks and housing finance agencies offer low-down-payment loans without PMI, often with income limits.",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "PMI is not always a bad deal",
+            text: "If saving another 10% would take five years while prices and rents rise, buying sooner with PMI can cost less overall. Run both paths in the [[affordability calculator|/calculators/affordability-calculator]] and read [[how much house you can afford|/guides/how-much-house-can-i-afford]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is PMI on a mortgage?", a: "Private mortgage insurance is a policy that protects the lender if you default on a conventional loan. It is usually required when you put down less than 20% and is added to your monthly payment." },
+      { q: "How much is PMI per month?", a: "Freddie Mac estimates about $30 to $70 a month for every $100,000 borrowed. On a $360,000 loan that is roughly $108 to $252 a month, depending mainly on your credit score and down payment." },
+      { q: "When does PMI automatically go away?", a: "On a conventional loan, PMI ends automatically when your balance is scheduled to reach 78% of the home's original value, as long as you are current. You can ask to cancel it earlier, at 80%." },
+      { q: "Can I remove PMI if my home value went up?", a: "Often yes. Fannie Mae and Freddie Mac rules typically allow removal at 75% of the current appraised value after two years, or 80% after five years, with a good payment history. Your servicer orders the appraisal and sets the details." },
+      { q: "Do extra payments help remove PMI sooner?", a: "Yes, for a cancellation request. The 80% request rule uses your actual balance, so extra principal payments bring that date forward. The automatic 78% termination still follows the original schedule." },
+      { q: "Can FHA mortgage insurance be removed?", a: "If you put down 10% or more, the annual MIP ends after 11 years. With less than 10% down it lasts for the life of the loan, so most borrowers remove it by refinancing into a conventional loan once they have 20% equity." },
+      { q: "Is PMI tax deductible?", a: "Mortgage insurance premiums are again deductible as mortgage interest starting with the 2026 tax year for taxpayers who itemize, subject to IRS rules. Check IRS Publication 936 or a tax professional for your situation." },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — When can I remove private mortgage insurance (PMI) from my loan?",
+      "Homeowners Protection Act of 1998, 12 U.S.C. 4901 et seq.",
+      "Freddie Mac — Private mortgage insurance (PMI): what it is and how it works",
+      "Fannie Mae Servicing Guide — B-8.1 Conventional mortgage insurance termination",
+      "U.S. Department of Housing and Urban Development — Mortgagee Letter 2023-05, FHA annual mortgage insurance premium",
+      "U.S. Department of Veterans Affairs — VA funding fee and loan closing costs",
+      "USDA Rural Development — Single Family Housing Guaranteed Loan Program fees",
+      "Internal Revenue Service — Publication 936, Home Mortgage Interest Deduction",
+    ],
+    calculators: ["pmi-calculator", "mortgage-calculator", "extra-payment-calculator", "fha-loan-calculator"],
+    related: ["first-time-buyer-mortgage-guide", "extra-mortgage-payments-savings", "how-much-house-can-i-afford", "mortgage-refinance-break-even"],
+    terms: ["pmi", "loan-to-value", "down-payment", "appraisal", "fha-loan", "conventional-loan"],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);
