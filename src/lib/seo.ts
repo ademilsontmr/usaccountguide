@@ -151,7 +151,7 @@ export function websiteSchema(description: string) {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": `${SITE_URL}/#website`,
+    "@id": WEBSITE_ID,
     name: site.name,
     url: absoluteUrl("/"),
     description,
@@ -159,6 +159,50 @@ export function websiteSchema(description: string) {
     // No SearchAction: Google retired the sitelinks search box, and the
     // template URL (/glossary/?q={search_term_string}) was being crawled
     // as a page.
+  };
+}
+
+export const WEBSITE_ID = `${SITE_URL}/#website`;
+
+interface WebPageSchemaOptions {
+  path: string;
+  name: string;
+  description: string;
+  /** ISO date of the last substantive update. */
+  updated?: string | undefined;
+  reviewer?: Author | undefined;
+  /** "@id" of the page's main entity (calculator, term, product…). */
+  mainEntityId?: string | undefined;
+  type?: "WebPage" | "CollectionPage" | "AboutPage" | "ContactPage";
+}
+
+/**
+ * WebPage node tying a page to the site, its publisher, review date and main
+ * entity, so search engines read the calculator or list as the page's subject.
+ */
+export function webPageSchema({
+  path,
+  name,
+  description,
+  updated,
+  reviewer,
+  mainEntityId,
+  type = "WebPage",
+}: WebPageSchemaOptions) {
+  const url = absoluteUrl(path);
+  return {
+    "@context": "https://schema.org",
+    "@type": type,
+    "@id": url,
+    url,
+    name,
+    description,
+    inLanguage: "en-US",
+    isPartOf: { "@id": WEBSITE_ID },
+    publisher: organizationRef,
+    ...(updated ? { dateModified: updated, lastReviewed: updated } : {}),
+    ...(reviewer ? { reviewedBy: authorPersonSchema(reviewer) } : {}),
+    ...(mainEntityId ? { mainEntity: { "@id": mainEntityId } } : {}),
   };
 }
 

@@ -15,6 +15,7 @@ import {
   NOT_FOUND_SEO,
   organizationRef,
   pageSeo,
+  webPageSchema,
 } from "@/lib/seo";
 import { authorBySlug, calculatorReviewerSlug } from "@/data/site";
 import { SourcesList } from "@/components/sources-list";
@@ -48,7 +49,7 @@ async function loadData(params: { slug: string }) {
   return {
     scenario,
     seoTitle: scenarioSeoTitle(scenario, primaryMetric),
-    calc: { slug: calc.slug, name: calc.name, category: calc.category },
+    calc: { slug: calc.slug, name: calc.name, category: calc.category, updated: calc.updated },
     // The schedule is not shown on scenario pages; keep the serialized data small.
     output: { metrics: output.metrics, note: output.note },
     insights,
@@ -63,7 +64,12 @@ async function loadData(params: { slug: string }) {
 }
 
 function buildHead(
-  data: { scenario: Scenario; seoTitle: string; calc: { category: string }; faqs: { q: string; a: string }[] },
+  data: {
+    scenario: Scenario;
+    seoTitle: string;
+    calc: { category: string; updated: string };
+    faqs: { q: string; a: string }[];
+  },
   params: { slug: string },
 ) {
   const path = `/scenarios/${params.slug}`;
@@ -86,10 +92,20 @@ function buildHead(
     }),
     scripts: [
       jsonLdScript([
+        webPageSchema({
+          path,
+          name: loaderData.h1,
+          description: loaderData.description,
+          updated: data.calc.updated,
+          reviewer,
+          mainEntityId: `${absoluteUrl(path)}#calculator`,
+        }),
         {
           "@context": "https://schema.org",
           "@type": "WebApplication",
+          "@id": `${absoluteUrl(path)}#calculator`,
           name: loaderData.h1,
+          isAccessibleForFree: true,
           description: loaderData.description,
           url: absoluteUrl(path),
           applicationCategory: "FinanceApplication",
@@ -126,6 +142,9 @@ function ScenarioPage() {
 
         <h1 className="mt-4 text-3xl sm:text-4xl">{scenario.h1}</h1>
         <p className="mt-3 text-lg text-muted-foreground">{scenario.description}</p>
+        <p className="mt-2 text-sm text-muted-foreground">
+          Formula and sources published · Updated <time dateTime={calc.updated}>{calc.updated}</time>
+        </p>
 
         <div className="prose-content mt-6">
           {scenario.intro.map((p) => (

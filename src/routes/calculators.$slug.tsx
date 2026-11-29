@@ -20,6 +20,7 @@ import {
   NOT_FOUND_SEO,
   organizationRef,
   pageSeo,
+  webPageSchema,
 } from "@/lib/seo";
 import { pageOgImage } from "@/lib/og-image";
 
@@ -178,12 +179,24 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
     `${loaderData.name} | LoanWise365`,
     loaderData.name,
   );
+  const appId = `${absoluteUrl(path)}#calculator`;
   const schemas: Record<string, unknown>[] = [
+    webPageSchema({
+      path,
+      name: title,
+      description: loaderData.description,
+      updated: calc?.updated,
+      reviewer,
+      mainEntityId: appId,
+    }),
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
+      "@id": appId,
       name: loaderData.name,
       url: absoluteUrl(path),
+      ...(calc?.updated ? { dateModified: calc.updated } : {}),
+      isAccessibleForFree: true,
       applicationCategory: "FinanceApplication",
       operatingSystem: "Web",
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -276,7 +289,7 @@ function Page() {
           <Link to="/methodology/" className="text-accent-foreground hover:underline">
             {reviewer.name}
           </Link>{" "}
-          · Formula and sources published · Updated {calc.updated}
+          · Formula and sources published · Updated <time dateTime={calc.updated}>{calc.updated}</time>
         </p>
 
         <nav aria-label="Table of contents" className="mt-8 rounded-xl border border-border p-5">

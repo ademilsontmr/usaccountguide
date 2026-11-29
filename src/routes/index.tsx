@@ -5,7 +5,7 @@ import { SiteShell } from "@/components/site-shell";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { site, trustSignals } from "@/data/site";
-import { jsonLdScript, organizationSchema, pageSeo, websiteSchema } from "@/lib/seo";
+import { itemListSchema, jsonLdScript, organizationSchema, pageSeo, webPageSchema, websiteSchema } from "@/lib/seo";
 
 const TITLE = "LoanWise365 — Loan & Financial Calculators You Can Trust";
 const DESC =
@@ -52,13 +52,26 @@ async function homeSummary() {
 }
 
 export const Route = createFileRoute("/")({
-  loader: async () => ({
-    home: await homeSummary(),
-    head: {
-      ...pageSeo({ title: TITLE, description: DESC, path: "/", keywords: KEYWORDS }),
-      scripts: [jsonLdScript([websiteSchema(DESC), organizationSchema])],
-    },
-  }),
+  loader: async () => {
+    const home = await homeSummary();
+    return {
+      home,
+      head: {
+        ...pageSeo({ title: TITLE, description: DESC, path: "/", keywords: KEYWORDS }),
+        scripts: [
+          jsonLdScript([
+            websiteSchema(DESC),
+            organizationSchema,
+            webPageSchema({ path: "/", name: TITLE, description: DESC }),
+            itemListSchema(
+              "Featured loan and financial calculators",
+              home.featured.map((c) => ({ name: c.name, path: `/calculators/${c.slug}` })),
+            ),
+          ]),
+        ],
+      },
+    };
+  },
   head: ({ loaderData }) => loaderData?.head ?? {},
   component: Index,
 });
