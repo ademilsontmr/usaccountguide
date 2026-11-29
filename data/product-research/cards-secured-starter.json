@@ -137,7 +137,7 @@
     "category": "secured",
     "rate": {
       "kind": "APR",
-      "value": "27.49% variable",
+      "value": "27.74% variable",
       "conditions": "Standard purchase APR; no introductory APR on secured cards"
     },
     "introApr": null,
@@ -166,7 +166,7 @@
     "sourceUrls": [
       "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-11-29 (rendered product page; terms cite Prime Rate of 7.0% as of 10/31/2026)",
     "confidence": "medium",
     "gaps": "Fetched page displayed 'This card is unavailable' (ZIP-code panel) and 'this page is temporarily unavailable' notices, so current availability is uncertain. Foreign transaction fee, late/cash advance fees, bureau reporting and eligibility not shown on page (refers to Terms and Conditions, not retrieved)."
   },
@@ -508,7 +508,7 @@
     "category": "student",
     "rate": {
       "kind": "APR",
-      "value": "17.49% - 27.49% variable",
+      "value": "17.74% - 27.74% variable",
       "conditions": "Standard APR after intro period"
     },
     "introApr": "0% intro APR for first 15 billing cycles on purchases and on balance transfers made within the first 60 days",
@@ -538,7 +538,7 @@
       "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
       "https://www.bankofamerica.com/credit-cards/student-credit-cards/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-11-29 (rendered product page; terms cite Prime Rate of 7.0% as of 10/31/2026)",
     "confidence": "medium",
     "gaps": "Page showed 'This card is unavailable' and 'temporarily unavailable' notices; availability uncertain. Foreign transaction fee, other fees, credit requirement and bureau reporting not on page. Bank of America Travel Rewards for Students not researched (student hub page listed no specific cards)."
   }

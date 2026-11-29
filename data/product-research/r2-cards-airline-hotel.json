@@ -281,7 +281,7 @@
     "category": "airline",
     "rate": {
       "kind": "APR",
-      "value": "19.49% - 27.49% variable APR",
+      "value": "19.74% - 27.74% variable APR",
       "conditions": null
     },
     "rateTable": [],
@@ -299,7 +299,7 @@
     "access": null,
     "creditRequirement": null,
     "rewards": "3 points per $1 on eligible Alaska Airlines and Hawaiian Airlines purchases; 2 points per $1 on eligible gas, EV charging, cable, streaming and local transit (including rideshare); 1 point per $1 on all other purchases.",
-    "welcomeBonus": null,
+    "welcomeBonus": "Limited-time online offer: 70,000 bonus points and a $99 Companion Fare (plus taxes and fees from $23) after $2,500 or more in purchases within the first 90 days of account opening; offers can vary",
     "perks": [
       "Annual $99 Companion Fare (plus taxes and fees from $23) each account anniversary after $6,000 or more in purchases in the prior anniversary year",
       "Free checked bag and preferred boarding for you and up to 6 guests on the same reservation when you pay for an Alaska or Hawaiian flight with the card",
@@ -325,7 +325,7 @@
     "sourceUrls": [
       "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-11-29 (rendered product page checked)",
     "editorial": {
       "bestFor": "Best for Alaska and Hawaiian Airlines flyers",
       "why": "Earns 3 points per $1 on Alaska and Hawaiian purchases and offers a $99 Companion Fare each anniversary after $6,000 in spending, plus a free checked bag for the cardholder and up to 6 guests.",

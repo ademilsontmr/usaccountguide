@@ -362,27 +362,27 @@
       },
       {
         "label": "18-month",
-        "value": "3.60% APY"
+        "value": "4.50% APY"
       },
       {
         "label": "24-month",
-        "value": "3.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "30-month",
-        "value": "3.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "36-month",
-        "value": "3.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "48-month",
-        "value": "3.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "60-month",
-        "value": "3.60% APY"
+        "value": "4.70% APY"
       }
     ],
     "introApr": null,
@@ -416,19 +416,19 @@
     "highlights": [
       "No minimum deposit",
       "Nine terms from 6 to 60 months",
-      "4.45% APY on the 12-month term",
+      "4.45% APY on the 12-month term and up to 4.70% APY on the 60-month term",
       "Flexible interest payout options"
     ],
     "officialUrl": "https://www.capitalone.com/bank/cds/online-cds/",
     "sourceUrls": [
       "https://www.capitalone.com/bank/cds/online-cds/"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "11/29/2026 (APYs 'effective as of 29/11/2026' on page)",
     "editorial": {
-      "bestFor": "Best for a no-minimum 12-month CD",
-      "why": "The 12-month term pays 4.45% APY with no minimum deposit and no monthly fee. Nine terms run from 6 to 60 months, and interest can be paid out monthly, annually or at maturity.",
-      "goodFor": "Savers focused on a one-year term who want to start with any amount.",
-      "watchOut": "Terms other than 12 months pay 3.30% to 3.75% APY. Early withdrawal costs 3 months of interest (terms up to 12 months) or 6 months (longer terms); partial withdrawals are not allowed."
+      "bestFor": "Best for no-minimum CDs from 1 to 5 years",
+      "why": "Terms of 12 months and longer pay 4.45% to 4.70% APY with no minimum deposit and no monthly fee. Nine terms run from 6 to 60 months, and interest can be paid out monthly, annually or at maturity.",
+      "goodFor": "Savers who want to lock a rate for one to five years and start with any amount.",
+      "watchOut": "The 6- and 9-month terms pay only 3.30% and 3.75% APY. Early withdrawal costs 3 months of interest (terms up to 12 months) or 6 months (longer terms); partial withdrawals are not allowed."
     },
     "confidence": "high",
     "gaps": "Early withdrawal penalty and maturity details were read from the page FAQ via automated fetch; the linked 360 CD account disclosures were not opened separately."

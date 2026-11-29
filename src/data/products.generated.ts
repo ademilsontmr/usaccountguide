@@ -38,7 +38,7 @@ export const products: FinancialProduct[] = [
     "insurance": "FDIC member (JPMorgan Chase Bank, N.A.)",
     "access": "Chase branches; product page cites 14,000+ Chase ATMs; online and mobile banking. No reimbursement of non-Chase ATM fees on this account.",
     "creditRequirement": null,
-    "rewards": "New-customer offer: $400 bonus after opening a new Total Checking account and receiving direct deposits totaling $1,000+ within 90 days of coupon enrollment (paycheck, pension or government benefits; Zelle, mobile/branch deposits, transfers, tax refunds etc. excluded). Not available to existing Chase checking customers or those with accounts closed within 90 days or closed with a negative balance in the last 3 years; one new-checking bonus every two years. Paid within 15 days. Expiration date not shown on the offer page.",
+    "rewards": "New-customer offer: $400 bonus after opening a new Total Checking account and receiving direct deposits totaling $1,000+ within 90 days of coupon enrollment (paycheck, pension or government benefits; Zelle, mobile/branch deposits, transfers, tax refunds etc. excluded). Not available to existing Chase checking customers or those with accounts closed within 90 days or closed with a negative balance in the last 3 years; one new-checking bonus every two years. Paid within 15 days. Offer expires 01/27/2027.",
     "welcomeBonus": null,
     "graduation": null,
     "reportsToBureaus": null,
@@ -67,7 +67,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.chase.com/personal/checking/total-checking",
-    "asOf": "Additional Banking Services and Fees effective 11/15/2026; pages checked 2026-11-19",
+    "asOf": "Additional Banking Services and Fees effective 11/15/2026; pages checked 2026-11-29",
     "editorial": null
   },
   {
@@ -1661,7 +1661,7 @@ export const products: FinancialProduct[] = [
     "originationFee": null,
     "fundingTime": null,
     "category": "cash-back",
-    "introApr": "0% intro APR for 6 to 18 months from account opening on purchases and on balance transfers requested within 60 days of account opening; duration set by creditworthiness and other factors, and you may not be eligible for an offer",
+    "introApr": "0% intro APR for 12 months from account opening on purchases and on balance transfers requested within 60 days of account opening",
     "balanceTransferFee": "Either $5 or 3% of the amount of each transfer, whichever is greater",
     "annualFee": "$0 intro annual fee for the first year, then $95",
     "monthlyFee": null,
@@ -1674,7 +1674,7 @@ export const products: FinancialProduct[] = [
     "access": null,
     "creditRequirement": null,
     "rewards": "6% cash back at U.S. supermarkets on the first $6,000 of eligible purchases per calendar year (then 1%); 6% on select U.S. streaming subscriptions; 3% on transit (taxis/rideshare, parking, tolls, trains, buses, etc.); 3% at U.S. gas stations; 1% on other eligible purchases. Cash back is received as Reward Dollars.",
-    "welcomeBonus": "$250 cash back after you spend $3,000 in eligible purchases within the first 6 months of Card Membership",
+    "welcomeBonus": "As high as $300 cash back after you spend $3,000 in eligible purchases within the first 6 months of Card Membership; the exact amount is shown after approval and offers vary",
     "graduation": null,
     "reportsToBureaus": null,
     "eligibility": "You may not be eligible for the welcome offer, intro APR and intro plan fee offer if you have or have had this Card, the Morgan Stanley Blue Cash Preferred Card, or previous versions; eligibility may also depend on balance transfer history, Amex history, and number of cards opened/closed. Amex notifies you before processing if ineligible. 0% intro APRs not available to applicants who have or have had this Card.",
@@ -1697,11 +1697,11 @@ export const products: FinancialProduct[] = [
     ],
     "sourceUrls": [
       "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
-      "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/blue-cash-preferred-credit-card/25201-10-0?introAprVariant=var-b"
+      "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/blue-cash-preferred-credit-card/25330-10-0"
     ],
     "rateTable": [],
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
-    "asOf": "2026-11-19 (terms state 'Variable APRs are accurate as of 11/19/26')",
+    "asOf": "2026-11-29 (terms state variable APRs accurate as of 11/29/26)",
     "editorial": null
   },
   {
@@ -1721,7 +1721,7 @@ export const products: FinancialProduct[] = [
     "originationFee": null,
     "fundingTime": null,
     "category": "cash-back",
-    "introApr": "0% intro APR for 6 to 18 months from account opening on purchases and on balance transfers requested within 60 days of account opening; duration set by creditworthiness and other factors, and you may not be eligible for an offer",
+    "introApr": "0% intro APR for 15 months from account opening on purchases and on balance transfers requested within 60 days of account opening",
     "balanceTransferFee": "Either $5 or 3% of the amount of each transfer, whichever is greater",
     "annualFee": "$0",
     "monthlyFee": null,
@@ -1734,7 +1734,7 @@ export const products: FinancialProduct[] = [
     "access": null,
     "creditRequirement": null,
     "rewards": "3% cash back at U.S. supermarkets on up to $6,000 per year (then 1%); 3% on U.S. online retail purchases on up to $6,000 per year (then 1%); 3% at U.S. gas stations on up to $6,000 per year (then 1%); 1% on other eligible purchases. Cash back is received as Reward Dollars.",
-    "welcomeBonus": "$150 cash back after you spend $2,000 in eligible purchases within the first 6 months of Card Membership",
+    "welcomeBonus": "As high as $200 cash back after you spend $2,000 in eligible purchases within the first 6 months of Card Membership; the exact amount is shown after approval and offers vary",
     "graduation": null,
     "reportsToBureaus": null,
     "eligibility": "You may not be eligible for the welcome offer, intro APR and intro plan fee offer if you have or have had this Card, the Cash Magnet Card, the Blue Cash Preferred Card, the Morgan Stanley Blue Cash Preferred Card, or previous versions; eligibility may also depend on balance transfer history, Amex history, and number of cards opened/closed.",
@@ -1755,11 +1755,11 @@ export const products: FinancialProduct[] = [
     ],
     "sourceUrls": [
       "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
-      "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/blue-cash-everyday-credit-card/25201-10-0?introAprVariant=var-b"
+      "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/blue-cash-everyday-credit-card/25330-10-0"
     ],
     "rateTable": [],
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
-    "asOf": "2026-11-19 (terms state variable APRs accurate as of 11/19/26)",
+    "asOf": "2026-11-29 (terms state variable APRs accurate as of 11/29/26)",
     "editorial": null
   },
   {
@@ -1995,7 +1995,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "27.49% variable",
+      "value": "27.74% variable",
       "conditions": "Standard purchase APR; no introductory APR on secured cards"
     },
     "earlyWithdrawalPenalty": null,
@@ -2037,7 +2037,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/",
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-11-29 (rendered product page; terms cite Prime Rate of 7.0% as of 10/31/2026)",
     "editorial": null
   },
   {
@@ -2430,7 +2430,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "17.49% - 27.49% variable",
+      "value": "17.74% - 27.74% variable",
       "conditions": "Standard APR after intro period"
     },
     "earlyWithdrawalPenalty": null,
@@ -2473,7 +2473,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-11-29 (rendered product page; terms cite Prime Rate of 7.0% as of 10/31/2026)",
     "editorial": null
   },
   {
@@ -3496,7 +3496,7 @@ export const products: FinancialProduct[] = [
     "highlights": [
       "No minimum deposit",
       "Nine terms from 6 to 60 months",
-      "4.45% APY on the 12-month term",
+      "4.45% APY on the 12-month term and up to 4.70% APY on the 60-month term",
       "Flexible interest payout options"
     ],
     "sourceUrls": [
@@ -3517,36 +3517,36 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "18-month",
-        "value": "3.60% APY"
+        "value": "4.50% APY"
       },
       {
         "label": "24-month",
-        "value": "3.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "30-month",
-        "value": "3.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "36-month",
-        "value": "3.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "48-month",
-        "value": "3.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "60-month",
-        "value": "3.60% APY"
+        "value": "4.70% APY"
       }
     ],
     "officialUrl": "https://www.capitalone.com/bank/cds/online-cds/",
-    "asOf": "11/19/2026",
+    "asOf": "11/29/2026",
     "editorial": {
-      "bestFor": "Best for a no-minimum 12-month CD",
-      "why": "The 12-month term pays 4.45% APY with no minimum deposit and no monthly fee. Nine terms run from 6 to 60 months, and interest can be paid out monthly, annually or at maturity.",
-      "goodFor": "Savers focused on a one-year term who want to start with any amount.",
-      "watchOut": "Terms other than 12 months pay 3.30% to 3.75% APY. Early withdrawal costs 3 months of interest (terms up to 12 months) or 6 months (longer terms); partial withdrawals are not allowed."
+      "bestFor": "Best for no-minimum CDs from 1 to 5 years",
+      "why": "Terms of 12 months and longer pay 4.45% to 4.70% APY with no minimum deposit and no monthly fee. Nine terms run from 6 to 60 months, and interest can be paid out monthly, annually or at maturity.",
+      "goodFor": "Savers who want to lock a rate for one to five years and start with any amount.",
+      "watchOut": "The 6- and 9-month terms pay only 3.30% and 3.75% APY. Early withdrawal costs 3 months of interest (terms up to 12 months) or 6 months (longer terms); partial withdrawals are not allowed."
     }
   },
   {
@@ -5310,7 +5310,7 @@ export const products: FinancialProduct[] = [
     "access": "Online and mobile app; 95,000+ fee-free ATMs (via the Axos ONE bundle). No branches mentioned.",
     "creditRequirement": null,
     "rewards": null,
-    "welcomeBonus": "New customers: 0.79% APY above the boosted APY on the first $49,999.99 (total promotional APY of 5.00%) for the first six statement cycles; accounts opened October 1, 2026 through December 1, 2026",
+    "welcomeBonus": "New customers: 0.79% APY above the boosted APY on the first $49,999.99 (total promotional APY of 5.00%) for the first six statement cycles; open the account by February 1, 2027",
     "graduation": null,
     "reportsToBureaus": null,
     "eligibility": "Opened as part of the Axos ONE bundle (savings plus Axos ONE Checking). Promotional APY excludes anyone who holds or previously held an account with Axos Bank or UFB Direct.",
@@ -5351,7 +5351,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.axosbank.com/personal/bank/axos-one",
-    "asOf": "11/19/2026",
+    "asOf": "11/29/2026",
     "editorial": {
       "bestFor": "Best for direct depositors bundling checking",
       "why": "Axos ONE Savings pays a boosted 4.21% APY on the first $249,999.99 when the linked Axos ONE Checking meets deposit and balance requirements, with no monthly maintenance fees and 95,000+ fee-free ATMs through the bundle.",
@@ -5846,7 +5846,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "19.49% - 27.49% variable APR",
+      "value": "19.74% - 27.74% variable APR",
       "conditions": null
     },
     "earlyWithdrawalPenalty": null,
@@ -5868,7 +5868,7 @@ export const products: FinancialProduct[] = [
     "access": null,
     "creditRequirement": null,
     "rewards": "3 points per $1 on eligible Alaska Airlines and Hawaiian Airlines purchases; 2 points per $1 on eligible gas, EV charging, cable, streaming and local transit (including rideshare); 1 point per $1 on all other purchases.",
-    "welcomeBonus": null,
+    "welcomeBonus": "Limited-time online offer: 70,000 bonus points and a $99 Companion Fare (plus taxes and fees from $23) after $2,500 or more in purchases within the first 90 days of account opening; offers can vary",
     "graduation": null,
     "reportsToBureaus": null,
     "eligibility": null,
@@ -5895,7 +5895,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/",
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-11-29 (rendered product page checked)",
     "editorial": {
       "bestFor": "Best for Alaska and Hawaiian Airlines flyers",
       "why": "Earns 3 points per $1 on Alaska and Hawaiian purchases and offers a $99 Companion Fare each anniversary after $6,000 in spending, plus a free checked bag for the cardholder and up to 6 guests.",
@@ -8113,7 +8113,7 @@ export const products: FinancialProduct[] = [
     "access": null,
     "creditRequirement": null,
     "rewards": "ThankYou Points: 5x on hotels, car rentals and attractions booked on cititravel.com; 3x at supermarkets; 3x at gas and EV charging stations and select transit; 3x on one eligible self-select category (fitness clubs, select streaming services, live entertainment, cosmetic stores/barber shops/hair salons, or pet supply stores); 2x at restaurants; 1x on all other purchases",
-    "welcomeBonus": null,
+    "welcomeBonus": "20,000 bonus points after $1,000 in purchases within the first 3 months of account opening; not available if you have or had a Citi Strata or Citi Strata Student account",
     "graduation": null,
     "reportsToBureaus": null,
     "eligibility": "New accounts only; at least 18 years of age (21 in Puerto Rico); U.S. residents",
@@ -8150,7 +8150,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.citi.com/credit-cards/citi-strata-credit-card",
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-11-29 (checked)",
     "editorial": {
       "bestFor": "Best for no-annual-fee everyday points",
       "why": "It has no annual fee and earns 3x points at supermarkets, gas and EV charging stations, select transit and one category you choose, plus a 0% introductory APR for 15 months.",

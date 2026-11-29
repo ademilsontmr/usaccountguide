@@ -25,7 +25,7 @@
     "access": "Chase branches; product page cites 14,000+ Chase ATMs; online and mobile banking. No reimbursement of non-Chase ATM fees on this account.",
     "eligibility": "Account subject to approval.",
     "creditRequirement": null,
-    "rewards": "New-customer offer: $400 bonus after opening a new Total Checking account and receiving direct deposits totaling $1,000+ within 90 days of coupon enrollment (paycheck, pension or government benefits; Zelle, mobile/branch deposits, transfers, tax refunds etc. excluded). Not available to existing Chase checking customers or those with accounts closed within 90 days or closed with a negative balance in the last 3 years; one new-checking bonus every two years. Paid within 15 days. Expiration date not shown on the offer page.",
+    "rewards": "New-customer offer: $400 bonus after opening a new Total Checking account and receiving direct deposits totaling $1,000+ within 90 days of coupon enrollment (paycheck, pension or government benefits; Zelle, mobile/branch deposits, transfers, tax refunds etc. excluded). Not available to existing Chase checking customers or those with accounts closed within 90 days or closed with a negative balance in the last 3 years; one new-checking bonus every two years. Paid within 15 days. Offer expires 01/27/2027.",
     "restrictions": [
       "Monthly fee applies unless a waiver is met",
       "Does not earn interest",
@@ -42,7 +42,7 @@
       "https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf",
       "https://www.chase.com/personal/offers/chase-total-checking-account-offer"
     ],
-    "asOf": "Additional Banking Services and Fees effective 11/15/2026; pages checked 2026-11-19",
+    "asOf": "Additional Banking Services and Fees effective 11/15/2026; pages checked 2026-11-29",
     "confidence": "high",
     "gaps": "Minimum opening deposit not stated on the product page, offer page, or fee schedule opened. Bonus expiration date not shown. Branch count not captured."
   },
