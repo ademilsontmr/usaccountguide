@@ -99,6 +99,16 @@ function Index() {
               </Link>
             ))}
           </div>
+          <p className="mt-6 text-sm text-muted-foreground">
+            Starting college in the US?{" "}
+            <a href="/best-banks/international-students/" className="font-medium text-accent-foreground hover:underline">
+              Banking and credit cards for international students
+            </a>{" "}
+            ·{" "}
+            <a href="/best-credit-cards/student-credit-cards/" className="font-medium text-accent-foreground hover:underline">
+              Best student credit cards
+            </a>
+          </p>
         </div>
       </section>
 

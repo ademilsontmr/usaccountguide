@@ -366,9 +366,9 @@ export const moreComparisonPages: ComparisonPage[] = [
       { q: "What happens to a student account after graduation?", a: "It usually converts to a standard checking account, and the monthly fee starts unless you meet the regular waiver." },
     ],
     related: [
-      { hub: "best-banks", slug: "checking-accounts" },
+      { hub: "best-banks", slug: "international-students" },
       { hub: "best-banks", slug: "no-monthly-fee-banks" },
-      { hub: "best-credit-cards", slug: "first-credit-card" },
+      { hub: "best-credit-cards", slug: "student-credit-cards" },
     ],
   },
   {
@@ -818,6 +818,316 @@ export const moreComparisonPages: ComparisonPage[] = [
       { hub: "best-credit-cards", slug: "cash-back" },
       { hub: "best-credit-cards", slug: "no-annual-fee" },
       { hub: "best-credit-cards", slug: "" },
+    ],
+  },
+  {
+    hub: "best-banks",
+    slug: "international-students",
+    title: "Banking for International Students in the USA (2026)",
+    h1: "Bank Accounts and Credit Cards for International Students in the USA",
+    description:
+      "A step-by-step guide for F-1 and J-1 students: opening a US bank account without an SSN, documents banks accept, getting an ITIN and a first credit card.",
+    keywords: [
+      "bank account for international students",
+      "international student bank account USA",
+      "F-1 student bank account",
+      "open bank account without SSN",
+      "credit card for international students",
+      "international student credit card no SSN",
+    ],
+    ...BANK_TEAM,
+    published: "2026-12-15",
+    intro: [
+      "Starting at a US college means setting up money from scratch: an account to pay rent and receive transfers from home, and later a credit card to start a US credit history. The order matters, because the documents you will have in your first weeks are different from the ones you will have a few months in.",
+      "This guide walks through each stage, using what banks, card issuers and the IRS, CFPB and Department of Homeland Security themselves state. Requirements vary by bank and branch, so confirm with the institution before you go.",
+    ],
+    keyTakeaways: [
+      "A bank account does not require an SSN: federal rules let banks accept a passport number for non-US persons, and several large banks open accounts this way at a branch.",
+      "F-1 students generally get an SSN only once they have authorized work, such as an on-campus job.",
+      "An ITIN is for a federal tax purpose; it is not an alternative you can request just to get a credit card.",
+      "Most credit cards ask for an SSN or ITIN. Capital One and Discover say some cards accept an ITIN.",
+      "Under 21, card issuers must see independent income or a co-signer.",
+    ],
+    picks: picks("international-students"),
+    sections: [
+      {
+        id: "timeline",
+        heading: "What to do, and when",
+        body: [
+          {
+            type: "steps",
+            items: [
+              {
+                title: "Before you fly",
+                text: "Keep your passport, visa, Form I-20 (or DS-2019 for J-1) and admission letter together in your carry-on. Bring enough money in an accessible form, such as a home-country debit card, to cover your first weeks while the US account is set up.",
+              },
+              {
+                title: "First week: get a US address in writing",
+                text: "Banks ask for proof of a US address. A signed lease, campus housing assignment or a letter from your university usually works — ask your international student office what it can issue.",
+              },
+              {
+                title: "First weeks: open a checking account at a branch",
+                text: "Book an appointment and bring originals of your passport, I-20 or DS-2019, a second ID (student ID or visa) and proof of address. Without an SSN, expect to open in person rather than online.",
+              },
+              {
+                title: "Set up money from home",
+                text: "Give your family the account and routing numbers for international wires and ask about the fees on both sides. Keep the first transfer small to test it.",
+              },
+              {
+                title: "If you start an on-campus job: apply for an SSN",
+                text: "Once you have authorized employment, apply for a Social Security number and add it to your bank profile.",
+              },
+              {
+                title: "Months 1–6: start a credit history",
+                text: "With an SSN, or an ITIN if you already have one, compare student and secured cards. Use the card lightly and pay the full statement balance every month.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "documents",
+        heading: "Documents to bring to the bank",
+        body: [
+          {
+            type: "table",
+            caption: "What international students are typically asked for",
+            columns: ["Requirement", "What usually works for F-1 and J-1 students"],
+            rows: [
+              ["Primary photo ID", "Your passport (unexpired)"],
+              ["Identification number", "SSN or ITIN if you have one; otherwise your passport number and country of issuance"],
+              ["Secondary ID", "Student ID with photo, Form I-20 or DS-2019, US visa"],
+              ["Proof of US address", "Lease, campus housing letter, utility bill or a university letter"],
+              ["Foreign address", "Some banks also ask for your permanent address at home"],
+            ],
+            note: "Federal Customer Identification Program rules (31 CFR 1020.220) set the minimum; each bank decides which documents it accepts.",
+          },
+          "The federal rule lets a bank identify a non-US person by \"passport number and country of issuance\" instead of a taxpayer number — see the [[official text of 31 CFR 1020.220|https://www.govinfo.gov/content/pkg/CFR-2024-title31-vol3/xml/CFR-2024-title31-vol3-sec1020-220.xml]]. That is why an SSN is not needed for a checking account.",
+        ],
+      },
+      {
+        id: "which-bank",
+        heading: "What the big banks say about opening without an SSN",
+        body: [
+          {
+            type: "table",
+            caption: "As stated on each bank's own pages (checked December 2026)",
+            columns: ["Bank", "Without an SSN", "How to open"],
+            rows: [
+              ["Bank of America", "States it \"does not require a SSN\"; two unexpired IDs, foreign and US addresses", "Appointment at a financial center"],
+              ["Chase", "Passport plus a secondary ID such as an I-20 or student ID; one ID must show a US address", "At a branch, with proof of student status"],
+              ["Wells Fargo", "SSN or ITIN required online and at a branch; non-US citizens without a taxpayer number provide a government ID showing nationality or residence", "Branch"],
+              ["HSBC", "Online sole accounts need an SSN or a valid tax certificate", "Online from eligible countries, or call-back"],
+            ],
+            note: "Open each bank's product page below for the full list of accepted documents and its official source links.",
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Students under 25",
+            text: "Chase Secure Banking waives its monthly fee for owners aged 17–24 and Bank of America Advantage SafeBalance waives it under 25 — useful once you can open a standard account. Compare more in [[student checking accounts|/best-banks/student-checking-accounts]].",
+          },
+        ],
+      },
+      {
+        id: "ssn-itin",
+        heading: "SSN or ITIN: which one can you get?",
+        body: [
+          {
+            type: "table",
+            caption: "Taxpayer numbers for F-1 students",
+            columns: ["", "Social Security number (SSN)", "Individual Taxpayer Identification Number (ITIN)"],
+            rows: [
+              ["Who issues it", "Social Security Administration", "IRS"],
+              ["When an F-1 student qualifies", "When authorized to work, such as on-campus employment, CPT or OPT", "When there is a federal tax purpose and no SSN eligibility, such as a taxable scholarship"],
+              ["How to apply", "At a Social Security office, with proof of work authorization", "Form W-7, usually with a federal tax return unless an exception applies"],
+              ["Lets you work?", "It is tied to work authorization", "No"],
+            ],
+          },
+          "Homeland Security's [[Study in the States FAQ|https://studyinthestates.dhs.gov/tools-menu/frequently-asked-questions]] explains that students granted employment authorization need an SSN. The IRS describes who needs an ITIN on its [[ITIN page|https://www.irs.gov/individuals/individual-taxpayer-identification-number]], and the [[Form W-7 instructions|https://www.irs.gov/instructions/iw7]] list the exception for F, J and M visa holders with taxable scholarships or grants.",
+          {
+            type: "callout",
+            tone: "warning",
+            title: "No job, no scholarship: no number yet",
+            text: "An F-1 student who does not work and has no federal tax filing requirement may have neither an SSN nor an ITIN. You can still open a bank account; the credit card step simply waits until you have one.",
+          },
+        ],
+      },
+      {
+        id: "credit-card",
+        heading: "Your first US credit card",
+        body: [
+          "Your credit history from home does not transfer, so you start with no US credit file. Student and secured cards are built for that situation.",
+          {
+            type: "list",
+            items: [
+              "**Capital One** lists Savor Student, Quicksilver Student and Platinum Secured among cards \"you may be able to get with an ITIN\" in its [[guide to ITINs|https://www.capitalone.com/learn-grow/money-management/what-is-an-itin/]].",
+              "**Discover** says applicants for its student cards need to be enrolled and \"have a valid SSN or ITIN\" in its [[student card article|https://www.discover.com/credit-cards/card-smarts/are-student-credit-cards-only-for-students/]].",
+              "**Under 21**: the [[CFPB explains|https://www.consumerfinance.gov/ask-cfpb/can-a-card-issuer-consider-my-age-when-deciding-whether-to-issue-a-credit-card-to-me-en-20/]] that issuers need to see an independent ability to pay or a co-signer over 21.",
+              "**Secured cards** need a refundable deposit and are the fallback if a student card declines you.",
+            ],
+          },
+          "Compare the options side by side in [[best student credit cards|/best-credit-cards/student-credit-cards]], then read [[how to build your credit score|/guides/how-to-build-credit-score]].",
+        ],
+      },
+      {
+        id: "money-from-home",
+        heading: "Receiving money from home",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**International wires** arrive in your account using its routing number and account number (and the bank's SWIFT code). Both banks may charge a fee, and the exchange rate includes a margin.",
+              "**Compare the total cost**, not just the fee: the amount that arrives in dollars is what matters.",
+              "**Interest you earn** is reported for tax purposes; nonresident aliens usually certify their status on Form W-8BEN with the bank.",
+              "**Deposits are insured** regardless of citizenship — see [[FDIC insurance explained|/guides/fdic-insurance-explained]].",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can an international student open a US bank account without an SSN?",
+        a: "Yes. Federal rules allow banks to identify non-US persons by passport number, and banks such as Bank of America state that an SSN is not required. Expect to open in person at a branch with your passport, I-20 or DS-2019 and proof of a US address.",
+      },
+      {
+        q: "Can I open a US bank account before I arrive?",
+        a: "Most banks want you in the US with a local address. HSBC accepts applications from a list of eligible countries, but its online sole account requires an SSN or a valid tax certificate.",
+      },
+      {
+        q: "Can an F-1 student get a Social Security number?",
+        a: "Generally only with authorized employment, such as an on-campus job, CPT or OPT. Without work authorization, the SSA does not issue one.",
+      },
+      {
+        q: "Can I get an ITIN just to apply for a credit card?",
+        a: "No. The IRS issues ITINs for a federal tax purpose, such as filing a return or receiving a taxable scholarship, to people who are not eligible for an SSN.",
+      },
+      {
+        q: "Can international students get a credit card without an SSN?",
+        a: "Some issuers accept an ITIN instead: Capital One lists its student and secured cards, and Discover says its student cards accept an SSN or ITIN. With neither number, most mainstream cards are not available.",
+      },
+      {
+        q: "Will my credit history from home count in the US?",
+        a: "Generally no. US credit bureaus keep their own files, so you build a US history from your first card or loan.",
+      },
+    ],
+    related: [
+      { hub: "best-banks", slug: "banks-for-foreigners" },
+      { hub: "best-credit-cards", slug: "student-credit-cards" },
+      { hub: "best-banks", slug: "student-checking-accounts" },
+    ],
+  },
+  {
+    hub: "best-credit-cards",
+    slug: "student-credit-cards",
+    title: "Best Student Credit Cards (2026): No Annual Fee",
+    h1: "Best Student Credit Cards",
+    description:
+      "Student credit cards compared on rewards, APR, bonus, foreign transaction fee and who can apply — including what issuers say about applying with an ITIN.",
+    keywords: [
+      "best student credit cards",
+      "student credit card",
+      "first credit card for college students",
+      "student credit card no credit history",
+      "student credit card with ITIN",
+      "credit card for international students",
+    ],
+    ...CARD_TEAM,
+    published: "2026-12-15",
+    intro: [
+      "Student cards are designed for people with little or no credit history who are enrolled in college. They carry no annual fee, and the cards below also earn rewards. Since the main point is to build credit, the card you will actually pay in full each month beats the one with the best rewards.",
+      "Every term in the table comes from the issuer's own pages. Open any card to see its full rates, fees and official source links.",
+    ],
+    keyTakeaways: [
+      "Student cards need proof of enrollment (or admission) and, under 21, independent income or a co-signer.",
+      "All the student cards here have a $0 annual fee; the Capital One and Discover student cards also charge no foreign transaction fee, while Bank of America charges 3%.",
+      "International students: Capital One and Discover say some of these cards accept an ITIN instead of an SSN.",
+      "A secured card is the fallback if a student card declines you.",
+    ],
+    picks: picks("student-credit-cards"),
+    sections: [
+      {
+        id: "who-can-apply",
+        heading: "Who can apply",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Enrollment**: Capital One defines a student as currently enrolled, or admitted and planning to enroll within three months, at an accredited college. Discover says applicants must be enrolled at a college or community college.",
+              "**Age and income**: under the CARD Act, applicants under 21 need an independent ability to pay or a co-signer over 21, as the [[CFPB explains|https://www.consumerfinance.gov/ask-cfpb/can-a-card-issuer-consider-my-age-when-deciding-whether-to-issue-a-credit-card-to-me-en-20/]]. Scholarships and grants used for living costs may count as income; ask the issuer.",
+              "**SSN or ITIN**: issuers ask for a taxpayer number. Capital One lists Savor Student, Quicksilver Student and Platinum Secured as cards [[you may be able to get with an ITIN|https://www.capitalone.com/learn-grow/money-management/what-is-an-itin/]], and Discover says its student card applicants need a [[valid SSN or ITIN|https://www.discover.com/credit-cards/card-smarts/are-student-credit-cards-only-for-students/]]. Bank of America does not state an ITIN option on its card pages.",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "Studying in the US on an F-1 or J-1 visa?",
+            text: "See our step-by-step [[guide to banking for international students|/best-banks/international-students]], including when you can get an SSN or ITIN.",
+          },
+        ],
+      },
+      {
+        id: "student-vs-secured",
+        heading: "Student card or secured card?",
+        body: [
+          {
+            type: "table",
+            caption: "How the two starter options differ",
+            columns: ["", "Student card", "Secured card"],
+            rows: [
+              ["Deposit", "None", "Refundable deposit — $49, $99 or $200 at Capital One Platinum Secured; $200 minimum at Bank of America"],
+              ["Who it's for", "Enrolled students with limited history", "Anyone with no or damaged credit"],
+              ["Rewards", "Usually yes", "Some (Bank of America, Quicksilver Secured), many none"],
+              ["Approval", "Easier than standard cards", "Easiest, because the deposit secures the line"],
+            ],
+          },
+          "More options in [[secured credit cards|/best-credit-cards/secured]] and [[how to choose your first credit card|/best-credit-cards/first-credit-card]].",
+        ],
+      },
+      {
+        id: "habits",
+        heading: "Using a student card to build credit",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Turn on autopay", text: "At least the minimum, so a busy exam week never becomes a missed payment." },
+              { title: "Pay the statement balance in full", text: "Student card APRs are high; paying in full means you never pay interest." },
+              { title: "Keep the balance low", text: "Using a small share of your limit helps your score." },
+              { title: "Keep the card open", text: "A no-fee first card adds to the length of your history for years." },
+            ],
+          },
+          "See how interest adds up on a balance with the [[credit card payoff calculator|/calculators/credit-card-payoff-calculator]].",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need a credit score to get a student credit card?",
+        a: "No. Student cards are designed for applicants with limited or no credit history.",
+      },
+      {
+        q: "Can international students get a student credit card?",
+        a: "Some can. Capital One lists its student cards among those you may be able to get with an ITIN, and Discover says its student card applicants need an SSN or ITIN. Without either number, these cards are generally not available.",
+      },
+      {
+        q: "Do student cards charge foreign transaction fees?",
+        a: "The Capital One and Discover student cards state no foreign transaction fee; the Bank of America student card charges 3% on purchases made in a foreign currency.",
+      },
+      {
+        q: "What happens to a student card after graduation?",
+        a: "The account stays open; issuers may offer to upgrade it to another card. Keeping it open helps the length of your credit history.",
+      },
+      {
+        q: "Can I get a student card at 18?",
+        a: "Yes, if you can show independent income or ability to pay, or have a co-signer over 21 where the issuer allows one.",
+      },
+    ],
+    related: [
+      { hub: "best-banks", slug: "international-students" },
+      { hub: "best-credit-cards", slug: "first-credit-card" },
+      { hub: "best-credit-cards", slug: "secured" },
     ],
   },
 ];

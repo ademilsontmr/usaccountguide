@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 
-/** Inline internal links: [[label|/path]] */
+/** Inline links: [[label|/path]] (internal) or [[label|https://…]] (external, new tab). */
 const LINK_PATTERN = /\[\[([^|\]]+)\|([^\]]+)\]\]/g;
 
 /** **bold** spans inside plain-text segments. */
@@ -35,6 +35,23 @@ function parseRichText(text: string, keyPrefix: string): ReactNode[] {
     }
     const label = match[1]!;
     const href = match[2]!;
+    if (/^https?:\/\//.test(href)) {
+      // Official external source: opens in a new tab.
+      nodes.push(
+        <a
+          key={`${keyPrefix}-${match.index}`}
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-medium text-accent-foreground underline-offset-2 hover:underline"
+        >
+          {label}
+          <span className="sr-only"> (opens in a new tab)</span>
+        </a>,
+      );
+      lastIndex = match.index + match[0].length;
+      continue;
+    }
     nodes.push(
       <Link
         key={`${keyPrefix}-${match.index}`}

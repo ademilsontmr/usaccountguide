@@ -745,6 +745,7 @@ const basePages: ComparisonPage[] = [
       },
     ],
     related: [
+      { hub: "best-credit-cards", slug: "student-credit-cards" },
       { hub: "best-credit-cards", slug: "secured" },
       { hub: "best-credit-cards", slug: "no-annual-fee" },
     ],

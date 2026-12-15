@@ -347,6 +347,20 @@ const quicksilverStudent = p(
   "Students who want one flat rate on everything.",
   "Student enrollment required; APR is 18.74%–28.74% variable.",
 );
+const bofaStudent = p(
+  "bank-of-america-customized-cash-rewards-students",
+  "Best student card for a sign-up bonus",
+  "Bank of America's student card offers a $200 online bonus after $1,000 in purchases in the first 90 days, 6% cash back in a category you choose for the first year (3% after) and 2% at grocery stores and wholesale clubs.",
+  "Students who will hit the spending requirement and want to pick their own bonus category.",
+  "Bonus categories are capped at $2,500 in combined purchases each quarter, a 3% foreign transaction fee applies, and the APR is 17.74%–27.74% variable after the intro period.",
+);
+const bofaSecured = p(
+  "bank-of-america-customized-cash-rewards-secured",
+  "Secured card with category cash back",
+  "This secured card keeps the same 6%-first-year (then 3%) choice category and 2% at grocery stores and wholesale clubs, with no annual fee and periodic reviews for returning your deposit.",
+  "Anyone who was declined for a student card but wants rewards while building credit.",
+  "Requires a $200 minimum refundable deposit, charges a 27.74% variable APR and a 3% foreign transaction fee, and is not eligible for the new account bonus.",
+);
 const discoverStudent = p(
   "discover-it-student-cash-back",
   "Best first-year student rewards",
@@ -389,4 +403,14 @@ export const COMPARISON_PICKS: Record<string, ProductPick[]> = {
   "small-business-banks": where((p) => p.category === "business" && p.type !== "credit-card"),
   "banks-for-foreigners": where((p) => p.category === "newcomer"),
   "first-credit-card": [c1Platinum, savorStudent, quicksilverStudent, discoverStudent, platinumSecured, chime],
+  "student-credit-cards": [savorStudent, quicksilverStudent, discoverStudent, bofaStudent, platinumSecured, bofaSecured],
+  "international-students": list(
+    auto("bank-of-america-advantage-banking-newcomer", "No SSN required to open"),
+    auto("chase-total-checking-newcomer", "Accepts the I-20 as secondary ID"),
+    auto("wells-fargo-everyday-checking-newcomer"),
+    auto("chase-secure-banking-young-adult", "Low-cost account for students 17–24"),
+    auto("bofa-advantage-safebalance-under-25", "No overdraft fees for under-25s"),
+    auto("us-bank-smartly-checking-student"),
+    auto("hsbc-premier-checking-newcomer"),
+  ),
 };

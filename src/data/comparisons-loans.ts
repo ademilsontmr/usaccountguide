@@ -799,7 +799,7 @@ export const loanComparisonPages: ComparisonPage[] = [
               "**International wires** are the standard way to bring funds in; both the sending and receiving bank may charge a fee, and the exchange rate includes a margin.",
               "**Interest you earn** is reportable; non-resident aliens generally certify their status on Form W-8BEN.",
               "**Credit history starts from zero** in the US. See [[how to build your credit score|/guides/how-to-build-credit-score]] and compare [[secured credit cards|/best-credit-cards/secured]].",
-              "**Students** should compare [[student checking accounts|/best-banks/student-checking-accounts]].",
+              "**Students** should read our [[guide to banking for international students|/best-banks/international-students]] and compare [[student checking accounts|/best-banks/student-checking-accounts]].",
             ],
           },
           "Deposits are insured regardless of citizenship — see [[FDIC insurance explained|/guides/fdic-insurance-explained]].",
@@ -815,7 +815,7 @@ export const loanComparisonPages: ComparisonPage[] = [
       { q: "Does opening a bank account build credit?", a: "No. Deposit accounts are not reported to the credit bureaus." },
     ],
     related: [
-      { hub: "best-banks", slug: "checking-accounts" },
+      { hub: "best-banks", slug: "international-students" },
       { hub: "best-banks", slug: "student-checking-accounts" },
       { hub: "best-credit-cards", slug: "secured" },
     ],
