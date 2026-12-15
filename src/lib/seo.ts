@@ -27,13 +27,16 @@ export function absoluteUrl(path: string): string {
   return `${SITE_URL}${normalized}/${suffix}`;
 }
 
+/** Bump when the OG image design changes, so CDNs and social networks refetch. */
+const OG_IMAGE_VERSION = 2;
+
 /**
  * Per-page Open Graph image, generated at build time from the prerendered page
  * (scripts/generate-og-images.mjs): /og/<path>.png, and /og/home.png for "/".
  */
 export function ogImageFor(path: string): string {
   const normalized = (path.split("?")[0] ?? "").replace(/^\/+|\/+$/g, "");
-  return `${SITE_URL}/og/${normalized || "home"}.png`;
+  return `${SITE_URL}/og/${normalized || "home"}.png?v=${OG_IMAGE_VERSION}`;
 }
 
 interface PageSeoOptions {
