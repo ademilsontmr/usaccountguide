@@ -142,7 +142,12 @@ export function faqPageSchema(faqs: { q: string; a: string }[]) {
   };
 }
 
-export const organizationRef = { "@id": ORGANIZATION_ID };
+/**
+ * Reference to the site Organization. Most pages do not embed organizationSchema, so the
+ * reference carries its own @type: a bare @id is read as Thing, which validators reject
+ * for properties such as parentOrganization that expect an Organization.
+ */
+export const organizationRef = { "@type": "Organization", "@id": ORGANIZATION_ID, name: site.name };
 
 export const organizationSchema = {
   "@context": "https://schema.org",
