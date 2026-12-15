@@ -20,12 +20,42 @@ function NotFoundComponent() {
   return <NotFoundPage />;
 }
 
+/**
+ * After a deploy, a tab opened earlier still runs the old JavaScript. Its
+ * code-split chunks were replaced by new hashed files, so the next in-app
+ * navigation fails to import them. Browsers word the error differently.
+ */
+const STALE_CHUNK_RE =
+  /Failed to fetch dynamically imported module|Importing a module script failed|error loading dynamically imported module|Unable to preload CSS|ChunkLoadError|Loading chunk/i;
+
+const isStaleChunkError = (error: unknown) =>
+  error instanceof Error ? STALE_CHUNK_RE.test(`${error.name} ${error.message}`) : false;
+
+/**
+ * Do a full page load of `href` so the browser fetches the new HTML and
+ * scripts. Guarded per URL for 30 seconds so a real outage can't loop.
+ */
+function reloadForNewVersion(href: string): boolean {
+  const key = `lw365-reload:${href}`;
+  try {
+    const last = Number(sessionStorage.getItem(key) ?? 0);
+    if (Date.now() - last < 30_000) return false;
+    sessionStorage.setItem(key, String(Date.now()));
+  } catch {
+    // Storage blocked: still reload once; the guard only prevents loops.
+  }
+  window.location.assign(href);
+  return true;
+}
+
 function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
-  console.error(error);
   const router = useRouter();
+  const staleChunk = isStaleChunkError(error);
   useEffect(() => {
+    if (staleChunk && reloadForNewVersion(router.state.location.href)) return;
+    console.error(error);
     reportLovableError(error, { boundary: "tanstack_root_error_component" });
-  }, [error]);
+  }, [error, staleChunk, router]);
 
   return (
     <SiteShell>
@@ -122,9 +152,23 @@ function useAdSense() {
   }, []);
 }
 
+/** Vite fires this when a chunk preload fails, before the import rejects. */
+function useReloadOnStaleChunks() {
+  const router = useRouter();
+  useEffect(() => {
+    const onPreloadError = (event: Event) => {
+      // During a navigation, location is already the destination.
+      if (reloadForNewVersion(router.state.location.href)) event.preventDefault();
+    };
+    window.addEventListener("vite:preloadError", onPreloadError);
+    return () => window.removeEventListener("vite:preloadError", onPreloadError);
+  }, [router]);
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   useAdSense();
+  useReloadOnStaleChunks();
 
   return (
     <QueryClientProvider client={queryClient}>

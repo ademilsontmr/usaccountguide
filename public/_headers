@@ -3,8 +3,11 @@
 # the inherited value before setting their own, so each response carries
 # exactly one Cache-Control.
 
+# HTML: browsers revalidate on every visit (cheap 304 via ETag) so a deploy is
+# picked up at once; a day-old cached page would reference /assets/ files that
+# the deploy removed. The CDN may keep its copy; deploys refresh it.
 /*
-  Cache-Control: public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400
+  Cache-Control: public, max-age=0, must-revalidate, s-maxage=604800
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
