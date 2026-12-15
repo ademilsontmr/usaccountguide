@@ -3807,6 +3807,538 @@ export const guides: Guide[] = [
     related: ["first-time-buyer-mortgage-guide", "extra-mortgage-payments-savings", "how-much-house-can-i-afford", "mortgage-refinance-break-even"],
     terms: ["pmi", "loan-to-value", "down-payment", "appraisal", "fha-loan", "conventional-loan"],
   },
+  {
+    slug: "how-to-get-a-personal-loan",
+    title: "How to Get a Personal Loan: Step by Step",
+    excerpt:
+      "What lenders check, how to prequalify without hurting your credit, the documents to have ready and how to compare offers on APR and fees — with a worked example.",
+    category: "Debt",
+    keywords: [
+      "how to get a personal loan",
+      "what is a personal loan",
+      "get a personal loan",
+      "personal loan requirements",
+      "how do personal loans work",
+      "personal loan prequalification",
+    ],
+    readTime: "8 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    keyTakeaways: [
+      "A personal loan is usually an unsecured, fixed-rate installment loan repaid in equal monthly payments over two to seven years.",
+      "Lenders look at your credit, income and debt-to-income ratio; some also accept a co-applicant or collateral.",
+      "Prequalifying shows your likely rate with a soft inquiry; only the final application is a hard inquiry.",
+      "Compare offers by APR and total cost — an origination fee is deducted from the money you receive.",
+      "Funding can take as little as one business day after approval at many online lenders.",
+    ],
+    sections: [
+      {
+        id: "what-it-is",
+        heading: "What a personal loan is",
+        body: [
+          "A [[personal loan|/glossary/personal-loan]] gives you a lump sum that you repay in fixed monthly installments over a set [[term|/glossary/loan-term]]. Most are [[unsecured|/glossary/unsecured-loan]], so the rate depends on your credit and income rather than on collateral. People use them to consolidate credit card debt, pay for a home repair or cover a large one-time expense.",
+          {
+            type: "table",
+            caption: "Personal loan vs other ways to borrow",
+            columns: ["", "Personal loan", "Credit card", "HELOC"],
+            rows: [
+              ["Rate", "Usually fixed", "Variable", "Usually variable"],
+              ["Repayment", "Fixed payments, set end date", "Minimum payment, no end date", "Draw period, then repayment"],
+              ["Collateral", "Usually none", "None", "Your home"],
+              ["Best for", "A known amount repaid in a few years", "Short-term spending paid in full", "Large or ongoing home costs"],
+            ],
+          },
+        ],
+      },
+      {
+        id: "what-lenders-check",
+        heading: "What lenders check",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Credit score and history**: few lenders publish a cutoff. Prosper states a minimum of 600 and Happy Money 620; most others weigh your whole profile.",
+              "**Income**: some lenders set a floor — Discover, for example, requires at least $25,000 in individual or household income.",
+              "**Debt-to-income ratio**: the CFPB defines [[DTI|/glossary/debt-to-income]] as your monthly debt payments divided by gross monthly income. Check yours with the [[DTI calculator|/calculators/debt-to-income-calculator]].",
+              "**Identity and residency**: lenders typically ask for an SSN, a US address and a bank account.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "steps",
+        heading: "How to get a personal loan in seven steps",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Decide the amount and the purpose", text: "Borrow the amount you need plus any origination fee, not the maximum you are offered." },
+              { title: "Check your credit reports", text: "Fix errors before you apply; see [[how to build your credit score|/guides/how-to-build-credit-score]]." },
+              { title: "Estimate an affordable payment", text: "Try terms and rates in the [[personal loan calculator|/calculators/personal-loan-calculator]]." },
+              { title: "Prequalify with three or more lenders", text: "Upgrade, Avant, Best Egg, Prosper, Happy Money, Discover and U.S. Bank each say checking your rate does not affect your credit score." },
+              { title: "Compare APR, fees and term", text: "APR includes the origination fee, so it is the fairest single number for comparing offers of the same term." },
+              { title: "Submit the full application", text: "This is a [[hard inquiry|/glossary/hard-inquiry]]. Have your ID, pay stubs or tax returns and bank details ready." },
+              { title: "Accept, receive the funds and set up autopay", text: "Many lenders fund within one to a few business days; autopay often earns a small rate discount and prevents late fees." },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "Rate checks and your credit",
+            text: "The [[CFPB explains|https://www.consumerfinance.gov/ask-cfpb/when-will-a-lender-run-a-credit-check-or-obtain-a-copy-of-my-credit-report-en-322/]] that a lender can't pull your credit report if you are only asking about rates, and that a hard pull can affect your score.",
+          },
+        ],
+      },
+      {
+        id: "compare-offers",
+        heading: "Comparing two offers: a worked example",
+        body: [
+          {
+            type: "example",
+            title: "$15,000 for 5 years",
+            rows: [
+              { label: "Offer A", value: "11.9% interest rate, 6% origination fee ($900)" },
+              { label: "Offer A — cash received", value: "$14,100" },
+              { label: "Offer A — monthly payment", value: "$332.91" },
+              { label: "Offer B", value: "13.5% interest rate, no fee" },
+              { label: "Offer B — cash received", value: "$15,000" },
+              { label: "Offer B — monthly payment", value: "$345.15" },
+            ],
+            text: "Offer A has the lower payment, but you receive $900 less. To get the same $15,000 in hand from Offer A you would need to borrow about $15,957, raising its payment to about $354 — more than Offer B. Comparing APRs reveals this: Offer A's APR is about 14.7% versus 13.5% for Offer B.",
+          },
+        ],
+      },
+      {
+        id: "if-declined",
+        heading: "If you are declined or the rate is too high",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Ask why**: a lender that denies you must give you the reasons or tell you how to request them.",
+              "**Add a co-applicant**: Upgrade, Prosper, U.S. Bank and Navy Federal accept joint applications.",
+              "**Offer collateral**: Upgrade has a car-secured loan, Best Egg a home-fixture secured loan and Navy Federal savings-secured loans.",
+              "**Improve and reapply**: paying down card balances lowers both your utilization and your DTI.",
+              "Compare lenders that work with lower scores in [[personal loans for bad credit|/best-loans/personal-loans-for-bad-credit]].",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Never pay to \"guarantee\" a loan",
+            text: "The [[FTC warns|https://consumer.ftc.gov/articles/what-know-about-advance-fee-loans]] that legitimate lenders won't promise a loan before you apply or ask for a fee upfront to release it.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How long does it take to get a personal loan?", a: "Prequalifying takes minutes. After you accept, many online lenders fund in one to three business days; some banks can fund the same day for existing customers." },
+      { q: "What credit score do I need for a personal loan?", a: "It varies by lender. A few publish a minimum, such as 600 at Prosper and 620 at Happy Money, while the lowest advertised rates go to borrowers with excellent credit." },
+      { q: "Does prequalifying affect my credit score?", a: "No. Prequalification uses a soft inquiry. Only the full application, after you choose an offer, is a hard inquiry." },
+      { q: "Can I pay off a personal loan early?", a: "Most major lenders do not charge a prepayment penalty, but check the loan agreement before you sign." },
+      { q: "Is a personal loan better than a credit card?", a: "For a balance you need several years to repay, usually yes: the rate is often lower and fixed, and the payoff date is set. For spending you pay off within the month, a card costs nothing in interest." },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — When will a lender run a credit check or obtain a copy of my credit report?",
+      "Consumer Financial Protection Bureau — What is a debt-to-income ratio?",
+      "Federal Trade Commission — What to know about advance-fee loans",
+      "Lenders' official personal loan pages (Upgrade, Avant, Best Egg, Prosper, Happy Money, Discover, U.S. Bank, Navy Federal), checked December 2026",
+    ],
+    calculators: ["personal-loan-calculator", "debt-to-income-calculator", "loan-comparison-calculator", "debt-consolidation-calculator"],
+    related: ["debt-consolidation-loan-guide", "how-to-build-credit-score", "credit-score-and-borrowing-costs", "apr-vs-interest-rate"],
+    terms: ["personal-loan", "origination-fee", "debt-to-income", "soft-inquiry", "hard-inquiry", "cosigner"],
+  },
+  {
+    slug: "what-is-a-heloc",
+    title: "What Is a HELOC? How It Works, Costs and Risks",
+    excerpt:
+      "How a home equity line of credit works through its draw and repayment periods, the payment jump to plan for, fees, tax rules for 2026 and how it compares with a home equity loan.",
+    category: "Mortgages",
+    keywords: [
+      "what is a heloc",
+      "heloc",
+      "how does a heloc work",
+      "heloc vs home equity loan",
+      "heloc rates",
+      "heloc payment",
+      "first lien heloc",
+    ],
+    readTime: "9 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    keyTakeaways: [
+      "A HELOC is a revolving line of credit secured by your home: you borrow, repay and borrow again up to a limit during the draw period.",
+      "Rates are usually variable and move with an index such as the prime rate, which rose to 7.25% after the Fed's December 9, 2026 increase.",
+      "Payments often jump when the draw period ends and you must repay principal — on $50,000 at 8.75%, from about $365 to $442 a month.",
+      "Interest is deductible in 2026 only if the money is used to buy, build or substantially improve the home that secures the line.",
+      "Because your home is the collateral, falling behind can lead to foreclosure.",
+    ],
+    sections: [
+      {
+        id: "how-it-works",
+        heading: "How a HELOC works",
+        body: [
+          "A [[home equity line of credit|/glossary/heloc]] lets you borrow repeatedly against the [[equity|/glossary/equity]] in your home — the value minus what you still owe on the mortgage. The lender sets a credit limit, and you draw money as you need it, paying interest only on what you have used.",
+          {
+            type: "table",
+            caption: "The two phases of a HELOC",
+            columns: ["", "Draw period", "Repayment period"],
+            rows: [
+              ["Typical length", "About 10 years", "Often 10 or 20 years"],
+              ["Can you borrow?", "Yes, up to the limit", "No new draws"],
+              ["Usual minimum payment", "Often interest only", "Principal and interest"],
+              ["Rate", "Usually variable", "Usually variable (some plans allow fixed-rate conversion)"],
+            ],
+            note: "Per the CFPB and FTC; terms vary by lender and appear in the HELOC disclosures.",
+          },
+          "The CFPB notes that the draw period could last 10 years and that the balance is then repaid often over 10 or 20 years. Some plans instead require the whole balance as a [[balloon payment|/glossary/balloon-payment]] when the draw period ends.",
+        ],
+      },
+      {
+        id: "rate",
+        heading: "How the rate is set",
+        body: [
+          "Most HELOCs carry a [[variable rate|/glossary/variable-rate]] made of an [[index|/glossary/index-rate]] plus a fixed [[margin|/glossary/margin-rate]]. Federal rules require the lender to disclose the index it uses, how the APR is determined and any limits on how much the rate can change.",
+          {
+            type: "callout",
+            tone: "info",
+            title: "Where rates stand now",
+            text: "The Federal Reserve raised its target range by 0.25 point to 4%–4.25% on December 9, 2026, and the bank [[prime rate|/glossary/prime-rate]] it publishes rose to 7.25% (Fed H.15 release). A HELOC priced at prime + 1.50% would therefore be at 8.75%.",
+          },
+        ],
+      },
+      {
+        id: "payment-jump",
+        heading: "The payment jump to plan for",
+        body: [
+          {
+            type: "example",
+            title: "$50,000 balance at 8.75% variable",
+            rows: [
+              { label: "Draw period, interest-only payment", value: "$364.58 a month" },
+              { label: "Repayment over 20 years", value: "$441.86 a month" },
+              { label: "Repayment over 10 years", value: "$626.63 a month" },
+              { label: "If the rate rises 1 point (20-year repayment)", value: "$474.26 a month" },
+            ],
+            text: "Interest-only payments do not reduce the balance. Paying some principal during the draw period softens the jump later. Model your own line in the [[HELOC calculator|/calculators/heloc-calculator]].",
+          },
+          "See payments for specific balances in our HELOC payment tables, such as the [[payment on a $50k HELOC|/payments/heloc-payment-on-50k]].",
+        ],
+      },
+      {
+        id: "costs",
+        heading: "Fees to ask about",
+        body: [
+          {
+            type: "list",
+            items: [
+              "Application fee, and origination, appraisal, title or other closing costs",
+              "Annual or membership fee",
+              "Inactivity fee for not using the line",
+              "Cancellation fee for closing the line early, usually within the first two or three years",
+              "Conversion fee for locking part of the balance at a fixed rate",
+              "Transaction fees on each draw, on some plans",
+            ],
+          },
+          "These are the charges the [[CFPB lists for HELOCs|https://www.consumerfinance.gov/ask-cfpb/what-fees-can-my-lender-charge-if-i-take-out-a-heloc-en-249/]]. The lender must itemize the fees to open, use or maintain the plan in its disclosures.",
+        ],
+      },
+      {
+        id: "compare",
+        heading: "HELOC vs home equity loan vs cash-out refinance",
+        body: [
+          {
+            type: "table",
+            caption: "Three ways to borrow against your home",
+            columns: ["", "HELOC", "Home equity loan", "Cash-out refinance"],
+            rows: [
+              ["How you get the money", "Draw as needed up to a limit", "Lump sum", "Lump sum from a new, larger mortgage"],
+              ["Rate", "Usually variable", "Usually fixed", "Fixed or adjustable"],
+              ["Your first mortgage", "Stays; HELOC is a second lien", "Stays; loan is a second lien", "Replaced"],
+              ["Best for", "Ongoing or uncertain costs, like a renovation in stages", "One known expense", "When the new mortgage rate is not higher than your current one"],
+            ],
+          },
+          "The CFPB describes both a HELOC and a [[home equity loan|/glossary/home-equity-loan]] as second mortgages you pay on top of your first. Compare a refinance with the [[cash-out refinance calculator|/calculators/cash-out-refinance-calculator]].",
+          {
+            type: "callout",
+            tone: "info",
+            title: "What is a first-lien HELOC?",
+            text: "Some lenders offer a HELOC in first lien position — it replaces your mortgage (or is used on a home you own outright) rather than sitting behind it. It works like other HELOCs but becomes your only loan on the home, so it suits homeowners with a small or no mortgage balance.",
+          },
+        ],
+      },
+      {
+        id: "rules",
+        heading: "Your rights, and when a lender can freeze the line",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Three-day right to cancel**: for a HELOC on your principal home, you can cancel until midnight of the third business day after opening, under [[Regulation Z §1026.15|https://www.consumerfinance.gov/rules-policy/regulations/1026/15/]].",
+              "**Freezes and reductions**: a lender may stop new draws or cut your limit if the home's value declines significantly, if it reasonably believes a material change in your finances will keep you from repaying, or if you default on a material obligation, among other listed reasons ([[§1026.40(f)|https://www.consumerfinance.gov/rules-policy/regulations/1026/40/]]).",
+              "**Calling the loan**: the lender can terminate the plan and demand full payment only for fraud, failure to meet repayment terms or actions that harm its security in the home.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "taxes",
+        heading: "Is HELOC interest tax deductible?",
+        body: [
+          "For 2026, HELOC interest is deductible only if you itemize and the money is used to buy, build or substantially improve the home that secures the line. Mortgage interest is deductible on up to $750,000 of qualifying debt ($375,000 if married filing separately), or $1 million for debt taken out before December 16, 2017.",
+          "The 2025 tax law (Public Law 119-21) removed the 2025 end date from these rules, so they continue in 2026 and later years. See [[IRS Publication 936|https://www.irs.gov/publications/p936]] or a tax professional for your situation.",
+        ],
+      },
+      {
+        id: "shopping",
+        heading: "How to shop for a HELOC",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Know your equity", text: "Lenders cap the line by your combined [[loan-to-value ratio|/glossary/loan-to-value]] — your mortgage plus the HELOC as a share of the home's value." },
+              { title: "Compare the margin and the index", text: "The margin is fixed for the life of the plan; a lower margin saves money every month." },
+              { title: "Ask about rate caps", text: "Federal rules require the lender to disclose periodic and lifetime limits on rate changes." },
+              { title: "Price the fees", text: "Closing costs, annual fees and early-closure fees can outweigh a small rate difference." },
+              { title: "Check the repayment terms", text: "Know the draw-period length, the repayment term and whether a balloon payment is due." },
+              { title: "Ask about fixed-rate conversion", text: "Some plans let you lock part of the balance at a fixed rate, sometimes for a fee." },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Your home is the collateral",
+            text: "The CFPB warns that if you fall behind or can't repay the loan on schedule, you could lose your home. Borrow for things that add lasting value, not for everyday spending.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How does a HELOC work?", a: "You get a credit limit secured by your home. During the draw period, often about 10 years, you borrow as needed and usually pay at least the interest. In the repayment period you can no longer draw and repay principal and interest, often over 10 or 20 years." },
+      { q: "Are HELOC rates fixed or variable?", a: "Usually variable, tied to an index such as the prime rate plus a margin. Some lenders let you convert part of the balance to a fixed rate." },
+      { q: "What is the difference between a HELOC and a home equity loan?", a: "A home equity loan pays a lump sum, usually at a fixed rate, repaid in equal payments. A HELOC is a revolving line you draw from as needed, usually at a variable rate." },
+      { q: "Can a lender freeze my HELOC?", a: "Yes, in specific cases set by federal rules — for example, a significant drop in your home's value or a material change in your finances that makes the lender reasonably believe you can't repay." },
+      { q: "Can I cancel a HELOC after signing?", a: "For a HELOC on your principal residence, you can cancel for any reason until midnight of the third business day after opening." },
+      { q: "Is HELOC interest tax deductible in 2026?", a: "Only if you itemize and use the money to buy, build or substantially improve the home that secures the line, within the $750,000 mortgage debt limit." },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — What is a home equity line of credit (HELOC)?",
+      "Consumer Financial Protection Bureau — What fees can my lender charge if I take out a HELOC?",
+      "Consumer Financial Protection Bureau — What is the difference between a home equity loan and a HELOC?",
+      "Federal Trade Commission — Home equity loans and home equity lines of credit",
+      "Regulation Z, 12 CFR 1026.15 (right of rescission) and 1026.40 (home equity plans)",
+      "Federal Reserve — H.15 Selected Interest Rates (bank prime loan rate, December 2026) and FOMC statement of December 9, 2026",
+      "Internal Revenue Service — Publication 936, Home Mortgage Interest Deduction; Public Law 119-21, section 70108",
+    ],
+    calculators: ["heloc-calculator", "cash-out-refinance-calculator", "mortgage-calculator", "loan-comparison-calculator"],
+    related: ["mortgage-refinance-break-even", "how-loan-interest-works", "apr-vs-interest-rate", "debt-consolidation-loan-guide"],
+    terms: ["heloc", "home-equity-loan", "equity", "prime-rate", "variable-rate", "loan-to-value", "line-of-credit", "lien"],
+  },
+  {
+    slug: "student-loan-repayment-plans-and-forgiveness",
+    title: "Student Loan Repayment Plans and Forgiveness (2026–27)",
+    excerpt:
+      "What changed on July 1, 2026: the new Repayment Assistance Plan, the end of SAVE, which plans you can still use, PSLF and other forgiveness, 2026–27 rates and the new borrowing limits.",
+    category: "Debt",
+    keywords: [
+      "student loan forgiveness",
+      "student loan repayment plans",
+      "repayment assistance plan",
+      "RAP student loan",
+      "SAVE plan ended",
+      "PSLF",
+      "student loan interest rates 2026-27",
+      "student loan changes july 1 2026",
+    ],
+    readTime: "11 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    keyTakeaways: [
+      "The 2025 law created a new income-driven plan, the Repayment Assistance Plan (RAP): 1% to 10% of income, at least $10 a month, forgiveness after 30 years.",
+      "A court order ended SAVE in March 2026; former SAVE borrowers get 90 days after their servicer's notice to pick a new plan.",
+      "Any loan first disbursed on or after July 1, 2026 — including a new consolidation loan — limits all your Direct Loans to RAP or the Tiered Standard plan.",
+      "PSLF still forgives the balance tax-free after 120 qualifying payments; most other forgiveness granted from 2026 on can be federally taxable.",
+      "Enroll in autopay by December 31, 2026 to get the larger 1% rate reduction through June 2028.",
+    ],
+    sections: [
+      {
+        id: "what-changed",
+        heading: "What changed in 2026",
+        body: [
+          "The One Big Beautiful Bill Act, signed July 4, 2025, rewrote federal student loan repayment, and the Education Department's rules took effect July 1, 2026. Which plans you can use now depends on when your loans were disbursed.",
+          {
+            type: "table",
+            caption: "Plans available by loan date",
+            columns: ["Your loans", "Plans you can use", "Notes"],
+            rows: [
+              ["All disbursed before July 1, 2026", "Standard, Graduated, Extended, IBR, RAP, and PAYE or ICR until July 1, 2028", "No Tiered Standard plan"],
+              ["Any loan first disbursed on or after July 1, 2026 (including a new consolidation loan)", "RAP or Tiered Standard only — for all your Direct Loans", "Parent PLUS loans: Tiered Standard only"],
+              ["Former SAVE plan", "Must choose a new plan", "SAVE ended by court order in March 2026"],
+            ],
+            note: "Per StudentAid.gov, December 2026.",
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "If you don't choose a plan",
+            text: "Former SAVE borrowers without newer loans are placed in the Standard plan; borrowers with a loan made on or after July 1, 2026 are placed in Tiered Standard. Neither is based on income, so payments can be much higher than under RAP or IBR.",
+          },
+        ],
+      },
+      {
+        id: "rap",
+        heading: "How the Repayment Assistance Plan (RAP) works",
+        body: [
+          "RAP sets your payment as a percentage of adjusted gross income (AGI): $120 a year if AGI is $10,000 or less, then 1% for $10,000–$20,000, rising one point for each additional $10,000, up to 10% above $100,000. The annual amount is divided by 12 and reduced by $50 for each dependent, with a $10 monthly minimum.",
+          {
+            type: "table",
+            caption: "Estimated RAP payments",
+            columns: ["AGI", "Rate", "No dependents", "One dependent", "Two dependents"],
+            rows: [
+              ["$35,000", "3%", "$87.50", "$37.50", "$10.00"],
+              ["$55,000", "5%", "$229.17", "$179.17", "$129.17"],
+              ["$75,000", "7%", "$437.50", "$387.50", "$337.50"],
+              ["$110,000", "10%", "$916.67", "$866.67", "$816.67"],
+            ],
+            note: "Illustrative, single filer. Married couples filing jointly use combined income, reduced if both have federal loans.",
+          },
+          {
+            type: "list",
+            items: [
+              "**Your balance won't grow**: if an on-time payment doesn't cover the interest, the unpaid interest is waived.",
+              "**Principal match**: if an on-time payment reduces principal by less than $50, the Education Department makes up the difference, up to $50.",
+              "**No payment cap**: at higher incomes RAP can cost more than the Standard plan.",
+              "**Forgiveness after 30 years**: 360 qualifying payments; the forgiven amount may be taxable.",
+              "**Recertify every year**: miss it and your payment reverts to the 10-year Standard amount.",
+            ],
+          },
+          "Estimate your payment and payoff date with the [[student loan calculator|/calculators/student-loan-calculator]].",
+        ],
+      },
+      {
+        id: "other-plans",
+        heading: "The other plans",
+        body: [
+          {
+            type: "table",
+            caption: "Federal repayment plans at a glance",
+            columns: ["Plan", "Payment", "Forgiveness", "Status"],
+            rows: [
+              ["Standard", "Fixed, 10 years", "None", "For loans before July 1, 2026"],
+              ["Tiered Standard", "Fixed; 10–25 years by balance ($25k, $50k, $100k tiers)", "None", "For loans on or after July 1, 2026"],
+              ["IBR", "10% or 15% of discretionary income, capped at the 10-year Standard amount", "20 or 25 years", "Open to pre-July 2026 loans; hardship test removed"],
+              ["PAYE / ICR", "Income-based", "20 / 25 years", "End by July 1, 2028"],
+              ["RAP", "1%–10% of AGI, $10 minimum", "30 years", "Open to all Direct Loan borrowers except Parent PLUS"],
+            ],
+          },
+          "Switching to RAP and back has a cost: progress made under RAP does not count toward IBR, ICR or PAYE forgiveness, though it does count toward PSLF.",
+        ],
+      },
+      {
+        id: "forgiveness",
+        heading: "Forgiveness and discharge programs",
+        body: [
+          {
+            type: "table",
+            caption: "Federal programs that cancel student debt",
+            columns: ["Program", "Who qualifies", "Taxable?"],
+            rows: [
+              ["Public Service Loan Forgiveness (PSLF)", "120 qualifying payments while working full time for government or an eligible nonprofit, on an income-driven plan (including RAP)", "No"],
+              ["Income-driven plan forgiveness", "Remaining balance after 20–30 years of payments, depending on the plan", "Generally yes for discharges from 2026"],
+              ["Closed school discharge", "Enrolled, on approved leave or withdrew within 180 days before the school closed", "Check IRS rules"],
+              ["Borrower defense", "The school's misconduct, such as misrepresentation, harmed you", "Check IRS rules"],
+              ["Total and permanent disability", "Documented through VA, SSA or a medical professional", "May be excluded"],
+            ],
+            note: "PSLF payments under Tiered Standard do not qualify, and Parent PLUS loans can no longer qualify for PSLF because they can't enter RAP.",
+          },
+          "Federal tax relief for income-driven forgiveness under the American Rescue Plan covered discharges through December 31, 2025, per the [[IRS Publication 4681|https://www.irs.gov/publications/p4681]]. A borrower who reached the forgiveness milestone before 2026 is not taxed federally even if the discharge was processed later. Some states tax forgiven debt.",
+          {
+            type: "callout",
+            tone: "info",
+            title: "PSLF employer rule from July 1, 2026",
+            text: "A final rule effective July 1, 2026 lets the Education Department exclude employers it determines have a \"substantial illegal purpose\". Borrowers keep credit for work performed until such a determination takes effect.",
+          },
+        ],
+      },
+      {
+        id: "rates-limits",
+        heading: "2026–27 interest rates and new borrowing limits",
+        body: [
+          {
+            type: "table",
+            caption: "Fixed rates for loans first disbursed July 1, 2026 – June 30, 2027",
+            columns: ["Loan", "Interest rate", "Origination fee"],
+            rows: [
+              ["Direct Subsidized and Unsubsidized (undergraduate)", "6.52%", "1.057%"],
+              ["Direct Unsubsidized (graduate or professional)", "8.07%", "1.057%"],
+              ["Direct PLUS (parents, graduate or professional)", "9.07%", "4.228%"],
+            ],
+            note: "From StudentAid.gov. Rates are fixed for the life of each loan.",
+          },
+          {
+            type: "list",
+            items: [
+              "**Graduate students**: $20,500 a year and $100,000 total in unsubsidized loans.",
+              "**Professional students**: $50,000 a year and $200,000 total.",
+              "**Lifetime limit**: $257,500 across all federal student loans, including past Grad PLUS.",
+              "**Grad PLUS**: no longer available to new borrowers; students already enrolled with Direct Loans on June 30, 2026 keep the old limits through 2028–29 at most.",
+              "**Parent PLUS**: $20,000 a year and $65,000 total per student.",
+              "**Undergraduate limits**: unchanged.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "action-steps",
+        heading: "What to do now",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Find your servicer", text: "Log in at StudentAid.gov and open My Aid to see your servicer: Edfinancial, MOHELA, Aidvantage, Nelnet, CRI or another. Their help is free." },
+              { title: "Check which plans you can use", text: "Note whether any of your loans were disbursed on or after July 1, 2026 before you consolidate or borrow again." },
+              { title: "Compare RAP, IBR and Standard", text: "Use StudentAid.gov's Loan Simulator; at higher incomes a fixed plan may cost less." },
+              { title: "Turn on autopay by December 31, 2026", text: "StudentAid.gov says the autopay rate reduction is 1% from July 1, 2026 through June 30, 2028 for borrowers enrolled by that date." },
+              { title: "Pursuing PSLF? Certify your employer", text: "Make every payment on time and in full under a qualifying plan, and certify employment regularly." },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Avoid student loan relief scams",
+            text: "[[StudentAid.gov|https://studentaid.gov/resources/scams]] states you never have to pay for help with your federal student aid, and the [[FTC warns|https://consumer.ftc.gov/consumer-alerts/2025/06/student-loan-scammers-wont-offer-relief]] it's illegal for companies to charge before they help. Never share your FSA ID.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is the SAVE plan gone?", a: "Yes. A court order ended SAVE in March 2026. Servicers are notifying borrowers in groups through the end of 2026, and each borrower has 90 days after the notice to choose a new plan." },
+      { q: "What is the Repayment Assistance Plan?", a: "RAP is the income-driven plan created by the 2025 law. Payments are 1% to 10% of adjusted gross income, minus $50 per dependent, with a $10 minimum; unpaid interest is waived on on-time payments and any remaining balance is forgiven after 30 years." },
+      { q: "Does RAP count for Public Service Loan Forgiveness?", a: "Yes. RAP is a qualifying plan for PSLF, as long as each payment is made on time and in full. Tiered Standard payments do not count." },
+      { q: "Is student loan forgiveness taxable in 2026?", a: "PSLF remains tax-free. The federal exclusion for other income-driven forgiveness covered discharges through 2025, so forgiveness from 2026 on can be taxable unless the milestone was reached earlier; death and disability discharges may be excluded." },
+      { q: "What are federal student loan rates for 2026–27?", a: "6.52% for undergraduate Direct Loans, 8.07% for graduate unsubsidized loans and 9.07% for PLUS loans, fixed for loans first disbursed from July 1, 2026 to June 30, 2027." },
+      { q: "Should I consolidate my federal loans now?", a: "Be careful: a Direct Consolidation Loan made on or after July 1, 2026 limits all your Direct Loans to RAP or Tiered Standard, and including Parent PLUS loans restricts you to Tiered Standard. Consolidation cannot be undone." },
+    ],
+    sources: [
+      "Federal Student Aid (StudentAid.gov) — One Big Beautiful Bill Act updates and definitions (updated October 30, 2026)",
+      "Federal Student Aid — The SAVE Plan has ended; IDR plan court actions (September 2026)",
+      "Federal Student Aid — Income-driven repayment plans; Public Service Loan Forgiveness; closed school, borrower defense and disability discharge",
+      "Federal Student Aid — Interest rates and fees for federal student loans, 2026–27",
+      "Federal Student Aid — Loan servicers; Direct Consolidation Loan; avoiding scams",
+      "Federal Register — William D. Ford Federal Direct Loan Program final rule, 90 FR 48966 (October 31, 2025)",
+      "Internal Revenue Service — Publication 4681, Canceled Debts, Foreclosures, Repossessions, and Abandonments",
+      "Federal Trade Commission — Student loan scammers won't offer relief (June 2025)",
+    ],
+    calculators: ["student-loan-calculator", "debt-payoff-calculator", "extra-payment-calculator", "debt-to-income-calculator"],
+    related: ["debt-snowball-vs-avalanche", "how-to-build-credit-score", "how-loan-interest-works", "credit-score-and-borrowing-costs"],
+    terms: ["loan-servicer", "deferment", "forbearance", "default", "interest", "principal"],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);

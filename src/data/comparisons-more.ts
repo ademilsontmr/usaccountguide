@@ -968,6 +968,7 @@ export const moreComparisonPages: ComparisonPage[] = [
             ],
           },
           "Compare the options side by side in [[best student credit cards|/best-credit-cards/student-credit-cards]], then read [[how to build your credit score|/guides/how-to-build-credit-score]].",
+          "Borrowing for school in the US? Federal student loans generally require US citizenship or eligible noncitizen status; see how repayment works in our [[guide to student loan repayment plans and forgiveness|/guides/student-loan-repayment-plans-and-forgiveness]].",
         ],
       },
       {

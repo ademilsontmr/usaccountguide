@@ -206,7 +206,7 @@ export const loanComparisonPages: ComparisonPage[] = [
       { q: "Is personal loan interest tax-deductible?", a: "Generally not for personal expenses." },
     ],
     related: [
-      { hub: "best-loans", slug: "" },
+      { hub: "best-loans", slug: "personal-loans-for-bad-credit" },
       { hub: "best-credit-cards", slug: "balance-transfer" },
       { hub: "best-loans", slug: "auto-loans" },
     ],
@@ -558,6 +558,125 @@ export const loanComparisonPages: ComparisonPage[] = [
     related: [
       { hub: "best-loans", slug: "" },
       { hub: "best-loans", slug: "personal-loans" },
+    ],
+  },
+  {
+    hub: "best-loans",
+    slug: "personal-loans-for-bad-credit",
+    title: "Personal Loans for Bad or Fair Credit (2026) Compared",
+    h1: "Personal Loans for Bad and Fair Credit",
+    description:
+      "Lenders that publish their credit cutoffs, accept co-applicants or offer secured personal loans, compared on APR, fees and amounts — plus options to avoid.",
+    keywords: [
+      "personal loans for bad credit",
+      "personal loan bad credit",
+      "fair credit personal loans",
+      "personal loan with 600 credit score",
+      "secured personal loan",
+      "debt consolidation loan bad credit",
+    ],
+    ...LOAN_TEAM,
+    published: "2026-12-15",
+    intro: [
+      "With a lower credit score you can still borrow, but the price climbs fast: several lenders below top out at 35.99% APR and deduct an origination fee of up to 9.99% or more before you receive the money. The levers that actually lower that cost are a co-applicant, collateral, or a few months of credit repair before you apply.",
+      "We list lenders that say who they lend to — a published minimum score, joint applications or a secured option — using each lender's own pages. Approval and the rate you get depend on your full profile.",
+    ],
+    keyTakeaways: [
+      "Few lenders publish a minimum score: Prosper states 600 and Happy Money 620; Upgrade says there is no single minimum.",
+      "Checking your rate is a soft inquiry at these lenders; the full application is a hard inquiry.",
+      "A co-applicant or collateral (a car, home fixtures or savings) is the most direct way to a lower APR.",
+      "Origination fees come out of the loan, so borrow enough to cover them only if you truly need the full amount.",
+      "A payday loan with a $15 fee per $100 equals an APR of almost 400%, per the CFPB.",
+    ],
+    picks: picks("personal-loans-for-bad-credit"),
+    sections: [
+      {
+        id: "options",
+        heading: "Ways to qualify, and what each costs you",
+        body: [
+          {
+            type: "table",
+            caption: "Options for borrowers with bad or fair credit",
+            columns: ["Option", "How it helps", "The trade-off", "Lenders here that offer it"],
+            rows: [
+              ["Co-applicant", "Lender weighs a second income and credit history", "They are fully responsible for the debt", "Upgrade, Prosper, U.S. Bank, Navy Federal"],
+              ["Car-secured loan", "Collateral lowers the lender's risk", "Miss payments and the car can be repossessed", "Upgrade"],
+              ["Home-fixture secured loan", "Collateral for homeowners", "Lien on fixtures in your home", "Best Egg"],
+              ["Savings-secured loan", "Borrow against your own savings; builds payment history", "Savings are held until the loan is repaid", "Navy Federal"],
+              ["Unsecured loan, fair credit", "No collateral", "Highest APRs and origination fees", "Prosper (600+), Happy Money (620+), Avant, Upgrade, Best Egg"],
+            ],
+            note: "As stated on each lender's pages in December 2026. Open a lender for its full terms and official links.",
+          },
+        ],
+      },
+      {
+        id: "true-cost",
+        heading: "What a high APR and fee really cost",
+        body: [
+          "On a $10,000 loan over 3 years, the gap between fair and excellent credit is thousands of dollars. An origination fee also means you receive less than you borrow, while paying interest on the full amount.",
+          {
+            type: "table",
+            caption: "$10,000 over 36 months",
+            columns: ["APR", "Monthly payment", "Total interest"],
+            rows: [
+              ["12%", "$332.14", "$1,957"],
+              ["20%", "$371.64", "$3,379"],
+              ["28%", "$413.64", "$4,891"],
+              ["35.99%", "$457.98", "$6,487"],
+            ],
+            note: "Fixed-rate amortization; a 9.99% origination fee would also cut the money you receive to $9,001. Run your own numbers in the [[personal loan calculator|/calculators/personal-loan-calculator]].",
+          },
+        ],
+      },
+      {
+        id: "before-you-apply",
+        heading: "Before you apply",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Check your credit reports", text: "Dispute errors at the bureaus first — a corrected report can move you into a better tier. See [[how to build your credit score|/guides/how-to-build-credit-score]]." },
+              { title: "Know your debt-to-income ratio", text: "The CFPB defines DTI as your monthly debt payments divided by gross monthly income; work it out with the [[debt-to-income calculator|/calculators/debt-to-income-calculator]]." },
+              { title: "Prequalify with several lenders", text: "Rate checks at these lenders use a soft inquiry, so compare offers before you submit a full application." },
+              { title: "Compare APR, not the payment", text: "A longer term lowers the payment but raises total interest." },
+              { title: "Borrow only what you need", text: "Remember the origination fee is deducted from what you receive." },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Red flags of a loan scam",
+            text: "The [[FTC warns|https://consumer.ftc.gov/articles/what-know-about-advance-fee-loans]] that legitimate lenders won't guarantee a loan before you apply or ask for an upfront fee to release it. \"Bad credit? No problem\" ads and unsolicited loan calls are common signs of advance-fee scams.",
+          },
+        ],
+      },
+      {
+        id: "avoid",
+        heading: "Options to avoid or use with caution",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Payday loans**: the [[CFPB notes|https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-en-1567/]] that a typical two-week loan with a $15 per $100 fee equals an APR of almost 400%.",
+              "**Car title loans**: short-term loans that put your vehicle at risk if you cannot repay in one payment.",
+              "**Servicemembers**: the [[Military Lending Act|https://www.consumerfinance.gov/ask-cfpb/what-are-my-rights-under-the-military-lending-act-en-1783/]] caps most consumer credit at a 36% Military Annual Percentage Rate.",
+              "**Alternatives**: a credit union loan, a [[secured credit card|/best-credit-cards/secured]] to rebuild, or a [[balance transfer card|/best-credit-cards/balance-transfer]] if you can qualify.",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Can I get a personal loan with a 600 credit score?", a: "Possibly. Prosper states a minimum score of 600, and Upgrade says it has no single minimum. Expect APRs toward the top of each lender's range unless you add a co-applicant or collateral." },
+      { q: "Does checking my rate hurt my credit?", a: "Not at the lenders listed here: each says checking your rate does not affect your credit score. Submitting the full application triggers a hard inquiry." },
+      { q: "Is a secured personal loan easier to get?", a: "Usually, because collateral lowers the lender's risk, and it can bring a lower rate. The cost is that you can lose the car, savings or home fixtures you pledged if you default." },
+      { q: "Will a co-applicant get me a lower rate?", a: "It can, if their credit and income are stronger. They become equally responsible for repaying the loan, and late payments affect both credit reports." },
+      { q: "Are bad-credit loans worth it for debt consolidation?", a: "Only if the new APR, including the origination fee, is lower than what you pay now. Compare the totals in the [[debt consolidation calculator|/calculators/debt-consolidation-calculator]]." },
+    ],
+    related: [
+      { hub: "best-loans", slug: "personal-loans" },
+      { hub: "best-credit-cards", slug: "secured" },
+      { hub: "best-credit-cards", slug: "balance-transfer" },
     ],
   },
   {

@@ -59,6 +59,7 @@ export const NAV: NavItem[] = [
     menu: [
       { href: "/best-loans/", label: "Best loans overall" },
       { href: "/best-loans/personal-loans/", label: "Personal loans" },
+      { href: "/best-loans/personal-loans-for-bad-credit/", label: "Personal loans for bad credit" },
       { href: "/best-loans/auto-loans/", label: "Auto loan rates" },
       { href: "/best-loans/used-car-loans/", label: "Used car loans" },
       { href: "/best-loans/auto-loan-refinance/", label: "Auto loan refinance" },

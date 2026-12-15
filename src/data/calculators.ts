@@ -557,7 +557,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["loan-calculator", "debt-consolidation-calculator", "apr-calculator", "debt-to-income-calculator"],
-    guides: ["apr-vs-interest-rate", "credit-score-and-borrowing-costs", "how-to-calculate-loan-payment", "debt-consolidation-loan-guide"],
+    guides: ["how-to-get-a-personal-loan", "apr-vs-interest-rate", "credit-score-and-borrowing-costs", "how-to-calculate-loan-payment", "debt-consolidation-loan-guide"],
     updated: UPDATED,
     featured: true,
   },
@@ -879,6 +879,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["debt-payoff-calculator", "refinancing-calculator", "compound-interest-calculator", "extra-payment-calculator"],
+    guides: ["student-loan-repayment-plans-and-forgiveness"],
     updated: UPDATED,
   },
   {
@@ -2149,6 +2150,7 @@ export const calculators: Calculator[] = [
     ],
     related: ["mortgage-calculator", "refinancing-calculator", "affordability-calculator", "debt-consolidation-calculator"],
     updated: UPDATED,
+    guides: ["what-is-a-heloc"],
   },
   {
     slug: "amortization-calculator",

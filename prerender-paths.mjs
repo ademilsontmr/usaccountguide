@@ -34,6 +34,7 @@ function researchPagePaths() {
   const pages = [
     ["/best-loans", Math.min(personal, 3) + Math.min(auto, 3) + Math.min(mortgage, 3)],
     ["/best-loans/personal-loans", personal],
+    ["/best-loans/personal-loans-for-bad-credit", personal],
     ["/best-loans/auto-loans", auto],
     ["/best-loans/used-car-loans", count((p) => p.type === "auto-loan" && has(p, /used/i))],
     ["/best-loans/auto-loan-refinance", count((p) => p.type === "auto-loan" && has(p, /refinanc/i))],
