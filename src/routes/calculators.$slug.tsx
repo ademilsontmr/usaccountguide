@@ -1,6 +1,7 @@
 import { PAYMENT_KINDS, paymentSlug, shortUsd, usd, type PaymentKind } from "@/data/payment-pages";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { CalculatorCategoryHub } from "@/components/calculator-category-hub";
+import { ShareBar } from "@/components/share-bar";
 import { SiteShell } from "@/components/site-shell";
 import { CalculatorView } from "@/components/calculator-view";
 import {
@@ -302,6 +303,8 @@ function Page() {
           </Link>{" "}
           · Formula and sources published · Updated <time dateTime={calc.updated}>{calc.updated}</time>
         </p>
+
+        <ShareBar variant="inline" />
 
         <nav aria-label="Table of contents" className="mt-8 rounded-xl border border-border p-5">
           <h2 className="text-sm font-semibold">On this page</h2>

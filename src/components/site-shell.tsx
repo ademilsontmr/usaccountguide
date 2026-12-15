@@ -11,13 +11,19 @@ import {
 } from "lucide-react";
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
+import { ShareBar } from "@/components/share-bar";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { CALCULATOR_CATEGORY_LINKS, FOOTER_COLUMNS, FOOTER_COMPANY_LINKS, NAV } from "@/data/nav-menu";
+import {
+  CALCULATOR_CATEGORY_LINKS,
+  FOOTER_COLUMNS,
+  FOOTER_COMPANY_LINKS,
+  NAV,
+} from "@/data/nav-menu";
 import { site } from "@/data/site";
 
 const nav = NAV;
 
-export function SiteShell({ children }: { children: ReactNode }) {
+export function SiteShell({ children, share = true }: { children: ReactNode; share?: boolean }) {
   return (
     <div className="flex min-h-dvh flex-col bg-background">
       <a
@@ -50,7 +56,10 @@ export function SiteShell({ children }: { children: ReactNode }) {
                     <ul className="rounded-xl border border-border bg-background p-2 shadow-lift">
                       {n.menu.map((m) => (
                         <li key={m.href}>
-                          <a href={m.href} className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-accent hover:text-accent-foreground">
+                          <a
+                            href={m.href}
+                            className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-accent hover:text-accent-foreground"
+                          >
                             {m.label}
                           </a>
                         </li>
@@ -67,7 +76,12 @@ export function SiteShell({ children }: { children: ReactNode }) {
             </Button>
             <Sheet>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className="min-h-11 min-w-11 lg:hidden" aria-label="Open menu">
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  className="min-h-11 min-w-11 lg:hidden"
+                  aria-label="Open menu"
+                >
                   <Menu className="size-5" />
                 </Button>
               </SheetTrigger>
@@ -78,12 +92,18 @@ export function SiteShell({ children }: { children: ReactNode }) {
                       <details key={n.to} className="group/m">
                         <summary className="flex cursor-pointer list-none items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent">
                           {n.label}
-                          <ChevronDown className="size-4 transition-transform group-open/m:rotate-180" aria-hidden="true" />
+                          <ChevronDown
+                            className="size-4 transition-transform group-open/m:rotate-180"
+                            aria-hidden="true"
+                          />
                         </summary>
                         <ul className="mb-2 ml-3 grid border-l border-border pl-2">
                           {n.menu.map((m) => (
                             <li key={m.href}>
-                              <a href={m.href} className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-accent">
+                              <a
+                                href={m.href}
+                                className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-accent"
+                              >
                                 {m.label}
                               </a>
                             </li>
@@ -91,7 +111,11 @@ export function SiteShell({ children }: { children: ReactNode }) {
                         </ul>
                       </details>
                     ) : (
-                      <Link key={n.to} to={n.to} className="rounded-md px-3 py-3 text-base font-medium hover:bg-accent">
+                      <Link
+                        key={n.to}
+                        to={n.to}
+                        className="rounded-md px-3 py-3 text-base font-medium hover:bg-accent"
+                      >
                         {n.label}
                       </Link>
                     ),
@@ -104,6 +128,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
       </header>
       <main id="main-content" tabIndex={-1} className="flex-1 focus:outline-none">
         {children}
+        {share && <ShareBar />}
       </main>
       <SiteFooter />
     </div>
@@ -130,8 +155,8 @@ function SiteFooter() {
               <span className="font-display text-lg tracking-tight">{site.name}</span>
             </a>
             <p className="mt-3 max-w-md text-sm text-muted-foreground">
-              {site.tagline}. Independent calculators, payment tables and plain-English guides, with every formula and
-              source published.
+              {site.tagline}. Independent calculators, payment tables and plain-English guides, with
+              every formula and source published.
             </p>
             <ul className="mt-4 flex flex-wrap gap-2">
               {FOOTER_BADGES.map(({ icon: Icon, label }) => (
@@ -162,7 +187,9 @@ function SiteFooter() {
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 py-10 lg:grid-cols-4">
           {FOOTER_COLUMNS.map((col) => (
             <nav key={col.heading} aria-label={`Footer: ${col.heading}`}>
-              <p className="text-xs font-semibold uppercase tracking-wide text-foreground">{col.heading}</p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-foreground">
+                {col.heading}
+              </p>
               <ul className="mt-4 grid gap-2.5 text-sm text-muted-foreground">
                 {col.links.map((l) => (
                   <li key={l.href}>
@@ -178,7 +205,9 @@ function SiteFooter() {
 
         {/* Topic chips */}
         <nav aria-label="Footer: calculator topics" className="border-t border-border py-8">
-          <p className="text-xs font-semibold uppercase tracking-wide text-foreground">Calculators by topic</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-foreground">
+            Calculators by topic
+          </p>
           <ul className="mt-4 flex flex-wrap gap-2">
             {CALCULATOR_CATEGORY_LINKS.map((c) => (
               <li key={c.id}>
@@ -196,15 +225,21 @@ function SiteFooter() {
         {/* Disclosure */}
         <div className="rounded-xl border border-border bg-background p-5 text-xs leading-relaxed text-muted-foreground">
           <p>
-            <span className="font-semibold text-foreground">Educational information, not financial advice.</span>{" "}
-            {site.name} is not a lender and does not make credit decisions. Results are estimates from published formulas;
-            your actual rate, payment and terms come from the lender. Products and rates on comparison pages can change
-            after our last review, so confirm them with the institution.
+            <span className="font-semibold text-foreground">
+              Educational information, not financial advice.
+            </span>{" "}
+            {site.name} is not a lender and does not make credit decisions. Results are estimates
+            from published formulas; your actual rate, payment and terms come from the lender.
+            Products and rates on comparison pages can change after our last review, so confirm them
+            with the institution.
           </p>
           <p className="mt-2">
-            The site is funded by display ads from Google AdSense. No bank, card issuer or lender pays for placement or
-            ranking — see our{" "}
-            <a href="/affiliate-disclosure/" className="text-foreground underline underline-offset-2">
+            The site is funded by display ads from Google AdSense. No bank, card issuer or lender
+            pays for placement or ranking — see our{" "}
+            <a
+              href="/affiliate-disclosure/"
+              className="text-foreground underline underline-offset-2"
+            >
               advertising and affiliate disclosure
             </a>{" "}
             and{" "}
@@ -232,7 +267,10 @@ function SiteFooter() {
                 </li>
               ))}
               <li>
-                <a href="#main-content" className="inline-flex items-center gap-1 font-medium text-foreground">
+                <a
+                  href="#main-content"
+                  className="inline-flex items-center gap-1 font-medium text-foreground"
+                >
                   Back to top
                   <ArrowUp className="size-3.5" aria-hidden="true" />
                 </a>

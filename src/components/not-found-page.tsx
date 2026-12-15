@@ -3,7 +3,7 @@ import { SiteShell } from "@/components/site-shell";
 
 export function NotFoundPage() {
   return (
-    <SiteShell>
+    <SiteShell share={false}>
       <div className="mx-auto flex max-w-md flex-col items-center px-4 py-24 text-center">
         <h1 className="text-7xl font-bold text-foreground">404</h1>
         <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>

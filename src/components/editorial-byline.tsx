@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { ShareBar } from "@/components/share-bar";
 import type { Author } from "@/data/site";
 
 export interface ChangeNote {
@@ -33,7 +34,10 @@ export function formatDate(iso: string) {
 
 function AuthorLink({ person }: { person: Author }) {
   return (
-    <Link to="/methodology/" className="font-medium text-foreground underline-offset-2 hover:underline">
+    <Link
+      to="/methodology/"
+      className="font-medium text-foreground underline-offset-2 hover:underline"
+    >
       {person.name}
     </Link>
   );
@@ -43,64 +47,78 @@ function AuthorLink({ person }: { person: Author }) {
  * Byline: who is responsible for the page (the editorial team), how the
  * figures can be verified, publish/update dates and what changed.
  */
-export function EditorialByline({ author, reviewer, published, updated, changeNote }: EditorialBylineProps) {
+export function EditorialByline({
+  author,
+  reviewer,
+  published,
+  updated,
+  changeNote,
+}: EditorialBylineProps) {
   const primary = author ?? reviewer;
   if (!primary) return null;
   const primaryLabel = author ? "Written and checked by" : "Checked by";
   const secondReviewer = author && reviewer && reviewer.slug !== author.slug ? reviewer : undefined;
 
   return (
-    <div className="mt-6 grid gap-4">
-      <section
-        aria-label="About the author"
-        className="flex gap-4 rounded-2xl border border-border bg-background p-5 shadow-card"
-      >
-        <span
-          aria-hidden="true"
-          className="grid size-12 shrink-0 place-items-center rounded-full bg-primary text-sm font-semibold text-primary-foreground"
+    <>
+      <ShareBar variant="inline" />
+      <div className="mt-3 grid gap-4">
+        <section
+          aria-label="About the author"
+          className="flex gap-4 rounded-2xl border border-border bg-background p-5 shadow-card"
         >
-          {primary.initials}
-        </span>
-        <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-            <div>
-              <p className="text-xs uppercase tracking-wide text-muted-foreground">{primaryLabel}</p>
-              <AuthorLink person={primary} />
-              <p className="text-sm text-muted-foreground">{primary.role}</p>
+          <span
+            aria-hidden="true"
+            className="grid size-12 shrink-0 place-items-center rounded-full bg-primary text-sm font-semibold text-primary-foreground"
+          >
+            {primary.initials}
+          </span>
+          <div className="min-w-0 flex-1">
+            <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+              <div>
+                <p className="text-xs uppercase tracking-wide text-muted-foreground">
+                  {primaryLabel}
+                </p>
+                <AuthorLink person={primary} />
+                <p className="text-sm text-muted-foreground">{primary.role}</p>
+              </div>
+              <p className="text-sm text-muted-foreground">
+                {published ? (
+                  <>
+                    Published <time dateTime={published}>{formatDate(published)}</time>
+                    {" · "}
+                  </>
+                ) : null}
+                Updated <time dateTime={updated}>{formatDate(updated)}</time>
+              </p>
             </div>
-            <p className="text-sm text-muted-foreground">
-              {published ? (
-                <>
-                  Published <time dateTime={published}>{formatDate(published)}</time>
-                  {" · "}
-                </>
-              ) : null}
-              Updated <time dateTime={updated}>{formatDate(updated)}</time>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{primary.bio}</p>
+            <p className="mt-2 text-sm">
+              <Link
+                to="/methodology/"
+                className="text-accent-foreground underline-offset-2 hover:underline"
+              >
+                How we calculate and source our figures
+              </Link>
             </p>
+            {secondReviewer ? (
+              <p className="mt-3 border-t border-border pt-3 text-sm text-muted-foreground">
+                Reviewed by <AuthorLink person={secondReviewer} />, {secondReviewer.role} ·{" "}
+                {secondReviewer.credentials}
+              </p>
+            ) : null}
           </div>
-          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{primary.bio}</p>
-          <p className="mt-2 text-sm">
-            <Link to="/methodology/" className="text-accent-foreground underline-offset-2 hover:underline">
-              How we calculate and source our figures
-            </Link>
-          </p>
-          {secondReviewer ? (
-            <p className="mt-3 border-t border-border pt-3 text-sm text-muted-foreground">
-              Reviewed by <AuthorLink person={secondReviewer} />, {secondReviewer.role} ·{" "}
-              {secondReviewer.credentials}
-            </p>
-          ) : null}
-        </div>
-      </section>
+        </section>
 
-      {changeNote ? (
-        <p className="rounded-2xl border border-border bg-surface p-4 text-sm text-foreground">
-          <strong>
-            Updated <time dateTime={changeNote.date}>{formatDate(changeNote.date)}</time>:
-          </strong>{" "}
-          {changeNote.text}
-        </p>
-      ) : null}
-    </div>
+        {changeNote ? (
+          <p className="rounded-2xl border border-border bg-surface p-4 text-sm text-foreground">
+            <strong>
+              Updated <time dateTime={changeNote.date}>{formatDate(changeNote.date)}</time>:
+            </strong>{" "}
+            {changeNote.text}
+          </p>
+        ) : null}
+      </div>
+    </>
   );
 }
