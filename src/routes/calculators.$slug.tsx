@@ -106,24 +106,20 @@ function loadData(params: { slug: string }) {
 }
 
 /**
- * Scenarios, glossary terms, guides and states shown below the calculator. Their data
+ * Glossary terms, guides and states shown below the calculator. Their data
  * modules are imported dynamically: the prerendered HTML carries this summary, so a
  * first visit downloads only the calculator code, not every guide and glossary term.
  */
 async function loadRelated(slug: string) {
   const calc = calculatorBySlug(slug);
   if (!calc) return null;
-  const [{ scenariosByCalculator }, { glossaryBySlug }, { guideBySlug }, { STATE_TAX_SOURCE, states }] =
+  const [{ glossaryBySlug }, { guideBySlug }, { STATE_TAX_SOURCE, states }] =
     await Promise.all([
-      import("@/data/scenarios"),
       import("@/data/glossary"),
       import("@/data/guides"),
       import("@/data/states"),
     ]);
   return {
-    scenarios: scenariosByCalculator(slug)
-      .slice(0, 6)
-      .map((s) => ({ slug: s.slug, title: s.title, description: s.description })),
     terms: glossarySlugsFromCalculator(calc).flatMap((t) => {
       const term = glossaryBySlug(t);
       return term ? [{ slug: term.slug, term: term.term, short: term.short }] : [];
@@ -261,7 +257,6 @@ function Page() {
   const reviewer = authorBySlug(calculatorReviewerSlug(calc.category))!;
   const paymentKind = PAYMENT_KIND_BY_CALCULATOR[slug];
   const related = Route.useLoaderData().related;
-  const relatedScenarios = related?.scenarios ?? [];
   const glossaryTerms = related?.terms ?? [];
   const relatedGuides = related?.guides ?? [];
   const states = related?.states ?? [];
@@ -273,7 +268,6 @@ function Page() {
     { id: "pros-cons", label: "Pros & cons" },
     { id: "faqs", label: "FAQs" },
     { id: "related-calculators", label: "Related calculators" },
-    ...(relatedScenarios.length ? [{ id: "scenarios", label: "Example scenarios" }] : []),
     ...(glossaryTerms.length ? [{ id: "key-terms", label: "Key terms" }] : []),
     ...(relatedGuides.length ? [{ id: "related-guides", label: "Related guides" }] : []),
     ...(slug === "mortgage-calculator" ? [{ id: "by-state", label: "By state" }] : []),
@@ -345,35 +339,6 @@ function Page() {
                 </li>
               ))}
             </ul>
-          </section>
-        ) : null}
-
-        {relatedScenarios.length > 0 ? (
-          <section id="scenarios" className="mt-12 scroll-mt-24">
-            <h2 className="font-display text-2xl">Pre-calculated scenarios</h2>
-            <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
-              Real-world payment examples for common amounts and rates — each links back to this calculator with
-              pre-filled inputs.
-            </p>
-            <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {relatedScenarios.map((s) => (
-                <li key={s.slug}>
-                  <Link
-                    to="/scenarios/$slug"
-                    params={{ slug: s.slug }}
-                    className="block h-full rounded-xl border border-border p-4 transition-colors hover:bg-accent"
-                  >
-                    <span className="font-medium leading-snug">{s.title}</span>
-                    <span className="mt-2 block line-clamp-2 text-sm text-muted-foreground">{s.description}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-4 text-sm text-muted-foreground">
-              <Link to="/scenarios" className="text-accent-foreground hover:underline">
-                Browse all payment scenarios →
-              </Link>
-            </p>
           </section>
         ) : null}
 

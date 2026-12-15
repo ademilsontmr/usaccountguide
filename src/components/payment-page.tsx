@@ -25,7 +25,6 @@ import {
 import { authorBySlug } from "@/data/site";
 import { SourcesList } from "@/components/sources-list";
 import { sourcesForCalculator } from "@/data/sources";
-import { SCENARIO_CONFIGS } from "../../scenario-slugs.mjs";
 import {
   absoluteUrl,
   authorPersonSchema,
@@ -117,28 +116,8 @@ const KIND_CATEGORY = { mortgage: "mortgage", auto: "auto", personal: "loans" } 
 
 const pct = (n: number | undefined) => `${n}%`;
 
-/** Worked scenarios that use this exact amount (personal and car loans, mortgage extra payments). */
-function scenarioLinks(data: PaymentPageData): { href: string; label: string }[] {
-  if (data.crumb) return [];
-  const amount = data.amount;
-  type V = { amount?: number; price?: number; rate?: number; years?: number; extra?: number };
-  const configs = SCENARIO_CONFIGS as { slug: string; kind: string; values: V }[];
-  return configs.flatMap((s) => {
-    const { amount: a, price, rate, years, extra } = s.values;
-    const href = `/scenarios/${s.slug}/`;
-    if (data.kind === "personal" && s.kind === "loan" && a === amount)
-      return [{ href, label: `${usd(amount)} at ${pct(rate)} for ${years} years` }];
-    if (data.kind === "auto" && s.kind === "auto" && price === amount)
-      return [{ href, label: `${usd(amount)} car at ${pct(rate)} for ${years} years, 10% down` }];
-    if (data.kind === "mortgage" && s.kind === "extra" && a === amount)
-      return [{ href, label: `Paying $${extra} extra a month on ${usd(amount)} at ${pct(rate)}` }];
-    return [];
-  });
-}
-
 export function PaymentPageView({ data }: { data: PaymentPageData }) {
   const { config } = data;
-  const worked = scenarioLinks(data);
   return (
     <SiteShell>
       <article className="mx-auto max-w-4xl px-4 py-12">
@@ -236,25 +215,6 @@ export function PaymentPageView({ data }: { data: PaymentPageData }) {
             illustrative, not offers; your rate depends on your credit, the lender and the day you apply.
           </p>
         </section>
-
-        {worked.length ? (
-          <section className="prose-content mt-10" aria-labelledby="worked-h">
-            <h2 id="worked-h">Worked examples for this amount</h2>
-            <p>
-              Each example shows the full amortization schedule, payoff date and what a different rate or term would
-              change.
-            </p>
-            <ul>
-              {worked.map((w) => (
-                <li key={w.href}>
-                  <a href={w.href} className="text-accent-foreground hover:underline">
-                    {w.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
-        ) : null}
 
         <SourcesList sources={sourcesForCalculator(config.calculator, KIND_CATEGORY[data.kind])} />
 

@@ -12,7 +12,6 @@ import {
   SALARY_INCOMES,
   salarySlug,
 } from "../data/payment-pages";
-import { getScenarioPaths } from "../data/scenarios";
 import { states } from "../data/states";
 import { comparisonPages, comparisonPath } from "../data/comparisons";
 import { institutions, pagedProducts, productKind, productPath } from "../data/product-pages";
@@ -52,7 +51,5 @@ export function getPrerenderPaths(): string[] {
     ...SALARY_INCOMES.map((i) => `/payments/${salarySlug(i)}`),
     ...HELOC_AMOUNTS.map((a) => `/payments/${helocSlug(a)}`),
     ...CARD_BALANCES.map((b) => `/payments/${cardSlug(b)}`),
-    "/scenarios",
-    ...getScenarioPaths(),
   ];
 }

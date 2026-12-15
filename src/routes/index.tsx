@@ -27,11 +27,10 @@ const KEYWORDS = [
  * they load only on a client-side navigation back to the homepage.
  */
 async function homeSummary() {
-  const [{ calculators, categories }, { guidesNewestFirst }, { glossary }, { scenarios }] = await Promise.all([
+  const [{ calculators, categories }, { guidesNewestFirst }, { glossary }] = await Promise.all([
     import("@/data/calculators"),
     import("@/data/guides"),
     import("@/data/glossary"),
-    import("@/data/scenarios"),
   ]);
   const card = (c: (typeof calculators)[number]) => ({ slug: c.slug, name: c.name, tagline: c.tagline });
   return {
@@ -39,7 +38,6 @@ async function homeSummary() {
     featured: calculators.filter((c) => c.featured).map(card),
     trending: calculators.filter((c) => c.trending).map(card),
     calculatorCount: calculators.length,
-    scenarioCount: scenarios.length,
     guides: guidesNewestFirst.slice(0, 4).map((g) => ({
       slug: g.slug,
       title: g.title,
@@ -77,7 +75,7 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
-  const { categories, featured, trending, calculatorCount, scenarioCount, guides, terms } = Route.useLoaderData().home;
+  const { categories, featured, trending, calculatorCount, guides, terms } = Route.useLoaderData().home;
   return (
     <SiteShell>
       <section className="hero-surface border-b border-border">
@@ -124,7 +122,7 @@ function Index() {
             <Link to="/calculators">Browse all {calculatorCount} calculators</Link>
           </Button>
           <Button asChild variant="outline">
-            <Link to="/scenarios">{scenarioCount} payment scenarios</Link>
+            <a href="/payments/">Payment tables by amount</a>
           </Button>
         </div>
       </section>

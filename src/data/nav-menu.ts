@@ -135,7 +135,6 @@ export const FOOTER_COLUMNS: { heading: string; links: { href: string; label: st
       { href: "/guides/how-much-house-can-i-afford/", label: "The 28/36 rule" },
       { href: "/guides/debt-snowball-vs-avalanche/", label: "Snowball vs avalanche" },
       { href: "/payments/", label: "Payment tables" },
-      { href: "/scenarios/", label: "Payment scenarios" },
       { href: "/glossary/", label: "Glossary" },
     ],
   },
