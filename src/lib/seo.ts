@@ -103,10 +103,25 @@ export function pageSeo({
   };
 }
 
+/** Schema.org DateTime properties that Google expects with a time and time zone. */
+const DATETIME_KEYS = new Set(["datePublished", "dateModified"]);
+const DATE_ONLY = /^\d{4}-\d{2}-\d{2}$/;
+
+/**
+ * Our content dates are calendar days (YYYY-MM-DD). In JSON-LD, Google flags
+ * datePublished/dateModified without a time zone, so pin them to noon US Eastern,
+ * which stays on the same calendar day in every US time zone.
+ */
+function withTimeZone(key: string, value: unknown) {
+  return DATETIME_KEYS.has(key) && typeof value === "string" && DATE_ONLY.test(value)
+    ? `${value}T12:00:00-05:00`
+    : value;
+}
+
 export function jsonLdScript(data: Record<string, unknown> | Record<string, unknown>[]) {
   return {
     type: "application/ld+json" as const,
-    children: JSON.stringify(data),
+    children: JSON.stringify(data, withTimeZone),
   };
 }
 
