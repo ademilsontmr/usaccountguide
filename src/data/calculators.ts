@@ -812,6 +812,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["loan-calculator", "loan-comparison-calculator", "apr-calculator", "interest-calculator"],
+    guides: ["how-to-calculate-loan-payment", "apr-vs-interest-rate", "how-loan-interest-works"],
     updated: UPDATED,
   },
   {
@@ -1532,6 +1533,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["interest-calculator", "simple-interest-calculator", "debt-payoff-calculator", "loan-calculator"],
+    guides: ["cd-ladder-guide", "fdic-insurance-explained", "how-loan-interest-works"],
     updated: UPDATED,
     trending: true,
   },
@@ -1589,6 +1591,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["interest-calculator", "compound-interest-calculator", "apr-calculator", "loan-calculator"],
+    guides: ["how-loan-interest-works", "apr-vs-interest-rate", "how-to-calculate-loan-payment"],
     updated: UPDATED,
   },
   {
@@ -1866,6 +1869,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["apr-calculator", "loan-calculator", "refinancing-calculator", "personal-loan-calculator"],
+    guides: ["apr-vs-interest-rate", "how-to-get-a-personal-loan", "credit-score-and-borrowing-costs", "15-vs-30-year-mortgage"],
     updated: UPDATED,
   },
   {
@@ -2077,6 +2081,7 @@ export const calculators: Calculator[] = [
       },
     ],
     related: ["business-loan-calculator", "refinancing-calculator", "loan-calculator", "heloc-calculator"],
+    guides: ["how-to-calculate-loan-payment", "how-loan-interest-works", "what-is-a-heloc"],
     updated: UPDATED,
   },
   {
