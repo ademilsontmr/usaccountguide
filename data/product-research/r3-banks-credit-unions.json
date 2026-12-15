@@ -75,7 +75,7 @@
       "https://www.navyfederal.org/content/dam/nfculibs/pdfs/checking/401c_everyday_checking.pdf",
       "https://www.navyfederal.org/membership/eligibility.html"
     ],
-    "asOf": "Rates effective 11/19/2026; Fees and Terms sheet (NFCU 401C) as of 6/23/2025",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for military families wanting no-fee checking",
       "why": "It has a $0.00 monthly service fee and no minimum deposit, charges nothing at Navy Federal and CO-OP Network ATMs, and declines overdrawing debit card transactions at no cost unless you opt in to overdraft coverage.",
@@ -143,7 +143,7 @@
       "https://www.navyfederal.org/rates.html",
       "https://www.navyfederal.org/membership/eligibility.html"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best as the entry account to Navy Federal",
       "why": "A $5.00 deposit opens the share savings account that establishes Navy Federal membership, and it pays 0.25% APY with dividends compounded and credited monthly.",
@@ -160,7 +160,7 @@
   {
     "id": "dcu-free-checking",
     "brand": "DCU",
-    "institution": "Digital Federal Credit Union",
+    "institution": "Digital Federal Credit Union, a division of First Technology Federal Credit Union",
     "product": "Free Checking Account",
     "type": "checking",
     "category": "credit-union",
@@ -211,7 +211,7 @@
       "https://www.dcu.org/membership/member-eligibility.html",
       "https://www.firsttechfed.com/merger"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for free checking with wide ATM access",
       "why": "There is no monthly maintenance fee and no minimum to open, with 80k+ surcharge-free ATMs, 5,900+ shared branches and ATM fee reimbursements of up to $25 per month at the Relationship benefit level.",
@@ -228,7 +228,7 @@
   {
     "id": "dcu-primary-savings",
     "brand": "DCU",
-    "institution": "Digital Federal Credit Union",
+    "institution": "Digital Federal Credit Union, a division of First Technology Federal Credit Union",
     "product": "Primary Savings Account",
     "type": "savings",
     "category": "credit-union",
@@ -283,7 +283,7 @@
       "https://www.dcu.org/bank/savings/primary-savings.html",
       "https://www.dcu.org/membership/member-eligibility.html"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best rate on a first $1,000",
       "why": "It pays 5.00% APY on the first $1,000.00 with a $5.00 opening deposit, no minimum to earn and no monthly maintenance fees.",
@@ -331,7 +331,7 @@
     "minimumDeposit": null,
     "minimumBalanceForRate": "No minimum balance; requirements must be met monthly",
     "earlyWithdrawalPenalty": null,
-    "overdraft": "Free transfers from a linked savings account (set up by phone). Overdraft Line of Credit: $300 to $2,999 limit, 18.00% APR, no annual fee, subject to approval. Privilege Pay: $18 per overdraft paid or returned item, combined maximum of two fees per account per business day, no fee on overdrafts of $10 or less; debit card and ATM transactions covered only if you opt in.",
+    "overdraft": "Free transfers from a linked savings account (set up by phone). Overdraft Line of Credit: $300 to $2,999 limit, 18.00% APR, no annual fee, subject to approval. Privilege Pay: $18 per overdraft paid or $4 per transaction returned unpaid, combined maximum of two fees per account per business day, no fee on overdrafts of $10 or less; debit card and ATM transactions covered only if you opt in.",
     "foreignTransactionFee": null,
     "insurance": "Federally insured by the NCUA",
     "access": "Unlimited Connexus ATMs and Co-op and MoneyPass network ATMs nationwide (a usage fee may still apply); up to $15 per month in ATM surcharge rebates at U.S. ATMs when requirements are met; digital banking and mobile deposit.",
@@ -345,7 +345,7 @@
     "reportsToBureaus": null,
     "eligibility": "Anyone in the U.S. can join by becoming a member of the Connexus Association through a one-time $5 donation (non-refundable; does not guarantee account approval). No donation is needed for spouses, family and household members of existing members, for employees/retirees/members/students/alumni of listed organizations, or for residents of listed Illinois, Minnesota, Ohio and Wisconsin communities or counties. A $5 deposit into the savings account is required and is returned if membership is cancelled. Primary owner must be 18 or older.",
     "otherFees": [
-      "Privilege Pay: $18 per overdraft paid or returned item",
+      "Privilege Pay: $18 per overdraft paid; $4 per transaction returned unpaid",
       "Other fees: see Connexus Fee Schedule"
     ],
     "restrictions": [
@@ -364,7 +364,7 @@
       "https://www.connexuscu.org/accounts/checking",
       "https://www.connexuscu.org/about/membership-eligibility"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for high-yield checking with open membership",
       "why": "It pays up to 4.50% APY on balances up to $25,000 with no monthly fee, and anyone in the U.S. can join through a one-time $5 Connexus Association donation.",
@@ -431,7 +431,7 @@
       "https://www.connexuscu.org/accounts/savings",
       "https://www.connexuscu.org/about/membership-eligibility"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best as the membership account for Connexus",
       "why": "A $5.00 deposit opens the share account that makes you a Connexus member-owner, which is the gateway to Xtraordinary Checking and other Connexus products.",

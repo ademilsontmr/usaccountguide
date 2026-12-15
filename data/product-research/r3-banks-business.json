@@ -53,7 +53,7 @@
       "https://www.chase.com/business/banking/checking/business-complete-banking",
       "https://www.chase.com/business/banking/checking"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for built-in card acceptance",
       "why": "The $15 monthly fee can be waived five ways, including a $2,000 minimum daily balance, and the account includes Chase QuickAccept with same-day deposits at no additional fee.",
@@ -94,7 +94,7 @@
     "access": "Bank of America financial centers and ATMs, Online and Mobile Banking, Business Advantage 360 dashboard.",
     "creditRequirement": null,
     "rewards": null,
-    "welcomeBonus": "\"Open a new business checking account and earn up to a $2,500 cash bonus when you make and maintain New Money Deposits.\" For new business checking clients",
+    "welcomeBonus": null,
     "perks": [
       "Business debit card with $0 Liability Guarantee and digital debit card",
       "Zelle for business",
@@ -118,10 +118,9 @@
     ],
     "officialUrl": "https://business.bankofamerica.com/en/deposits/checking-accounts",
     "sourceUrls": [
-      "https://business.bankofamerica.com/en/deposits/checking-accounts",
-      "https://business.bankofamerica.com/en/deposits/checking-accounts/business-advantage-fundamentals-banking"
+      "https://business.bankofamerica.com/en/deposits/checking-accounts"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for a fee-free first year",
       "why": "There is no monthly fee for the first 12 months, and afterward the $16 fee is waived with $500 in monthly business debit card purchases or a $5,000 combined average balance.",
@@ -191,7 +190,7 @@
       "https://www.wellsfargo.com/biz/checking/initiate/",
       "https://www.wellsfargo.com/biz/checking/compare-checking-accounts/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for 100 free transactions at a branch",
       "why": "It includes 100 transactions and $5,000 in cash deposits per fee period without transaction or processing fees, and the $15 monthly fee is avoided with a $2,000 minimum daily balance.",
@@ -262,7 +261,7 @@
       "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/business-essentials.html",
       "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account.html"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best no-monthly-fee account at a branch bank",
       "why": "It has a $0 monthly maintenance fee with no waiver to meet, unlimited digital transactions, and a free first mobile card reader with same-day access to card payment funds.",
@@ -334,7 +333,7 @@
       "https://www.capitalone.com/small-business/bank/products/checking",
       "https://www.capitalone.com/small-business/bank/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for no-fee digital transactions",
       "why": "Digital transactions, ACH payments and mobile deposits carry no fee, cash deposits at Capital One and select Allpoint ATMs are free, and the $15 monthly fee is waived with a $2,000 minimum balance.",
@@ -418,7 +417,7 @@
     "sourceUrls": [
       "https://www.bluevine.com/business-checking"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for earning interest on business checking",
       "why": "The Standard plan has no monthly fee, no transaction limit and pays 1.3% APY on balances up to $250,000 when you meet a monthly activity requirement, with FDIC insurance up to $3,000,000 through program banks.",
@@ -487,7 +486,7 @@
       "https://www.axosbank.com/business/business-checking-accounts/basic-business-checking",
       "https://www.axosbank.com/business/business-checking-accounts"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best free account with unlimited transactions",
       "why": "It has no monthly maintenance fees, no minimum deposit, unlimited transactions without transaction fees and unlimited domestic ATM fee reimbursements, plus free incoming wires.",
@@ -555,7 +554,7 @@
     "sourceUrls": [
       "https://www.novo.co/business-checking"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for freelancers wanting built-in invoicing",
       "why": "There is no monthly service fee or minimum balance, and the account includes invoicing with automatic reminders, up to 20 Reserves sub-accounts and integrations with Stripe, QuickBooks, Shopify, Square and Xero.",
@@ -578,21 +577,21 @@
     "category": "business",
     "rate": {
       "kind": "APY",
-      "value": "1.19% APY on savings (Starter)",
-      "conditions": "APY applies to Relay savings accounts, not checking: Starter 1.19% APY (interest rate 1.18%), Grow 1.87% APY, Scale 3.21% APY. Rates accurate as of 9/17/2026."
+      "value": "1.26% APY on savings (Starter)",
+      "conditions": "APY applies to Relay savings accounts, not checking: Starter 1.26% APY (interest rate 1.26%), Grow 1.99% APY (interest rate 1.98%), Scale 3.42% APY (interest rate 3.37%). Rates accurate as of 12/10/2026."
     },
     "rateTable": [
       {
         "label": "Starter ($0/month) savings",
-        "value": "1.19% APY"
+        "value": "1.26% APY"
       },
       {
         "label": "Grow ($30/month) savings",
-        "value": "1.87% APY"
+        "value": "1.99% APY"
       },
       {
         "label": "Scale ($90/month limited-time, regular $120) savings",
-        "value": "3.21% APY"
+        "value": "3.42% APY"
       }
     ],
     "introApr": null,
@@ -627,13 +626,13 @@
       "$0/month Starter plan with no minimum balance",
       "Up to 20 checking accounts on the free plan",
       "Up to $3,000,000 in FDIC insurance coverage",
-      "1.19% APY on Starter savings"
+      "1.26% APY on Starter savings"
     ],
-    "officialUrl": "https://relayfi.com/pricing",
+    "officialUrl": "https://relayfi.com/pricing/",
     "sourceUrls": [
-      "https://relayfi.com/pricing"
+      "https://relayfi.com/pricing/"
     ],
-    "asOf": "9/17/2026 (rates); page checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for splitting cash across many accounts",
       "why": "The $0 Starter plan includes up to 20 checking accounts with no minimum balance and up to 50 debit cards per cardholder per account, with deposits qualifying for up to $3,000,000 in FDIC coverage.",

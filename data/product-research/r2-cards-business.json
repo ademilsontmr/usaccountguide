@@ -76,7 +76,7 @@
       "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63749.html"
     ],
-    "asOf": "9/22/2026 (pricing & terms); offer checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for flat-rate cash back, no fee",
       "why": "Earns unlimited 1.5% cash back on every purchase with a $0 annual fee, plus a 0% intro APR on purchases for 12 months and a $750 bonus after $6,000 in purchases in 3 months.",
@@ -154,7 +154,7 @@
       "https://creditcards.chase.com/business-credit-cards/ink/cash",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63827.html"
     ],
-    "asOf": "9/22/2026 (pricing & terms); offer checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for office supply and telecom spending",
       "why": "Pays 5% cash back at office supply stores and on internet, cable and phone services, and 2% at gas stations and restaurants, each on the first $25,000 per anniversary year, with a $0 annual fee.",
@@ -230,7 +230,7 @@
       "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65943.html"
     ],
-    "asOf": "9/22/2026 (pricing & terms); offer checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for travel and advertising points",
       "why": "Earns 3X points on the first $150,000 per year in shipping, online advertising, internet, cable, phone and travel purchases, with no foreign transaction fees and a 100,000-point bonus after $8,000 in purchases in 3 months.",
@@ -249,8 +249,8 @@
     "category": "business",
     "rate": {
       "kind": "APR",
-      "value": "16.99% - 28.74% variable",
-      "conditions": "After 0% introductory APR on purchases for 12 months from account opening. 16.99% (Prime + 9.99%) to 28.74% (Prime + 21.74%) based on creditworthiness. Penalty APR 29.99%. Variable APRs accurate as of 11/19/2026."
+      "value": "17.24% - 28.99% variable",
+      "conditions": "After 0% introductory APR on purchases for 12 months from account opening. 17.24% (Prime + 9.99%) to 28.99% (Prime + 21.74%) based on creditworthiness. Penalty APR 29.99%. Variable APRs accurate as of 12/15/2026."
     },
     "rateTable": [
       {
@@ -259,7 +259,7 @@
       },
       {
         "label": "Purchase APR after intro",
-        "value": "16.99% - 28.74% variable"
+        "value": "17.24% - 28.99% variable"
       },
       {
         "label": "Penalty APR",
@@ -308,7 +308,7 @@
       "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
       "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/bluebusinessplus-credit-card/45094-9-0?key=tncBody&rwdFlag=rwd"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for no-fee Membership Rewards points",
       "why": "Earns 2X Membership Rewards points on the first $50,000 in purchases each calendar year with a $0 annual fee and a 0% intro APR on purchases for 12 months.",
@@ -327,8 +327,8 @@
     "category": "business",
     "rate": {
       "kind": "APR",
-      "value": "16.99% - 28.74% variable",
-      "conditions": "After 0% introductory APR on purchases for 12 months from account opening. 16.99% (Prime + 9.99%) to 28.74% (Prime + 21.74%) based on creditworthiness. Variable APRs accurate as of 11/19/2026."
+      "value": "17.24% - 28.99% variable",
+      "conditions": "After 0% introductory APR on purchases for 12 months from account opening. 17.24% (Prime + 9.99%) to 28.99% (Prime + 21.74%) based on creditworthiness. Variable APRs accurate as of 12/15/2026."
     },
     "rateTable": [
       {
@@ -337,7 +337,7 @@
       },
       {
         "label": "Purchase APR after intro",
-        "value": "16.99% - 28.74% variable"
+        "value": "17.24% - 28.99% variable"
       }
     ],
     "introApr": "0% introductory APR on purchases for 12 months from the date of account opening",
@@ -383,7 +383,7 @@
       "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
       "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/bluebusinesscash-credit-card/45094-9-0?key=tncBody&rwdFlag=rwd"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for automatic 2% cash back",
       "why": "Pays 2% cash back on the first $50,000 in purchases each calendar year, credited automatically to the statement, with a $0 annual fee and a 0% intro APR on purchases for 12 months.",
@@ -402,13 +402,13 @@
     "category": "business",
     "rate": {
       "kind": "APR",
-      "value": "17.99% to 28.74% variable (Pay Over Time)",
-      "conditions": "Charge card with No Preset Spending Limit. Eligible charges can be added to a Pay Over Time balance up to your Pay Over Time Limit at 17.99% (Prime + 10.99%) to 28.74% (Prime + 21.74%); other charges are due in full each month. Penalty APR 29.99%. Accurate as of 11/19/2026."
+      "value": "18.24% to 28.99% variable (Pay Over Time)",
+      "conditions": "Charge card with No Preset Spending Limit. Eligible charges can be added to a Pay Over Time balance up to your Pay Over Time Limit at 18.24% (Prime + 10.99%) to 28.99% (Prime + 21.74%); other charges are due in full each month. Penalty APR 29.99%. Accurate as of 12/15/2026."
     },
     "rateTable": [
       {
         "label": "Pay Over Time APR",
-        "value": "17.99% to 28.74% variable"
+        "value": "18.24% to 28.99% variable"
       },
       {
         "label": "Penalty APR",
@@ -464,7 +464,7 @@
       "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
       "https://www.americanexpress.com/en-us/credit-cards/apply/terms/business/prospect/businessgold-card/45094-9-0?key=tncBody&rwdFlag=rwd"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for adaptive 4X bonus categories",
       "why": "Automatically earns 4X points in the two of six eligible categories where the business spends most each billing period, up to $150,000 per calendar year, with no foreign transaction fees and several enrollment-based statement credits.",
@@ -538,7 +538,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for high spenders wanting 2% back",
       "why": "Earns unlimited 2% cash back on every purchase with no foreign transaction fees, plus a $2,000 cash bonus after $30,000 in spending in the first 3 months and free employee cards.",
@@ -612,7 +612,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for no-fee cash back abroad",
       "why": "Combines a $0 annual fee and unlimited 1.5% cash back with no foreign transaction fees, a 0% intro APR on purchases for 9 months and a $750 cash bonus after $6,000 in purchases in 3 months.",
@@ -704,7 +704,7 @@
     "rate": {
       "kind": "APR",
       "value": "16.99% to 26.99% variable",
-      "conditions": "After 0% introductory APR on purchases for the first 7 billing cycles. Based on personal or business creditworthiness; varies with Prime Rate (index 7.0% as of 10/31/2026). Cash advance APR 27.99%. No penalty APR."
+      "conditions": "After 0% introductory APR on purchases for the first 7 billing cycles. Based on personal or business creditworthiness; varies with Prime Rate (index 7.0% as of 11/30/2026). Cash advance APR 27.99%. No penalty APR."
     },
     "rateTable": [
       {
@@ -765,7 +765,7 @@
       "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards",
       "https://www.bankofamerica.com/smallbusiness/credit-cards/terms-and-conditions/?campaignid=4078727&productoffercode=7B&locale=en_US"
     ],
-    "asOf": "11/2026 (terms and conditions)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for Bank of America business customers",
       "why": "Earns unlimited 1.5% cash back with a $0 annual fee, rising to as much as 2.62% for Preferred Rewards for Business Platinum Honors members, plus a $500 bonus after $5,000 in purchases within 90 days.",
@@ -784,8 +784,8 @@
     "category": "business",
     "rate": {
       "kind": "APR",
-      "value": "16.99% to 24.99% variable",
-      "conditions": "After 0% introductory APR on purchases for 12 months from account opening. Based on your creditworthiness and that of your business; varies with U.S. Prime Rate (7.00% as of 11/19/2026). Cash advance APR 29.74%. Maximum APR 29.99%."
+      "value": "17.24% to 25.24% variable",
+      "conditions": "After 0% introductory APR on purchases for 12 months from account opening. Based on your creditworthiness and that of your business; varies with U.S. Prime Rate (7.25% as of 12/15/2026). Cash advance APR 29.99%. Maximum APR 29.99%."
     },
     "rateTable": [
       {
@@ -794,11 +794,11 @@
       },
       {
         "label": "Purchase APR after intro",
-        "value": "16.99% to 24.99% variable"
+        "value": "17.24% to 25.24% variable"
       },
       {
         "label": "Cash advance / overdraft protection advance APR",
-        "value": "29.74% variable"
+        "value": "29.99% variable"
       }
     ],
     "introApr": "0% introductory APR on purchases for 12 months from date of account opening",
@@ -849,12 +849,12 @@
       "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card/?sub_channel=WEB&vendor_code=WF",
       "https://www.wellsfargo.com/biz/business-credit/credit-cards/signify-business-cash-credit-card-terms-conditions/"
     ],
-    "asOf": "September 2026 (credit terms); offer checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for uncapped 2% with no fee",
       "why": "Pays unlimited 2% cash rewards on business purchases with no caps or categories and a $0 annual fee, plus a 0% intro APR on purchases for 12 months and a $500 bonus after $5,000 in purchases in 3 months.",
       "goodFor": "Businesses that want a flat 2% on all spending without an annual fee or spending cap.",
-      "watchOut": "A 3% foreign transaction fee applies. After the intro period the APR is 16.99% to 24.99% variable, and Account Guarantors are responsible for all debts on the account."
+      "watchOut": "A 3% foreign transaction fee applies. After the intro period the APR is 17.24% to 25.24% variable, and Account Guarantors are responsible for all debts on the account."
     },
     "confidence": "high",
     "gaps": "Balance transfer terms not listed in credit terms. The terms page only loads when reached with the product page's query parameters; bare URL shows an error. Credit requirement not stated."

@@ -112,7 +112,7 @@ src = f'''/**
  */
 import type {{ FinancialProduct }} from "@/data/product-types";
 
-export const PRODUCTS_CHECKED = "November 2026";
+export const PRODUCTS_CHECKED = "December 2026";
 
 export const products: FinancialProduct[] = {json.dumps(products, indent=2, ensure_ascii=False)};
 

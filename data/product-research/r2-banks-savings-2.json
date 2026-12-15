@@ -9,7 +9,7 @@
     "rate": {
       "kind": "APY",
       "value": "Up to 4.01% APY for up to 6 months (standard 3.26% APY)",
-      "conditions": "4.01% APY is a promotional APY Boost for new UFB customers who open with promo code UFB75 between October 1, 2026 and December 1, 2026; it applies for the first six statement cycles. Standard rate is 3.26% APY (3.21% rate) on all balance tiers. Variable, tiered rate account; rates may change as often as daily."
+      "conditions": "4.01% APY is a promotional APY Boost for new UFB customers who open with promo code UFB75 between October 1, 2026 and February 1, 2027; it applies for the first six statement cycles. Standard rate is 3.26% APY (3.21% rate) on all balance tiers. Variable, tiered rate account; rates may change as often as daily."
     },
     "rateTable": [
       {
@@ -51,7 +51,7 @@
     "access": "Online banking, mobile app with mobile check deposit, SMS banking; complimentary ATM card; free transfers between direct deposit accounts. No branches.",
     "creditRequirement": null,
     "rewards": null,
-    "welcomeBonus": "APY Boost to 4.01% APY for the first six statement cycles with promo code UFB75; accounts opened October 1, 2026 through December 1, 2026",
+    "welcomeBonus": "APY Boost to 4.01% APY for the first six statement cycles with promo code UFB75; accounts opened October 1, 2026 through February 1, 2027",
     "perks": [],
     "graduation": null,
     "reportsToBureaus": null,
@@ -59,7 +59,7 @@
     "otherFees": [],
     "restrictions": [
       "Promotional boost limited to one per primary account holder per 12-month period",
-      "Promo code UFB75 must be entered in the application; offer ends 12/01/26",
+      "Promo code UFB75 must be entered in the application; offer ends 02/01/27",
       "Deposits are combined with other Axos Bank brands for FDIC limits"
     ],
     "highlights": [
@@ -73,10 +73,10 @@
       "https://www.ufbdirect.com/savings/high-yield-savings-account",
       "https://www.ufbdirect.com/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for a savings account with ATM card",
-      "why": "UFB Portfolio Savings pays 3.26% APY on every balance tier with no maintenance fees, no minimum deposit and a complimentary ATM card. New customers using code UFB75 by 12/01/26 can earn 4.01% APY for up to six months.",
+      "why": "UFB Portfolio Savings pays 3.26% APY on every balance tier with no maintenance fees, no minimum deposit and a complimentary ATM card. New customers using code UFB75 by 02/01/27 can earn 4.01% APY for up to six months.",
       "goodFor": "Savers who want one flat rate on any balance plus ATM card access to their savings.",
       "watchOut": "The 4.01% APY is temporary and only for people who never held an Axos Bank or UFB Direct account. The rate is variable, and UFB deposits share FDIC coverage with other Axos Bank brands."
     },
@@ -176,9 +176,9 @@
     "officialUrl": "https://www.everbank.com/banking/performance-savings",
     "sourceUrls": [
       "https://www.everbank.com/banking/performance-savings",
-      "https://www.everbank.com/banking/rates"
+      "https://www.everbank.com/rates"
     ],
-    "asOf": "11/13/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for a single rate on any balance",
       "why": "EverBank Performance Savings pays 4.20% APY on all balances for new accounts, with $0 to open, no minimum balance and a $0 monthly maintenance fee. Mobile check deposits are allowed up to $50,000 a day.",
@@ -287,7 +287,7 @@
       "https://www.secure.citizensaccess.com/Citizens/personal/savings-cds/savings",
       "https://www.secure.citizensaccess.com/Citizens/home"
     ],
-    "asOf": "07/17/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for a no-fee, penny-minimum savings",
       "why": "Citizens Access Savings pays 2.80% APY on all balances with no service fees or account opening fees and a $0.01 minimum deposit. It is an online-only division of Citizens Bank, N.A.",
@@ -349,14 +349,10 @@
     "category": "online",
     "rate": {
       "kind": "APY",
-      "value": "Up to 4.35% APY (includes a 0.35% promotional boost for six months); standard variable APY 4.00%",
-      "conditions": "Standard variable APY is 4.00%; the up to 4.35% APY includes a 0.35% promotional boost for six months. Variable-rate account; the rate may change at Openbank's discretion any time without notice. Rate and availability depend on the residential ZIP code entered during application. Personal accounts only."
+      "value": "4.00% APY",
+      "conditions": "Standard variable APY is 4.00%. Variable-rate account; the rate may change at Openbank's discretion any time without notice. Rate and availability depend on the residential ZIP code entered during application. Personal accounts only."
     },
     "rateTable": [
-      {
-        "label": "Promotional APY (0.35% boost, six months)",
-        "value": "Up to 4.35% APY"
-      },
       {
         "label": "Standard variable APY",
         "value": "4.00% APY"
@@ -376,7 +372,7 @@
     "access": "Openbank mobile app (smartphone required) and online. High Yield Savings accounts do not include checks or debit card functionality.",
     "creditRequirement": null,
     "rewards": null,
-    "welcomeBonus": "0.35% promotional APY boost for six months (up to 4.35% APY total)",
+    "welcomeBonus": null,
     "perks": [],
     "graduation": null,
     "reportsToBureaus": null,
@@ -390,7 +386,6 @@
     ],
     "highlights": [
       "4.00% standard variable APY",
-      "Up to 4.35% APY with a six-month 0.35% promotional boost",
       "FDIC insured through Santander Bank, N.A."
     ],
     "officialUrl": "https://www.openbank.us/banking/high-yield-savings-account",
@@ -398,10 +393,10 @@
       "https://www.openbank.us/banking/high-yield-savings-account",
       "https://www.openbank.us/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for a high standard savings rate",
-      "why": "Openbank High Yield Savings lists a 4.00% standard variable APY and up to 4.35% APY with a six-month 0.35% promotional boost. Openbank is a division of Santander Bank, N.A., Member FDIC.",
+      "why": "Openbank High Yield Savings lists a 4.00% standard variable APY. Openbank is a division of Santander Bank, N.A., Member FDIC.",
       "goodFor": "App-first savers who can open with at least $500 and do not need card or check access.",
       "watchOut": "A $500 minimum deposit is required, and there are no checks or debit card. The rate depends on your ZIP code, and FDIC coverage is combined with Santander Bank deposits."
     },
@@ -475,7 +470,7 @@
       "https://www.axosbank.com/personal/bank/savings-accounts",
       "https://www.axosbank.com/"
     ],
-    "asOf": "11/29/2026 (APY as of date shown on page)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for direct depositors bundling checking",
       "why": "Axos ONE Savings pays a boosted 4.21% APY on the first $249,999.99 when the linked Axos ONE Checking meets deposit and balance requirements, with no monthly maintenance fees and 95,000+ fee-free ATMs through the bundle.",
@@ -537,13 +532,13 @@
     "category": "online",
     "rate": {
       "kind": "APY",
-      "value": "3.60% APY",
+      "value": "3.70% APY",
       "conditions": "No balance tiers listed. APY is variable and may change after account opening; applies to personal accounts only. Interest compounded daily and paid monthly."
     },
     "rateTable": [
       {
         "label": "All balances",
-        "value": "3.60% APY"
+        "value": "3.70% APY"
       }
     ],
     "introApr": null,
@@ -570,18 +565,18 @@
     ],
     "restrictions": [],
     "highlights": [
-      "3.60% APY with no balance tiers",
+      "3.70% APY with no balance tiers",
       "No minimum deposit and no monthly maintenance fees",
       "Check writing included"
     ],
-    "officialUrl": "https://www.salliemae.com/banking/money-market-account/",
+    "officialUrl": "https://www.salliemae.com/savings/money-market-account/",
     "sourceUrls": [
-      "https://www.salliemae.com/banking/money-market-account/"
+      "https://www.salliemae.com/savings/money-market-account/"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for check writing with no minimum",
-      "why": "The Sallie Mae Money Market Account pays 3.60% APY with no minimum deposit, no minimum balance and no monthly maintenance fees, and it lets you write checks from the account.",
+      "why": "The Sallie Mae Money Market Account pays 3.70% APY with no minimum deposit, no minimum balance and no monthly maintenance fees, and it lets you write checks from the account.",
       "goodFor": "Savers who want a money market rate plus the option to write checks.",
       "watchOut": "The APY is variable and can change after opening. Outgoing wires cost $20, and the page does not mention a debit or ATM card."
     },
@@ -647,7 +642,7 @@
       "https://www.ally.com/bank/money-market-account/",
       "https://www.ally.com/bank/view-rates/"
     ],
-    "asOf": "11/18/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for money market with debit card",
       "why": "Ally's Money Market Account pays 3.20% APY with no monthly maintenance fees and includes a debit card and checks, free withdrawals at 75,000+ Allpoint and MoneyPass ATMs, and up to $10 per statement cycle in other ATM fee reimbursement.",
@@ -710,7 +705,7 @@
       "https://www.cit.com/cit-bank/bank/money-market-account",
       "https://www.cit.com/cit-bank/resources/faqs"
     ],
-    "asOf": "July 1, 2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for Bill Pay from savings",
       "why": "CIT Bank's Money Market Account pays 1.55% APY with no monthly service fees and a $100 minimum opening deposit, and it supports Bill Pay, Zelle and PayPal transfers. CIT Bank is a division of First-Citizens Bank & Trust Company.",

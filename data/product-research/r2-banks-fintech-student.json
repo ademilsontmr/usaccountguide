@@ -23,7 +23,7 @@
     "overdraft": "No overdraft fees. SpotMe: fee-free overdraft up to $200 on debit card purchases and cash withdrawals for eligible members; limits start at up to $20 and may later rise to $200 or more based on account history, direct deposits and spending. Requires $200 or more in qualifying direct deposits to the Chime Checking Account each month and an activated Chime debit card. SpotMe does not cover non-card transactions (ACH transfers, Pay Anyone transfers, Chime Checkbook).",
     "foreignTransactionFee": null,
     "insurance": "Chime is a financial technology company, not an FDIC-insured bank. Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC. Deposits insured up to the standard maximum deposit insurance amount of $250,000 through the partner banks.",
-    "access": "Mobile app; over 47,000 fee-free ATMs (Allpoint and Visa Plus Alliance ATMs in the Allpoint network, FCTI ATMs in 7-Eleven locations); cash deposits at over 92,000 retail locations (free at Walgreens and Duane Reade; other retailers may charge a fee); no branches.",
+    "access": "Mobile app; over 47,000 fee-free ATMs (Allpoint and Visa Plus Alliance ATMs in the Allpoint network, FCTI ATMs in 7-Eleven locations); cash deposits at over 89,000 retail locations (free at Walgreens and Duane Reade; other retailers may charge a fee); no branches.",
     "creditRequirement": null,
     "rewards": null,
     "welcomeBonus": null,
@@ -58,7 +58,7 @@
       "https://www.chime.com/fees/",
       "https://www.chime.com/policies/bancorp/deposit-account-agreement/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for fee-free overdraft with direct deposit",
       "why": "Chime charges no monthly or overdraft fees and requires no opening deposit. Members with $200 or more in monthly qualifying direct deposits can overdraw up to $200 fee-free through SpotMe.",
@@ -139,7 +139,7 @@
       "https://cdn.current.com/agreements/current_fee-free_overdraft_terms_11_03_2026.pdf",
       "https://cdn.current.com/agreements/rate-fees-information_12_08_2026.pdf"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for savings bonus tied to payroll deposit",
       "why": "Current pairs a spending account with Savings Pods that earn a 4.00% bonus on up to $6,000 total when a $200 or larger payroll deposit arrives, plus fee-free overdraft and access to over 40,000 Allpoint ATMs.",
@@ -206,7 +206,7 @@
       "https://www.varomoney.com/privacy-legal/fees/",
       "https://www.varomoney.com/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for a fee-free account at a chartered bank",
       "why": "Varo holds its own bank charter, so deposits are FDIC-insured directly with Varo up to $250,000. The account has no monthly or overdraft fees and allows free cash deposits at stand-alone CVS stores.",
@@ -225,13 +225,13 @@
     "category": "fintech",
     "rate": {
       "kind": "APY",
-      "value": "3.55% base APY",
-      "conditions": "Base APY is provided by program banks and is variable. Page advertises 'Earn up to 4.45% APY': +0.65% APY for 3 months on up to $150,000 for new clients who fund a Cash Account, and +0.25% APY for clients who invest and deposit monthly (monthly direct deposit of $1,000 or recurring deposits of $2,500 into any account)."
+      "value": "3.80% base APY",
+      "conditions": "Base APY is provided by program banks and is variable. Page advertises 'Earn up to 4.70% APY': +0.65% APY for 3 months on up to $150,000 for new clients who fund a Cash Account, and +0.25% APY for clients who invest and deposit monthly (monthly direct deposit of $1,000 or recurring deposits of $2,500 into any account)."
     },
     "rateTable": [
       {
         "label": "Base APY (all balances)",
-        "value": "3.55% APY"
+        "value": "3.80% APY"
       },
       {
         "label": "New-client boost, 3 months, up to $150,000",
@@ -272,7 +272,7 @@
       "No cash deposit option described on the official pages"
     ],
     "highlights": [
-      "3.55% base APY as of 11/13/2026 with zero account fees",
+      "3.80% base APY as of 12/11/2026 with zero account fees",
       "Up to $8M FDIC insurance eligibility through program banks",
       "Debit card, routing number and mobile check deposit",
       "Two out-of-network ATM fees reimbursed per month"
@@ -282,12 +282,12 @@
       "https://www.wealthfront.com/cash",
       "https://www.wealthfront.com/cash/features"
     ],
-    "asOf": "11/13/2026 (base APY date shown on page); checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for high yield with checking features",
-      "why": "The Cash Account pays a 3.55% base APY as of 11/13/2026 with zero account fees, while offering a debit card, routing number and up to $8M in FDIC insurance eligibility through program banks.",
+      "why": "The Cash Account pays a 3.80% base APY as of 12/11/2026 with zero account fees, while offering a debit card, routing number and up to $8M in FDIC insurance eligibility through program banks.",
       "goodFor": "Savers who want one account for yield and everyday payments and do not need to deposit cash.",
-      "watchOut": "Wealthfront is not a bank; funds are swept to program banks. The advertised 4.45% depends on a 3-month new-client boost and a monthly deposit and investing requirement."
+      "watchOut": "Wealthfront is not a bank; funds are swept to program banks. The advertised 4.70% depends on a 3-month new-client boost and a monthly deposit and investing requirement."
     },
     "confidence": "medium",
     "gaps": "Minimum to open, ATM network name, debit card issuer, early direct deposit terms, overdraft handling, foreign transaction fee and eligibility were not stated on the pages read. A comparison table on the page cites rates as of September 18, 2026, different from the 11/13/2026 base-APY date. Legal entity inferred from 'clients of Wealthfront Brokerage' wording."
@@ -351,7 +351,7 @@
       "https://www.axosbank.com/personal/bank/checking-accounts",
       "https://www.axosbank.com/personal/bank/checking-accounts/axos-checking"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for unlimited domestic ATM fee refunds",
       "why": "Axos Checking has no monthly maintenance or overdraft fees, reimburses domestic ATM fees without a cap, and pays a promotional 1.00% APY when at least $1 in qualifying direct deposits arrives each month.",
@@ -781,10 +781,10 @@
     "sourceUrls": [
       "https://personal.chase.com/personal/secure-banking",
       "https://personal.chase.com/personal/checking",
-      "https://account.chase.com/consumer/banking/studentLPchampion",
-      "https://media.chase.com/news/chase-accelerates-support-for-the-next-generation-with-modern-banking-solutions"
+      "https://media.chase.com/news/chase-accelerates-support-for-the-next-generation-with-modern-banking-solutions",
+      "https://www.chase.com/personal/offers/chase-college-checking-offer"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for young adults wanting branch access",
       "why": "Chase waives the $4.95 monthly fee for any account owner age 17 to 24, student or not. The account has no overdraft fees, no minimum deposit and access to 5,000 branches and 14,000 ATMs.",
@@ -841,7 +841,7 @@
       "https://www.chase.com/personal/checking/high-school-checking",
       "https://personal.chase.com/personal/checking"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for teens whose parents bank at Chase",
       "why": "Chase High School Checking has a $0 monthly service fee and no overdraft fees for teens ages 13 to 17, co-owned by a parent with a linked Chase checking account.",
@@ -978,7 +978,7 @@
       "https://info.bankofamerica.com/en/student-banking/banking-accounts.html",
       "https://www.bankofamerica.com/salesservices/deposits/resources/safebalance-clarity-statement/"
     ],
-    "asOf": "11/2026 (Clarity Statement 'current as of' date); checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for under-25s who want no overdraft fees",
       "why": "The $4.95 monthly fee is waived while an account owner is under 25, and the account declines transactions rather than charging overdraft item fees. Teens 16 and older can open it as sole owner.",
@@ -1055,7 +1055,7 @@
       "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
       "https://www.usbank.com/dam/documents/pdf/deposits/consumer-pricing-information/deposit-products.pdf"
     ],
-    "asOf": "Consumer Pricing Information effective August 10, 2026; checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for students wanting branches and ATM waivers",
       "why": "U.S. Bank waives the $12 monthly fee on Smartly Checking for account owners ages 13 to 24 and waives its own fee on the first four non-U.S. Bank ATM transactions each statement period.",

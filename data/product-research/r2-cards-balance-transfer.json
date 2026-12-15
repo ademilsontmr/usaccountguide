@@ -8,7 +8,7 @@
     "category": "balance-transfer",
     "rate": {
       "kind": "APR",
-      "value": "17.74%, 24.24%, or 28.49% variable APR",
+      "value": "17.99%, 24.49%, or 28.74% variable APR",
       "conditions": "Based on creditworthiness; applies after the 21-month intro period. Varies with the U.S. Prime Rate."
     },
     "rateTable": [
@@ -22,11 +22,11 @@
       },
       {
         "label": "Regular purchase and balance transfer APR",
-        "value": "17.74%, 24.24%, or 28.49% variable"
+        "value": "17.99%, 24.49%, or 28.74% variable"
       },
       {
         "label": "Cash advance APR",
-        "value": "29.74% variable"
+        "value": "29.99% variable"
       }
     ],
     "introApr": "0% intro APR for 21 months from account opening on purchases and qualifying balance transfers. Balance transfers must be requested within 120 days from account opening to qualify for the intro APR.",
@@ -72,12 +72,12 @@
       "https://creditcards.wellsfargo.com/reflect-visa-credit-card/",
       "https://www.wellsfargo.com/credit-cards/documents/reflect-visa-terms/"
     ],
-    "asOf": "Terms page: correct as of September 2026; checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for 21 months at 0% on both",
       "why": "It gives 0% intro APR for 21 months from account opening on both purchases and qualifying balance transfers, with a $0 annual fee and cell phone protection of up to $600.",
       "goodFor": "Someone who wants the same long intro period for a new purchase and a transferred balance on one card.",
-      "watchOut": "Transfers must be requested within 120 days and cost 5% ($5 minimum). There are no rewards, and foreign transactions cost 3%. The APR after the intro period is 17.74%, 24.24% or 28.49% variable."
+      "watchOut": "Transfers must be requested within 120 days and cost 5% ($5 minimum). There are no rewards, and foreign transactions cost 3%. The APR after the intro period is 17.99%, 24.49% or 28.74% variable."
     },
     "confidence": "high",
     "gaps": "Penalty APR is not stated on the terms page (not confirmed as none). No welcome bonus listed."
@@ -113,7 +113,7 @@
       }
     ],
     "introApr": "0% intro APR for 18 months on purchases and balance transfers from date of account opening. All balance transfers must be completed in the first 4 months of account opening.",
-    "balanceTransferFee": null,
+    "balanceTransferFee": "Intro fee of 3% of each transfer ($5 minimum) completed within the first 4 months of account opening; after that, 5% of each transfer ($5 minimum)",
     "annualFee": "$0",
     "monthlyFee": null,
     "monthlyFeeWaiver": null,
@@ -160,7 +160,7 @@
     "sourceUrls": [
       "https://www.citi.com/credit-cards/citi-simplicity-credit-card"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for no late fees or penalty rate",
       "why": "Citi states the card has no late fee, no penalty rate and no annual fee, plus 0% intro APR for 18 months on purchases and balance transfers.",
@@ -205,7 +205,7 @@
       }
     ],
     "introApr": "0% intro APR for 21 months on balance transfers and 0% for 12 months on purchases from date of account opening. All balance transfers must be completed in the first 4 months of account opening.",
-    "balanceTransferFee": null,
+    "balanceTransferFee": "Intro fee of 3% of each transfer ($5 minimum) completed within the first 4 months of account opening; after that, 5% of each transfer ($5 minimum)",
     "annualFee": "$0",
     "monthlyFee": null,
     "monthlyFeeWaiver": null,
@@ -249,7 +249,7 @@
     "sourceUrls": [
       "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for a 21-month balance transfer window",
       "why": "It pairs 0% intro APR for 21 months on balance transfers with a $0 annual fee.",
@@ -268,7 +268,7 @@
     "category": "balance-transfer",
     "rate": {
       "kind": "APR",
-      "value": "14.99% to 25.99% variable APR",
+      "value": "15.24% to 26.24% variable APR",
       "conditions": "Based on creditworthiness; applies after the intro period."
     },
     "rateTable": [
@@ -282,7 +282,7 @@
       },
       {
         "label": "Regular APR",
-        "value": "14.99% to 25.99% variable"
+        "value": "15.24% to 26.24% variable"
       },
       {
         "label": "Penalty APR",
@@ -314,7 +314,8 @@
     "reportsToBureaus": null,
     "eligibility": null,
     "otherFees": [
-      "Late payment fee: up to $41 ($30 first occurrence; $41 for subsequent occurrences within 6 billing cycles; none if balance is $100 or less on the due date)"
+      "Late payment fee: up to $41 ($30 first occurrence; $41 for subsequent occurrences within 6 billing cycles; none if balance is $100 or less on the due date)",
+      "Cash advance APR: 18.24% to 29.24% for Direct Deposit and Check Cash Advances, 29.49% for Bank Cash Advances (variable); cash advance fee 5% of the amount of each transaction"
     ],
     "restrictions": [
       "Balance transfers must be made within 60 days of account opening for the intro APR",
@@ -324,7 +325,7 @@
     "highlights": [
       "0% intro APR for 21 billing cycles on purchases and on transfers made in the first 60 days",
       "No penalty APR",
-      "Regular APR starts at 14.99% variable",
+      "Regular APR starts at 15.24% variable",
       "$0 annual fee"
     ],
     "officialUrl": "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/",
@@ -332,10 +333,10 @@
       "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/",
       "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079406&productoffercode=5Y&locale=en_US"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for 21 cycles with no penalty APR",
-      "why": "It offers 0% intro APR for 21 billing cycles on purchases and on transfers made within 60 days, states no penalty APR, and its regular APR range starts at 14.99% variable.",
+      "why": "It offers 0% intro APR for 21 billing cycles on purchases and on transfers made within 60 days, states no penalty APR, and its regular APR range starts at 15.24% variable.",
       "goodFor": "Someone who can move a balance right after opening and wants a lower possible ongoing rate afterward.",
       "watchOut": "Only transfers made in the first 60 days get the intro APR, and each costs 5%. Late fees run up to $41, foreign transactions cost 3%, and the card lists no rewards."
     },
@@ -505,9 +506,9 @@
     "sourceUrls": [
       "https://creditcards.chase.com/balance-transfer-credit-cards/slate",
       "https://creditcards.chase.com/no-annual-fee-credit-cards",
-      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65339.html"
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63300.html"
     ],
-    "asOf": "Pricing & Terms accurate as of 9/22/2026; checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for Chase customers wanting 21 months",
       "why": "Chase's current Slate card offers 0% intro APR for 21 months on purchases and balance transfers with a $0 annual fee and regular credit line increase reviews.",
@@ -556,7 +557,7 @@
     "minimumBalanceForRate": null,
     "earlyWithdrawalPenalty": null,
     "overdraft": null,
-    "foreignTransactionFee": null,
+    "foreignTransactionFee": "None (no currency conversion fees)",
     "insurance": null,
     "access": null,
     "creditRequirement": null,
@@ -586,9 +587,9 @@
     "officialUrl": "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
     "sourceUrls": [
       "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
-      "https://www.capitalone.com/apply/credit-cards/discover/?marketableOfferId=42587"
+      "https://www.capitalone.com/apply/credit-cards/discover/?marketableOfferId=43100"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for earning rewards while paying down",
       "why": "It adds 5% rotating-category cash back and a first-year Cashback Match to a 0% intro APR for 18 months on balance transfers, with a 3% transfer fee and no annual fee.",
@@ -680,7 +681,7 @@
       "https://www.navyfederal.org/content/dam/nfculibs/pdfs/credit-debit-cards/nfcu_573plat.pdf",
       "https://www.navyfederal.org/membership/eligibility.html"
     ],
-    "asOf": "Disclosure accurate as of November 2, 2026; rates on page as of 11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for no transfer fee, military families",
       "why": "It charges no balance transfer fee, no annual fee and no foreign transaction fee, with a 0.99% intro APR for 12 months on transfers and a regular APR of 10.49% to 18.00% variable.",

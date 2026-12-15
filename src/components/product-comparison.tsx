@@ -21,10 +21,15 @@ export function EditorialDisclosure() {
     <aside className="mt-6 flex gap-3 rounded-xl border border-border bg-surface p-4 text-sm text-muted-foreground">
       <ShieldCheck className="mt-0.5 size-5 shrink-0 text-foreground" aria-hidden="true" />
       <p className="!my-0">
-        <strong className="text-foreground">Independent and unpaid.</strong> No bank, lender or card issuer pays for placement
-        on this page, and we earn nothing if you open an account or take a loan. Rates, fees and offers were copied from each institution&apos;s
-        official site in {PRODUCTS_CHECKED} and can change at any time — confirm on the official page before applying. See{" "}
-        <Link to="/how-we-compare/" className="text-accent-foreground underline-offset-2 hover:underline">
+        <strong className="text-foreground">Independent and unpaid.</strong> No bank, lender or card
+        issuer pays for placement on this page, and we earn nothing if you open an account or take a
+        loan. Rates, fees and offers were copied from each institution&apos;s official site in{" "}
+        {PRODUCTS_CHECKED} and can change at any time — confirm on the official page before
+        applying. See{" "}
+        <Link
+          to="/how-we-compare/"
+          className="text-accent-foreground underline-offset-2 hover:underline"
+        >
           how we compare
         </Link>
         .
@@ -53,11 +58,21 @@ export function ComparisonTable({ picks }: { picks: ProductPick[] }) {
           </caption>
           <thead className="bg-muted">
             <tr>
-              <th scope="col" className="px-4 py-3 font-medium">{head[0]}</th>
-              <th scope="col" className="px-4 py-3 font-medium">Best for</th>
-              <th scope="col" className="px-4 py-3 font-medium">{head[1]}</th>
-              <th scope="col" className="px-4 py-3 font-medium">{head[2]}</th>
-              <th scope="col" className="px-4 py-3 font-medium">{head[3]}</th>
+              <th scope="col" className="px-4 py-3 font-medium">
+                {head[0]}
+              </th>
+              <th scope="col" className="px-4 py-3 font-medium">
+                Best for
+              </th>
+              <th scope="col" className="px-4 py-3 font-medium">
+                {head[1]}
+              </th>
+              <th scope="col" className="px-4 py-3 font-medium">
+                {head[2]}
+              </th>
+              <th scope="col" className="px-4 py-3 font-medium">
+                {head[3]}
+              </th>
             </tr>
           </thead>
           <tbody>
@@ -67,12 +82,18 @@ export function ComparisonTable({ picks }: { picks: ProductPick[] }) {
                   <a href={`${productPath(product)}/`} className="hover:underline">
                     {displayName(product)}
                   </a>
-                  <span className="block text-xs font-normal text-muted-foreground">{product.institution}</span>
+                  <span className="block text-xs font-normal text-muted-foreground">
+                    {product.institution}
+                  </span>
                 </th>
                 <td className="px-4 py-3 text-muted-foreground">{pick.bestFor}</td>
-                <td className="px-4 py-3 tabular-nums text-muted-foreground">{product.rate.value}</td>
                 <td className="px-4 py-3 tabular-nums text-muted-foreground">
-                  {show(loans ? product.loanAmount : cards ? product.annualFee : product.monthlyFee)}
+                  {product.rate.value}
+                </td>
+                <td className="px-4 py-3 tabular-nums text-muted-foreground">
+                  {show(
+                    loans ? product.loanAmount : cards ? product.annualFee : product.monthlyFee,
+                  )}
                 </td>
                 <td className="px-4 py-3 text-muted-foreground">
                   {loans ? (
@@ -89,7 +110,8 @@ export function ComparisonTable({ picks }: { picks: ProductPick[] }) {
         </table>
       </div>
       <figcaption className="mt-2 text-xs text-muted-foreground">
-        Terms as published by each institution in {PRODUCTS_CHECKED}. Select a name for full details, conditions and fees.
+        Terms as published by each institution in {PRODUCTS_CHECKED}. Select a name for full
+        details, conditions and fees.
       </figcaption>
     </figure>
   );
@@ -98,7 +120,9 @@ export function ComparisonTable({ picks }: { picks: ProductPick[] }) {
 function Fact({ label, value }: { label: string; value: string | null | undefined }) {
   return (
     <div className="border-b border-border/70 py-2 sm:grid sm:grid-cols-[11rem_1fr] sm:gap-4">
-      <dt className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{label}</dt>
+      <dt className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+        {label}
+      </dt>
       <dd className="mt-0.5 text-sm text-foreground sm:mt-0">{show(value)}</dd>
     </div>
   );
@@ -122,13 +146,21 @@ export function ProductCard({
   const loan = productKind(product) === "loan";
   const rateLabel = product.rate.kind;
   const extraFees = [
-    ...(cards && product.foreignTransactionFee ? [`Foreign transaction fee: ${product.foreignTransactionFee}`] : []),
-    ...(cards && product.balanceTransferFee ? [`Balance transfer fee: ${product.balanceTransferFee}`] : []),
+    ...(cards && product.foreignTransactionFee
+      ? [`Foreign transaction fee: ${product.foreignTransactionFee}`]
+      : []),
+    ...(cards && product.balanceTransferFee
+      ? [`Balance transfer fee: ${product.balanceTransferFee}`]
+      : []),
     ...(!cards && product.overdraft ? [`Overdraft: ${product.overdraft}`] : []),
     ...product.otherFees,
   ];
   return (
-    <section id={product.id} aria-labelledby={`${product.id}-name`} className="scroll-mt-24 rounded-2xl border border-border p-6 shadow-card">
+    <section
+      id={product.id}
+      aria-labelledby={`${product.id}-name`}
+      className="scroll-mt-24 rounded-2xl border border-border p-6 shadow-card"
+    >
       <p className="text-xs font-semibold uppercase tracking-wide text-accent-foreground">
         {index !== undefined ? `#${index + 1} · ` : ""}
         {pick.bestFor}
@@ -153,7 +185,14 @@ export function ProductCard({
       <dl className="mt-5">
         <Fact label="Institution" value={product.institution} />
         <Fact label="Product" value={product.product} />
-        <Fact label={rateLabel} value={product.rate.conditions ? `${product.rate.value} — ${product.rate.conditions}` : product.rate.value} />
+        <Fact
+          label={rateLabel}
+          value={
+            product.rate.conditions
+              ? `${product.rate.value} — ${product.rate.conditions}`
+              : product.rate.value
+          }
+        />
         {product.rateTable.length ? (
           <div className="border-b border-border/70 py-2 sm:grid sm:grid-cols-[11rem_1fr] sm:gap-4">
             <dt className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
@@ -162,12 +201,20 @@ export function ProductCard({
             <dd className="mt-1 sm:mt-0">
               <table className="w-full text-sm">
                 <caption className="sr-only">
-                  {product.product} {product.type === "cd" ? "terms and APYs" : loan ? "published rates" : "rate tiers"}
+                  {product.product}{" "}
+                  {product.type === "cd"
+                    ? "terms and APYs"
+                    : loan
+                      ? "published rates"
+                      : "rate tiers"}
                 </caption>
                 <tbody>
                   {product.rateTable.map((row) => (
                     <tr key={row.label} className="border-b border-border/50 last:border-0">
-                      <th scope="row" className="py-1 pr-4 text-left font-normal text-muted-foreground">
+                      <th
+                        scope="row"
+                        className="py-1 pr-4 text-left font-normal text-muted-foreground"
+                      >
                         {row.label}
                       </th>
                       <td className="py-1 text-right tabular-nums text-foreground">{row.value}</td>
@@ -178,12 +225,17 @@ export function ProductCard({
             </dd>
           </div>
         ) : null}
-        {product.earlyWithdrawalPenalty ? <Fact label="Early withdrawal penalty" value={product.earlyWithdrawalPenalty} /> : null}
+        {product.earlyWithdrawalPenalty ? (
+          <Fact label="Early withdrawal penalty" value={product.earlyWithdrawalPenalty} />
+        ) : null}
         {cards && product.introApr ? <Fact label="Intro APR" value={product.introApr} /> : null}
         {loan ? (
           <>
             <Fact label="Loan amount" value={product.loanAmount} />
-            <Fact label={product.type === "mortgage" ? "Loan types" : "Terms"} value={product.loanTerms} />
+            <Fact
+              label={product.type === "mortgage" ? "Loan types" : "Terms"}
+              value={product.loanTerms}
+            />
             <Fact label="Origination fee" value={product.originationFee} />
             <Fact label="Funding time" value={product.fundingTime} />
           </>
@@ -202,24 +254,50 @@ export function ProductCard({
                     : null
               }
             />
-            <Fact label={cards && product.category === "secured" ? "Security deposit" : "Minimum deposit"} value={product.minimumDeposit ?? (cards ? "None" : null)} />
+            <Fact
+              label={
+                cards && product.category === "secured" ? "Security deposit" : "Minimum deposit"
+              }
+              value={product.minimumDeposit ?? (cards ? "None" : null)}
+            />
           </>
         )}
-        <Fact label="Credit requirement" value={product.creditRequirement ?? (cards || loan ? null : "No credit check stated")} />
-        {loan ? null : <Fact label="Rewards" value={[product.rewards, product.welcomeBonus ? `Welcome offer: ${product.welcomeBonus}` : null].filter(Boolean).join(" · ") || null} />}
+        <Fact
+          label="Credit requirement"
+          value={product.creditRequirement ?? (cards || loan ? null : "No credit check stated")}
+        />
+        {loan ? null : (
+          <Fact
+            label="Rewards"
+            value={
+              [
+                product.rewards,
+                product.welcomeBonus ? `Welcome offer: ${product.welcomeBonus}` : null,
+              ]
+                .filter(Boolean)
+                .join(" · ") || null
+            }
+          />
+        )}
         <Fact label="Eligibility" value={product.eligibility} />
-        {!cards && product.insurance ? <Fact label="Deposit insurance" value={product.insurance} /> : null}
+        {!cards && product.insurance ? (
+          <Fact label="Deposit insurance" value={product.insurance} />
+        ) : null}
       </dl>
 
       <div className="mt-5 grid gap-4 md:grid-cols-2">
         <div className="rounded-xl bg-primary-soft p-4">
-          <p className="text-xs font-semibold uppercase tracking-wide text-accent-foreground">Good for</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-accent-foreground">
+            Good for
+          </p>
           <p className="mt-1 text-sm text-foreground">
             <RichText text={pick.goodFor} />
           </p>
         </div>
         <div className="rounded-xl border border-amber-600/40 bg-amber-50 p-4 dark:bg-amber-950/30">
-          <p className="text-xs font-semibold uppercase tracking-wide text-foreground">Watch out for</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-foreground">
+            Watch out for
+          </p>
           <p className="mt-1 text-sm text-foreground">
             <RichText text={pick.watchOut} />
           </p>
@@ -228,7 +306,9 @@ export function ProductCard({
 
       {extraFees.length || product.restrictions.length || product.perks.length ? (
         <details className="mt-4 rounded-xl border border-border p-4 text-sm">
-          <summary className="cursor-pointer font-medium text-foreground">Fees, conditions and restrictions</summary>
+          <summary className="cursor-pointer font-medium text-foreground">
+            Fees, conditions and restrictions
+          </summary>
           {product.perks.length ? (
             <>
               <p className="mt-3 font-medium text-foreground">Perks and credits</p>
@@ -259,8 +339,14 @@ export function ProductCard({
               </ul>
             </>
           ) : null}
-          {product.graduation ? <p className="mt-3 text-muted-foreground">Upgrading: {product.graduation}</p> : null}
-          {product.reportsToBureaus ? <p className="mt-1 text-muted-foreground">Credit reporting: {product.reportsToBureaus}</p> : null}
+          {product.graduation ? (
+            <p className="mt-3 text-muted-foreground">Upgrading: {product.graduation}</p>
+          ) : null}
+          {product.reportsToBureaus ? (
+            <p className="mt-1 text-muted-foreground">
+              Credit reporting: {product.reportsToBureaus}
+            </p>
+          ) : null}
         </details>
       ) : null}
 
@@ -271,7 +357,7 @@ export function ProductCard({
           rel="nofollow noopener noreferrer"
           className="inline-flex min-h-11 items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90"
         >
-          Official {product.institution} page
+          Official {displayName(product)} page
           <ExternalLink className="size-4" aria-hidden="true" />
           <span className="sr-only">(opens in a new tab)</span>
         </a>

@@ -15,7 +15,7 @@
     "annualFee": "$0",
     "monthlyFee": null,
     "minimumDeposit": "Refundable deposit of $49, $99, or $200 based on creditworthiness; deposits must be at least $20 in whole-dollar increments, paid within 35 days of approval via electronic funds transfer from a bank account (no cash/checks). Maximum credit limit assigned at approval, $1,000 to $3,000 based on creditworthiness.",
-    "foreignTransactionFee": null,
+    "foreignTransactionFee": "None (no currency conversion fees)",
     "rewards": "5% cash back on everyday purchases at different places each quarter up to the quarterly maximum when you activate; 1% cash back on all other purchases",
     "welcomeBonus": "Unlimited Cashback Match: dollar-for-dollar match of all cash back earned in the first year (first 365 days), new cardholders only; no purchase minimums",
     "graduation": "When you establish a positive track record, you earn your deposit back and upgrade to the Discover it Cash Back Credit Card; deposit returned and account unsecured. No review timeline stated.",
@@ -37,7 +37,7 @@
     "sourceUrls": [
       "https://www.discover.com/credit-cards/secured/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "medium",
     "gaps": "Still offered but renamed 'Discover it Secured Cash Back' and the page now states 'You are now on a Capital One webpage'; deposit structure now mirrors Capital One ($49/$99/$200). Purchase APR, foreign transaction fee, late fee, cash advance fee and 5% quarterly cap were not shown on the official page fetched. Do not use older 'automatic reviews starting at 7 months' language; it no longer appears."
   },
@@ -80,7 +80,7 @@
       "https://www.capitalone.com/credit-cards/platinum-secured/",
       "https://www.capitalone.com/credit-cards/compare/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Late fee, cash advance fee and balance transfer fee amounts not shown on the fetched product page (Rate and fee section rendered empty)."
   },
@@ -125,7 +125,7 @@
       "https://www.capitalone.com/credit-cards/quicksilver-secured/",
       "https://www.capitalone.com/credit-cards/compare/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Late fee, cash advance fee and balance transfer fee amounts not shown on the fetched page. Compare page names it 'Quicksilver Secured Rewards'."
   },
@@ -145,14 +145,18 @@
     "annualFee": "$0",
     "monthlyFee": null,
     "minimumDeposit": "Minimum $200, maximum $5,000 security deposit; maximum credit limit determined by deposit amount, income and ability to pay",
-    "foreignTransactionFee": null,
+    "foreignTransactionFee": "3% of the U.S. dollar amount of each transaction made in a foreign currency",
     "rewards": "Choose one 3% category (gas & EV charging, online shopping incl. cable/internet/phone/streaming, dining, travel, drug stores & pharmacies, or home improvement & furnishings), boosted to 6% in the first year; automatic 2% at grocery stores and wholesale clubs; 1% on all other purchases. 6%/3% and 2% apply to the first $2,500 in combined choice-category/grocery/wholesale club purchases each quarter, then 1%.",
     "welcomeBonus": "None (secured cards not eligible for new account bonus; first-year 6% category bonus applies)",
     "graduation": "Bank of America periodically reviews the account and you may qualify to have your security deposit returned; not all customers will qualify",
     "creditRequirement": null,
     "eligibility": null,
     "reportsToBureaus": null,
-    "otherFees": [],
+    "otherFees": [
+      "Cash advance APR: 28.74% for Direct Deposit and Check Cash Advances, 29.49% for Bank Cash Advances (variable); cash advance fee 5% of the amount of each transaction",
+      "Late payment fee: up to $41 ($30 first occurrence; $41 for subsequent occurrences within 6 billing cycles; none if balance is $100 or less on the due date)",
+      "Penalty APR: up to 29.99% variable, may apply to new transactions after a late payment; applies indefinitely; no penalty APR on existing balances"
+    ],
     "restrictions": [
       "Quarterly $2,500 cap on 6%/3% and 2% combined"
     ],
@@ -166,7 +170,7 @@
     "sourceUrls": [
       "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/"
     ],
-    "asOf": "2026-11-29 (rendered product page; terms cite Prime Rate of 7.0% as of 10/31/2026)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "medium",
     "gaps": "Fetched page displayed 'This card is unavailable' (ZIP-code panel) and 'this page is temporarily unavailable' notices, so current availability is uncertain. Foreign transaction fee, late/cash advance fees, bureau reporting and eligibility not shown on page (refers to Terms and Conditions, not retrieved)."
   },
@@ -213,7 +217,7 @@
       "https://www.chime.com/credit-builder/",
       "https://www.chime.com/policies/stride/chime-card-agreement/"
     ],
-    "asOf": "Agreement Rev. 02/2026; page checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Renamed 'Chime Card'. Product page cites issuers as The Bancorp Bank or Stride Bank; only the Stride agreement was read. Cash-back cap period for $1,500 not specified in what was read."
   },
@@ -286,11 +290,14 @@
     "officialUrl": "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
     "sourceUrls": [
       "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
-      "https://www.usbank.com/credit-cards/secured-credit-cards.html"
+      "https://www.usbank.com/credit-cards.html"
     ],
     "asOf": "2026-11-19 (checked)",
     "confidence": "medium",
-    "gaps": "APR, foreign transaction fee, balance transfer, cash advance and late fees not rendered on page (dynamic values blank). Hub page also mentions a $15 annual streaming credit, not confirmed on product page. Both Altitude Go Secured and Cash+ Secured exist."
+    "gaps": "APR, foreign transaction fee, balance transfer, cash advance and late fees not rendered on page (dynamic values blank). Hub page also mentions a $15 annual streaming credit, not confirmed on product page. Both Altitude Go Secured and Cash+ Secured exist.",
+    "perks": [
+      "$15 statement credit per 12-month period after 11 consecutive calendar months of eligible streaming service purchases"
+    ]
   },
   {
     "id": "us-bank-cash-plus-secured",
@@ -328,7 +335,7 @@
     "officialUrl": "https://www.usbank.com/credit-cards/cash-plus-secured-visa-credit-card.html",
     "sourceUrls": [
       "https://www.usbank.com/credit-cards/cash-plus-secured-visa-credit-card.html",
-      "https://www.usbank.com/credit-cards/secured-credit-cards.html"
+      "https://www.usbank.com/credit-cards.html"
     ],
     "asOf": "2026-11-19 (checked)",
     "confidence": "medium",
@@ -370,7 +377,7 @@
       "https://www.capitalone.com/credit-cards/platinum/",
       "https://www.capitalone.com/credit-cards/compare/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Bureau reporting statement, late/cash advance/balance transfer fee amounts not shown on fetched page."
   },
@@ -392,7 +399,7 @@
     "minimumDeposit": null,
     "foreignTransactionFee": "None",
     "rewards": "Unlimited 3% cash back at grocery stores, on dining, entertainment and popular streaming services; 1% on all other purchases",
-    "welcomeBonus": "One-time $50 cash bonus after spending $100 on purchases within 3 months from account opening",
+    "welcomeBonus": "Limited-time: one-time $100 cash bonus after spending $300 on purchases within the first 3 months from account opening",
     "graduation": null,
     "creditRequirement": "Fair Credit (Capital One label); no credit score is required to apply",
     "eligibility": "Student = currently enrolled or admitted and planning to enroll in the next three months",
@@ -403,14 +410,14 @@
       "$0 annual fee",
       "3% on dining, grocery, entertainment, streaming",
       "No foreign transaction fee",
-      "$50 bonus"
+      "$100 bonus (limited time)"
     ],
     "officialUrl": "https://www.capitalone.com/credit-cards/savor-student/",
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/savor-student/",
       "https://www.capitalone.com/credit-cards/students/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Bureau reporting and fee amounts not on page."
   },
@@ -432,7 +439,7 @@
     "minimumDeposit": null,
     "foreignTransactionFee": "None",
     "rewards": "Unlimited 1.5% cash back on every purchase; rewards don't expire for life of account",
-    "welcomeBonus": "One-time $50 cash bonus after spending $100 on purchases within 3 months from account opening",
+    "welcomeBonus": "Limited-time: one-time $100 cash bonus after spending $300 on purchases within the first 3 months from account opening",
     "graduation": null,
     "creditRequirement": "Fair Credit (Capital One students page label)",
     "eligibility": "Student = currently enrolled, or admitted and planning to enroll in the next 3 months, at an accredited higher education institution",
@@ -445,14 +452,14 @@
       "$0 annual fee",
       "Flat 1.5% cash back",
       "No foreign transaction fee",
-      "$50 bonus"
+      "$100 bonus (limited time)"
     ],
     "officialUrl": "https://www.capitalone.com/credit-cards/quicksilver-student/",
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/quicksilver-student/",
       "https://www.capitalone.com/credit-cards/students/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Bureau reporting and fee amounts not on page. Both Savor and Quicksilver student versions exist."
   },
@@ -472,9 +479,9 @@
     "annualFee": "$0",
     "monthlyFee": null,
     "minimumDeposit": null,
-    "foreignTransactionFee": null,
+    "foreignTransactionFee": "None (no currency conversion fees)",
     "rewards": "5% cash back on everyday purchases at different places each quarter (activation/quarterly max); 1% on all other purchases",
-    "welcomeBonus": "Unlimited Cashback Match: dollar-for-dollar match of all cash back earned in the first year, new cardholders only",
+    "welcomeBonus": "Unlimited Cashback Match: dollar-for-dollar match of all cash back earned in the first year, new cardholders only; plus a $100 statement credit when you open a Discover it Student Cash Back card and spend $300 in the first 3 months",
     "graduation": null,
     "creditRequirement": "No credit score required to apply (Discover may use scores if available)",
     "eligibility": "At least 18 and meet income requirements; applicants typically need proof of enrollment",
@@ -496,7 +503,7 @@
     "sourceUrls": [
       "https://www.discover.com/credit-cards/student/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Still offered; page now marked as a Capital One webpage. Foreign transaction fee and late fee not stated on fetched page."
   },
@@ -516,14 +523,18 @@
     "annualFee": "$0",
     "monthlyFee": null,
     "minimumDeposit": null,
-    "foreignTransactionFee": null,
+    "foreignTransactionFee": "3% of the U.S. dollar amount of each transaction made in a foreign currency",
     "rewards": "6% in chosen category first year (3% after), 2% at grocery stores and wholesale clubs, 1% on other purchases; 6%/3% and 2% on first $2,500 combined each quarter, then 1%",
     "welcomeBonus": "$200 online cash rewards bonus after at least $1,000 in purchases in the first 90 days",
     "graduation": null,
     "creditRequirement": null,
     "eligibility": "Marketed to students; specific requirements in Terms and Conditions (not retrieved)",
     "reportsToBureaus": null,
-    "otherFees": [],
+    "otherFees": [
+      "Cash advance APR: 20.74% to 28.74% for Direct Deposit and Check Cash Advances, 29.49% for Bank Cash Advances (variable); cash advance fee 5% of the amount of each transaction",
+      "Late payment fee: up to $41 ($30 first occurrence; $41 for subsequent occurrences within 6 billing cycles; none if balance is $100 or less on the due date)",
+      "Penalty APR: up to 29.99% variable, may apply to new transactions after a late payment; applies indefinitely; no penalty APR on existing balances"
+    ],
     "restrictions": [
       "Quarterly $2,500 cap on bonus categories"
     ],
@@ -538,7 +549,7 @@
       "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
       "https://www.bankofamerica.com/credit-cards/student-credit-cards/"
     ],
-    "asOf": "2026-11-29 (rendered product page; terms cite Prime Rate of 7.0% as of 10/31/2026)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "medium",
     "gaps": "Page showed 'This card is unavailable' and 'temporarily unavailable' notices; availability uncertain. Foreign transaction fee, other fees, credit requirement and bureau reporting not on page. Bank of America Travel Rewards for Students not researched (student hub page listed no specific cards)."
   }

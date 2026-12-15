@@ -8,8 +8,8 @@
     "category": "airline",
     "rate": {
       "kind": "APR",
-      "value": "19.74% to 28.74% variable APR on purchases",
-      "conditions": "Variable with Prime Rate, based on creditworthiness; accurate as of 11/19/26. Cash advance APR 28.99%."
+      "value": "19.99% to 28.99% variable APR on purchases",
+      "conditions": "Variable with Prime Rate, based on creditworthiness; accurate as of 12/15/26. Cash advance APR 29.24%."
     },
     "rateTable": [],
     "introApr": null,
@@ -58,7 +58,7 @@
       "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
       "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/delta-skymiles-gold-american-express-card/25330-10-0"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for occasional Delta flyers checking bags",
       "why": "Offers a first checked bag free on Delta flights, 15% off Delta award travel and 2X miles on Delta, restaurants and U.S. supermarkets, with a $0 introductory annual fee in the first year.",
@@ -129,7 +129,7 @@
       "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63218.html"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for regular United flyers",
       "why": "Pairs a free first checked bag for the cardmember and one companion with two United Club passes a year, Group 2 boarding and a $0 intro annual fee in the first year.",
@@ -194,7 +194,7 @@
     "sourceUrls": [
       "https://creditcards.chase.com/travel-credit-cards/southwest/plus"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for lower-fee Southwest perks",
       "why": "For a $99 annual fee it includes a first checked bag free for the cardmember and up to 8 passengers on the same reservation, 3,000 anniversary points and no foreign transaction fee.",
@@ -231,7 +231,7 @@
     "access": null,
     "creditRequirement": null,
     "rewards": "2 AAdvantage miles per $1 on eligible American Airlines purchases, at restaurants (including takeout) and at gas stations; 1 mile per $1 on all other purchases. 1 Loyalty Point per eligible mile earned from purchases.",
-    "welcomeBonus": "50,000 American Airlines AAdvantage bonus miles after $2,500 in purchases within the first 3 months of account opening. Offers may vary by channel.",
+    "welcomeBonus": "80,000 American Airlines AAdvantage bonus miles after $3,500 in purchases within the first 4 months of account opening. Offers may vary by channel.",
     "perks": [
       "First checked bag free on domestic American Airlines itineraries for you and up to 4 companions on the same reservation",
       "Preferred boarding on American Airlines flights for you and up to 4 companions",
@@ -262,7 +262,7 @@
       "https://citi.com/credit-cards/credit-card-miles/aadvantage-platinum-select-benefits",
       "https://www.citi.com/credit-cards/compare/view-all-credit-cards"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for domestic American Airlines flyers",
       "why": "Gives a first checked bag free on domestic American Airlines itineraries for the cardholder and up to 4 companions, preferred boarding and 2 miles per $1 on American, restaurants and gas, with the $99 fee waived for 12 months.",
@@ -294,7 +294,7 @@
     "minimumBalanceForRate": null,
     "earlyWithdrawalPenalty": null,
     "overdraft": null,
-    "foreignTransactionFee": null,
+    "foreignTransactionFee": "None",
     "insurance": null,
     "access": null,
     "creditRequirement": null,
@@ -325,7 +325,7 @@
     "sourceUrls": [
       "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/"
     ],
-    "asOf": "2026-11-29 (rendered product page checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for Alaska and Hawaiian Airlines flyers",
       "why": "Earns 3 points per $1 on Alaska and Hawaiian purchases and offers a $99 Companion Fare each anniversary after $6,000 in spending, plus a free checked bag for the cardholder and up to 6 guests.",
@@ -392,7 +392,7 @@
     "sourceUrls": [
       "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for frequent JetBlue flyers",
       "why": "Earns 6X points on JetBlue purchases and adds a first checked bag free for the cardmember and up to 3 companions, 5,000 anniversary points and 10% of points back on award flights.",
@@ -456,7 +456,7 @@
     "sourceUrls": [
       "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for an annual Marriott free night",
       "why": "For a $95 annual fee it provides a yearly Free Night Award at properties up to 35,000 points, automatic Silver Elite status and 15 Elite Night Credits, and earns 6X points at Marriott Bonvoy hotels.",
@@ -475,8 +475,8 @@
     "category": "hotel",
     "rate": {
       "kind": "APR",
-      "value": "19.74% to 28.74% variable APR on purchases",
-      "conditions": "Variable with Prime Rate, based on creditworthiness; accurate as of 11/19/26."
+      "value": "19.99% to 28.99% variable APR on purchases",
+      "conditions": "Variable with Prime Rate, based on creditworthiness; accurate as of 12/15/26."
     },
     "rateTable": [],
     "introApr": null,
@@ -520,7 +520,7 @@
       "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
       "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/hilton-honors-credit-card/25330-10-0"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for no-annual-fee Hilton rewards",
       "why": "Charges no annual fee and no foreign transaction fee while earning 7X points at Hilton properties and 5X at U.S. restaurants, supermarkets and gas stations, with complimentary Silver status.",
@@ -539,8 +539,8 @@
     "category": "hotel",
     "rate": {
       "kind": "APR",
-      "value": "19.74% to 28.74% variable APR on purchases",
-      "conditions": "Variable with Prime Rate, based on creditworthiness; accurate as of 11/19/26."
+      "value": "19.99% to 28.99% variable APR on purchases",
+      "conditions": "Variable with Prime Rate, based on creditworthiness; accurate as of 12/15/26."
     },
     "rateTable": [],
     "introApr": null,
@@ -587,7 +587,7 @@
       "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
       "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/hilton-honors-surpass-credit-card/25330-10-0"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for Hilton Gold status",
       "why": "Includes complimentary Hilton Honors Gold status, up to $200 a year in Hilton statement credits and 12X points at Hilton properties for a $150 annual fee.",
@@ -650,7 +650,7 @@
     "sourceUrls": [
       "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for Hyatt loyalists",
       "why": "For $95 a year it gives a Category 1-4 free night each anniversary, Discoverist status and 5 tier-qualifying nights, with a second free night available after $15,000 in calendar-year spending.",
@@ -719,7 +719,7 @@
     "sourceUrls": [
       "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for IHG stays and reward nights",
       "why": "Combines an anniversary free night at hotels up to 50,000 points, automatic Gold Elite status and a fourth night free on reward stays, and earns 10X points at IHG hotels.",

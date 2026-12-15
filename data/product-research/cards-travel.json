@@ -44,9 +44,9 @@
     "officialUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
     "sourceUrls": [
       "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
-      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65358.html"
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65222.html"
     ],
-    "asOf": "Pricing & terms accurate as of 9/22/2026; card page checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Transfer partners: card page names 10 airline and 4 hotel partners (14 total); no total count stated by Chase. Authorized user fee not listed on pricing page (none shown)."
   },
@@ -100,7 +100,7 @@
       "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC64842.html"
     ],
-    "asOf": "Pricing & terms accurate as of 9/22/2026; card page checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Reserve page does not name transfer partners or give a count (only 'leading airline and hotel loyalty programs'); credit dollar values are as marketed on the page and many are capped per period."
   },
@@ -122,9 +122,8 @@
     "minimumDeposit": null,
     "foreignTransactionFee": "None",
     "rewards": "Capital One miles: unlimited 2X miles on every purchase; 5X miles on hotels, vacation rentals and rental cars booked through Capital One Travel; 5X miles on Capital One Entertainment purchases.",
-    "welcomeBonus": "Limited-time: 75,000 bonus miles after $4,000 in purchases within the first 3 months from account opening, plus $300 to use on hotel and vacation rental bookings through Capital One Travel in the first cardholder year",
+    "welcomeBonus": "75,000 bonus miles after $4,000 in purchases within the first 3 months from account opening",
     "perks": [
-      "$300 Capital One Travel credit for hotel/vacation rental bookings in first cardholder year (part of the limited-time offer)",
       "$50 experience credit per Lifestyle Collection stay",
       "Up to $120 credit for Global Entry or TSA PreCheck",
       "Hertz Five Star status"
@@ -136,8 +135,7 @@
       "Cash advance fee: either $5 or 5% of each cash advance, whichever is greater"
     ],
     "restrictions": [
-      "5X rate only on Capital One Travel bookings (hotels, vacation rentals, rental cars) and Capital One Entertainment",
-      "$300 travel credit only in first cardholder year and only for Capital One Travel hotel/vacation rental bookings"
+      "5X rate only on Capital One Travel bookings (hotels, vacation rentals, rental cars) and Capital One Entertainment"
     ],
     "highlights": [
       "Flat 2X miles on every purchase",
@@ -150,7 +148,7 @@
       "https://www.capitalone.com/credit-cards/venture/",
       "Capital One Application Terms ('Important disclosures' modal on https://www.capitalone.com/credit-cards/venture/)"
     ],
-    "asOf": "checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Application terms disclosure has no 'as of' date. Authorized user fee not stated."
   },
@@ -201,7 +199,7 @@
       "https://www.capitalone.com/credit-cards/venture-x/",
       "Capital One Application Terms ('View important rates and disclosures' modal on https://www.capitalone.com/credit-cards/venture-x/)"
     ],
-    "asOf": "checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "No 'as of' date on disclosures. Authorized user fee not stated as a dollar amount (page says some benefits may require additional fees)."
   },
@@ -249,7 +247,7 @@
       "https://www.capitalone.com/credit-cards/ventureone/",
       "Capital One Application Terms (disclosure modal on https://www.capitalone.com/credit-cards/ventureone/)"
     ],
-    "asOf": "checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Card page does not mention transfer partners; not confirmed for this card. No 'as of' date on disclosures."
   },
@@ -261,7 +259,7 @@
     "category": "travel",
     "rate": {
       "kind": "APR",
-      "value": "19.74% to 28.74% variable (Pay Over Time APR)",
+      "value": "19.99% to 28.99% variable (Pay Over Time APR)",
       "conditions": "Charge card with Pay Over Time feature; APR based on creditworthiness; cash advance APR 28.99%; penalty APR 29.99%. Plan fee up to 1.33% monthly for Plan It purchases."
     },
     "introApr": null,
@@ -301,7 +299,7 @@
       "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
       "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/gold-card/25330-10-0/#FeeTable"
     ],
-    "asOf": "checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Welcome offer is personalized ('as high as 100,000'); actual offer varies by applicant. Rates & Fees page shows no 'as of' date."
   },
@@ -313,7 +311,7 @@
     "category": "travel",
     "rate": {
       "kind": "APR",
-      "value": "19.74% to 28.74% variable (Pay Over Time APR)",
+      "value": "19.99% to 28.99% variable (Pay Over Time APR)",
       "conditions": "Charge card with Pay Over Time feature; APR based on creditworthiness; cash advance APR 28.99%; penalty APR 29.99%."
     },
     "introApr": null,
@@ -354,7 +352,7 @@
       "https://www.americanexpress.com/us/credit-cards/card/platinum/",
       "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/platinum-card/25330-10-0/#FeeTable"
     ],
-    "asOf": "checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Welcome offer personalized ('as high as 175,000'; pre-qualification banner lists 100,000, 125,000 or 150,000 offers). Platinum page did not state transfer partner count (Gold page states Membership Rewards transfers to 20 partners)."
   },
@@ -366,8 +364,8 @@
     "category": "travel",
     "rate": {
       "kind": "APR",
-      "value": "20.24%–28.24% variable",
-      "conditions": "Purchases and balance transfers, based on creditworthiness; cash advance APR 29.49%; penalty APR up to 29.99%; minimum interest charge $0.50."
+      "value": "19.74%–27.74% variable",
+      "conditions": "Purchases and balance transfers, based on creditworthiness; cash advance APR 29.99%; penalty APR up to 29.99%; minimum interest charge $0.50."
     },
     "introApr": null,
     "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
@@ -386,7 +384,9 @@
     "eligibility": "New account bonus offer is not available if you currently have or previously had a Citi Strata Premier or Citi Premier account. You also may not be eligible based on your history of opening, closing and using credit cards.",
     "otherFees": [
       "Cash advance fee: either $10 or 5% of each cash advance, whichever is greater",
-      "No authorized user fee"
+      "No authorized user fee",
+      "Late payment fee up to $41",
+      "Returned payment fee up to $41"
     ],
     "restrictions": [
       "10x only on cititravel.com bookings",
@@ -402,7 +402,7 @@
       "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
       "https://www.citi.com/credit-cards/citi-strata-premier-credit-card/additional-information"
     ],
-    "asOf": "checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "medium",
     "gaps": "Welcome bonus amounts (points, spend, months) render blank on Citi's page in both fetch and live browser, so no bonus recorded. Late fee not stated on page. Transfer partner total count not stated ('and others')."
   },
@@ -450,7 +450,7 @@
       "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
       "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079333&productoffercode=75&locale=en_US"
     ],
-    "asOf": "checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "An earlier text-only fetch of the card page showed 17.49%–27.49%; the live page and terms showed 17.74%–27.74% (recorded). Exact BofA Rewards boost percentage not stated on card page. No transfer partners."
   },
@@ -462,11 +462,11 @@
     "category": "travel",
     "rate": {
       "kind": "APR",
-      "value": "18.74%, 24.74% or 28.74% variable",
-      "conditions": "After 12-month intro period on purchases."
+      "value": "18.99%, 24.99% or 28.99% variable",
+      "conditions": "After 12-month intro period on purchases. Balance transfer APR 18.99%, 24.99% or 28.99% variable (no intro APR on balance transfers). Cash advance APR 29.99% variable."
     },
     "introApr": "0% intro APR for 12 months from account opening on purchases",
-    "balanceTransferFee": null,
+    "balanceTransferFee": "Introductory fee of either $5 or 3% of each balance transfer (whichever is greater) for 120 days from account opening; after that, up to 5% for each balance transfer, with a minimum of $5.",
     "annualFee": "$0",
     "monthlyFee": null,
     "minimumDeposit": null,
@@ -480,7 +480,11 @@
     ],
     "creditRequirement": null,
     "eligibility": "May not qualify for the bonus or intro APR if you opened a Wells Fargo consumer credit card in the last 4 months, or have/opened this card product within the last 48 months (even if closed with $0 balance).",
-    "otherFees": [],
+    "otherFees": [
+      "Late payment: up to $40",
+      "Cash advance: either $10 or 5% of each advance, whichever is greater",
+      "Minimum interest charge: $1.00"
+    ],
     "restrictions": [
       "Bonus excludes cash-like transactions, balance transfers, fees/interest and gambling",
       "Points valued at $0.01 each for cash redemption"
@@ -494,7 +498,7 @@
     "sourceUrls": [
       "https://creditcards.wellsfargo.com/autograph-visa-credit-card/"
     ],
-    "asOf": "checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "medium",
     "gaps": "Wells Fargo 'Important Credit Terms' page returned an error ('cannot process your request') in both fetch and live browser, so balance transfer APR/fee, late fee and cash advance terms are not confirmed (null/empty). Transfer partners not named or counted on the card page."
   }

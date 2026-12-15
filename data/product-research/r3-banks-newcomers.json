@@ -48,7 +48,7 @@
       "https://info.bankofamerica.com/en/international/professional-bank-account",
       "https://www.bankofamerica.com/deposits/applying-for-accounts-faqs/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for opening with a foreign passport",
       "why": "Bank of America states it does not require an SSN, accepts a foreign passport as primary ID with or without a U.S. visa, and accepts a foreign tax ID number where a tax ID applies.",
@@ -113,7 +113,7 @@
       "https://www.chase.com/content/dam/chase-ux/documents/personal/checking/acceptable-forms-of-identification.pdf",
       "https://www.chase.com/personal/banking/education/basics/us-bank-account-for-non-residents"
     ],
-    "asOf": "2026-11-19 (checked); ID sheet © 2024",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for a clear published ID list",
       "why": "Chase publishes an ID list for non-citizens without a Green Card: a passport, Matrícula Consular Card or U.S. Employment Authorization Card as primary ID, plus a secondary ID such as a utility bill or I-20.",
@@ -178,7 +178,7 @@
       "https://www.wellsfargo.com/checking/everyday/",
       "https://www.wellsfargo.com/checking/everyday/identification-required-to-open/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for applying online with an ITIN",
       "why": "Wells Fargo accepts an ITIN instead of an SSN, including online, and lists passports and consular cards from Colombia, Guatemala or Mexico among primary IDs for branch applications.",
@@ -236,11 +236,11 @@
       "No minimum deposit to open",
       "ITIN may be used"
     ],
-    "officialUrl": "https://www.citi.com/banking/checking-account",
+    "officialUrl": "https://www.citi.com/banking/access-checking",
     "sourceUrls": [
-      "https://www.citi.com/banking/checking-account"
+      "https://www.citi.com/banking/access-checking"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best low-fee option for resident aliens",
       "why": "Access Checking costs $5.00 a month, waived with $250 in qualifying monthly deposits, has no minimum opening deposit, and Citi charges no overdraft or returned item fees. An ITIN may be used.",
@@ -285,7 +285,7 @@
     "perks": [],
     "graduation": null,
     "reportsToBureaus": null,
-    "eligibility": "Must be at least 18 and located in an eligible country or territory (list subject to change): besides the U.S. and its territories, the page lists Argentina, Australia, Belgium, Bermuda, Brazil, Canada, Chile, China, Egypt, France, Germany, Greece, Guernsey, Hong Kong, India, Indonesia, Isle of Man, Israel, Japan, Jersey, Kuwait, Lebanon, Macau, Malaysia, Mexico, Netherlands, New Zealand, Norway, Philippines, Poland, Portugal, Russia, Singapore, South Africa, Spain, Sweden, Switzerland, Taiwan, Thailand, Turkey, UAE, UK, Uruguay and Venezuela. \"Relocating? Open an account before or after you move, with many destinations covered.\" Documents: proof of identity such as a passport \"valid for at least 6 months\"; proof of permanent address such as a bank statement or utility bill; personal, employment, income and tax details; proof of enrollment if a student. Applicants who do not meet the online criteria can request a call-back. An SSN requirement is not stated.",
+    "eligibility": "Must be at least 18 and located in an eligible country or territory (list subject to change): besides the U.S. and its territories, the page lists Argentina, Australia, Bahrain, Bangladesh, Belgium, Bermuda, Brazil, Brunei, Canada, Chile, China, Cyprus, Denmark, Egypt, France, Germany, Greece, Guernsey, Hong Kong, India, Indonesia, Isle of Man, Israel, Japan, Jersey, Kuwait, Lebanon, Luxembourg, Macau, Malaysia, Malta, Mexico, Monaco, New Zealand, Oman, Philippines, Poland, Portugal, Qatar, Singapore, South Africa, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Thailand, Turkiye, UAE, UK, Uruguay, Venezuela and Vietnam. \"Relocating? Open an account before or after you move, with many destinations covered.\" Documents: proof of identity such as a passport \"valid for at least 6 months\"; proof of permanent address such as a bank statement or utility bill; personal, employment, income and tax details; proof of enrollment if a student. Applicants who do not meet the online criteria can request a call-back. To apply online for a sole account you must have a Social Security Number or be able to complete a valid tax certificate as part of the application.",
     "otherFees": [],
     "restrictions": [
       "Premier is HSBC's U.S. retail checking product; a $50 monthly fee applies unless a qualification is met",
@@ -298,13 +298,13 @@
       "Available from more than 40 countries and territories",
       "Fee waived with $5,000 in monthly direct deposits"
     ],
-    "officialUrl": "https://www.us.hsbc.com/international-banking/account-opening/",
+    "officialUrl": "https://www.us.hsbc.com/account-opening/frequently-asked-questions/",
     "sourceUrls": [
-      "https://www.us.hsbc.com/international-banking/account-opening/",
       "https://www.us.hsbc.com/international-banking/account-opening-availability/",
-      "https://www.us.hsbc.com/checking-accounts/products/premier/"
+      "https://www.us.hsbc.com/checking-accounts/products/premier/",
+      "https://www.us.hsbc.com/account-opening/frequently-asked-questions/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for opening before you arrive",
       "why": "HSBC states you can open a U.S. Premier checking account before or after you move, from a published list of countries, using a passport and proof of your permanent address.",

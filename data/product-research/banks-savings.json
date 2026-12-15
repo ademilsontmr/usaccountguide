@@ -39,7 +39,7 @@
     "sourceUrls": [
       "https://www.ally.com/bank/online-savings-account/"
     ],
-    "asOf": "11/18/2026 (rate 'correct as of 11/18/26'; page checked 2026-11-19)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "FDIC certificate number not on page. ATM access for savings not stated. Page read via automated fetch summarizer, not a full raw-text read."
   },
@@ -50,7 +50,7 @@
     "type": "savings",
     "rate": {
       "kind": "APY",
-      "value": "3.50%",
+      "value": "3.75%",
       "conditions": "Variable; may change at any time before or after opening. Maximum balance limits apply (limit not stated on page)."
     },
     "annualFee": null,
@@ -80,7 +80,7 @@
     "sourceUrls": [
       "https://www.marcus.com/us/en/savings/high-yield-savings"
     ],
-    "asOf": "November 19, 2026 (APY as of date shown on page)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Eligibility (age/residency) and maximum balance amount not on product page; no ATM or cash deposit access stated; fee schedule not opened."
   },
@@ -91,7 +91,7 @@
     "type": "savings",
     "rate": {
       "kind": "APY",
-      "value": "3.20%",
+      "value": "3.35%",
       "conditions": "Variable; subject to change at any time without notice before and after opening. No minimum balance to obtain the APY."
     },
     "annualFee": null,
@@ -118,7 +118,7 @@
       "https://www.americanexpress.com/en-us/banking/online-savings/account/",
       "https://www.americanexpress.com/en-us/banking/online-savings/support/"
     ],
-    "asOf": "11/19/2026 (APY 'accurate as of 11/19/2026' on page)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "medium",
     "gaps": "FAQ answers (ATM/debit card, withdrawal methods, withdrawal limits) load dynamically and could not be read; other fees (wire, excessive withdrawal) and eligibility not found; Consumer Deposit Account Agreement not opened."
   },
@@ -129,7 +129,7 @@
     "type": "savings",
     "rate": {
       "kind": "APY",
-      "value": "3.20%",
+      "value": "3.35%",
       "conditions": "Applies to all account balances (not tiered). Variable; subject to change any time before or after opening. Interest accrues daily, compounds monthly."
     },
     "annualFee": null,
@@ -158,7 +158,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/bank/savings-accounts/online-performance-savings-account/"
     ],
-    "asOf": "11/19/2026 (page: 'effective 19/11/2026'; an earlier load the same day showed 11/18/2026)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Zelle and cash deposit for savings not stated; fee schedule for wires not opened. Server-rendered HTML shows 'NaN' for the APY; the 3.20% was read from the browser-rendered page."
   },
@@ -169,7 +169,7 @@
     "type": "savings",
     "rate": {
       "kind": "APY",
-      "value": "3.75%",
+      "value": "4.00%",
       "conditions": "No minimum balance. Rate may change after account is opened; APY subject to change without notice. Personal non-IRA accounts."
     },
     "annualFee": null,
@@ -178,7 +178,8 @@
     "minimumBalanceForRate": "$0",
     "otherFees": [
       "Synchrony charges no ATM fee; ATM owner fees may apply; domestic ATM fees from other institutions refunded up to $5.00 per statement cycle (unlimited for Perks Diamond status)",
-      "Charges for specific services may reduce earnings (not itemized on page)"
+      "Charges for specific services may reduce earnings (not itemized on page)",
+      "Outgoing wire transfer: $25.00"
     ],
     "insurance": "Synchrony Bank, Member FDIC (up to $250,000 per depositor, per insured bank, per ownership category)",
     "access": "Online and Synchrony Bank app; optional ATM card usable at Plus/Accel ATMs in U.S. and overseas. Deposits by internal/external transfer, mobile check deposit ($2,000 daily limit per account), direct deposit, incoming wire, mailed check.",
@@ -195,10 +196,9 @@
     ],
     "officialUrl": "https://www.synchrony.com/banking/products/high-yield-savings",
     "sourceUrls": [
-      "https://www.synchronybank.com/banking/high-yield-savings/",
       "https://www.synchrony.com/banking/products/high-yield-savings"
     ],
-    "asOf": "11/19/2026 ('All APYs are accurate as of 11/19/2026')",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Outgoing wire and excessive-withdrawal fees not on product page; account agreement not opened. synchronybank.com URL now redirects to synchrony.com."
   },
@@ -283,11 +283,10 @@
     ],
     "officialUrl": "https://banking.us.barclays/online-savings.html",
     "sourceUrls": [
-      "https://banking.barclaysus.com/online-savings.html",
       "https://banking.us.barclays/online-savings.html",
       "https://banking.us.barclays/"
     ],
-    "asOf": "10/07/2026 (APY 'accurate as of 10/07/2026'; page checked 2026-11-19)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Site moved from banking.barclaysus.com to banking.us.barclays. Eligibility not on page. Barclays now also markets a Tiered Savings account (not researched)."
   },
@@ -330,7 +329,7 @@
       "https://www.cit.com/cit-bank/platinum-savings",
       "https://www.cit.com/cit-bank/resources/schedule-of-fees"
     ],
-    "asOf": "October 19, 2026 (APYs 'accurate as of October 19, 2026'; fee schedule dated August 2026; checked 2026-11-19)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "An automated fetch returned a cached version dated July 1, 2026 with the same rates; the live browser page shows October 19, 2026. Zelle availability for Platinum Savings specifically not confirmed."
   },
@@ -373,7 +372,7 @@
     "sourceUrls": [
       "https://www.varomoney.com/savings-account/"
     ],
-    "asOf": "October 5, 2026 (APY 'accurate as of October 5, 2026'; checked 2026-11-19)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Page read via automated fetch summarizer. Zelle not mentioned; full fee schedule not opened."
   }

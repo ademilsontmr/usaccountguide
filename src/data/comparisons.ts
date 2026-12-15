@@ -5,7 +5,7 @@ import { loanComparisonPages } from "@/data/comparisons-loans";
 import { COMPARISON_EXTRAS } from "@/data/comparison-extras";
 
 const PUBLISHED = "2026-11-19";
-const UPDATED = "2026-11-19";
+const UPDATED = "2026-12-15";
 
 const picks = (key: string): ProductPick[] => COMPARISON_PICKS[key] ?? [];
 

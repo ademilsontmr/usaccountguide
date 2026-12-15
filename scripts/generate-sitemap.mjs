@@ -4,7 +4,7 @@ import { GLOSSARY_INSIGHT_SLUGS, GLOSSARY_INSIGHTS_UPDATED } from "../glossary-i
 const DOMAIN = "loanwise365.com";
 const LEGAL_DATE = "2026-11-26";
 /** Keep in sync with UPDATED in src/data/comparisons.ts. */
-const COMPARISONS_DATE = "2026-11-19";
+const COMPARISONS_DATE = "2026-12-15";
 /** Keep in sync with UPDATED in src/routes/methodology.tsx. */
 const METHODOLOGY_DATE = "2026-11-26";
 const HOUSE_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/HOUSE_PAGES_UPDATED = "([\d-]+)"/)[1];

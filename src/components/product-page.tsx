@@ -1,12 +1,22 @@
 import { Link } from "@tanstack/react-router";
-import { Check, Minus } from "lucide-react";
+import { Check, ExternalLink, Minus } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
 import { EditorialByline } from "@/components/editorial-byline";
 import { ComparisonLink } from "@/components/comparison-page";
 import { EditorialDisclosure, ProductCard } from "@/components/product-comparison";
 import { RichText } from "@/components/rich-text";
 import type { FinancialProduct } from "@/data/product-types";
-import { KIND, PRODUCT_PAGES_UPDATED, displayName, featuredIn, institutionFor, isCardProduct, productKind, productPath, similarProducts } from "@/data/product-pages";
+import {
+  KIND,
+  PRODUCT_PAGES_UPDATED,
+  displayName,
+  featuredIn,
+  institutionFor,
+  isCardProduct,
+  productKind,
+  productPath,
+  similarProducts,
+} from "@/data/product-pages";
 import { PRODUCTS_CHECKED } from "@/data/products.generated";
 import { authorBySlug } from "@/data/site";
 import {
@@ -23,12 +33,49 @@ import {
 } from "@/lib/seo";
 
 const TEAM = {
-  card: { author: "editorial-team", reviewer: "editorial-team", hub: "best-credit-cards", label: "Best Credit Cards" },
-  bank: { author: "editorial-team", reviewer: "editorial-team", hub: "best-banks", label: "Best Banks" },
-  loan: { author: "editorial-team", reviewer: "editorial-team", hub: "best-loans", label: "Best Loans" },
+  card: {
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    hub: "best-credit-cards",
+    label: "Best Credit Cards",
+  },
+  bank: {
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    hub: "best-banks",
+    label: "Best Banks",
+  },
+  loan: {
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    hub: "best-loans",
+    label: "Best Loans",
+  },
 } as const;
 
 const UPDATED = PRODUCT_PAGES_UPDATED;
+
+/** Descriptive anchor text for an official source link, from what the URL points to. */
+function sourceLabel(p: FinancialProduct, url: string): string {
+  const u = url.toLowerCase();
+  const pdf = u.endsWith(".pdf") ? " (PDF)" : "";
+  let what = "product details";
+  if (url === p.officialUrl) what = "official product page";
+  else if (
+    /pricing-?and-?terms|rates-?(and-)?fees|rates-fees|terms-and-conditions|cardmember|clarity/.test(
+      u,
+    )
+  )
+    what = "pricing and terms";
+  else if (/agreement|disclosure/.test(u)) what = "account agreement and disclosures";
+  else if (/fee|absf|schedule/.test(u)) what = "fee schedule";
+  else if (/rate/.test(u)) what = "current rates";
+  else if (/identification|eligib|requirement|support|faq|help/.test(u))
+    what = "requirements and FAQs";
+  else if (/compare/.test(u)) what = "account comparison";
+  else if (/offer|bonus|promo/.test(u)) what = "new-customer offer";
+  return `${displayName(p)} ${what}${pdf}`;
+}
 
 function productFaqs(p: FinancialProduct) {
   const card = isCardProduct(p);
@@ -47,23 +94,37 @@ function productFaqs(p: FinancialProduct) {
         a: `Origination fee: ${p.originationFee ?? "not stated by the lender"}.`,
       },
       ...(p.creditRequirement
-        ? [{ q: `What credit do you need for ${displayName(p)}?`, a: `${p.institution} states: ${p.creditRequirement}.` }]
+        ? [
+            {
+              q: `What credit do you need for ${displayName(p)}?`,
+              a: `${p.institution} states: ${p.creditRequirement}.`,
+            },
+          ]
         : []),
     ];
   }
   return [
     {
-      q: card ? `What is the APR on the ${displayName(p)}?` : `What is the APY on the ${displayName(p)}?`,
+      q: card
+        ? `What is the APR on the ${displayName(p)}?`
+        : `What is the APY on the ${displayName(p)}?`,
       a: `${p.institution} lists ${p.rate.value}${p.rate.conditions ? ` (${p.rate.conditions})` : ""}, as of ${p.asOf}. Rates can change — confirm on the official page.`,
     },
     {
-      q: card ? `Does the ${displayName(p)} have an annual fee?` : `Does the ${displayName(p)} have a monthly fee?`,
+      q: card
+        ? `Does the ${displayName(p)} have an annual fee?`
+        : `Does the ${displayName(p)} have a monthly fee?`,
       a: card
         ? `Annual fee: ${p.annualFee ?? "not stated by the issuer"}.`
         : `Monthly fee: ${p.monthlyFee ?? "not stated by the bank"}${p.monthlyFeeWaiver ? `. Waiver: ${p.monthlyFeeWaiver}` : ""}.`,
     },
     ...(p.creditRequirement
-      ? [{ q: `What credit do you need for the ${displayName(p)}?`, a: `${p.institution} states: ${p.creditRequirement}.` }]
+      ? [
+          {
+            q: `What credit do you need for the ${displayName(p)}?`,
+            a: `${p.institution} states: ${p.creditRequirement}.`,
+          },
+        ]
       : []),
   ];
 }
@@ -124,9 +185,21 @@ function productSchema(p: FinancialProduct, id: string) {
         : { interestRate: { "@type": "QuantitativeValue", value: rate, unitText: "APY %" } }
       : {}),
     ...(fees.length ? { feesAndCommissionsSpecification: fees.join(". ") } : {}),
-    ...(p.minimumDeposit ? { amount: { "@type": "MonetaryAmount", currency: "USD", description: `Minimum deposit: ${p.minimumDeposit}` } } : {}),
-    ...(p.loanAmount ? { amount: { "@type": "MonetaryAmount", currency: "USD", description: p.loanAmount } } : {}),
-    ...(p.loanTerms ? { loanTerm: { "@type": "QuantitativeValue", description: p.loanTerms } } : {}),
+    ...(p.minimumDeposit
+      ? {
+          amount: {
+            "@type": "MonetaryAmount",
+            currency: "USD",
+            description: `Minimum deposit: ${p.minimumDeposit}`,
+          },
+        }
+      : {}),
+    ...(p.loanAmount
+      ? { amount: { "@type": "MonetaryAmount", currency: "USD", description: p.loanAmount } }
+      : {}),
+    ...(p.loanTerms
+      ? { loanTerm: { "@type": "QuantitativeValue", description: p.loanTerms } }
+      : {}),
   };
 }
 
@@ -163,7 +236,12 @@ export function productHead(p: FinancialProduct) {
       title,
       description,
       path,
-      keywords: [p.product, `${p.product} review`, `${p.product} ${card ? "APR" : "APY"}`, p.institution],
+      keywords: [
+        p.product,
+        `${p.product} review`,
+        `${p.product} ${card ? "APR" : "APY"}`,
+        p.institution,
+      ],
     }),
     scripts: [
       jsonLdScript([
@@ -202,7 +280,9 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
   const pros = product.highlights.slice(0, 6);
   const cons = product.restrictions.slice(0, 5);
   const features = featuredIn(product.id);
-  const primary = features[0]?.pick ?? (product.editorial ? { productId: product.id, ...product.editorial } : undefined);
+  const primary =
+    features[0]?.pick ??
+    (product.editorial ? { productId: product.id, ...product.editorial } : undefined);
   const institution = institutionFor(product);
   const similar = similarProducts(product);
   const faqs = productFaqs(product);
@@ -263,7 +343,11 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
           ))}
         </dl>
 
-        <EditorialByline author={authorBySlug(team.author)} reviewer={authorBySlug(team.reviewer)} updated={UPDATED} />
+        <EditorialByline
+          author={authorBySlug(team.author)}
+          reviewer={authorBySlug(team.reviewer)}
+          updated={UPDATED}
+        />
         <EditorialDisclosure />
 
         {primary ? (
@@ -279,7 +363,9 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
             </h2>
             <div className="mt-4 grid gap-4 md:grid-cols-2">
               <div className="rounded-xl border border-border p-5">
-                <h3 className="text-sm font-semibold uppercase tracking-wide text-accent-foreground">Pros</h3>
+                <h3 className="text-sm font-semibold uppercase tracking-wide text-accent-foreground">
+                  Pros
+                </h3>
                 <ul className="mt-2 grid gap-2 text-sm">
                   {pros.map((x) => (
                     <li key={x} className="flex gap-2">
@@ -290,11 +376,16 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
                 </ul>
               </div>
               <div className="rounded-xl border border-border p-5">
-                <h3 className="text-sm font-semibold uppercase tracking-wide text-foreground">Cons</h3>
+                <h3 className="text-sm font-semibold uppercase tracking-wide text-foreground">
+                  Cons
+                </h3>
                 <ul className="mt-2 grid gap-2 text-sm">
                   {(cons.length ? cons : primary ? [primary.watchOut] : []).map((x) => (
                     <li key={x} className="flex gap-2">
-                      <Minus className="mt-0.5 size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+                      <Minus
+                        className="mt-0.5 size-4 shrink-0 text-muted-foreground"
+                        aria-hidden="true"
+                      />
                       <span>{x}</span>
                     </li>
                   ))}
@@ -302,7 +393,8 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
               </div>
             </div>
             <p className="mt-2 text-xs text-muted-foreground">
-              Based only on terms {product.institution} publishes; not a rating and not a recommendation to apply.
+              Based only on terms {product.institution} publishes; not a rating and not a
+              recommendation to apply.
             </p>
           </section>
         ) : null}
@@ -339,11 +431,33 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
               <p>{f.a}</p>
             </div>
           ))}
-          <p className="text-xs">
-            Terms copied from {product.institution}&apos;s official pages ({product.sourceUrls.length || 1} source
-            {product.sourceUrls.length === 1 ? "" : "s"}) in {PRODUCTS_CHECKED}. Approval and terms are at the institution&apos;s
-            discretion.
+        </section>
+
+        <section className="mt-10" aria-labelledby="official-sources">
+          <h2 id="official-sources" className="font-display text-2xl">
+            Official {product.brand} sources
+          </h2>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Every rate, fee and condition on this page was copied from these {product.brand}{" "}
+            pages in {PRODUCTS_CHECKED}. Approval and terms are at the institution&apos;s discretion
+            and can change, so confirm them there before you apply.
           </p>
+          <ul className="mt-3 grid gap-2 text-sm">
+            {[...new Set([product.officialUrl, ...product.sourceUrls])].map((url) => (
+              <li key={url}>
+                <a
+                  href={url}
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  className="inline-flex items-start gap-1.5 text-accent-foreground hover:underline"
+                >
+                  {sourceLabel(product, url)}
+                  <ExternalLink className="mt-0.5 size-3.5 shrink-0" aria-hidden="true" />
+                  <span className="sr-only">(opens in a new tab)</span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
 
         {similar.length ? (

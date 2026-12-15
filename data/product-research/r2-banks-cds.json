@@ -8,7 +8,7 @@
     "category": "online",
     "rate": {
       "kind": "APY",
-      "value": "4.50% APY (12-month)",
+      "value": "4.60% APY (12-month)",
       "conditions": "Fixed rate; $500 minimum to open and to earn stated APY. APY may change before the CD is opened and funded. Maximum balance limits apply."
     },
     "rateTable": [
@@ -22,31 +22,31 @@
       },
       {
         "label": "12-month",
-        "value": "4.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "18-month",
-        "value": "4.60% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "2-year",
-        "value": "4.60% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "3-year",
-        "value": "4.60% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "4-year",
-        "value": "4.60% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "5-year",
-        "value": "4.60% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "6-year",
-        "value": "4.60% APY"
+        "value": "4.70% APY"
       }
     ],
     "introApr": null,
@@ -83,17 +83,17 @@
       "Nine terms from 6 months to 6 years",
       "10-Day CD Rate Guarantee",
       "$500 minimum deposit",
-      "18-month through 6-year terms all pay 4.60% APY"
+      "18-month through 6-year terms all pay 4.70% APY"
     ],
     "officialUrl": "https://www.marcus.com/us/en/savings/high-yield-cds",
     "sourceUrls": [
       "https://www.marcus.com/us/en/savings/high-yield-cds",
       "https://www.marcus.com/us/en/savings/cd-info-guide"
     ],
-    "asOf": "November 19, 2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for a wide range of terms",
-      "why": "Nine terms from 6 months to 6 years, with 4.50% APY at 12 months and 4.60% APY from 18 months up. A 10-day guarantee gives the higher rate if the term's rate rises after opening.",
+      "why": "Nine terms from 6 months to 6 years, with 4.60% APY at 12 months and 4.70% APY from 18 months up. A 10-day guarantee gives the higher rate if the term's rate rises after opening.",
       "goodFor": "Savers with at least $500 who want a fixed rate and may add funds during the first 30 days.",
       "watchOut": "Early withdrawal costs 90, 180 or 270 days of interest on the original principal, depending on term. The CD renews automatically if you do nothing within the 10-day grace period."
     },
@@ -166,7 +166,7 @@
       "https://www.marcus.com/us/en/savings/no-penalty-cds",
       "https://www.marcus.com/us/en/savings/cd-info-guide"
     ],
-    "asOf": "November 19, 2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for penalty-free access with term choice",
       "why": "Three no-penalty terms (7, 11 and 13 months) at 3.75% to 4.00% APY. The full balance and interest can be withdrawn without penalty starting 7 days after funding.",
@@ -258,7 +258,7 @@
       "https://www.ally.com/bank/high-yield-cd/",
       "https://www.ally.com/bank/cd-rates/"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for low early-withdrawal penalties",
       "why": "No minimum deposit and 4.50% APY on the 12-month, 18-month and 5-year terms. The early withdrawal penalty is 60 days of interest on terms of 3 to 24 months and 150 days on terms of 49 months or longer.",
@@ -325,7 +325,7 @@
       "https://www.ally.com/bank/no-penalty-cd/",
       "https://www.ally.com/bank/cd-rates/"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best no-penalty CD with no minimum",
       "why": "An 11-month CD with no minimum deposit that lets you withdraw the full balance and interest without penalty any time after the first 6 days following funding.",
@@ -423,7 +423,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/bank/cds/online-cds/"
     ],
-    "asOf": "11/29/2026 (APYs 'effective as of 29/11/2026' on page)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for no-minimum CDs from 1 to 5 years",
       "why": "Terms of 12 months and longer pay 4.45% to 4.70% APY with no minimum deposit and no monthly fee. Nine terms run from 6 to 60 months, and interest can be paid out monthly, annually or at maturity.",
@@ -442,7 +442,7 @@
     "category": "online",
     "rate": {
       "kind": "APY",
-      "value": "4.40% APY (12-month)",
+      "value": "4.60% APY (12-month)",
       "conditions": "Fixed rate; no minimum deposit. Offers apply to personal non-IRA accounts only. APYs subject to change at any time without notice."
     },
     "rateTable": [
@@ -452,11 +452,11 @@
       },
       {
         "label": "6-month",
-        "value": "4.20% APY"
+        "value": "4.50% APY"
       },
       {
         "label": "9-month",
-        "value": "4.30% APY"
+        "value": "4.50% APY"
       },
       {
         "label": "11-month No-Penalty CD",
@@ -464,51 +464,51 @@
       },
       {
         "label": "12-month",
-        "value": "4.40% APY"
-      },
-      {
-        "label": "13-month",
-        "value": "4.40% APY"
-      },
-      {
-        "label": "14-month",
-        "value": "4.40% APY"
-      },
-      {
-        "label": "15-month",
         "value": "4.60% APY"
       },
       {
+        "label": "13-month",
+        "value": "4.80% APY"
+      },
+      {
+        "label": "14-month",
+        "value": "5.00% APY"
+      },
+      {
+        "label": "15-month",
+        "value": "4.85% APY"
+      },
+      {
         "label": "16-month",
-        "value": "4.40% APY"
+        "value": "4.80% APY"
       },
       {
         "label": "18-month",
-        "value": "4.50% APY"
+        "value": "4.85% APY"
       },
       {
         "label": "19-month",
-        "value": "4.50% APY"
+        "value": "4.85% APY"
       },
       {
         "label": "24-month",
-        "value": "4.70% APY"
+        "value": "4.90% APY"
       },
       {
         "label": "24-month Bump-Up CD",
-        "value": "3.30% APY"
+        "value": "4.35% APY"
       },
       {
         "label": "36-month",
-        "value": "4.75% APY"
+        "value": "4.90% APY"
       },
       {
         "label": "48-month",
-        "value": "4.75% APY"
+        "value": "4.90% APY"
       },
       {
         "label": "60-month",
-        "value": "4.80% APY"
+        "value": "5.00% APY"
       }
     ],
     "introApr": null,
@@ -542,7 +542,7 @@
     "highlights": [
       "No minimum deposit",
       "Sixteen published terms from 3 to 60 months",
-      "4.80% APY on the 60-month term",
+      "5.00% APY on the 60-month term",
       "Interest can be withdrawn without penalty"
     ],
     "officialUrl": "https://www.synchrony.com/banking/products/cd",
@@ -550,12 +550,12 @@
       "https://www.synchrony.com/banking/products/cd",
       "https://www.synchrony.com/banking/products/ratesandterms"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for many term choices, no minimum",
-      "why": "No minimum deposit and standard terms from 3 to 60 months, with 4.40% APY at 12 months, 4.60% at 15 months and 4.80% at 60 months. Interest paid during the term can be withdrawn without penalty.",
+      "why": "No minimum deposit and standard terms from 3 to 60 months, with 4.60% APY at 12 months, 4.85% at 15 months and 5.00% at 60 months. Interest paid during the term can be withdrawn without penalty.",
       "goodFor": "Savers who want to match an unusual term length, including 13-, 14-, 15-, 16- and 19-month options.",
-      "watchOut": "The 3-month CD and the 11-month No-Penalty CD pay 0.25% APY, and the 24-month Bump-Up CD pays 3.30%. Early withdrawal of principal costs 90, 180 or 365 days of simple interest."
+      "watchOut": "The 3-month CD and the 11-month No-Penalty CD pay 0.25% APY, and the 24-month Bump-Up CD pays 4.35%. Early withdrawal of principal costs 90, 180 or 365 days of simple interest."
     },
     "confidence": "high",
     "gaps": "A rate-guarantee window at opening is not mentioned on the pages read. Automatic renewal is implied ('if your CD rolls over') but the full renewal rules in the Account Agreement PDF were not read. No-Penalty CD is listed inside this object's rateTable rather than as a separate object because it has no separate product page and pays 0.25% APY."
@@ -569,7 +569,7 @@
     "category": "online",
     "rate": {
       "kind": "APY",
-      "value": "4.50% APY (12-month)",
+      "value": "4.75% APY (12-month)",
       "conditions": "Fixed rate. No minimum opening balance or deposit. Rates may change at any time without prior notice before the account is opened."
     },
     "rateTable": [
@@ -583,15 +583,15 @@
       },
       {
         "label": "12-month",
-        "value": "4.50% APY"
+        "value": "4.75% APY"
       },
       {
         "label": "18-month",
-        "value": "4.50% APY"
+        "value": "4.75% APY"
       },
       {
         "label": "24-month",
-        "value": "4.75% APY"
+        "value": "5.00% APY"
       },
       {
         "label": "36-month",
@@ -636,7 +636,7 @@
     ],
     "highlights": [
       "No minimum deposit",
-      "4.75% APY on 24-month and 60-month terms",
+      "5.00% APY on the 24-month term",
       "90-day interest penalty on terms up to 24 months",
       "14-day grace period at maturity"
     ],
@@ -645,10 +645,10 @@
       "https://banking.us.barclays/online-cds.html",
       "https://banking.us.barclays/"
     ],
-    "asOf": "10/07/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for a 24-month CD with small penalty",
-      "why": "The 24-month term pays 4.75% APY with no minimum deposit, and the early withdrawal penalty on terms of 24 months or less is 90 days of simple interest. The grace period at maturity is 14 days.",
+      "why": "The 24-month term pays 5.00% APY with no minimum deposit, and the early withdrawal penalty on terms of 24 months or less is 90 days of simple interest. The grace period at maturity is 14 days.",
       "goodFor": "Savers with any balance looking at one- to two-year terms.",
       "watchOut": "The account must be funded within 14 days of opening. Terms over 24 months carry a 180-day interest penalty, which can be taken from principal if it exceeds interest earned."
     },
@@ -785,7 +785,7 @@
       "https://www.cit.com/cit-bank/resources/faqs",
       "https://www.cit.com/cit-bank/resources/products-and-rates"
     ],
-    "asOf": "July 1, 2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for short terms only",
       "why": "The 6-month and 1-year terms pay 3.75% and 4.00% APY with daily compounding and no opening or maintenance fees. A 10-day grace period applies at maturity.",
@@ -850,7 +850,7 @@
       "https://www.cit.com/cit-bank/bank/cds/no-penalty-cd",
       "https://www.cit.com/cit-bank/resources/faqs"
     ],
-    "asOf": "July 1, 2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for a higher-rate no-penalty CD",
       "why": "An 11-month CD at 3.90% APY that allows withdrawal of the total balance and interest without penalty beginning 7 days after funding. No opening or maintenance fees.",
@@ -869,37 +869,37 @@
     "category": "online",
     "rate": {
       "kind": "APY",
-      "value": "3.75% APY (12-month)",
-      "conditions": "Fixed rate: the higher of the rate at application submission or the rate offered when the CD is funded. No minimum balance. Highest advertised APY is 4.50% on the 10-, 22- and 60-month terms."
+      "value": "3.85% APY (12-month)",
+      "conditions": "Fixed rate: the higher of the rate at application submission or the rate offered when the CD is funded. No minimum balance. Highest advertised APY is 4.60% on the 10- and 22-month terms."
     },
     "rateTable": [
       {
         "label": "10-month",
-        "value": "4.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "11-month",
-        "value": "3.75% APY"
+        "value": "3.85% APY"
       },
       {
         "label": "12-month",
-        "value": "3.75% APY"
+        "value": "3.85% APY"
       },
       {
         "label": "14-month",
-        "value": "3.75% APY"
+        "value": "3.85% APY"
       },
       {
         "label": "18-month",
-        "value": "3.75% APY"
+        "value": "3.85% APY"
       },
       {
         "label": "22-month",
-        "value": "4.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "24-month",
-        "value": "3.75% APY"
+        "value": "3.85% APY"
       },
       {
         "label": "36-month",
@@ -945,7 +945,7 @@
     ],
     "highlights": [
       "No minimum balance and no monthly fees",
-      "4.50% APY on 10-, 22- and 60-month terms",
+      "4.60% APY on 10- and 22-month terms",
       "Higher of application-date or funding-date rate",
       "24/7 customer support"
     ],
@@ -953,12 +953,12 @@
     "sourceUrls": [
       "https://www.americanexpress.com/en-us/banking/online-savings/cd-account/"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for a rate lock before funding",
-      "why": "No minimum balance, and the fixed rate is the higher of the rate at application or at funding. The 10-, 22- and 60-month terms pay 4.50% APY; the other seven terms pay 3.75%.",
+      "why": "No minimum balance, and the fixed rate is the higher of the rate at application or at funding. The 10- and 22-month terms pay 4.60% APY and the 60-month term pays 4.50%; the 11-, 12-, 14-, 18- and 24-month terms pay 3.85% and the 36- and 48-month terms pay 3.75%.",
       "goodFor": "Savers who want a no-minimum CD and may take time to fund, since funding can occur within 60 days.",
-      "watchOut": "Penalties are steep: 270 days' interest on terms of 12 to under 48 months and 540 days on 60 months, and they can reduce principal. The 12-month term pays 3.75% APY."
+      "watchOut": "Penalties are steep: 270 days' interest on terms of 12 to under 48 months and 540 days on 60 months, and they can reduce principal. The 12-month term pays 3.85% APY."
     },
     "confidence": "high",
     "gaps": "Penalty schedule and renewal rules were read from the product page via automated fetch; the Consumer Deposit Account Agreement and Savings Schedules were not opened separately. Product page URL redirects from /cd/ to /cd-account/."
@@ -1021,37 +1021,37 @@
     "category": "credit-union",
     "rate": {
       "kind": "APY",
-      "value": "4.05% APY (12-month)",
-      "conditions": "$1,000 minimum tier. $20,000 minimum tier: 4.05% APY; $100,000 minimum tier: 4.10% APY. Dividends compounded daily, credited monthly. Offering rates may change."
+      "value": "4.15% APY (12-month)",
+      "conditions": "$1,000 minimum tier. $20,000 minimum tier: 4.15% APY; $100,000 minimum tier: 4.20% APY. Dividends compounded daily, credited monthly. Offering rates may change."
     },
     "rateTable": [
       {
         "label": "3-month ($1K / $20K / $100K minimum)",
-        "value": "1.50% / 1.50% / 1.55% APY"
+        "value": "1.60% / 1.60% / 1.65% APY"
       },
       {
         "label": "12-month ($1K / $20K / $100K minimum)",
-        "value": "4.05% / 4.05% / 4.10% APY"
+        "value": "4.15% / 4.15% / 4.20% APY"
       },
       {
         "label": "18-month ($1K / $20K / $100K minimum)",
-        "value": "3.55% / 3.55% / 3.60% APY"
-      },
-      {
-        "label": "24-month ($1K / $20K / $100K minimum)",
-        "value": "3.66% / 3.66% / 3.70% APY"
-      },
-      {
-        "label": "3-year ($1K / $20K / $100K minimum)",
         "value": "3.75% / 3.75% / 3.80% APY"
       },
       {
-        "label": "5-year ($1K / $20K / $100K minimum)",
+        "label": "24-month ($1K / $20K / $100K minimum)",
         "value": "3.85% / 3.85% / 3.90% APY"
       },
       {
+        "label": "3-year ($1K / $20K / $100K minimum)",
+        "value": "3.95% / 3.95% / 4.00% APY"
+      },
+      {
+        "label": "5-year ($1K / $20K / $100K minimum)",
+        "value": "4.15% / 4.15% / 4.20% APY"
+      },
+      {
         "label": "7-year ($1K / $20K / $100K minimum)",
-        "value": "3.85% / 3.85% / 3.90% APY"
+        "value": "4.15% / 4.15% / 4.20% APY"
       }
     ],
     "introApr": null,
@@ -1084,24 +1084,24 @@
     ],
     "highlights": [
       "Terms from 3 months to 7 years",
-      "4.05% APY on the 12-month term at $1,000",
+      "4.15% APY on the 12-month term at $1,000",
       "21-day grace period after maturity",
       "No maximum purchase amount"
     ],
     "officialUrl": "https://www.navyfederal.org/checking-savings/savings/certificates/certificate-accounts.html",
     "sourceUrls": [
       "https://www.navyfederal.org/checking-savings/savings/certificates/certificate-accounts.html",
-      "https://www.navyfederal.org/checking-savings/savings/savings-resources/certificate-rates.html",
       "https://www.navyfederal.org/checking-savings/savings/faqs.html",
       "https://www.navyfederal.org/makingcents/savings-budgeting/certificate-maturing-know-your-options.html",
-      "https://www.navyfederal.org/membership/eligibility.html"
+      "https://www.navyfederal.org/membership/eligibility.html",
+      "https://www.navyfederal.org/checking-savings/savings/certificates.html"
     ],
-    "asOf": "Nov 19, 2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for military families wanting long terms",
-      "why": "Terms run from 3 months to 7 years, with 4.05% APY on the 12-month term at a $1,000 minimum. The grace period after maturity is 21 days.",
+      "why": "Terms run from 3 months to 7 years, with 4.15% APY on the 12-month term at a $1,000 minimum. The grace period after maturity is 21 days.",
       "goodFor": "Servicemembers, veterans, DoD civilians and their families who want a federally insured certificate.",
-      "watchOut": "Membership is required. The 3-month term pays 1.50% APY. Early withdrawal forfeits up to 90, 180 or 365 days of dividends by term, and dropping below the minimum closes the certificate."
+      "watchOut": "Membership is required. The 3-month term pays 1.60% APY. Early withdrawal forfeits up to 90, 180 or 365 days of dividends by term, and dropping below the minimum closes the certificate."
     },
     "confidence": "high",
     "gaps": "Only the seven terms shown in the official rate tables are listed; the page says terms range '3 Months to 7 Years' but publishes no other terms. Dividend rates (as opposed to APY) not shown for Standard Certificates. EasyStart and Special EasyStart certificates are separate products and not included."
@@ -1115,8 +1115,8 @@
     "category": "credit-union",
     "rate": {
       "kind": "APY",
-      "value": "4.30% APY (12-month)",
-      "conditions": "Regular certificate, $1,000 to $74,999.99. Jumbo ($75,000+): 4.35% APY. Not locked into a rate until the certificate is opened or renewed; rates may change daily."
+      "value": "4.45% APY (12-month)",
+      "conditions": "Regular certificate, $1,000 to $74,999.99. Jumbo ($75,000+): 4.50% APY. Not locked into a rate until the certificate is opened or renewed; rates may change daily."
     },
     "rateTable": [
       {
@@ -1129,59 +1129,59 @@
       },
       {
         "label": "6-month",
-        "value": "3.60% APY"
+        "value": "4.20% APY"
       },
       {
         "label": "6-month jumbo ($75,000+)",
-        "value": "3.60% APY"
+        "value": "4.20% APY"
       },
       {
         "label": "12-month",
-        "value": "4.30% APY"
+        "value": "4.45% APY"
       },
       {
         "label": "12-month jumbo ($75,000+)",
-        "value": "4.35% APY"
+        "value": "4.50% APY"
       },
       {
         "label": "18-month",
-        "value": "3.60% APY"
+        "value": "4.55% APY"
       },
       {
         "label": "18-month jumbo ($75,000+)",
-        "value": "3.65% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "24-month",
-        "value": "3.60% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "24-month jumbo ($75,000+)",
-        "value": "3.70% APY"
+        "value": "4.65% APY"
       },
       {
         "label": "36-month",
-        "value": "3.60% APY"
+        "value": "4.65% APY"
       },
       {
         "label": "36-month jumbo ($75,000+)",
-        "value": "3.70% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "48-month",
-        "value": "3.65% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "48-month jumbo ($75,000+)",
-        "value": "3.70% APY"
+        "value": "4.75% APY"
       },
       {
         "label": "60-month",
-        "value": "3.65% APY"
+        "value": "4.75% APY"
       },
       {
         "label": "60-month jumbo ($75,000+)",
-        "value": "3.70% APY"
+        "value": "4.80% APY"
       }
     ],
     "introApr": null,
@@ -1215,7 +1215,7 @@
       "A Jumbo Certificate that falls below $75,000 converts to a Regular Certificate, which may pay a lower rate"
     ],
     "highlights": [
-      "4.30% APY on the 12-month term",
+      "4.45% APY on the 12-month term",
       "Terms from 3 to 60 months",
       "Penalty capped at 90 to 180 days of dividends",
       "Jumbo tier at $75,000"
@@ -1225,12 +1225,12 @@
       "https://www.alliantcreditunion.org/bank/credit-union-certificate",
       "https://www.alliantcreditunion.org/membership"
     ],
-    "asOf": "10/08/2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best credit union CD open to anyone",
-      "why": "Pays 4.30% APY on the 12-month term with a $1,000 minimum, and membership is open through an employer, another member or the Alliant Credit Union Foundation. Early withdrawal penalties are capped at 90 to 180 days of dividends.",
+      "why": "Pays 4.45% APY on the 12-month term with a $1,000 minimum, and membership is open through an employer, another member or the Alliant Credit Union Foundation. Early withdrawal penalties are capped at 90 to 180 days of dividends.",
       "goodFor": "Savers without a military or employer tie who want an NCUA-insured certificate.",
-      "watchOut": "Terms other than 12 months pay 3.10% to 3.70% APY. You cannot add money after opening, and the certificate renews automatically into the same term by default."
+      "watchOut": "Terms other than 12 months pay 3.10% to 4.80% APY. You cannot add money after opening, and the certificate renews automatically into the same term by default."
     },
     "confidence": "high",
     "gaps": "Grace period after maturity is not stated on the pages read. APYs are dated to the 10/08/2026 dividend declaration date. Membership fee/details of the Foundation route not read on the current page."

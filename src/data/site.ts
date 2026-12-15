@@ -61,4 +61,4 @@ export const trustSignals = [
 ];
 
 /** ISO date the product pages, directories and institution pages were last reviewed against official terms. */
-export const PRODUCT_PAGES_UPDATED = "2026-11-29";
+export const PRODUCT_PAGES_UPDATED = "2026-12-15";

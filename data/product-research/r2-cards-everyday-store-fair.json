@@ -46,7 +46,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/savor/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for dining, grocery and entertainment spending",
       "why": "It earns unlimited 3% cash back at grocery stores and on dining, entertainment and popular streaming services with a $0 annual fee and no foreign transaction fees.",
@@ -65,7 +65,7 @@
     "category": "cash-back",
     "rate": {
       "kind": "APR",
-      "value": "17.99% - 28.24% variable APR",
+      "value": "18.24% - 28.49% variable APR",
       "conditions": "Applies after the 0% introductory APR for the first 15 billing cycles"
     },
     "rateTable": [],
@@ -78,7 +78,7 @@
     "minimumBalanceForRate": null,
     "earlyWithdrawalPenalty": null,
     "overdraft": null,
-    "foreignTransactionFee": null,
+    "foreignTransactionFee": "3% of each foreign transaction",
     "insurance": null,
     "access": null,
     "creditRequirement": null,
@@ -105,7 +105,7 @@
     "sourceUrls": [
       "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for choosing your own 5% categories",
       "why": "Cardholders pick two categories that earn 5% cash back on the first $2,000 in combined purchases each quarter, plus one 2% everyday category, with a $0 annual fee.",
@@ -124,7 +124,7 @@
     "category": "travel",
     "rate": {
       "kind": "APR",
-      "value": "17.74% - 27.74% variable APR",
+      "value": "17.99% - 27.99% variable APR",
       "conditions": "Applies after the 0% intro APR for the first 15 billing cycles"
     },
     "rateTable": [],
@@ -168,7 +168,7 @@
     "sourceUrls": [
       "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for no-annual-fee travel points",
       "why": "It earns 4X points on travel and 4X at gas stations on the first $1,000 each quarter with a $0 annual fee and no foreign transaction fees.",
@@ -241,7 +241,7 @@
       "https://www.citi.com/credit-cards/citi-strata-credit-card",
       "https://online.citi.com/US/nga/cards/displayterms?app=UNSOL&HKOP=694a2bccaa4fab7c7710d9d9f1f36fbac5552a971559393761b722e87102c50f"
     ],
-    "asOf": "2026-11-29 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for no-annual-fee everyday points",
       "why": "It has no annual fee and earns 3x points at supermarkets, gas and EV charging stations, select transit and one category you choose, plus a 0% introductory APR for 15 months.",
@@ -324,9 +324,9 @@
     "officialUrl": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
     "sourceUrls": [
       "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
-      "https://www.synchronybankterms.com/gecrbterms/html/PayPalCashbackApplyTerms_combo.htm"
+      "https://www.synchronybankterms.com/syfterms/html/PayPalCashbackApplyTerms_combo.htm"
     ],
-    "asOf": "October 1, 2026 (rates and fees table); page checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for frequent PayPal checkout users",
       "why": "It earns unlimited 3% cash back when you check out with PayPal and 1.5% on all other purchases, with no annual fee and no rotating categories.",
@@ -400,7 +400,7 @@
       "https://www.bilt.com/card/blue",
       "https://legal.cardless.com/schumer/bilt/rates_and_fees.pdf"
     ],
-    "asOf": "11/01/2026 (rates and fees disclosure); page checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for earning points on housing payments",
       "why": "It has a $0 annual fee and earns up to 1.25X points on rent and mortgage payments with no transaction fee through Bilt, plus no foreign transaction fees.",
@@ -449,7 +449,7 @@
     "insurance": null,
     "access": null,
     "creditRequirement": null,
-    "rewards": "Unlimited 5% back at Amazon.com, Audible.com, Whole Foods Market and on Chase Travel purchases with an eligible Prime membership; unlimited 2% back at gas stations, restaurants and on local transit and commuting (including rideshare); unlimited 1% back on all other purchases. Eligible Prime cardmembers earn 10% back or more on a rotating selection of Amazon.com items (limited-time offers).",
+    "rewards": "Unlimited 5% back at Amazon.com, Prime Video, Whole Foods Market and on Chase Travel purchases with an eligible Prime membership; unlimited 2% back at gas stations, restaurants and on local transit and commuting (including rideshare); unlimited 1% back on all other purchases. Eligible Prime cardmembers earn 10% back or more on a rotating selection of items and categories on Amazon.com (limited-time offers).",
     "welcomeBonus": "Prime members get a $200 Amazon Gift Card instantly loaded into the Amazon account's Gift Card Balance on approval (limited-time offer; page also displays $150)",
     "perks": [],
     "graduation": null,
@@ -461,7 +461,7 @@
       "Return payment: up to $39"
     ],
     "restrictions": [
-      "Without an eligible Prime membership the Amazon.com, Audible.com and Whole Foods Market rate is 3% back",
+      "Without an eligible Prime membership the Amazon.com, Prime Video and Whole Foods Market rate is 3% back",
       "Gift card offer only for new cardmembers who do not currently have an Amazon Visa or Prime Visa"
     ],
     "highlights": [
@@ -475,7 +475,7 @@
       "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC59341.html"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for Amazon Prime members",
       "why": "It earns unlimited 5% back at Amazon.com, Audible.com, Whole Foods Market and Chase Travel with an eligible Prime membership, and charges no annual fee or foreign transaction fees.",
@@ -556,7 +556,7 @@
       "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card",
       "https://online.citi.com/US/nga/cards/displayterms?app=UNSOL&HKOP=ff482def0edca8c2a95edc6cbf1c3246f07e5c1ab1868aa4e1c07c3775d5f45d"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for Costco members who buy gas",
       "why": "It earns 5% on gas at Costco and 4% on other eligible gas and EV charging on the first $7,000 per year, 3% on restaurants and eligible travel, and has no foreign transaction fee.",
@@ -617,7 +617,7 @@
     "sourceUrls": [
       "https://www.apple.com/apple-card/"
     ],
-    "asOf": "October 1, 2026 (APR date shown); page checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for iPhone users who pay with Apple Pay",
       "why": "It has no annual, foreign transaction or late fees and pays 3% Daily Cash at Apple and select merchants and 2% on other Apple Pay purchases.",
@@ -688,7 +688,7 @@
       "https://www.target.com/c/redcard-target-credit-card-rates-fees/-/N-4tgiz?stof=true",
       "https://digitalcontent.target.com/vault/1769580000/CLOUD_d7063cdc-709f-4802-a0ed-65ebf66fc34d.pdf"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for regular Target shoppers",
       "why": "It takes 5% off Target purchases at checkout in store and online and has no annual fee.",
@@ -742,7 +742,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/quicksilverone/"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for flat cash back with fair credit",
       "why": "It earns unlimited 1.5% cash back on every purchase and is labeled by the issuer for fair credit, with automatic credit line reviews in as little as 6 months.",

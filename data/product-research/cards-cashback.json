@@ -41,9 +41,9 @@
     "officialUrl": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
     "sourceUrls": [
       "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
-      "https://online.citi.com/US/nga/cards/displayterms?app=UNSOL"
+      "https://online.citi.com/US/nga/cards/displayterms?app=UNSOL&HKOP=15285310c43842f6cd97b169bc6a9231b9cd0cc28cf0ff30cff381a63ea15f7d"
     ],
-    "asOf": "2026-11-19 (checked; terms page shows rates based on 7.0% Prime Rate, no effective date shown)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "medium",
     "gaps": "All APRs/fees come from Citi's rendered Pricing & Information terms page (high confidence). The welcome bonus amount did not render as visible text on the card page (placeholders were blank); the $200 / 20,000 points / $500 / 3 months figures were read from the pricing-offer data Citi's own card page loaded (offer 14226003RNDM2), and the terms page confirms only the 48-month bonus restriction. Verify the bonus before publishing. Welcome bonus removed: amount not visibly displayed on Citi page at check time."
   },
@@ -87,7 +87,7 @@
       "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65873.html"
     ],
-    "asOf": "2026-09-22 (pricing accurate-as-of date on Chase terms); card page checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": null
   },
@@ -132,7 +132,7 @@
       "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC60938.html"
     ],
-    "asOf": "2026-11-03 (pricing accurate-as-of date on Chase terms); card page checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Rotating categories change quarterly; Q4 2026 categories listed. The no-foreign-transaction-fee feature is marked 'NEW' on the Chase page."
   },
@@ -144,8 +144,8 @@
     "category": "cash-back",
     "rate": {
       "kind": "APR",
-      "value": "18.74%, 24.74% or 28.74% variable",
-      "conditions": "After intro period, one of three tiers based on creditworthiness; varies with the U.S. Prime Rate. Cash advance APR 29.74% variable."
+      "value": "18.99%, 24.99% or 28.99% variable",
+      "conditions": "After intro period, one of three tiers based on creditworthiness; varies with the U.S. Prime Rate (7.25% as of 12/15/2026). Cash advance APR 29.99% variable."
     },
     "introApr": "0% intro APR for 12 months from account opening on purchases and qualifying balance transfers; balance transfer requests must be made within 120 days of account opening to qualify",
     "balanceTransferFee": "Introductory fee of either $5 or 3% of each balance transfer (whichever is greater) for 120 days from account opening; after that, up to 5% for each balance transfer, with a minimum of $5.",
@@ -177,7 +177,7 @@
       "https://creditcards.wellsfargo.com/active-cash-credit-card/",
       "https://www.wellsfargo.com/credit-cards/documents/active-cash-terms/"
     ],
-    "asOf": "September 2026 (terms page states rates/fees correct as of September 2026); checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Returned payment fee not listed in the disclosure table viewed."
   },
@@ -219,7 +219,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/quicksilver/"
     ],
-    "asOf": "2026-11-19 (checked; no date shown on page or rate & fee table)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Rate & fee table read from the in-page 'Important disclosures' modal (screenshot), not a standalone URL. No returned payment fee listed. Capital One also sells 'Quicksilver for Good Credit' and QuicksilverOne versions with different terms; this entry is the Excellent-credit Quicksilver."
   },
@@ -265,7 +265,7 @@
       "https://www.discover.com/credit-cards/cash-back/it-card/",
       "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"
     ],
-    "asOf": "2026-11-19 (checked; no date on terms)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Still offered after the Capital One acquisition, now presented as 'Discover by Capital One' (page footer © 2026 Capital One). Rate & fee table read from the in-page modal, not a standalone URL. Foreign transaction fee is not explicitly stated; it is inferred as none because the fee table lists no such fee."
   },
@@ -277,17 +277,17 @@
     "category": "cash-back",
     "rate": {
       "kind": "APR",
-      "value": "19.74%–28.74% variable",
+      "value": "19.99%–28.99% variable",
       "conditions": "After intro period, based on creditworthiness and other factors; varies with Prime Rate. Cash advance APR 28.99% variable. Penalty APR 29.99%, applies at least 6 months."
     },
-    "introApr": "0% intro APR for 12 months from account opening on purchases and on balance transfers requested within 60 days of account opening",
+    "introApr": "0% intro APR for up to 18 months from the date of account opening on purchases and balance transfers; you find out the length after applying, it may be as short as 6 months, and you may not be eligible for an offer",
     "balanceTransferFee": "Either $5 or 3% of the amount of each transfer, whichever is greater",
     "annualFee": "$0 intro annual fee for the first year, then $95",
     "monthlyFee": null,
     "minimumDeposit": null,
     "foreignTransactionFee": "2.7% of each transaction after conversion to US dollars",
     "rewards": "6% cash back at U.S. supermarkets on the first $6,000 of eligible purchases per calendar year (then 1%); 6% on select U.S. streaming subscriptions; 3% on transit (taxis/rideshare, parking, tolls, trains, buses, etc.); 3% at U.S. gas stations; 1% on other eligible purchases. Cash back is received as Reward Dollars.",
-    "welcomeBonus": "As high as $300 cash back after you spend $3,000 in eligible purchases within the first 6 months of Card Membership; the exact amount is shown after approval and offers vary",
+    "welcomeBonus": "$300 cash back after you spend $3,000 in purchases on your new Card within the first 6 months of Card Membership",
     "creditRequirement": null,
     "eligibility": "You may not be eligible for the welcome offer, intro APR and intro plan fee offer if you have or have had this Card, the Morgan Stanley Blue Cash Preferred Card, or previous versions; eligibility may also depend on balance transfer history, Amex history, and number of cards opened/closed. Amex notifies you before processing if ineligible. 0% intro APRs not available to applicants who have or have had this Card.",
     "otherFees": [
@@ -309,9 +309,9 @@
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
     "sourceUrls": [
       "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
-      "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/blue-cash-preferred-credit-card/25330-10-0"
+      "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/blue-cash-preferred-credit-card/25200-10-0#FeeTable"
     ],
-    "asOf": "2026-11-29 (terms state variable APRs accurate as of 11/29/26)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Intro APR length is variable (6–18 months), decided at application."
   },
@@ -323,17 +323,17 @@
     "category": "cash-back",
     "rate": {
       "kind": "APR",
-      "value": "19.74%–28.74% variable",
+      "value": "19.99%–28.99% variable",
       "conditions": "After intro period, based on creditworthiness and other factors; varies with Prime Rate. Cash advance APR 28.99% variable. Penalty APR 29.99%."
     },
-    "introApr": "0% intro APR for 15 months from account opening on purchases and on balance transfers requested within 60 days of account opening",
+    "introApr": "0% intro APR for up to 18 months from the date of account opening on purchases and balance transfers; you find out the length after applying, it may be as short as 6 months, and you may not be eligible for an offer",
     "balanceTransferFee": "Either $5 or 3% of the amount of each transfer, whichever is greater",
     "annualFee": "$0",
     "monthlyFee": null,
     "minimumDeposit": null,
     "foreignTransactionFee": "2.7% of each transaction after conversion to US dollars",
     "rewards": "3% cash back at U.S. supermarkets on up to $6,000 per year (then 1%); 3% on U.S. online retail purchases on up to $6,000 per year (then 1%); 3% at U.S. gas stations on up to $6,000 per year (then 1%); 1% on other eligible purchases. Cash back is received as Reward Dollars.",
-    "welcomeBonus": "As high as $200 cash back after you spend $2,000 in eligible purchases within the first 6 months of Card Membership; the exact amount is shown after approval and offers vary",
+    "welcomeBonus": "$200 cash back after you spend $2,000 in purchases on your new Card in the first 6 months of Card Membership",
     "creditRequirement": null,
     "eligibility": "You may not be eligible for the welcome offer, intro APR and intro plan fee offer if you have or have had this Card, the Cash Magnet Card, the Blue Cash Preferred Card, the Morgan Stanley Blue Cash Preferred Card, or previous versions; eligibility may also depend on balance transfer history, Amex history, and number of cards opened/closed.",
     "otherFees": [
@@ -353,9 +353,9 @@
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
     "sourceUrls": [
       "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
-      "https://www.americanexpress.com/us/credit-cards/card-application/apply/prospect/terms/blue-cash-everyday-credit-card/25330-10-0"
+      "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/blue-cash-everyday-credit-card/25200-10-0#FeeTable"
     ],
-    "asOf": "2026-11-29 (terms state variable APRs accurate as of 11/29/26)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Intro APR length is variable (6–18 months), decided at application."
   },
@@ -383,7 +383,7 @@
     "otherFees": [
       "Late payment: $30 first occurrence, $41 for subsequent occurrences within 6 billing cycles (up to $41); no late fee if balance is $100 or less",
       "Cash advance: 5% of each transaction",
-      "Custom Pay Plan fee: up to 1.72% monthly"
+      "Custom Pay Plan fee: 1.72% monthly"
     ],
     "restrictions": [
       "Bonus-rate purchases capped at $2,500 combined per quarter",
@@ -400,7 +400,7 @@
       "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
       "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079537&productoffercode=8H&locale=en_US"
     ],
-    "asOf": "2026-11-19 (checked; terms cite Prime index as of 10/31/2026)",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Terms page didn't show a returned payment fee. Preferred Rewards (BofA Rewards) boosts aren't quantified here."
   }

@@ -42,7 +42,7 @@
       "https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf",
       "https://www.chase.com/personal/offers/chase-total-checking-account-offer"
     ],
-    "asOf": "Additional Banking Services and Fees effective 11/15/2026; pages checked 2026-11-29",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Minimum opening deposit not stated on the product page, offer page, or fee schedule opened. Bonus expiration date not shown. Branch count not captured."
   },
@@ -85,7 +85,7 @@
     "sourceUrls": [
       "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
     ],
-    "asOf": "Personal Schedule of Fees effective November 13, 2026; checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Bank of America product pages did not render via fetch (ZIP prompt / 404), so eligibility, current sign-up bonus and ATM/branch counts were not verified; all figures are from the official Personal Schedule of Fees PDF."
   },
@@ -129,7 +129,7 @@
     "sourceUrls": [
       "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
     ],
-    "asOf": "Personal Schedule of Fees effective November 13, 2026; checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Product page not readable via fetch; ATM/branch counts and any promotions not verified."
   },
@@ -174,7 +174,7 @@
       "https://www.wellsfargo.com/help/checking-savings/open-close-account-faqs/",
       "https://accountoffers.wellsfargo.com/checkingoffer/"
     ],
-    "asOf": "Account fees summary CNS2016ED effective 7/28/2026; checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Opening deposit is from Wells Fargo's general FAQ ($25 for checking/savings) and the offer page, not the product page. Full Consumer Account Fee and Information Schedule PDF not opened (consumer-disclosures host unreachable)."
   },
@@ -219,7 +219,7 @@
       "https://www.wellsfargo.com/checking/clear-access-banking/account-fees-summary/",
       "https://www.wellsfargo.com/help/checking-savings/open-close-account-faqs/"
     ],
-    "asOf": "Account fees summary CNS2020CL effective 7/28/2026; checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Opening deposit is from Wells Fargo's general FAQ ($25 for any checking/savings), not a product-specific page."
   },
@@ -262,7 +262,7 @@
       "https://www.citi.com/banking/checking-account",
       "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
     ],
-    "asOf": "Consumer Deposit Account Agreement effective November 20, 2025 with amendments through November 10, 2026; checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "No sign-up bonus listed on the page opened."
   },
@@ -307,7 +307,7 @@
       "https://www.citi.com/banking/checking-account",
       "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
     ],
-    "asOf": "Consumer Deposit Account Agreement effective November 20, 2025 with amendments (Access Checking waiver terms effective July 18, 2026); checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": null
   },
@@ -336,7 +336,7 @@
     "access": "U.S. Bank branches and 4,000+ no-fee U.S. Bank ATMs; MoneyPass participation (U.S. Bank transaction fee may still apply); Smart Rewards Silver+ tiers get non-U.S. Bank ATM fee waivers and surcharge reimbursements.",
     "eligibility": "Individual or joint; teen (13-17) and young adult (18-24) versions offered. Government ID required in branch.",
     "creditRequirement": null,
-    "rewards": "Product page advertises 'Earn up to $450' new-checking bonus valid through Dec. 30, 2026; required activities are listed only on the offer details page (not verified).",
+    "rewards": "Up to $450 new-checking bonus: open by June 1, 2027 with $25+ opening deposit within 60 days, then within 90 days of opening receive at least two direct deposits totaling $2,000-$4,999.99 ($250), $5,000-$7,999.99 ($350) or $8,000+ ($450); paid within 30 days. Not available to existing U.S. Bank consumer checking customers or those who had one in the last 12 months; not combinable; may not be available outside the U.S. Bank footprint.",
     "restrictions": [
       "Account closes automatically after four consecutive months with zero balance and no activity",
       "Bonus terms not verified"
@@ -351,7 +351,7 @@
       "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
       "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/disclosures/consumer-pricing-information.pdf"
     ],
-    "asOf": "Consumer Pricing Information effective August 10, 2026; product page rates dated 11/24/2025; checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "medium",
     "gaps": "APY on product page is dated 11/24/2025 (possibly stale); pricing PDF lists interest tiers but no rates. $450 bonus requirements not opened. Age/military waivers come from the product page, not the pricing PDF's waiver list."
   },
@@ -395,7 +395,7 @@
       "https://www.pnc.com/en/personal-banking/banking/checking/virtual-wallet.html",
       "https://www.pnc.com/content/dam/pnc-com/pdf/personal/Checking/fees-vw-A.pdf"
     ],
-    "asOf": "Virtual Wallet Features and Fees RDAOPC12-1026 effective October 25, 2026; checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Eligibility not stated on pages opened. Higher tiers (Virtual Wallet with Performance Select) not researched. Bonus offers not stated for Virtual Wallet."
   },
@@ -440,7 +440,7 @@
       "https://www.capitalone.com/bank/checking-accounts/online-checking-account/disclosures/",
       "https://www.capitalone.com/updates/discover/checking/"
     ],
-    "asOf": "Rates effective 11/19/2026 (rendered product page); disclosure dated 11/17/2026",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Foreign transaction fee on debit card not stated on pages opened (disclosure only describes currency conversion). APY was only visible after JavaScript rendering in a browser."
   },
@@ -484,7 +484,7 @@
     "sourceUrls": [
       "https://www.ally.com/bank/interest-checking-account/"
     ],
-    "asOf": "Rates as of 11/18/2026; checked 2026-11-19",
+    "asOf": "2026-12-15 (checked)",
     "confidence": "high",
     "gaps": "Eligibility (age/residency) not stated on product page; ATM network name not stated."
   },
