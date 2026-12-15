@@ -27,6 +27,15 @@ export function absoluteUrl(path: string): string {
   return `${SITE_URL}${normalized}/${suffix}`;
 }
 
+/**
+ * Per-page Open Graph image, generated at build time from the prerendered page
+ * (scripts/generate-og-images.mjs): /og/<path>.png, and /og/home.png for "/".
+ */
+export function ogImageFor(path: string): string {
+  const normalized = (path.split("?")[0] ?? "").replace(/^\/+|\/+$/g, "");
+  return `${SITE_URL}/og/${normalized || "home"}.png`;
+}
+
 interface PageSeoOptions {
   title: string;
   description: string;
@@ -57,13 +66,15 @@ export function pageSeo({
   path,
   keywords,
   ogType = "website",
-  ogImage = OG_IMAGE,
+  ogImage: ogImageOption,
   noindex = false,
   published,
   modified,
   section,
 }: PageSeoOptions) {
   const url = absoluteUrl(path);
+  // Noindex pages are not prerendered, so they have no generated image.
+  const ogImage = ogImageOption ?? (noindex ? OG_IMAGE : ogImageFor(path));
 
   return {
     meta: [
@@ -80,9 +91,15 @@ export function pageSeo({
       { property: "og:image:height", content: "630" },
       { property: "og:image:alt", content: title },
       { property: "og:locale", content: "en_US" },
-      ...(ogType === "article" && published ? [{ property: "article:published_time", content: published }] : []),
-      ...(ogType === "article" && modified ? [{ property: "article:modified_time", content: modified }] : []),
-      ...(ogType === "article" && section ? [{ property: "article:section", content: section }] : []),
+      ...(ogType === "article" && published
+        ? [{ property: "article:published_time", content: published }]
+        : []),
+      ...(ogType === "article" && modified
+        ? [{ property: "article:modified_time", content: modified }]
+        : []),
+      ...(ogType === "article" && section
+        ? [{ property: "article:section", content: section }]
+        : []),
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },

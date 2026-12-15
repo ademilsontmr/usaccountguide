@@ -1,9 +1,6 @@
-import { OG_IMAGE, SITE_URL } from "@/lib/seo";
+import { ogImageFor } from "@/lib/seo";
 
-/** Static OG image for a page path, or the site default. */
+/** Open Graph image for a page path (see ogImageFor). */
 export function pageOgImage(path: string): string {
-  if (path.startsWith("/calculators/") || path.startsWith("/guides/")) {
-    return `${SITE_URL}/og${path}.png`;
-  }
-  return OG_IMAGE;
+  return ogImageFor(path);
 }

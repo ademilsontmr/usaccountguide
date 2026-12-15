@@ -4,7 +4,11 @@ import { SiteShell } from "@/components/site-shell";
 import { EditorialByline } from "@/components/editorial-byline";
 import { GuideContentBlocks } from "@/components/guide-blocks";
 import { RichParagraph, RichText } from "@/components/rich-text";
-import { ComparisonTable, EditorialDisclosure, resolvePicks } from "@/components/product-comparison";
+import {
+  ComparisonTable,
+  EditorialDisclosure,
+  resolvePicks,
+} from "@/components/product-comparison";
 import { comparisonPath, comparisonsInHub, pageBy } from "@/data/comparisons";
 import { displayName, pagedProductById, productPath } from "@/data/product-pages";
 import type { ComparisonHub, ComparisonPage, FinancialProduct } from "@/data/product-types";
@@ -18,24 +22,44 @@ import {
   fitTitle,
   jsonLdScript,
   organizationRef,
-  OG_IMAGE,
+  ogImageFor,
   pageSeo,
   WEBSITE_ID,
 } from "@/lib/seo";
 
-const HUB_LABEL = { "best-banks": "Best Banks", "best-credit-cards": "Best Credit Cards", "best-loans": "Best Loans" } as const;
+const HUB_LABEL = {
+  "best-banks": "Best Banks",
+  "best-credit-cards": "Best Credit Cards",
+  "best-loans": "Best Loans",
+} as const;
 
 /** Directory of every product in a hub, and the products we surface first on the hub page. */
 const HUB_DIRECTORY = {
   "best-banks": {
     path: "/best-banks/accounts/",
     label: "All bank accounts A–Z",
-    popular: ["ally-online-savings", "capital-one-360-checking", "chase-total-checking", "marcus-online-savings", "sofi-checking-and-savings", "schwab-bank-investor-checking", "marcus-high-yield-cd"],
+    popular: [
+      "ally-online-savings",
+      "capital-one-360-checking",
+      "chase-total-checking",
+      "marcus-online-savings",
+      "sofi-checking-and-savings",
+      "schwab-bank-investor-checking",
+      "marcus-high-yield-cd",
+    ],
   },
   "best-credit-cards": {
     path: "/best-credit-cards/cards/",
     label: "All credit cards A–Z",
-    popular: ["chase-sapphire-preferred", "amex-gold", "capital-one-venture-x", "capital-one-quicksilver", "discover-it-cash-back", "citi-double-cash", "chase-freedom-unlimited"],
+    popular: [
+      "chase-sapphire-preferred",
+      "amex-gold",
+      "capital-one-venture-x",
+      "capital-one-quicksilver",
+      "discover-it-cash-back",
+      "citi-double-cash",
+      "chase-freedom-unlimited",
+    ],
   },
   "best-loans": { path: "/best-loans/lenders/", label: "All lenders A–Z", popular: [] as string[] },
 } as const;
@@ -106,7 +130,7 @@ export function comparisonHead(page: ComparisonPage) {
           headline: page.h1,
           description: page.description,
           url: absoluteUrl(path),
-          image: { "@type": "ImageObject", url: OG_IMAGE, width: 1200, height: 630 },
+          image: { "@type": "ImageObject", url: ogImageFor(path), width: 1200, height: 630 },
           inLanguage: "en-US",
           isPartOf: { "@id": WEBSITE_ID },
           datePublished: page.published,
@@ -164,9 +188,15 @@ export function comparisonHead(page: ComparisonPage) {
 export function ComparisonPageView({ page }: { page: ComparisonPage }) {
   const picks = resolvePicks(page.picks);
   const siblings = comparisonsInHub(page.hub).filter((p) => p.slug !== page.slug);
-  const related = page.related.map((r) => pageBy(r.hub, r.slug)).filter((p): p is ComparisonPage => Boolean(p));
+  const related = page.related
+    .map((r) => pageBy(r.hub, r.slug))
+    .filter((p): p is ComparisonPage => Boolean(p));
   const directory = HUB_DIRECTORY[page.hub];
-  const popular = page.slug ? [] : directory.popular.map((id) => pagedProductById(id)).filter((p): p is FinancialProduct => Boolean(p));
+  const popular = page.slug
+    ? []
+    : directory.popular
+        .map((id) => pagedProductById(id))
+        .filter((p): p is FinancialProduct => Boolean(p));
   const toc = [
     ...(picks.length ? [{ id: "picks", label: "Our picks" }] : []),
     ...page.sections.map((s) => ({ id: s.id, label: s.heading })),
@@ -201,14 +231,23 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
         <EditorialDisclosure />
 
         {page.keyTakeaways.length ? (
-          <section aria-labelledby="key-takeaways" className="mt-8 rounded-2xl border border-primary/30 bg-primary-soft p-5">
-            <h2 id="key-takeaways" className="text-sm font-semibold uppercase tracking-wide text-accent-foreground">
+          <section
+            aria-labelledby="key-takeaways"
+            className="mt-8 rounded-2xl border border-primary/30 bg-primary-soft p-5"
+          >
+            <h2
+              id="key-takeaways"
+              className="text-sm font-semibold uppercase tracking-wide text-accent-foreground"
+            >
               Key takeaways
             </h2>
             <ul className="mt-3 grid gap-2 text-sm text-foreground">
               {page.keyTakeaways.map((k) => (
                 <li key={k} className="flex gap-2">
-                  <span aria-hidden="true" className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" />
+                  <span
+                    aria-hidden="true"
+                    className="mt-2 size-1.5 shrink-0 rounded-full bg-primary"
+                  />
                   <span>
                     <RichText text={k} />
                   </span>
@@ -247,11 +286,16 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
             </ul>
             {popular.length ? (
               <>
-                <h3 className="mt-6 text-sm font-semibold uppercase tracking-wide text-muted-foreground">Popular reviews</h3>
+                <h3 className="mt-6 text-sm font-semibold uppercase tracking-wide text-muted-foreground">
+                  Popular reviews
+                </h3>
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {popular.map((p) => (
                     <li key={p.id}>
-                      <a href={`${productPath(p)}/`} className="inline-block rounded-full border border-border px-3 py-1.5 text-sm hover:bg-accent">
+                      <a
+                        href={`${productPath(p)}/`}
+                        className="inline-block rounded-full border border-border px-3 py-1.5 text-sm hover:bg-accent"
+                      >
                         {displayName(p)}
                       </a>
                     </li>
@@ -260,11 +304,17 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
               </>
             ) : null}
             <p className="mt-4 text-sm">
-              <a href={directory.path} className="font-medium text-accent-foreground hover:underline">
+              <a
+                href={directory.path}
+                className="font-medium text-accent-foreground hover:underline"
+              >
                 {directory.label} →
               </a>
               <span className="px-2 text-muted-foreground">·</span>
-              <a href="/institutions/" className="font-medium text-accent-foreground hover:underline">
+              <a
+                href="/institutions/"
+                className="font-medium text-accent-foreground hover:underline"
+              >
                 Browse by bank or issuer →
               </a>
             </p>
@@ -313,8 +363,9 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
           ) : null}
 
           <p className="text-xs">
-            Product terms were checked on each institution&apos;s official website in {PRODUCTS_CHECKED}. We list facts as
-            published; we do not guarantee approval or that terms are still current.
+            Product terms were checked on each institution&apos;s official website in{" "}
+            {PRODUCTS_CHECKED}. We list facts as published; we do not guarantee approval or that
+            terms are still current.
           </p>
         </div>
 
@@ -332,18 +383,22 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
               More comparisons
             </h2>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-              {[...new Map([...related, ...siblings].map((p) => [comparisonPath(p), p])).values()].slice(0, 14).map((p) => (
-                <li key={comparisonPath(p)}>
-                  <ComparisonLink
-                    hub={p.hub}
-                    slug={p.slug}
-                    className="block h-full rounded-xl border border-border p-4 transition-colors hover:bg-accent"
-                  >
-                    <span className="font-medium">{p.h1}</span>
-                    <span className="mt-1 block text-sm text-muted-foreground line-clamp-2">{p.description}</span>
-                  </ComparisonLink>
-                </li>
-              ))}
+              {[...new Map([...related, ...siblings].map((p) => [comparisonPath(p), p])).values()]
+                .slice(0, 14)
+                .map((p) => (
+                  <li key={comparisonPath(p)}>
+                    <ComparisonLink
+                      hub={p.hub}
+                      slug={p.slug}
+                      className="block h-full rounded-xl border border-border p-4 transition-colors hover:bg-accent"
+                    >
+                      <span className="font-medium">{p.h1}</span>
+                      <span className="mt-1 block text-sm text-muted-foreground line-clamp-2">
+                        {p.description}
+                      </span>
+                    </ComparisonLink>
+                  </li>
+                ))}
             </ul>
           </section>
         ) : null}
