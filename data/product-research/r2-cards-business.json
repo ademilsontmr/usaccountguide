@@ -483,13 +483,13 @@
     "category": "business",
     "rate": {
       "kind": "APR",
-      "value": "25.99% variable (Pay Over Time purchases)",
+      "value": "28.49% variable (Pay Over Time purchases)",
       "conditions": "Card is designed to be paid in full each month; eligible purchases up to your Pay Over Time Limit may be carried with interest at the Pay Over Time Purchase APR, which varies with the Prime Rate. The Pay in Full balance is due each month."
     },
     "rateTable": [
       {
         "label": "APR for Pay Over Time purchases",
-        "value": "25.99% variable"
+        "value": "28.49% variable"
       }
     ],
     "introApr": null,
@@ -543,10 +543,10 @@
       "bestFor": "Best for high spenders wanting 2% back",
       "why": "Earns unlimited 2% cash back on every purchase with no foreign transaction fees, plus a $2,000 cash bonus after $30,000 in spending in the first 3 months and free employee cards.",
       "goodFor": "Established businesses with excellent credit and large monthly expenses they can pay in full.",
-      "watchOut": "The annual fee is $150, credited back only after $150,000 in yearly net purchases. The card is designed to be paid in full; Pay Over Time balances accrue 25.99% variable APR, and late payments incur a 2.99% fee."
+      "watchOut": "The annual fee is $150, credited back only after $150,000 in yearly net purchases. The card is designed to be paid in full; Pay Over Time balances accrue 28.49% variable APR, and late payments incur a 2.99% fee."
     },
     "confidence": "high",
-    "gaps": "Rates and fees read from the issuer's on-page disclosure modal (rendered in an iframe); no 'accurate as of' date visible. Personal guarantee and bureau reporting language not captured."
+    "gaps": "Rates and fees read from the issuer's on-page Rates and Fees modal on 2026-12-15; no 'accurate as of' date visible. Personal guarantee and bureau reporting language not captured."
   },
   {
     "id": "capital-one-spark-cash-select",

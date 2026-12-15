@@ -61,34 +61,36 @@
       "Vehicles with 125,000 miles or more are not eligible",
       "Vehicles valued at less than $6,000 are not eligible",
       "Commercial vehicles such as heavy-duty trucks (450/4500 series) may not be eligible",
-      "Independent dealers financed: only CarMax, Enterprise Car Sales and Carvana",
+      "Vehicles used for commercial and/or business purposes are not eligible",
+      "Finances purchases from franchised dealers, electric-vehicle-only manufacturers and many used-vehicle-only dealers (examples given: CarMax, Enterprise Car Sales, Carvana)",
       "New-rate vehicles must never have been titled and have under 10,000 miles",
       "BofA Rewards discount not available on applications sourced from dealerships, manufacturers or third parties",
       "Prequalification only for dealer purchases of new or used vehicles",
-      "Private party: seller must be the registered owner on the title; consignment sales not eligible",
+      "No financing for purchases from private parties or individual sellers",
       "For refinancing, the vehicle must be titled in an eligible state"
     ],
     "highlights": [
       "Prequalification with no impact to credit score (Bank of America login required)",
       "30-day rate lock",
       "No application or loan documentation fee and no prepayment penalty",
-      "Finances dealer purchases, refinancing, lease buyouts and private party purchases per its FAQ"
+      "Finances dealer purchases and refinancing"
     ],
     "officialUrl": "https://www.bankofamerica.com/auto-loans/",
     "sourceUrls": [
       "https://www.bankofamerica.com/auto-loans/auto-loan-rates/",
       "https://www.bankofamerica.com/auto-loans/auto-refinance-loan/",
-      "https://www.bankofamerica.com/auto-loans/auto-loan-faq/"
+      "https://www.bankofamerica.com/auto-loans/auto-loan-faq/",
+      "https://www.bankofamerica.com/auto-loans/"
     ],
     "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for existing Bank of America rewards members",
       "why": "Published 60-month rates start at 5.64% APR for new and 5.84% for used dealer purchases, and BofA Rewards members can take up to 0.50% off. Rates are locked for 30 days.",
       "goodFor": "Bank of America customers buying from a dealer who want a rate locked before shopping.",
-      "watchOut": "Minimum financed is $7,500, and vehicles over 10 years old, at 125,000 miles or more, or valued under $6,000 are not eligible. Only CarMax, Enterprise Car Sales and Carvana are accepted among independent dealers."
+      "watchOut": "Minimum financed is $7,500, and vehicles over 10 years old, at 125,000 miles or more, valued under $6,000 or used for business are not eligible. It does not finance purchases from private sellers."
     },
     "confidence": "medium",
-    "gaps": "Private party and lease buyout APRs are not published on the public rates page (private party applications are via Online Banking or a financial center). Rates shown were captured without selecting a state and vary by state. One automated fetch of the rates page returned text saying refinance and lease buyout are no longer offered, while the live refinance page read in the browser showed a 6.59% APR dated November 19, 2026 and the FAQ still lists lease buyouts; availability may differ by state and should be rechecked. Late fee and maximum loan amount not stated.",
+    "gaps": "Rates shown were captured without selecting a state and vary by state. The FAQ lists only dealer purchases and refinancing as loan types and says private-party purchases are not financed; lease buyouts are no longer listed. Late fee and maximum loan amount not stated.",
     "loanAmount": "Minimum amount financed $7,500 ($8,000 in Minnesota)",
     "loanTerms": "48, 60 or 72 months in the online application; other terms may be discussed with a loan officer",
     "originationFee": "No fee to apply and no loan documentation fee; title and state fees may apply",
@@ -241,13 +243,13 @@
     "category": "refinance",
     "rate": {
       "kind": "APR",
-      "value": "As low as 6.81% APR (dealer purchase / pre-approval, up to 60 months)",
+      "value": "As low as 6.91% APR (dealer purchase / pre-approval, up to 60 months)",
       "conditions": "Lowest APR requires a term of 60 months or less, credit score of 800 or higher, a vehicle less than 1 year old, a loan amount of $40,000 or more, LTV of 111% to 115.99% and a purchase from a dealer in MN. Fees charged in OH and IN increase the APR. No as-of date shown."
     },
     "rateTable": [
       {
         "label": "Shop and finance / pre-approval, up to 60 months",
-        "value": "as low as 6.81% APR"
+        "value": "as low as 6.91% APR"
       },
       {
         "label": "Lease buyout, up to 72 months",
@@ -255,7 +257,7 @@
       },
       {
         "label": "Auto refinance, up to 60 months",
-        "value": "as low as 7.11% APR"
+        "value": "as low as 6.51% APR"
       },
       {
         "label": "Example: $40,000, 60 months",
@@ -307,15 +309,15 @@
     "sourceUrls": [
       "https://www.usbank.com/vehicle-loans/auto-loans.html"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for lease buyouts from any lessor",
-      "why": "U.S. Bank publishes starting APRs of 6.81% for dealer purchases, 7.13% for lease buyouts and 7.11% for refinancing, and buys out leases held by other institutions.",
+      "why": "U.S. Bank publishes starting APRs of 6.91% for dealer purchases, 7.13% for lease buyouts and 6.51% for refinancing, and buys out leases held by other institutions.",
       "goodFor": "Borrowers with very high credit scores financing a late-model vehicle, a lease buyout or a refinance outside Alaska and Hawaii.",
       "watchOut": "The lowest APR assumes an 800+ credit score, a $40,000+ loan and a vehicle under one year old; its own examples use 8.11% to 8.55% APR. Purchase pre-approval works only at participating dealers."
     },
     "confidence": "medium",
-    "gaps": "No as-of date on the page (checked 2026-11-19). Separate new vs used purchase rates, minimum/maximum loan amounts, vehicle age/mileage limits, soft-pull prequalification, private party financing, prepayment penalty and late fees are not stated on the page.",
+    "gaps": "No as-of date on the page; starting APRs load dynamically (read 2026-12-15). Separate new vs used purchase rates, minimum/maximum loan amounts, vehicle age/mileage limits, soft-pull prequalification, private party financing, prepayment penalty and late fees are not stated on the page.",
     "loanAmount": null,
     "loanTerms": "Up to 60 months (dealer purchase, refinance); up to 72 months (lease buyout)",
     "originationFee": "$100 origination fee shown in lease buyout and refinance examples; fees in OH and IN increase the APR",
@@ -493,7 +495,7 @@
     "rate": {
       "kind": "APR",
       "value": "As low as 4.19% APR (new car purchase, 36 months); from 3.39% APR with the PenFed Car Buying Service",
-      "conditions": "Rates and offers current as of November 17, 2026. Rates assume excellent borrower credit history; actual APR determined at disbursement. New = original owner, untitled, model year 2025 or newer with less than 7,501 miles; used = pre-owned or over 7,501 miles."
+      "conditions": "Rates and offers current as of December 1, 2026. Rates assume excellent borrower credit history; actual APR determined at disbursement. New = original owner, untitled, model year 2025 or newer with less than 7,501 miles; used = pre-owned or over 7,501 miles."
     },
     "rateTable": [
       {
@@ -571,6 +573,10 @@
       {
         "label": "Used auto refinance, 72 months",
         "value": "as low as 5.39% APR"
+      },
+      {
+        "label": "Used auto refinance, 84 months",
+        "value": "as low as 6.24% APR"
       },
       {
         "label": "New, Car Buying Service (TrueCar), 36 months",
@@ -654,9 +660,10 @@
     ],
     "officialUrl": "https://www.penfed.org/auto",
     "sourceUrls": [
-      "https://www.penfed.org/auto"
+      "https://www.penfed.org/auto",
+      "https://www.penfed.org/auto/refinance"
     ],
-    "asOf": "November 17, 2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for low published credit-union rates",
       "why": "PenFed publishes new-car rates from 4.19% APR and refinance rates from 4.19% at 36 months, dropping to 3.39% through its TrueCar-powered Car Buying Service, with loans up to $150,000.",
@@ -664,7 +671,7 @@
       "watchOut": "Longer terms need bigger loans: $15,000 minimum for 61-72 months and $20,000 for 73-84 months. Purchase loans require fewer than 125,000 miles, and existing PenFed auto loans cannot be refinanced."
     },
     "confidence": "high",
-    "gaps": "Membership eligibility wording, general minimum loan amount, late fees, private party and lease buyout financing were not stated on the page read (the dedicated refinance and FAQ pages timed out). The refinance disclosure omits the model year in its 'new' definition; the table header says 2025 or newer.",
+    "gaps": "Membership eligibility wording, general minimum loan amount, late fees, private party and lease buyout financing were not stated on the pages read.",
     "loanAmount": "Up to $150,000; minimum $15,000 for 61-72 month terms and $20,000 for 73-84 month terms; up to 125% financing",
     "loanTerms": "36 - 84 months (used auto refinance up to 72 months)",
     "originationFee": "None stated; no fees to apply",

@@ -413,7 +413,7 @@ export const COMPARISON_PICKS: Record<string, ProductPick[]> = {
     p(
       "best-egg-personal-loan",
       "Best secured option using home fixtures",
-      "Best Egg offers unsecured loans at 6.99% to 35.99% APR and a secured loan backed by a lien on fixtures in your home, which can lower the rate for homeowners with weaker credit.",
+      "Best Egg offers unsecured loans at 7.99% to 35.99% APR and a secured loan backed by a lien on fixtures in your home, which can lower the rate for homeowners with weaker credit.",
       "Homeowners who would rather pledge collateral than pay a top-of-range APR.",
       "The origination fee is 0.99% to 9.99% and at least 4.99% on terms of four years or longer; a secured loan puts a lien on your home's fixtures.",
     ),

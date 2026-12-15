@@ -7520,7 +7520,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "25.99% variable (Pay Over Time purchases)",
+      "value": "28.49% variable (Pay Over Time purchases)",
       "conditions": "Card is designed to be paid in full each month; eligible purchases up to your Pay Over Time Limit may be carried with interest at the Pay Over Time Purchase APR, which varies with the Prime Rate. The Pay in Full balance is due each month."
     },
     "earlyWithdrawalPenalty": null,
@@ -7576,7 +7576,7 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "APR for Pay Over Time purchases",
-        "value": "25.99% variable"
+        "value": "28.49% variable"
       }
     ],
     "officialUrl": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
@@ -7585,7 +7585,7 @@ export const products: FinancialProduct[] = [
       "bestFor": "Best for high spenders wanting 2% back",
       "why": "Earns unlimited 2% cash back on every purchase with no foreign transaction fees, plus a $2,000 cash bonus after $30,000 in spending in the first 3 months and free employee cards.",
       "goodFor": "Established businesses with excellent credit and large monthly expenses they can pay in full.",
-      "watchOut": "The annual fee is $150, credited back only after $150,000 in yearly net purchases. The card is designed to be paid in full; Pay Over Time balances accrue 25.99% variable APR, and late payments incur a 2.99% fee."
+      "watchOut": "The annual fee is $150, credited back only after $150,000 in yearly net purchases. The card is designed to be paid in full; Pay Over Time balances accrue 28.49% variable APR, and late payments incur a 2.99% fee."
     }
   },
   {
@@ -7925,7 +7925,7 @@ export const products: FinancialProduct[] = [
     "fundingTime": null,
     "category": "cash-back",
     "introApr": "0% intro APR for 12 months on purchases and balance transfers",
-    "balanceTransferFee": null,
+    "balanceTransferFee": "3% intro fee on balances transferred during the first 12 months; 4% on balances transferred at a promotional APR offered later; none on transfers at the Purchase APR after the first 12 months",
     "annualFee": "$0",
     "monthlyFee": null,
     "monthlyFeeWaiver": null,
@@ -7942,7 +7942,12 @@ export const products: FinancialProduct[] = [
     "reportsToBureaus": null,
     "eligibility": null,
     "perks": [],
-    "otherFees": [],
+    "otherFees": [
+      "Cash advance APR: 28.74% variable",
+      "Cash advance fee: either $5 or 5% of each cash advance, whichever is greater",
+      "Late payment fee: up to $40",
+      "No penalty APR or other penalty fees"
+    ],
     "restrictions": [
       "Grocery category excludes superstores such as Walmart and Target",
       "Entertainment category excludes golf courses, collegiate sporting events and non-industry merchants such as cable, digital streaming and membership services"
@@ -8001,7 +8006,14 @@ export const products: FinancialProduct[] = [
     "reportsToBureaus": null,
     "eligibility": null,
     "perks": [],
-    "otherFees": [],
+    "otherFees": [
+      "Cash advance APR: 30.99% variable",
+      "Cash advance fee: either 5% of each advance or $10 minimum, whichever is greater ($5 minimum for convenience checks)",
+      "Late payment fee: up to $41",
+      "Returned payment fee: up to $41",
+      "Penalty APR: not applicable",
+      "Minimum interest charge: $1"
+    ],
     "restrictions": [
       "Categories must be chosen each quarter; otherwise all eligible purchases earn 1%",
       "Discount stores, supercenters and wholesale clubs earn only 1% for grocery and gas purchases",
@@ -8015,7 +8027,8 @@ export const products: FinancialProduct[] = [
       "$200 bonus after $1,000 spend in 90 days"
     ],
     "sourceUrls": [
-      "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html"
+      "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+      "https://onboarding.usbank.com/gateway/partner/credit-card/begin?locationCode=8069&offerId=WRH8D23H2R&sourceCode=88256&page=terms"
     ],
     "rateTable": [],
     "officialUrl": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
@@ -8066,7 +8079,14 @@ export const products: FinancialProduct[] = [
       "Statement credit for a Global Entry or TSA PreCheck application fee",
       "Trip cancellation/interruption and trip delay protections when the trip is paid with the card"
     ],
-    "otherFees": [],
+    "otherFees": [
+      "Cash advance APR: 30.99% variable",
+      "Cash advance fee: either 5% of each advance or $10 minimum, whichever is greater ($5 minimum for convenience checks)",
+      "Late payment fee: up to $41",
+      "Returned payment fee: up to $41",
+      "Penalty APR: not applicable",
+      "Minimum interest charge: $1"
+    ],
     "restrictions": [
       "4X gas/EV rate limited to the first $1,000 each quarter",
       "Discount stores, supercenters and wholesale clubs earn only the base rate in gas and grocery categories",
@@ -8080,7 +8100,8 @@ export const products: FinancialProduct[] = [
       "0% intro APR for 15 billing cycles"
     ],
     "sourceUrls": [
-      "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html"
+      "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+      "https://onboarding.usbank.com/gateway/partner/credit-card/begin?locationCode=18569&offerId=8BB5BD89H1&sourceCode=88416&page=terms"
     ],
     "rateTable": [],
     "officialUrl": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
@@ -10240,23 +10261,25 @@ export const products: FinancialProduct[] = [
       "Vehicles with 125,000 miles or more are not eligible",
       "Vehicles valued at less than $6,000 are not eligible",
       "Commercial vehicles such as heavy-duty trucks (450/4500 series) may not be eligible",
-      "Independent dealers financed: only CarMax, Enterprise Car Sales and Carvana",
+      "Vehicles used for commercial and/or business purposes are not eligible",
+      "Finances purchases from franchised dealers, electric-vehicle-only manufacturers and many used-vehicle-only dealers (examples given: CarMax, Enterprise Car Sales, Carvana)",
       "New-rate vehicles must never have been titled and have under 10,000 miles",
       "BofA Rewards discount not available on applications sourced from dealerships, manufacturers or third parties",
       "Prequalification only for dealer purchases of new or used vehicles",
-      "Private party: seller must be the registered owner on the title; consignment sales not eligible",
+      "No financing for purchases from private parties or individual sellers",
       "For refinancing, the vehicle must be titled in an eligible state"
     ],
     "highlights": [
       "Prequalification with no impact to credit score (Bank of America login required)",
       "30-day rate lock",
       "No application or loan documentation fee and no prepayment penalty",
-      "Finances dealer purchases, refinancing, lease buyouts and private party purchases per its FAQ"
+      "Finances dealer purchases and refinancing"
     ],
     "sourceUrls": [
       "https://www.bankofamerica.com/auto-loans/auto-loan-rates/",
       "https://www.bankofamerica.com/auto-loans/auto-refinance-loan/",
-      "https://www.bankofamerica.com/auto-loans/auto-loan-faq/"
+      "https://www.bankofamerica.com/auto-loans/auto-loan-faq/",
+      "https://www.bankofamerica.com/auto-loans/"
     ],
     "rateTable": [
       {
@@ -10282,7 +10305,7 @@ export const products: FinancialProduct[] = [
       "bestFor": "Best for existing Bank of America rewards members",
       "why": "Published 60-month rates start at 5.64% APR for new and 5.84% for used dealer purchases, and BofA Rewards members can take up to 0.50% off. Rates are locked for 30 days.",
       "goodFor": "Bank of America customers buying from a dealer who want a rate locked before shopping.",
-      "watchOut": "Minimum financed is $7,500, and vehicles over 10 years old, at 125,000 miles or more, or valued under $6,000 are not eligible. Only CarMax, Enterprise Car Sales and Carvana are accepted among independent dealers."
+      "watchOut": "Minimum financed is $7,500, and vehicles over 10 years old, at 125,000 miles or more, valued under $6,000 or used for business are not eligible. It does not finance purchases from private sellers."
     }
   },
   {
@@ -10376,7 +10399,7 @@ export const products: FinancialProduct[] = [
     "type": "auto-loan",
     "rate": {
       "kind": "APR",
-      "value": "As low as 6.81% APR (dealer purchase / pre-approval, up to 60 months)",
+      "value": "As low as 6.91% APR (dealer purchase / pre-approval, up to 60 months)",
       "conditions": "Lowest APR requires a term of 60 months or less, credit score of 800 or higher, a vehicle less than 1 year old, a loan amount of $40,000 or more, LTV of 111% to 115.99% and a purchase from a dealer in MN. Fees charged in OH and IN increase the APR. No as-of date shown."
     },
     "earlyWithdrawalPenalty": null,
@@ -10423,7 +10446,7 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "Shop and finance / pre-approval, up to 60 months",
-        "value": "as low as 6.81% APR"
+        "value": "as low as 6.91% APR"
       },
       {
         "label": "Lease buyout, up to 72 months",
@@ -10431,7 +10454,7 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "Auto refinance, up to 60 months",
-        "value": "as low as 7.11% APR"
+        "value": "as low as 6.51% APR"
       },
       {
         "label": "Example: $40,000, 60 months",
@@ -10447,10 +10470,10 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.usbank.com/vehicle-loans/auto-loans.html",
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for lease buyouts from any lessor",
-      "why": "U.S. Bank publishes starting APRs of 6.81% for dealer purchases, 7.13% for lease buyouts and 7.11% for refinancing, and buys out leases held by other institutions.",
+      "why": "U.S. Bank publishes starting APRs of 6.91% for dealer purchases, 7.13% for lease buyouts and 6.51% for refinancing, and buys out leases held by other institutions.",
       "goodFor": "Borrowers with very high credit scores financing a late-model vehicle, a lease buyout or a refinance outside Alaska and Hawaii.",
       "watchOut": "The lowest APR assumes an 800+ credit score, a $40,000+ loan and a vehicle under one year old; its own examples use 8.11% to 8.55% APR. Purchase pre-approval works only at participating dealers."
     }
@@ -10464,7 +10487,7 @@ export const products: FinancialProduct[] = [
     "rate": {
       "kind": "APR",
       "value": "As low as 4.19% APR (new car purchase, 36 months); from 3.39% APR with the PenFed Car Buying Service",
-      "conditions": "Rates and offers current as of November 17, 2026. Rates assume excellent borrower credit history; actual APR determined at disbursement. New = original owner, untitled, model year 2025 or newer with less than 7,501 miles; used = pre-owned or over 7,501 miles."
+      "conditions": "Rates and offers current as of December 1, 2026. Rates assume excellent borrower credit history; actual APR determined at disbursement. New = original owner, untitled, model year 2025 or newer with less than 7,501 miles; used = pre-owned or over 7,501 miles."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "Up to $150,000; minimum $15,000 for 61-72 month terms and $20,000 for 73-84 month terms; up to 125% financing",
@@ -10511,7 +10534,8 @@ export const products: FinancialProduct[] = [
       "Car Buying Service available in all 50 states"
     ],
     "sourceUrls": [
-      "https://www.penfed.org/auto"
+      "https://www.penfed.org/auto",
+      "https://www.penfed.org/auto/refinance"
     ],
     "rateTable": [
       {
@@ -10591,6 +10615,10 @@ export const products: FinancialProduct[] = [
         "value": "as low as 5.39% APR"
       },
       {
+        "label": "Used auto refinance, 84 months",
+        "value": "as low as 6.24% APR"
+      },
+      {
         "label": "New, Car Buying Service (TrueCar), 36 months",
         "value": "as low as 3.39% APR"
       },
@@ -10632,7 +10660,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.penfed.org/auto",
-    "asOf": "November 17, 2026",
+    "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for low published credit-union rates",
       "why": "PenFed publishes new-car rates from 4.19% APR and refinance rates from 4.19% at 36 months, dropping to 3.39% through its TrueCar-powered Car Buying Service, with loans up to $150,000.",
@@ -10936,7 +10964,7 @@ export const products: FinancialProduct[] = [
     "rate": {
       "kind": "APR",
       "value": "30-year fixed: 7.25% rate / 7.599% APR",
-      "conditions": "Sample purchase rate current as of 10:14 AM UTC on December 15, 2026, with 2 points ($7,000) on a $350,000 loan. Assumes 80% loan-to-value, single-family primary residence, closing costs paid up front, debt-to-income below 43%, credit score of 740 and an escrow account. Rocket says figures are for estimation only."
+      "conditions": "Sample purchase rate current as of 9:30 PM UTC on December 15, 2026, with 2 points ($7,000) on a $350,000 loan. Assumes 80% loan-to-value, single-family primary residence, closing costs paid up front, debt-to-income below 43%, credit score of 740 and an escrow account. Rocket says figures are for estimation only."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "Jumbo Smart loans start at $832,751 (lower 48) and $1,249,126 (AK and HI); no overall minimum stated",
@@ -10985,20 +11013,24 @@ export const products: FinancialProduct[] = [
         "value": "7.25% rate / 7.599% APR"
       },
       {
-        "label": "30-year FHA (1.875 points, $350k loan)",
-        "value": "6.625% rate / 7.49% APR"
+        "label": "30-year FHA (1.75 points, $350k loan)",
+        "value": "6.625% rate / 7.477% APR"
       },
       {
         "label": "30-year VA (1.875 points, $350k loan)",
         "value": "6.625% rate / 7.037% APR"
       },
       {
-        "label": "30-year jumbo fixed (2 points, $1,100k loan, 70% LTV)",
-        "value": "6.75% rate / 7.011% APR"
+        "label": "30-year jumbo fixed (1.75 points, $1,100k loan, 70% LTV)",
+        "value": "6.75% rate / 6.986% APR"
       },
       {
-        "label": "15-year fixed (1.75 points, $350k loan)",
-        "value": "6.5% rate / 7.002% APR"
+        "label": "15-year fixed (2 points, $350k loan)",
+        "value": "6.375% rate / 6.916% APR"
+      },
+      {
+        "label": "5-year ARM (2 points, $350k loan; adjusts every 6 months after year 5, 5% lifetime cap)",
+        "value": "6.99% rate / 7.338% APR"
       }
     ],
     "officialUrl": "https://www.rocketmortgage.com/home-loans",
@@ -12043,8 +12075,8 @@ export const products: FinancialProduct[] = [
     "type": "personal-loan",
     "rate": {
       "kind": "APR",
-      "value": "6.99% - 35.99% APR",
-      "conditions": "APR reflects both the interest rate and an origination fee of 0.99% - 9.99%; depends on credit score, income, debt obligations, loan amount and credit history"
+      "value": "7.99% - 35.99% APR",
+      "conditions": "APR reflects both the interest rate and an origination fee of 0.99% - 9.99%; depends on credit score, income, debt obligations, loan amount and credit history. Example: a 3-year $10,000 loan at 7.99% APR has 36 monthly payments of $307.08"
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "$2,000 - $50,000",
@@ -12075,7 +12107,8 @@ export const products: FinancialProduct[] = [
     ],
     "restrictions": [
       "Not available in Iowa, Nebraska, Nevada, Vermont, West Virginia, the District of Columbia or U.S. Territories",
-      "Minimum loan amount: Massachusetts $6,500; Ohio $5,001; Georgia $3,001"
+      "Minimum loan amount: Massachusetts $6,500; Ohio $5,001; Georgia $3,001",
+      "Only two active Best Egg loans at a time; total Best Egg loan balances cannot exceed $100,000"
     ],
     "highlights": [
       "Checking your rate won't impact your credit score",
@@ -12090,9 +12123,9 @@ export const products: FinancialProduct[] = [
     "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for mid-size loans from an online lender",
-      "why": "Best Egg offers $2,000 to $50,000 with APRs starting at 6.99%, a rate check that does not affect credit scores and no prepayment penalty.",
+      "why": "Best Egg offers $2,000 to $50,000 with APRs starting at 7.99%, a rate check that does not affect credit scores and no prepayment penalty.",
       "goodFor": "Borrowers comfortable with a three-to-five-year term who live in a state Best Egg serves.",
-      "watchOut": "An origination fee of 0.99% to 9.99% is deducted from the proceeds, and it is at least 4.99% on terms of four years or longer. Not available in IA, NE, VT, WV or DC."
+      "watchOut": "An origination fee of 0.99% to 9.99% is deducted from the proceeds, and it is at least 4.99% on terms of four years or longer. Not available in IA, NE, NV, VT, WV or DC."
     }
   },
   {
@@ -12553,12 +12586,12 @@ export const products: FinancialProduct[] = [
     "rate": {
       "kind": "APR",
       "value": "8.95% - 35.99% APR",
-      "conditions": "Rates accurate as of July 8, 2026 and assume Autopay; without Autopay the rate and APR will be higher. Minimum APR for loans above $15,000 is 11.09%"
+      "conditions": "Rates accurate as of December 7, 2026 and assume Autopay; without Autopay the rate and APR will be higher. The minimum loan amount and APR may vary by state"
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "$5,000 - $50,000",
     "loanTerms": "2 - 7 years",
-    "originationFee": "Charged; amount based on loan amount, term and credit quality and deducted from loan proceeds",
+    "originationFee": "2% - 12% of the loan amount, deducted from proceeds; based on loan amount, term and credit profile",
     "fundingTime": null,
     "category": "online",
     "introApr": null,
@@ -12582,8 +12615,9 @@ export const products: FinancialProduct[] = [
       "Lower rate with Autopay"
     ],
     "otherFees": [
-      "No prepayment fees",
-      "Lenders may charge late, bounced check, failed ACH, or other fees"
+      "No application fee",
+      "No prepayment or extra-payment fees",
+      "Lenders may charge late, bounced check, failed ACH or other fees"
     ],
     "restrictions": [
       "Loans are not offered in Iowa",
@@ -12595,7 +12629,8 @@ export const products: FinancialProduct[] = [
       "Terms from 2 to 7 years"
     ],
     "sourceUrls": [
-      "https://www.happymoney.com/"
+      "https://www.happymoney.com/",
+      "https://happymoney.com/rates-and-terms"
     ],
     "rateTable": [],
     "officialUrl": "https://www.happymoney.com/",
@@ -12604,7 +12639,7 @@ export const products: FinancialProduct[] = [
       "bestFor": "Best for paying off credit card debt",
       "why": "Happy Money markets its loan for paying off credit cards, with $5,000 to $50,000, terms of two to seven years and no prepayment fees.",
       "goodFor": "Borrowers consolidating at least $5,000 of card balances who will enroll in autopay.",
-      "watchOut": "An origination fee is deducted from the proceeds and its range is not published. Rates assume Autopay, the minimum APR above $15,000 is 11.09%, and loans are not offered in Iowa."
+      "watchOut": "An origination fee of 2% to 12% is deducted from the proceeds. Rates assume Autopay, and loans are not offered in Iowa."
     }
   }
 ];

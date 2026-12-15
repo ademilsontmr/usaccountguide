@@ -13,7 +13,7 @@
     },
     "rateTable": [],
     "introApr": "0% intro APR for 12 months on purchases and balance transfers",
-    "balanceTransferFee": null,
+    "balanceTransferFee": "3% intro fee on balances transferred during the first 12 months; 4% on balances transferred at a promotional APR offered later; none on transfers at the Purchase APR after the first 12 months",
     "annualFee": "$0",
     "monthlyFee": null,
     "monthlyFeeWaiver": null,
@@ -31,7 +31,12 @@
     "graduation": null,
     "reportsToBureaus": null,
     "eligibility": null,
-    "otherFees": [],
+    "otherFees": [
+      "Cash advance APR: 28.74% variable",
+      "Cash advance fee: either $5 or 5% of each cash advance, whichever is greater",
+      "Late payment fee: up to $40",
+      "No penalty APR or other penalty fees"
+    ],
     "restrictions": [
       "Grocery category excludes superstores such as Walmart and Target",
       "Entertainment category excludes golf courses, collegiate sporting events and non-industry merchants such as cable, digital streaming and membership services"
@@ -54,7 +59,7 @@
       "watchOut": "Superstores such as Walmart and Target do not count as grocery stores. After the 12-month intro period the APR is 18.74% - 28.74% variable, and a balance transfer fee applies."
     },
     "confidence": "medium",
-    "gaps": "Balance transfer fee amount, cash advance and late fees not verified: the rates-and-fees disclosure opens in a script modal and template placeholders were not rendered. Issuer legal name not shown in captured text."
+    "gaps": "Rates and fees read from the issuer's on-page Application Terms (no 'accurate as of' date shown). The page now brands the card 'Savor Rewards'. Issuer legal name not shown in captured text."
   },
   {
     "id": "us-bank-cash-plus-visa-signature",
@@ -88,7 +93,14 @@
     "graduation": null,
     "reportsToBureaus": null,
     "eligibility": null,
-    "otherFees": [],
+    "otherFees": [
+      "Cash advance APR: 30.99% variable",
+      "Cash advance fee: either 5% of each advance or $10 minimum, whichever is greater ($5 minimum for convenience checks)",
+      "Late payment fee: up to $41",
+      "Returned payment fee: up to $41",
+      "Penalty APR: not applicable",
+      "Minimum interest charge: $1"
+    ],
     "restrictions": [
       "Categories must be chosen each quarter; otherwise all eligible purchases earn 1%",
       "Discount stores, supercenters and wholesale clubs earn only 1% for grocery and gas purchases",
@@ -103,7 +115,8 @@
     ],
     "officialUrl": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
     "sourceUrls": [
-      "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html"
+      "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+      "https://onboarding.usbank.com/gateway/partner/credit-card/begin?locationCode=8069&offerId=WRH8D23H2R&sourceCode=88256&page=terms"
     ],
     "asOf": "2026-12-15 (checked)",
     "editorial": {
@@ -113,7 +126,7 @@
       "watchOut": "You must choose categories each quarter or everything earns 1%. The 5% rate stops at $2,000 combined per quarter, and rewards expire after 36 months."
     },
     "confidence": "medium",
-    "gaps": "Foreign transaction fee, cash advance and late fees not shown on the product page and not verified. Page says U.S. Bank cards are generally for good-to-excellent credit but states no requirement for this card. Welcome offer is described as limited time with no end date."
+    "gaps": "Page says U.S. Bank cards are generally for good-to-excellent credit but states no requirement for this card. Welcome offer is described as limited time with no end date."
   },
   {
     "id": "us-bank-altitude-connect-visa-signature",
@@ -151,7 +164,14 @@
     "graduation": null,
     "reportsToBureaus": null,
     "eligibility": null,
-    "otherFees": [],
+    "otherFees": [
+      "Cash advance APR: 30.99% variable",
+      "Cash advance fee: either 5% of each advance or $10 minimum, whichever is greater ($5 minimum for convenience checks)",
+      "Late payment fee: up to $41",
+      "Returned payment fee: up to $41",
+      "Penalty APR: not applicable",
+      "Minimum interest charge: $1"
+    ],
     "restrictions": [
       "4X gas/EV rate limited to the first $1,000 each quarter",
       "Discount stores, supercenters and wholesale clubs earn only the base rate in gas and grocery categories",
@@ -166,7 +186,8 @@
     ],
     "officialUrl": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
     "sourceUrls": [
-      "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html"
+      "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+      "https://onboarding.usbank.com/gateway/partner/credit-card/begin?locationCode=18569&offerId=8BB5BD89H1&sourceCode=88416&page=terms"
     ],
     "asOf": "2026-12-15 (checked)",
     "editorial": {
@@ -176,7 +197,7 @@
       "watchOut": "The 4X gas rate is capped at $1,000 per quarter. Points expire after 12 statement cycles without account activity, and balance transfers cost 5% ($5 minimum)."
     },
     "confidence": "medium",
-    "gaps": "Number of included Priority Pass lounge visits, cash advance and late fees not verified. No credit requirement stated for this card specifically."
+    "gaps": "Number of included Priority Pass lounge visits not verified. No credit requirement stated for this card specifically."
   },
   {
     "id": "citi-strata-card",

@@ -9,7 +9,7 @@
     "rate": {
       "kind": "APR",
       "value": "30-year fixed: 7.25% rate / 7.599% APR",
-      "conditions": "Sample purchase rate current as of 10:14 AM UTC on December 15, 2026, with 2 points ($7,000) on a $350,000 loan. Assumes 80% loan-to-value, single-family primary residence, closing costs paid up front, debt-to-income below 43%, credit score of 740 and an escrow account. Rocket says figures are for estimation only."
+      "conditions": "Sample purchase rate current as of 9:30 PM UTC on December 15, 2026, with 2 points ($7,000) on a $350,000 loan. Assumes 80% loan-to-value, single-family primary residence, closing costs paid up front, debt-to-income below 43%, credit score of 740 and an escrow account. Rocket says figures are for estimation only."
     },
     "rateTable": [
       {
@@ -17,20 +17,24 @@
         "value": "7.25% rate / 7.599% APR"
       },
       {
-        "label": "30-year FHA (1.875 points, $350k loan)",
-        "value": "6.625% rate / 7.49% APR"
+        "label": "30-year FHA (1.75 points, $350k loan)",
+        "value": "6.625% rate / 7.477% APR"
       },
       {
         "label": "30-year VA (1.875 points, $350k loan)",
         "value": "6.625% rate / 7.037% APR"
       },
       {
-        "label": "30-year jumbo fixed (2 points, $1,100k loan, 70% LTV)",
-        "value": "6.75% rate / 7.011% APR"
+        "label": "30-year jumbo fixed (1.75 points, $1,100k loan, 70% LTV)",
+        "value": "6.75% rate / 6.986% APR"
       },
       {
-        "label": "15-year fixed (1.75 points, $350k loan)",
-        "value": "6.5% rate / 7.002% APR"
+        "label": "15-year fixed (2 points, $350k loan)",
+        "value": "6.375% rate / 6.916% APR"
+      },
+      {
+        "label": "5-year ARM (2 points, $350k loan; adjusts every 6 months after year 5, 5% lifetime cap)",
+        "value": "6.99% rate / 7.338% APR"
       }
     ],
     "introApr": null,

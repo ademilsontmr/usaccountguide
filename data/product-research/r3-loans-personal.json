@@ -124,7 +124,7 @@
       "watchOut": "Every loan carries a 1.85% to 9.99% origination fee deducted from the proceeds, and APRs run as high as 35.99%. The lowest rates require autopay and direct debt payoff."
     },
     "confidence": "high",
-    "gaps": "No minimum credit score or late-fee amount stated on the page; no rate-disclosure date shown.",
+    "gaps": "No minimum credit score or late-fee amount stated on the page; no rate-disclosure date shown. The page headline says loans up to $50,000 while its FAQ mentions $1,000 to $75,000.",
     "loanAmount": "$1,000 - $50,000",
     "loanTerms": "24 - 84 months",
     "originationFee": "1.85% - 9.99%, deducted from the loan proceeds",
@@ -139,8 +139,8 @@
     "category": "online",
     "rate": {
       "kind": "APR",
-      "value": "6.99% - 35.99% APR",
-      "conditions": "APR reflects both the interest rate and an origination fee of 0.99% - 9.99%; depends on credit score, income, debt obligations, loan amount and credit history"
+      "value": "7.99% - 35.99% APR",
+      "conditions": "APR reflects both the interest rate and an origination fee of 0.99% - 9.99%; depends on credit score, income, debt obligations, loan amount and credit history. Example: a 3-year $10,000 loan at 7.99% APR has 36 monthly payments of $307.08"
     },
     "rateTable": [],
     "introApr": null,
@@ -167,7 +167,8 @@
     ],
     "restrictions": [
       "Not available in Iowa, Nebraska, Nevada, Vermont, West Virginia, the District of Columbia or U.S. Territories",
-      "Minimum loan amount: Massachusetts $6,500; Ohio $5,001; Georgia $3,001"
+      "Minimum loan amount: Massachusetts $6,500; Ohio $5,001; Georgia $3,001",
+      "Only two active Best Egg loans at a time; total Best Egg loan balances cannot exceed $100,000"
     ],
     "highlights": [
       "Checking your rate won't impact your credit score",
@@ -181,9 +182,9 @@
     "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for mid-size loans from an online lender",
-      "why": "Best Egg offers $2,000 to $50,000 with APRs starting at 6.99%, a rate check that does not affect credit scores and no prepayment penalty.",
+      "why": "Best Egg offers $2,000 to $50,000 with APRs starting at 7.99%, a rate check that does not affect credit scores and no prepayment penalty.",
       "goodFor": "Borrowers comfortable with a three-to-five-year term who live in a state Best Egg serves.",
-      "watchOut": "An origination fee of 0.99% to 9.99% is deducted from the proceeds, and it is at least 4.99% on terms of four years or longer. Not available in IA, NE, VT, WV or DC."
+      "watchOut": "An origination fee of 0.99% to 9.99% is deducted from the proceeds, and it is at least 4.99% on terms of four years or longer. Not available in IA, NE, NV, VT, WV or DC."
     },
     "confidence": "high",
     "gaps": "No minimum credit score or late-fee details stated on the page; no rate-disclosure date shown.",
@@ -721,7 +722,7 @@
     "rate": {
       "kind": "APR",
       "value": "8.95% - 35.99% APR",
-      "conditions": "Rates accurate as of July 8, 2026 and assume Autopay; without Autopay the rate and APR will be higher. Minimum APR for loans above $15,000 is 11.09%"
+      "conditions": "Rates accurate as of December 7, 2026 and assume Autopay; without Autopay the rate and APR will be higher. The minimum loan amount and APR may vary by state"
     },
     "rateTable": [],
     "introApr": null,
@@ -746,8 +747,9 @@
     "reportsToBureaus": null,
     "eligibility": "At least 18 years old with a valid Social Security number and a valid checking account; subject to credit review and approval.",
     "otherFees": [
-      "No prepayment fees",
-      "Lenders may charge late, bounced check, failed ACH, or other fees"
+      "No application fee",
+      "No prepayment or extra-payment fees",
+      "Lenders may charge late, bounced check, failed ACH or other fees"
     ],
     "restrictions": [
       "Loans are not offered in Iowa",
@@ -760,20 +762,21 @@
     ],
     "officialUrl": "https://www.happymoney.com/",
     "sourceUrls": [
-      "https://www.happymoney.com/"
+      "https://www.happymoney.com/",
+      "https://happymoney.com/rates-and-terms"
     ],
     "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for paying off credit card debt",
       "why": "Happy Money markets its loan for paying off credit cards, with $5,000 to $50,000, terms of two to seven years and no prepayment fees.",
       "goodFor": "Borrowers consolidating at least $5,000 of card balances who will enroll in autopay.",
-      "watchOut": "An origination fee is deducted from the proceeds and its range is not published. Rates assume Autopay, the minimum APR above $15,000 is 11.09%, and loans are not offered in Iowa."
+      "watchOut": "An origination fee of 2% to 12% is deducted from the proceeds. Rates assume Autopay, and loans are not offered in Iowa."
     },
     "confidence": "medium",
-    "gaps": "Origination fee range, funding time, minimum credit score and lending partner names not stated on the page read.",
+    "gaps": "Funding time and lending partner names not stated on the pages read.",
     "loanAmount": "$5,000 - $50,000",
     "loanTerms": "2 - 7 years",
-    "originationFee": "Charged; amount based on loan amount, term and credit quality and deducted from loan proceeds",
+    "originationFee": "2% - 12% of the loan amount, deducted from proceeds; based on loan amount, term and credit profile",
     "fundingTime": null
   }
 ]
