@@ -119,13 +119,13 @@
     "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for small loans with long terms",
-      "why": "Upgrade lends from $1,000 to $50,000 with terms from 24 to 84 months and can fund within one business day of clearing verifications.",
+      "why": "Upgrade lends from $1,000 to $75,000 with terms from 24 to 84 months and can fund within one business day of clearing verifications.",
       "goodFor": "Borrowers who want a small loan amount or plan to pay creditors directly to get a lower rate.",
       "watchOut": "Every loan carries a 1.85% to 9.99% origination fee deducted from the proceeds, and APRs run as high as 35.99%. The lowest rates require autopay and direct debt payoff."
     },
     "confidence": "high",
-    "gaps": "No minimum credit score or late-fee amount stated on the page; no rate-disclosure date shown. The page headline says loans up to $50,000 while its FAQ mentions $1,000 to $75,000.",
-    "loanAmount": "$1,000 - $50,000",
+    "gaps": "No minimum credit score or late-fee amount stated on the page; no rate-disclosure date shown. The page FAQ says qualified applicants can borrow $1,000 to $75,000, while the headline still says up to $50,000.",
+    "loanAmount": "$1,000 - $75,000",
     "loanTerms": "24 - 84 months",
     "originationFee": "1.85% - 9.99%, deducted from the loan proceeds",
     "fundingTime": "Within 1 business day of clearing verifications; may take up to 2 weeks if sent directly to third-party creditors"
