@@ -3,7 +3,7 @@
     "id": "capital-one-savor-cash-rewards",
     "brand": "Capital One",
     "institution": "Capital One, N.A.",
-    "product": "Capital One Savor Cash Rewards Credit Card",
+    "product": "Capital One Savor Rewards Credit Card",
     "type": "credit-card",
     "category": "cash-back",
     "rate": {
@@ -59,7 +59,7 @@
       "watchOut": "Superstores such as Walmart and Target do not count as grocery stores. After the 12-month intro period the APR is 18.74% - 28.74% variable, and a balance transfer fee applies."
     },
     "confidence": "medium",
-    "gaps": "Rates and fees read from the issuer's on-page Application Terms (no 'accurate as of' date shown). The page now brands the card 'Savor Rewards'. Issuer legal name not shown in captured text."
+    "gaps": "Rates and fees read from the issuer's on-page Application Terms (no 'accurate as of' date shown). Issuer legal name not shown in captured text."
   },
   {
     "id": "us-bank-cash-plus-visa-signature",

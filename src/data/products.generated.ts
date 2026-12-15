@@ -7911,7 +7911,7 @@ export const products: FinancialProduct[] = [
     "id": "capital-one-savor-cash-rewards",
     "brand": "Capital One",
     "institution": "Capital One, N.A.",
-    "product": "Capital One Savor Cash Rewards Credit Card",
+    "product": "Capital One Savor Rewards Credit Card",
     "type": "credit-card",
     "rate": {
       "kind": "APR",
