@@ -9,12 +9,14 @@ import type { FinancialProduct } from "@/data/product-types";
 import {
   KIND,
   PRODUCT_PAGES_UPDATED,
+  asOfLabel,
   displayName,
   featuredIn,
   institutionFor,
   isCardProduct,
   productKind,
   productPath,
+  sentence,
   similarProducts,
 } from "@/data/product-pages";
 import { PRODUCTS_CHECKED } from "@/data/products.generated";
@@ -74,7 +76,10 @@ function sourceLabel(p: FinancialProduct, url: string): string {
     what = "requirements and FAQs";
   else if (/compare/.test(u)) what = "account comparison";
   else if (/offer|bonus|promo/.test(u)) what = "new-customer offer";
-  return `${displayName(p)} ${what}${pdf}`;
+  const name = displayName(p);
+  // "Chime Checking Account" + "account agreement…" would read "Account account".
+  if (/\baccount$/i.test(name)) what = what.replace(/^account /, "");
+  return `${name} ${what}${pdf}`;
 }
 
 function productFaqs(p: FinancialProduct) {
@@ -83,21 +88,21 @@ function productFaqs(p: FinancialProduct) {
     return [
       {
         q: `What APR does ${displayName(p)} charge?`,
-        a: `${p.institution} lists ${p.rate.value}${p.rate.conditions ? ` (${p.rate.conditions})` : ""}, as of ${p.asOf}. Your rate depends on your credit, term and loan details — confirm on the official page.`,
+        a: `${p.institution} lists ${p.rate.value}${p.rate.conditions ? ` (${p.rate.conditions})` : ""}, as of ${asOfLabel(p.asOf)}. Your rate depends on your credit, term and loan details — confirm on the official page.`,
       },
       {
         q: `How much can I borrow with ${displayName(p)}?`,
-        a: `Loan amount: ${p.loanAmount ?? "not stated by the lender"}. Terms: ${p.loanTerms ?? "not stated by the lender"}.`,
+        a: `${sentence(`Loan amount: ${p.loanAmount ?? "not stated by the lender"}`)} ${sentence(`Terms: ${p.loanTerms ?? "not stated by the lender"}`)}`,
       },
       {
         q: `Does ${displayName(p)} charge an origination fee?`,
-        a: `Origination fee: ${p.originationFee ?? "not stated by the lender"}.`,
+        a: sentence(`Origination fee: ${p.originationFee ?? "not stated by the lender"}`),
       },
       ...(p.creditRequirement
         ? [
             {
               q: `What credit do you need for ${displayName(p)}?`,
-              a: `${p.institution} states: ${p.creditRequirement}.`,
+              a: sentence(`${p.institution} states: ${p.creditRequirement}`),
             },
           ]
         : []),
@@ -108,21 +113,21 @@ function productFaqs(p: FinancialProduct) {
       q: card
         ? `What is the APR on the ${displayName(p)}?`
         : `What is the APY on the ${displayName(p)}?`,
-      a: `${p.institution} lists ${p.rate.value}${p.rate.conditions ? ` (${p.rate.conditions})` : ""}, as of ${p.asOf}. Rates can change — confirm on the official page.`,
+      a: `${p.institution} lists ${p.rate.value}${p.rate.conditions ? ` (${p.rate.conditions})` : ""}, as of ${asOfLabel(p.asOf)}. Rates can change — confirm on the official page.`,
     },
     {
       q: card
         ? `Does the ${displayName(p)} have an annual fee?`
         : `Does the ${displayName(p)} have a monthly fee?`,
       a: card
-        ? `Annual fee: ${p.annualFee ?? "not stated by the issuer"}.`
-        : `Monthly fee: ${p.monthlyFee ?? "not stated by the bank"}${p.monthlyFeeWaiver ? `. Waiver: ${p.monthlyFeeWaiver}` : ""}.`,
+        ? sentence(`Annual fee: ${p.annualFee ?? "not stated by the issuer"}`)
+        : `${sentence(`Monthly fee: ${p.monthlyFee ?? "not stated by the bank"}`)}${p.monthlyFeeWaiver ? ` ${sentence(`Waiver: ${p.monthlyFeeWaiver}`)}` : ""}`,
     },
     ...(p.creditRequirement
       ? [
           {
             q: `What credit do you need for the ${displayName(p)}?`,
-            a: `${p.institution} states: ${p.creditRequirement}.`,
+            a: sentence(`${p.institution} states: ${p.creditRequirement}`),
           },
         ]
       : []),
@@ -443,7 +448,9 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
             and can change, so confirm them there before you apply.
           </p>
           <ul className="mt-3 grid gap-2 text-sm">
-            {[...new Set([product.officialUrl, ...product.sourceUrls])].map((url) => (
+            {[...new Set([product.officialUrl, ...product.sourceUrls])]
+              .filter((url) => /^https?:\/\//.test(url))
+              .map((url) => (
               <li key={url}>
                 <a
                   href={url}

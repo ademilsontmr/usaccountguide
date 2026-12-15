@@ -218,7 +218,7 @@ export function GlossaryIndexView({ initialQuery = "" }: GlossaryIndexViewProps)
           <ul className="mt-6 grid gap-3 sm:grid-cols-2">
             {pageItems.map((g) => (
               <li key={g.slug}>
-                <Link to="/glossary/$slug" params={{ slug: g.slug }}>
+                <Link to="/glossary/$slug/" params={{ slug: g.slug }}>
                   <Card className="h-full p-4 shadow-card transition-shadow hover:shadow-lift">
                     <div className="flex items-start justify-between gap-2">
                       <p className="font-display text-lg leading-tight">{g.term}</p>
@@ -305,7 +305,7 @@ export function GlossaryIndexView({ initialQuery = "" }: GlossaryIndexViewProps)
                 {groupedForIndex.get(l)!.map((g) => (
                   <li key={g.slug}>
                     <Link
-                      to="/glossary/$slug"
+                      to="/glossary/$slug/"
                       params={{ slug: g.slug }}
                       className="text-sm text-muted-foreground hover:text-foreground hover:underline"
                     >

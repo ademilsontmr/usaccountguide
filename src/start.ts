@@ -26,6 +26,6 @@ const csrfMiddleware = createCsrfMiddleware({
 
 export const startInstance = createStart(() => ({
   // Prerender (scripts/prerender-static.mjs) needs SSR; runtime should prefer static ASSETS.
-  defaultSsr: process.env.PRERENDER === "1",
+  defaultSsr: process.env["PRERENDER"] === "1",
   requestMiddleware: [errorMiddleware, csrfMiddleware],
 }));

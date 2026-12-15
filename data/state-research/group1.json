@@ -167,8 +167,8 @@
    "summary": "Delaware's realty transfer tax is usually 4% in total: 2.5% state plus 1.5% county or municipal. It is 3% state-only where there is no local tax. Buyer and seller typically split it equally. First-time buyers get a reduction of up to $2,000.",
    "rate": "State 2.5% where a local tax is imposed (3% where no local tax); total 4% of value with the 1.5% county/municipal tax",
    "localAddOns": "County or municipality 1.5%",
-   "sourceName": "Delaware Division of Revenue — First-Time Home Buyer Tax Credit / Realty Transfer Tax; Form RTT-TAX Instructions",
-   "sourceUrl": "https://revenue.delaware.gov/?p=2437",
+   "sourceName": "Delaware Division of Revenue — Form RTT-TAX Instructions (revised 10/17/24)",
+   "sourceUrl": "https://revenuefiles.delaware.gov/2025/BusinessTaxForms_Instructions/RTT-TAX_2025-01_Instructions.pdf",
    "asOf": "State rate raised from 1.5% to 2.5% effective August 1, 2017"
   },
   "homestead": {

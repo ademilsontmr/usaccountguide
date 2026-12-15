@@ -3,7 +3,7 @@ import { ExternalLink, ShieldCheck } from "lucide-react";
 import { RichText } from "@/components/rich-text";
 import type { FinancialProduct, ProductPick } from "@/data/product-types";
 import { PRODUCTS_CHECKED, productById } from "@/data/products.generated";
-import { displayName, productKind, productPath } from "@/data/product-pages";
+import { asOfLabel, displayName, productKind, productPath } from "@/data/product-pages";
 
 const NOT_STATED = "Not stated by issuer";
 const show = (v: string | null | undefined) => v ?? NOT_STATED;
@@ -367,7 +367,7 @@ export function ProductCard({
               Full details →
             </a>
           ) : null}
-          <p className="text-xs text-muted-foreground">Terms as of {product.asOf}</p>
+          <p className="text-xs text-muted-foreground">Terms as of {asOfLabel(product.asOf)}</p>
         </div>
       </div>
     </section>

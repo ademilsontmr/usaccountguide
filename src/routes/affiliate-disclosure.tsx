@@ -87,7 +87,7 @@ function AffiliatePage() {
           </p>
         </div>
         <p className="mt-8 text-sm text-muted-foreground">
-          Questions? <Link to="/contact" className="text-accent-foreground hover:underline">Contact our editorial team</Link>.
+          Questions? <Link to="/contact/" className="text-accent-foreground hover:underline">Contact our editorial team</Link>.
         </p>
       </div>
     </SiteShell>

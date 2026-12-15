@@ -30,6 +30,7 @@ export default defineConfig({
     // is the static .output/public either way.
     preset: "cloudflare-module",
     cloudflare: {
+      // @ts-expect-error -- Nitro accepts this at runtime; its types lag behind. scripts/patch-wrangler.mjs enforces the same settings.
       wrangler: {
         assets: {
           not_found_handling: "404-page",

@@ -133,7 +133,7 @@ function GuidePage() {
         <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
           <Link to="/" className="hover:text-foreground">Home</Link>
           <span className="px-2">/</span>
-          <Link to="/guides" className="hover:text-foreground">Guides</Link>
+          <Link to="/guides/" className="hover:text-foreground">Guides</Link>
         </nav>
         <p className="mt-4 text-sm text-muted-foreground">
           <span className="font-medium text-accent-foreground">{g.category}</span>
@@ -216,7 +216,7 @@ function GuidePage() {
                 return (
                   <li key={term.slug}>
                     <Link
-                      to="/glossary/$slug"
+                      to="/glossary/$slug/"
                       params={{ slug: term.slug }}
                       className="rounded-full border border-border px-3 py-1 text-sm text-accent-foreground hover:bg-accent"
                     >
@@ -234,7 +234,7 @@ function GuidePage() {
             {calcs.map((calc) => {
               return (
                 <li key={calc.slug}>
-                  <Link to="/calculators/$slug" params={{ slug: calc.slug }} className="block rounded-xl border border-border p-4 hover:bg-accent">
+                  <Link to="/calculators/$slug/" params={{ slug: calc.slug }} className="block rounded-xl border border-border p-4 hover:bg-accent">
                     <span className="font-medium">{calc.name}</span>
                     <span className="block text-sm text-muted-foreground">{calc.tagline}</span>
                   </Link>
@@ -250,7 +250,7 @@ function GuidePage() {
               {related.map((related) => {
                 return (
                   <li key={related.slug}>
-                    <Link to="/guides/$slug" params={{ slug: related.slug }} className="block rounded-xl border border-border p-4 hover:bg-accent">
+                    <Link to="/guides/$slug/" params={{ slug: related.slug }} className="block rounded-xl border border-border p-4 hover:bg-accent">
                       <span className="font-medium">{related.title}</span>
                       <span className="block text-sm text-muted-foreground">{related.excerpt}</span>
                     </Link>

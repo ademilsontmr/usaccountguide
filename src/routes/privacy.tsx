@@ -201,8 +201,8 @@ function PrivacyPage() {
           <p>We may update this policy from time to time. Material changes will be noted on this page with a revised date.</p>
         </div>
         <p className="mt-8 text-sm text-muted-foreground">
-          Questions? See our <Link to="/contact" className="text-accent-foreground hover:underline">contact page</Link> or{" "}
-          <Link to="/terms" className="text-accent-foreground hover:underline">terms of use</Link>.
+          Questions? See our <Link to="/contact/" className="text-accent-foreground hover:underline">contact page</Link> or{" "}
+          <Link to="/terms/" className="text-accent-foreground hover:underline">terms of use</Link>.
         </p>
       </div>
     </SiteShell>

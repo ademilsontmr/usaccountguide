@@ -144,7 +144,7 @@ function TermPage() {
             Home
           </Link>
           <span className="px-2">/</span>
-          <Link to="/glossary" className="hover:text-foreground">
+          <Link to="/glossary/" className="hover:text-foreground">
             Glossary
           </Link>
         </nav>
@@ -248,7 +248,7 @@ function TermPage() {
                 return (
                   <li key={slug}>
                     <Link
-                      to="/guides/$slug"
+                      to="/guides/$slug/"
                       params={{ slug }}
                       className="block rounded-xl border border-border p-4 hover:bg-accent"
                     >
@@ -269,7 +269,7 @@ function TermPage() {
               {related.map((r) => (
                 <li key={r.slug}>
                   <Link
-                    to="/glossary/$slug"
+                    to="/glossary/$slug/"
                     params={{ slug: r.slug }}
                     className="text-accent-foreground hover:underline"
                   >
@@ -285,7 +285,7 @@ function TermPage() {
               {calcs.map((calc) => (
                 <li key={calc.slug}>
                   <Link
-                    to="/calculators/$slug"
+                    to="/calculators/$slug/"
                     params={{ slug: calc.slug }}
                     className="text-accent-foreground hover:underline"
                   >

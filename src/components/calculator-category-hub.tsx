@@ -21,7 +21,7 @@ export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }
           Home
         </Link>
         <span className="px-2">/</span>
-        <Link to="/calculators" className="hover:text-foreground">
+        <Link to="/calculators/" className="hover:text-foreground">
           Calculators
         </Link>
         <span className="px-2">/</span>
@@ -47,7 +47,7 @@ export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }
         </h2>
         <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((c) => (
-            <Link key={c.slug} to="/calculators/$slug" params={{ slug: c.slug }}>
+            <Link key={c.slug} to="/calculators/$slug/" params={{ slug: c.slug }}>
               <Card className="h-full p-5 shadow-card transition-shadow hover:shadow-lift">
                 <h3 className="font-medium">{c.name}</h3>
                 <p className="mt-1 text-sm text-muted-foreground">{c.tagline}</p>
@@ -97,7 +97,7 @@ export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }
       ) : null}
 
       <p className="mt-12 text-sm text-muted-foreground">
-        <Link to="/calculators" className="text-accent-foreground hover:underline">
+        <Link to="/calculators/" className="text-accent-foreground hover:underline">
           ← All calculators
         </Link>
       </p>

@@ -91,7 +91,7 @@ function Index() {
             {categories.map((c) => (
               <Link
                 key={c.id}
-                to="/calculators/$slug"
+                to="/calculators/$slug/"
                 params={{ slug: c.id }}
                 className="rounded-full border border-border bg-background px-4 py-2 text-sm font-medium transition-colors hover:bg-accent"
               >
@@ -116,7 +116,7 @@ function Index() {
         <h2 className="font-display text-3xl">Featured calculators</h2>
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((c) => (
-            <Link key={c.slug} to="/calculators/$slug" params={{ slug: c.slug }}>
+            <Link key={c.slug} to="/calculators/$slug/" params={{ slug: c.slug }}>
               <Card className="h-full p-6 shadow-card transition-shadow hover:shadow-lift">
                 <h3 className="font-display text-xl">{c.name}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{c.tagline}</p>
@@ -129,7 +129,7 @@ function Index() {
         </div>
         <div className="mt-8 flex flex-wrap gap-3">
           <Button asChild variant="outline">
-            <Link to="/calculators">Browse all {calculatorCount} calculators</Link>
+            <Link to="/calculators/">Browse all {calculatorCount} calculators</Link>
           </Button>
           <Button asChild variant="outline">
             <a href="/payments/">Payment tables by amount</a>
@@ -187,7 +187,7 @@ function Index() {
           <ul className="mt-6 grid gap-4">
             {guides.map((g) => (
               <li key={g.slug}>
-                <Link to="/guides/$slug" params={{ slug: g.slug }} className="block rounded-xl border border-border p-5 hover:bg-accent">
+                <Link to="/guides/$slug/" params={{ slug: g.slug }} className="block rounded-xl border border-border p-5 hover:bg-accent">
                   <p className="text-xs uppercase tracking-wide text-muted-foreground">{g.category} · {g.readTime}</p>
                   <p className="mt-1 font-medium">{g.title}</p>
                   <p className="mt-1 text-sm text-muted-foreground">{g.excerpt}</p>
@@ -201,7 +201,7 @@ function Index() {
           <ul className="mt-6 grid gap-3">
             {trending.map((c) => (
               <li key={c.slug}>
-                <Link to="/calculators/$slug" params={{ slug: c.slug }} className="block rounded-xl border border-border p-4 hover:bg-accent">
+                <Link to="/calculators/$slug/" params={{ slug: c.slug }} className="block rounded-xl border border-border p-4 hover:bg-accent">
                   <span className="font-medium">{c.name}</span>
                   <span className="block text-sm text-muted-foreground">{c.tagline}</span>
                 </Link>
@@ -211,7 +211,7 @@ function Index() {
           <h2 className="mt-10 font-display text-3xl">Glossary</h2>
           <div className="mt-4 flex flex-wrap gap-2">
             {terms.map((g) => (
-              <Link key={g.slug} to="/glossary/$slug" params={{ slug: g.slug }} className="rounded-full border border-border px-3 py-1.5 text-sm hover:bg-accent">
+              <Link key={g.slug} to="/glossary/$slug/" params={{ slug: g.slug }} className="rounded-full border border-border px-3 py-1.5 text-sm hover:bg-accent">
                 {g.term}
               </Link>
             ))}

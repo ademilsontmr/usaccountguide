@@ -2669,8 +2669,7 @@ export const products: FinancialProduct[] = [
       "Miles don't expire for the life of the account"
     ],
     "sourceUrls": [
-      "https://www.capitalone.com/credit-cards/venture/",
-      "Capital One Application Terms ('Important disclosures' modal on https://www.capitalone.com/credit-cards/venture/)"
+      "https://www.capitalone.com/credit-cards/venture/"
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/venture/",
@@ -2733,8 +2732,7 @@ export const products: FinancialProduct[] = [
       "2X miles on everyday purchases"
     ],
     "sourceUrls": [
-      "https://www.capitalone.com/credit-cards/venture-x/",
-      "Capital One Application Terms ('View important rates and disclosures' modal on https://www.capitalone.com/credit-cards/venture-x/)"
+      "https://www.capitalone.com/credit-cards/venture-x/"
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/venture-x/",
@@ -2794,8 +2792,7 @@ export const products: FinancialProduct[] = [
       "Low $500 spend requirement for bonus"
     ],
     "sourceUrls": [
-      "https://www.capitalone.com/credit-cards/ventureone/",
-      "Capital One Application Terms (disclosure modal on https://www.capitalone.com/credit-cards/ventureone/)"
+      "https://www.capitalone.com/credit-cards/ventureone/"
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/ventureone/",

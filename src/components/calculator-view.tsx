@@ -54,10 +54,10 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
   };
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
       <Card className="h-fit p-6 shadow-card">
         <h2 className="font-display text-lg">Your numbers</h2>
-        <div className="mt-5 grid gap-6">
+        <div className="mt-5 grid grid-cols-1 gap-6">
           {calc.fields.map((f) => (
             <div key={f.id} className="grid gap-2">
               <div className="flex items-center justify-between gap-3">
@@ -87,7 +87,7 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
         </div>
       </Card>
 
-      <div className="grid gap-6">
+      <div className="grid grid-cols-1 gap-6">
         <Card className="p-6 shadow-lift">
           <div className="grid gap-4 sm:grid-cols-2">
             {out.metrics.map((m) => (
@@ -152,10 +152,10 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
         </Card>
       </div>
 
-      <div className="lg:col-span-2 grid gap-6">
+      <div className="grid grid-cols-1 gap-6 lg:col-span-2">
         <Card id="how-it-works" className="p-6 shadow-card prose-content scroll-mt-24">
           <h2 className="font-display text-2xl">How the {calc.name.toLowerCase()} works</h2>
-          <p className="rounded-lg bg-muted p-4 font-mono text-sm text-foreground">{calc.formula}</p>
+          <p className="rounded-lg bg-muted p-4 font-mono text-sm text-foreground [overflow-wrap:anywhere]">{calc.formula}</p>
           <p><RichText text={calc.formulaNote} /></p>
           <ul>{calc.howItWorks.map((h) => <RichListItem key={h} text={h} />)}</ul>
           {yearly.length > 1 ? (
@@ -233,7 +233,7 @@ export function CalculatorView({ calc }: { calc: Calculator }) {
               return (
                 <Link
                   key={slug}
-                  to="/calculators/$slug"
+                  to="/calculators/$slug/"
                   params={{ slug }}
                   className="rounded-xl border border-border p-4 transition-colors hover:bg-accent"
                 >

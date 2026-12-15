@@ -234,7 +234,7 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
         "Free, with the formula published.",
       ),
       path,
-      keywords: calc.keywords,
+      ...(calc ? { keywords: calc.keywords } : {}),
       ogImage: pageOgImage(path),
     }),
     scripts: [jsonLdScript(schemas)],
@@ -243,6 +243,7 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
 
 function Page() {
   const { slug } = Route.useParams();
+  const related = Route.useLoaderData().related;
 
   if (isCategoryId(slug)) {
     return (
@@ -257,7 +258,6 @@ function Page() {
 
   const reviewer = authorBySlug(calculatorReviewerSlug(calc.category))!;
   const paymentKind = PAYMENT_KIND_BY_CALCULATOR[slug];
-  const related = Route.useLoaderData().related;
   const glossaryTerms = related?.terms ?? [];
   const relatedGuides = related?.guides ?? [];
   const states = related?.states ?? [];
@@ -282,11 +282,11 @@ function Page() {
             Home
           </Link>
           <span className="px-2">/</span>
-          <Link to="/calculators" className="hover:text-foreground">
+          <Link to="/calculators/" className="hover:text-foreground">
             Calculators
           </Link>
           <span className="px-2">/</span>
-          <Link to="/calculators/$slug" params={{ slug: calc.category }} className="hover:text-foreground">
+          <Link to="/calculators/$slug/" params={{ slug: calc.category }} className="hover:text-foreground">
             {categoryById(calc.category)?.name}
           </Link>
           <span className="px-2">/</span>
@@ -355,7 +355,7 @@ function Page() {
               {glossaryTerms.map((term) => (
                 <li key={term.slug} className="rounded-xl border border-border p-4">
                   <Link
-                    to="/glossary/$slug"
+                    to="/glossary/$slug/"
                     params={{ slug: term.slug }}
                     className="font-medium text-accent-foreground hover:underline"
                   >
@@ -376,7 +376,7 @@ function Page() {
                 return (
                   <li key={guide.slug}>
                     <Link
-                      to="/guides/$slug"
+                      to="/guides/$slug/"
                       params={{ slug: guide.slug }}
                       className="block rounded-xl border border-border p-4 hover:bg-accent"
                     >
@@ -417,11 +417,11 @@ function Page() {
         <p className="mt-12 rounded-xl border border-border bg-surface p-5 text-sm text-muted-foreground">
           {calc.name} outputs are estimates for educational purposes only, not financial advice. Every formula is
           published on this page so results can be verified independently. See our{" "}
-          <Link to="/about" className="text-accent-foreground hover:underline">
+          <Link to="/about/" className="text-accent-foreground hover:underline">
             editorial policy
           </Link>{" "}
           and{" "}
-          <Link to="/disclaimer" className="text-accent-foreground hover:underline">
+          <Link to="/disclaimer/" className="text-accent-foreground hover:underline">
             disclaimer
           </Link>
           .

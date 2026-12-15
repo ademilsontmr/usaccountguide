@@ -61,7 +61,7 @@ export function term(
     category,
     related,
     calculators,
-    guides,
+    ...(guides ? { guides } : {}),
     sections: [
       { id: id1, heading: h1, body: b1 },
       { id: id2, heading: h2, body: b2 },

@@ -15,7 +15,7 @@ export const ROBOTS_NOINDEX = "noindex, nofollow";
 export function absoluteUrl(path: string): string {
   if (!path || path === "/") return `${SITE_URL}/`;
 
-  const [pathname, search = ""] = path.split("?");
+  const [pathname = "", search = ""] = path.split("?");
   let normalized = pathname.startsWith("/") ? pathname : `/${pathname}`;
   normalized = normalized.replace(/\/+$/, "");
 

@@ -150,7 +150,7 @@ function ContactPage() {
         </div>
         <p className="mt-8 text-sm text-muted-foreground">
           Learn more about our standards on the{" "}
-          <Link to="/about" className="text-accent-foreground hover:underline">about page</Link>.
+          <Link to="/about/" className="text-accent-foreground hover:underline">about page</Link>.
         </p>
       </div>
     </SiteShell>

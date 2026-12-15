@@ -72,7 +72,7 @@ export function SiteShell({ children, share = true }: { children: ReactNode; sha
           </nav>
           <div className="flex items-center gap-2">
             <Button asChild size="sm" className="hidden lg:inline-flex">
-              <Link to="/calculators/loan-calculator">Calculate now</Link>
+              <Link to="/calculators/$slug/" params={{ slug: "loan-calculator" }}>Calculate now</Link>
             </Button>
             <Sheet>
               <SheetTrigger asChild>

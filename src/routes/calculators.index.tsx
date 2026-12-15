@@ -69,14 +69,14 @@ function Page() {
         {categories.map((cat) => (
           <section key={cat.id} className="mt-12">
             <h2 className="font-display text-2xl">
-              <Link to="/calculators/$slug" params={{ slug: cat.id }} className="hover:text-accent-foreground">
+              <Link to="/calculators/$slug/" params={{ slug: cat.id }} className="hover:text-accent-foreground">
                 {cat.name}
               </Link>
             </h2>
             <p className="text-sm text-muted-foreground">{cat.blurb}</p>
             <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {calculatorsByCategory(cat.id).map((c) => (
-                <Link key={c.slug} to="/calculators/$slug" params={{ slug: c.slug }}>
+                <Link key={c.slug} to="/calculators/$slug/" params={{ slug: c.slug }}>
                   <Card className="h-full p-5 shadow-card transition-shadow hover:shadow-lift">
                     <h3 className="font-medium">{c.name}</h3>
                     <p className="mt-1 text-sm text-muted-foreground">{c.tagline}</p>

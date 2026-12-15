@@ -110,3 +110,22 @@ export const institutionBySlug = (slug: string) => institutions.find((g) => g.sl
 export const institutionFor = (p: Pick<FinancialProduct, "brand">) => institutionBySlug(brandSlug(p.brand));
 
 export { PRODUCT_PAGES_UPDATED } from "@/data/site";
+
+const AS_OF_DATE = new Intl.DateTimeFormat("en-US", {
+  year: "numeric",
+  month: "long",
+  day: "numeric",
+  timeZone: "UTC",
+});
+
+/** Reader-facing "as of" text: "2026-12-15 (checked)" becomes "December 15, 2026"; other notes pass through. */
+export function asOfLabel(asOf: string): string {
+  const m = /^(\d{4}-\d{2}-\d{2})(?: \((?:checked|attempted)\))?$/.exec(asOf.trim());
+  return m ? AS_OF_DATE.format(new Date(`${m[1]}T00:00:00Z`)) : asOf;
+}
+
+/** End a sentence with a period unless the text already ends in punctuation. */
+export function sentence(text: string): string {
+  const t = text.trim();
+  return /[.!?…]$/.test(t) ? t : `${t}.`;
+}
