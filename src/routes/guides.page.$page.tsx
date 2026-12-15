@@ -32,7 +32,7 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { page: stri
   const path = `/guides/page/${page}`;
   return {
     ...pageSeo({
-      title: `Financial Guides — Page ${page} of ${guidesPageCount} | LoanWise365`,
+      title: `Financial Guides — Page ${page} of ${guidesPageCount} | USAccountGuide`,
       description: `Page ${page} of our borrowing guides: mortgages, refinancing, loan payments, debt-to-income and debt payoff strategy.`,
       path,
     }),

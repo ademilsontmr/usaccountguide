@@ -216,9 +216,9 @@ export function productHead(p: FinancialProduct) {
   const path = productPath(p);
   const name = displayName(p);
   const title = fitTitle(
-    `${name}: Rates, Fees & Details | LoanWise365`,
+    `${name}: Rates, Fees & Details | USAccountGuide`,
     `${name}: Rates, Fees & Details`,
-    `${name} | LoanWise365`,
+    `${name} | USAccountGuide`,
     name,
   );
   const base = `${displayName(p)}: ${p.rate.kind} ${p.rate.value}, ${

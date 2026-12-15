@@ -110,7 +110,7 @@ export function comparisonHead(page: ComparisonPage) {
   const author = authorBySlug(page.author);
   const reviewer = authorBySlug(page.reviewer);
   const picks = resolvePicks(page.picks);
-  const title = fitTitle(`${page.title} | LoanWise365`, page.title);
+  const title = fitTitle(`${page.title} | USAccountGuide`, page.title);
   return {
     ...pageSeo({
       title,

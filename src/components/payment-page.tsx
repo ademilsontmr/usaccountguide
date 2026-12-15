@@ -43,7 +43,7 @@ const UPDATED = "2026-11-19";
 
 export function paymentHead(data: PaymentPageData) {
   const path = `/payments/${data.slug}`;
-  const title = fitTitle(`${data.title} | LoanWise365`, data.title);
+  const title = fitTitle(`${data.title} | USAccountGuide`, data.title);
   const reviewer = authorBySlug(data.config.reviewer);
   return {
     ...pageSeo({ title, description: data.description, path, keywords: data.keywords, ogType: "article" }),
@@ -239,7 +239,7 @@ export function PaymentPageView({ data }: { data: PaymentPageData }) {
   );
 }
 
-const HUB_TITLE = "Loan Payment Tables by Amount | LoanWise365";
+const HUB_TITLE = "Loan Payment Tables by Amount | USAccountGuide";
 const HUB_DESC =
   "Monthly payment tables for mortgages, car and personal loans by amount — every rate and term, total interest, income needed and home price by salary.";
 

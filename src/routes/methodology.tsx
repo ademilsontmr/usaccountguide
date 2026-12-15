@@ -14,9 +14,9 @@ import {
 /** Keep in sync with METHODOLOGY_DATE in scripts/generate-sitemap.mjs. */
 const UPDATED = "2026-11-26";
 
-const TITLE = "Methodology & Sources: How We Calculate | LoanWise365";
+const TITLE = "Methodology & Sources: How We Calculate | USAccountGuide";
 const DESC =
-  "The formulas behind every LoanWise365 calculator and table, our default assumptions, and the primary sources — CFPB, IRS, Freddie Mac, VA and more — for each.";
+  "The formulas behind every USAccountGuide calculator and table, our default assumptions, and the primary sources — CFPB, IRS, Freddie Mac, VA and more — for each.";
 
 const team = authors[0]!;
 
@@ -289,7 +289,7 @@ export const Route = createFileRoute("/methodology")({
         description: DESC,
         path: "/methodology",
         keywords: [
-          "loanwise365 methodology",
+          "usaccountguide methodology",
           "loan calculator formula",
           "amortization formula",
           "how loan payments are calculated",

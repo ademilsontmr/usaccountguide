@@ -90,9 +90,9 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { state: str
   const ex = example(s);
   const reviewer = authorBySlug(calculatorReviewerSlug("mortgage"))!;
   const title = fitTitle(
-    `${s.name} Mortgage Calculator with Property Taxes | LoanWise365`,
+    `${s.name} Mortgage Calculator with Property Taxes | USAccountGuide`,
     `${s.name} Mortgage Calculator with Property Taxes`,
-    `${s.name} Mortgage Calculator | LoanWise365`,
+    `${s.name} Mortgage Calculator | USAccountGuide`,
     `${s.name} Mortgage Calculator`,
   );
   const description = `${s.name} mortgage calculator with the ${pct(s.rate)} state property tax rate built in: about ${currency(ex.monthlyTax)}/mo of tax on a $350,000 home.`;

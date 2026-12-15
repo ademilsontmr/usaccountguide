@@ -66,8 +66,8 @@ function buildHead(term: GlossaryTerm, params: { slug: string }) {
   const verb = /[^s]s$/i.test(loaderData.term) ? "Are" : "Is";
   const q = `What ${verb} ${loaderData.term}?`;
   const title = fitTitle(
-    `${q} Meaning, Example & FAQs | LoanWise365`,
-    `${q} Meaning & Example | LoanWise365`,
+    `${q} Meaning, Example & FAQs | USAccountGuide`,
+    `${q} Meaning & Example | USAccountGuide`,
     `${q} Meaning, Example & FAQs`,
     `${q} Meaning & Example`,
     `${q} Meaning`,
@@ -91,7 +91,7 @@ function buildHead(term: GlossaryTerm, params: { slug: string }) {
       inDefinedTermSet: {
         "@type": "DefinedTermSet",
         "@id": `${absoluteUrl("/glossary")}#terms`,
-        name: "LoanWise365 Financial Glossary",
+        name: "USAccountGuide Financial Glossary",
         url: absoluteUrl("/glossary"),
       },
     },

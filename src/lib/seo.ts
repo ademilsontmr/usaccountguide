@@ -313,7 +313,7 @@ export function personSchema(name: string, jobTitle: string) {
 }
 
 export const NOT_FOUND_SEO = pageSeo({
-  title: "Page not found | LoanWise365",
+  title: "Page not found | USAccountGuide",
   description: "The page you're looking for doesn't exist or has been moved.",
   path: "/404",
   noindex: true,

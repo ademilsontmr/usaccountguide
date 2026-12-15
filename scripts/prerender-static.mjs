@@ -13,7 +13,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
 const OUT_DIR = join(ROOT, ".output/public");
 const WORKER_PATH = join(ROOT, ".output/server/index.mjs");
-const ORIGIN = "https://loanwise365.com";
+const ORIGIN = "https://usaccountguide.com";
 
 const env = {};
 const ctx = { waitUntil: () => {} };
@@ -28,7 +28,7 @@ function validateHtml(html, routePath) {
   if (!html.includes("<title")) {
     throw new Error("missing <title>");
   }
-  if (routePath !== "/" && !html.includes(`loanwise365.com${routePath.replace(/\/+$/, "")}/`)) {
+  if (routePath !== "/" && !html.includes(`usaccountguide.com${routePath.replace(/\/+$/, "")}/`)) {
     throw new Error("missing canonical URL");
   }
 }

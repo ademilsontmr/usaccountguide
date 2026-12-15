@@ -58,7 +58,7 @@ async function loadData(params: { slug: string }) {
 
 function buildHead(guide: Guide, params: { slug: string }) {
   const loaderData = guide;
-  const title = fitTitle(`${loaderData.title} | LoanWise365`, loaderData.title);
+  const title = fitTitle(`${loaderData.title} | USAccountGuide`, loaderData.title);
   const path = `/guides/${params.slug}`;
   const author = authorBySlug(loaderData.author);
   const reviewer = authorBySlug(loaderData.reviewer);

@@ -4,7 +4,7 @@ import { GuidesList, GuidesPagination, guidesForPage, guidesPageCount, sortedGui
 import { absoluteUrl, breadcrumbSchema, displayDate, itemListSchema, jsonLdScript, latestDate, pageSeo, webPageSchema } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const TITLE = "Financial Guides — Borrowing Explained | LoanWise365";
+const TITLE = "Financial Guides — Borrowing Explained | USAccountGuide";
 const DESC =
   "Plain-English guides on loan payments, APR, mortgages, refinancing, debt-to-income, credit scores and debt payoff strategy.";
 const KEYWORDS = [

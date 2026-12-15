@@ -18,7 +18,7 @@
  */
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 
-const HOST = "loanwise365.com";
+const HOST = "usaccountguide.com";
 const ENDPOINT = "https://api.indexnow.org/indexnow";
 const STATE_FILE = "indexnow-submitted.json";
 /** Above this, refuse unless --all: a deploy rarely changes this many pages. */

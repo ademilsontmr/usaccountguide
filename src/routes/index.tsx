@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { PRODUCT_PAGES_UPDATED, site, trustSignals } from "@/data/site";
 import { itemListSchema, jsonLdScript, organizationSchema, pageSeo, webPageSchema, websiteSchema } from "@/lib/seo";
 
-const TITLE = "LoanWise365 — Loan & Financial Calculators You Can Trust";
+const TITLE = "USAccountGuide — Loan & Financial Calculators You Can Trust";
 const DESC =
   "Free loan and financial calculators with published formulas with full amortization schedules, plain-English guides and a complete borrowing glossary.";
 const KEYWORDS = [
@@ -15,7 +15,7 @@ const KEYWORDS = [
   "financial calculator",
   "mortgage calculator",
   "debt calculator",
-  "loanwise365",
+  "usaccountguide",
   "free loan calculator",
 ];
 

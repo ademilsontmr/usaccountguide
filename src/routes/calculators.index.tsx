@@ -5,9 +5,9 @@ import { calculators, categories, calculatorsByCategory } from "@/data/calculato
 import { absoluteUrl, breadcrumbSchema, displayDate, itemListSchema, jsonLdScript, latestDate, pageSeo, webPageSchema } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const TITLE = "All Loan & Financial Calculators — LoanWise365";
+const TITLE = "All Loan & Financial Calculators — USAccountGuide";
 const DESC =
-  "Browse every LoanWise365 calculator: loans, mortgages, auto finance, student debt, business lending, debt payoff and interest.";
+  "Browse every USAccountGuide calculator: loans, mortgages, auto finance, student debt, business lending, debt payoff and interest.";
 const KEYWORDS = [
   "loan calculators",
   "financial calculators",
@@ -40,7 +40,7 @@ export const Route = createFileRoute("/calculators/")({
           breadcrumbSchema(CRUMBS),
           {
             ...itemListSchema(
-              "LoanWise365 Calculators",
+              "USAccountGuide Calculators",
               calculators.map((c) => ({ name: c.name, path: `/calculators/${c.slug}` })),
             ),
             "@id": `${absoluteUrl("/calculators")}#list`,

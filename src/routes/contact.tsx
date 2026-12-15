@@ -5,11 +5,11 @@ import { site } from "@/data/site";
 import { breadcrumbSchema, jsonLdScript, ORGANIZATION_ID, organizationSchema, pageSeo, webPageSchema } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const TITLE = "Contact LoanWise365 — Editorial & Feedback";
+const TITLE = "Contact USAccountGuide — Editorial & Feedback";
 const DESC =
-  "Contact the LoanWise365 editorial team to report a correction, ask about a calculator formula or methodology, or send general feedback.";
+  "Contact the USAccountGuide editorial team to report a correction, ask about a calculator formula or methodology, or send general feedback.";
 const KEYWORDS = [
-  "contact loanwise365",
+  "contact usaccountguide",
   "editorial feedback",
   "calculator correction",
   "financial content contact",
@@ -64,7 +64,7 @@ function ContactPage() {
               Calculator methodology, guide corrections, or editorial policy questions.
             </p>
             <a
-              href={`mailto:${site.contactEmail}?subject=LoanWise365%20editorial%20enquiry`}
+              href={`mailto:${site.contactEmail}?subject=USAccountGuide%20editorial%20enquiry`}
               className="mt-4 inline-block text-sm font-medium text-accent-foreground hover:underline"
             >
               {site.contactEmail}
@@ -77,7 +77,7 @@ function ContactPage() {
               Feature suggestions, usability issues or questions about our content.
             </p>
             <a
-              href={`mailto:${site.contactEmail}?subject=LoanWise365%20feedback`}
+              href={`mailto:${site.contactEmail}?subject=USAccountGuide%20feedback`}
               className="mt-4 inline-block text-sm font-medium text-accent-foreground hover:underline"
             >
               Send feedback
@@ -100,7 +100,7 @@ function ContactPage() {
           <p>
             To ask what personal data we hold, or to have it corrected or deleted, email{" "}
             <a
-              href={`mailto:${site.contactEmail}?subject=LoanWise365%20privacy%20request`}
+              href={`mailto:${site.contactEmail}?subject=USAccountGuide%20privacy%20request`}
               className="text-accent-foreground hover:underline"
             >
               {site.contactEmail}

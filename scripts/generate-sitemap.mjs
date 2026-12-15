@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { GLOSSARY_INSIGHT_SLUGS, GLOSSARY_INSIGHTS_UPDATED } from "../glossary-insight-slugs.mjs";
 
-const DOMAIN = "loanwise365.com";
+const DOMAIN = "usaccountguide.com";
 const LEGAL_DATE = "2026-11-26";
 /** Keep in sync with UPDATED in src/data/comparisons.ts. */
 const COMPARISONS_DATE = "2026-12-15";

@@ -4,14 +4,14 @@ import { site } from "@/data/site";
 import { breadcrumbSchema, jsonLdScript, pageSeo, webPageSchema } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const TITLE = "Affiliate Disclosure | LoanWise365";
+const TITLE = "Affiliate Disclosure | USAccountGuide";
 const DESC =
-  "How LoanWise365 is funded, why we use no affiliate or sponsored links, how Google AdSense ads work here and how we keep our rankings independent.";
+  "How USAccountGuide is funded, why we use no affiliate or sponsored links, how Google AdSense ads work here and how we keep our rankings independent.";
 const KEYWORDS = [
   "affiliate disclosure",
   "editorial independence",
   "sponsored links disclosure",
-  "loanwise365 affiliates",
+  "usaccountguide affiliates",
 ];
 
 const UPDATED = "2026-11-26";

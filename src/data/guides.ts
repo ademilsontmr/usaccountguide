@@ -1403,7 +1403,7 @@ export const guides: Guide[] = [
     sources: [
       "Consumer Financial Protection Bureau — Paying extra toward your mortgage",
       "Consumer Financial Protection Bureau — Prepayment penalties",
-      "LoanWise365 amortization model (month-by-month simulation, interest compounded monthly)",
+      "USAccountGuide amortization model (month-by-month simulation, interest compounded monthly)",
     ],
     calculators: ["extra-payment-calculator", "early-payoff-calculator", "mortgage-calculator"],
     related: ["15-vs-30-year-mortgage", "how-loan-interest-works"],

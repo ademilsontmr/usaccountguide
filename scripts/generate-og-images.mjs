@@ -49,7 +49,7 @@ const LABELS = [
   [/^institutions\/[^/]+$/, "Institution profile"],
   [/^institutions$/, "Institutions"],
 ];
-const labelFor = (rel) => LABELS.find(([re]) => re.test(rel))?.[1] ?? "LoanWise365";
+const labelFor = (rel) => LABELS.find(([re]) => re.test(rel))?.[1] ?? "USAccountGuide";
 
 /** Greedy word wrap by approximate character width, with an ellipsis on overflow. */
 function wrap(text, maxChars, maxLines) {
@@ -79,7 +79,7 @@ function svgFor({ title, description, label, rel }) {
   const descLines = wrap(description, 64, 2);
   const descTop = titleTop + (titleLines.length - 1) * lineHeight + 36;
   const chipWidth = Math.round(label.length * 15.2 + 44);
-  const shownPath = `loanwise365.com${rel ? `/${rel}` : ""}`;
+  const shownPath = `usaccountguide.com${rel ? `/${rel}` : ""}`;
   const font = "Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif";
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
@@ -92,7 +92,7 @@ function svgFor({ title, description, label, rel }) {
   <circle cx="1150" cy="600" r="180" fill="#ffffff" opacity="0.04"/>
   <rect x="80" y="70" width="56" height="56" rx="14" fill="#ffffff"/>
   <path d="M95 106 l11 -11 l8 8 l13 -13 M117 90 h10 v10" fill="none" stroke="#0f59f2" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="152" y="108" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="32" font-weight="700" fill="#ffffff">LoanWise365</text>
+  <text x="152" y="108" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="32" font-weight="700" fill="#ffffff">USAccountGuide</text>
   <rect x="80" y="160" width="${chipWidth}" height="40" rx="20" fill="#ffffff" fill-opacity="0.14"/>
   <text x="102" y="187" font-family="${font}" font-size="20" font-weight="700" letter-spacing="1.5" fill="#ffffff">${escapeXml(label.toUpperCase())}</text>
   ${titleLines
@@ -139,7 +139,7 @@ async function render(file) {
     html.match(/<meta property="og:title" content="([^"]*)"/)?.[1] ??
     html.match(/<title>([^<]*)<\/title>/)?.[1] ??
     "";
-  const title = decode(rawTitle).replace(/\s*\|\s*LoanWise365$/, "");
+  const title = decode(rawTitle).replace(/\s*\|\s*USAccountGuide$/, "");
   const description = decode(html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "");
   const out = join(OG_DIR, `${rel || "home"}.png`);
   mkdirSync(dirname(out), { recursive: true });

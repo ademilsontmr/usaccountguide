@@ -6,7 +6,7 @@ import { glossary } from "@/data/glossary";
 import { absoluteUrl, breadcrumbSchema, displayDate, jsonLdScript, latestDate, pageSeo, webPageSchema } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const TITLE = "Financial Glossary: Loan & Credit Terms | LoanWise365";
+const TITLE = "Financial Glossary: Loan & Credit Terms | USAccountGuide";
 const DESC =
   "In-depth definitions of borrowing terms: APR, APY, PMI, LTV, DTI, amortization and more — with examples, FAQs and calculator links.";
 const KEYWORDS = [
@@ -48,7 +48,7 @@ export const Route = createFileRoute("/glossary/")({
             "@context": "https://schema.org",
             "@type": "DefinedTermSet",
             "@id": `${absoluteUrl("/glossary")}#terms`,
-            name: "LoanWise365 Financial Glossary",
+            name: "USAccountGuide Financial Glossary",
             description: DESC,
             url: absoluteUrl("/glossary"),
             hasDefinedTerm: glossary.map((g) => ({

@@ -4,10 +4,10 @@ import { site } from "@/data/site";
 import { breadcrumbSchema, jsonLdScript, pageSeo, webPageSchema } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const TITLE = "Privacy Policy: Cookies, Ads & Your Data | LoanWise365";
+const TITLE = "Privacy Policy: Cookies, Ads & Your Data | USAccountGuide";
 const DESC =
-  "How LoanWise365 collects, uses and protects your information, including advertising cookies from Google AdSense and how to opt out.";
-const KEYWORDS = ["privacy policy", "loanwise365 privacy", "data protection", "calculator privacy"];
+  "How USAccountGuide collects, uses and protects your information, including advertising cookies from Google AdSense and how to opt out.";
+const KEYWORDS = ["privacy policy", "usaccountguide privacy", "data protection", "calculator privacy"];
 
 const UPDATED = "2026-11-26";
 const CRUMBS = [

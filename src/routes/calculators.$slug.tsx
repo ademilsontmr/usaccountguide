@@ -171,7 +171,7 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
 
     return {
       ...pageSeo({
-        title: fitTitle(`${category.title} | LoanWise365`, category.title),
+        title: fitTitle(`${category.title} | USAccountGuide`, category.title),
         description: category.description,
         path,
         keywords: category.keywords,
@@ -184,9 +184,9 @@ function buildHead(loaderData: ReturnType<typeof loadData>, params: { slug: stri
   const reviewer = authorBySlug(calculatorReviewerSlug(calc?.category ?? ""))!;
   const hook = TITLE_HOOKS[params.slug];
   const title = fitTitle(
-    ...(hook ? [`${loaderData.name}: ${hook} | LoanWise365`, `${loaderData.name}: ${hook}`] : []),
-    `Free ${loaderData.name} | LoanWise365`,
-    `${loaderData.name} | LoanWise365`,
+    ...(hook ? [`${loaderData.name}: ${hook} | USAccountGuide`, `${loaderData.name}: ${hook}`] : []),
+    `Free ${loaderData.name} | USAccountGuide`,
+    `${loaderData.name} | USAccountGuide`,
     loaderData.name,
   );
   const appId = `${absoluteUrl(path)}#calculator`;

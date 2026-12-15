@@ -4,10 +4,10 @@ import { site } from "@/data/site";
 import { breadcrumbSchema, jsonLdScript, pageSeo, webPageSchema } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const TITLE = "Disclaimer: Educational Estimates, Not Advice | LoanWise365";
+const TITLE = "Disclaimer: Educational Estimates, Not Advice | USAccountGuide";
 const DESC =
-  "LoanWise365 provides educational estimates only, not financial, legal or tax advice. Read how to use our calculators, rates and guides responsibly.";
-const KEYWORDS = ["financial disclaimer", "not financial advice", "loanwise365 disclaimer", "calculator disclaimer"];
+  "USAccountGuide provides educational estimates only, not financial, legal or tax advice. Read how to use our calculators, rates and guides responsibly.";
+const KEYWORDS = ["financial disclaimer", "not financial advice", "usaccountguide disclaimer", "calculator disclaimer"];
 
 const UPDATED = "2026-08-07";
 const CRUMBS = [

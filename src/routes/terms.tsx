@@ -4,10 +4,10 @@ import { site } from "@/data/site";
 import { breadcrumbSchema, jsonLdScript, pageSeo, webPageSchema } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const TITLE = "Terms of Use for Calculators & Guides | LoanWise365";
+const TITLE = "Terms of Use for Calculators & Guides | USAccountGuide";
 const DESC =
-  "Terms governing use of LoanWise365 calculators, guides and glossary. Educational content only — not financial advice.";
-const KEYWORDS = ["terms of use", "loanwise365 terms", "website terms", "financial disclaimer terms"];
+  "Terms governing use of USAccountGuide calculators, guides and glossary. Educational content only — not financial advice.";
+const KEYWORDS = ["terms of use", "usaccountguide terms", "website terms", "financial disclaimer terms"];
 
 const UPDATED = "2026-11-26";
 const CRUMBS = [

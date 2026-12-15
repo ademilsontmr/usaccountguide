@@ -4,7 +4,7 @@ import { PRODUCTS_CHECKED } from "@/data/products.generated";
 import { breadcrumbSchema, jsonLdScript, pageSeo, webPageSchema } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const TITLE = "How We Compare Banks and Credit Cards | LoanWise365";
+const TITLE = "How We Compare Banks and Credit Cards | USAccountGuide";
 const DESC =
   "Our methodology for comparing bank accounts and credit cards: the data we collect, how we choose picks, how often we check terms and how we stay independent.";
 
@@ -109,7 +109,7 @@ function HowWeCompare() {
           <p>
             Comparisons are researched and checked by the{" "}
             <Link to="/methodology/" className="text-accent-foreground hover:underline">
-              LoanWise365 editorial team
+              USAccountGuide editorial team
             </Link>{" "}
             under our{" "}
             <Link to="/about/" hash="editorial-policy" className="text-accent-foreground hover:underline">

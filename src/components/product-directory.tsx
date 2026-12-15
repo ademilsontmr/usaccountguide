@@ -17,17 +17,17 @@ import {
 
 const COPY = {
   card: {
-    title: "All Credit Cards We Review (A–Z) | LoanWise365",
+    title: "All Credit Cards We Review (A–Z) | USAccountGuide",
     h1: "All credit cards we review",
     description: "Every credit card we cover, grouped by type, with APR, annual fee and a link to its full review: Chase, Amex, Capital One, Citi, Discover and more.",
   },
   bank: {
-    title: "All Bank Accounts We Review (A–Z) | LoanWise365",
+    title: "All Bank Accounts We Review (A–Z) | USAccountGuide",
     h1: "All bank accounts we review",
     description: "Every checking, savings, money market and CD account we cover, grouped by type, with APY, monthly fee and a link to its full review.",
   },
   loan: {
-    title: "All Lenders We Review (A–Z) | LoanWise365",
+    title: "All Lenders We Review (A–Z) | USAccountGuide",
     h1: "All lenders and loans we review",
     description: "Every personal loan, auto loan and mortgage lender we cover, grouped by type, with APR, loan amounts and a link to its full review.",
   },

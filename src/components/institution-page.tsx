@@ -65,7 +65,7 @@ function institutionFaqs(g: InstitutionGroup) {
   const noAnnual = g.cards.filter((p) => p.annualFee === "$0");
   return [
     {
-      q: `Which ${g.brand} products does LoanWise365 compare?`,
+      q: `Which ${g.brand} products does USAccountGuide compare?`,
       a: `We currently cover ${summary(g)} from ${g.brand}: ${all.map((p) => displayName(p)).join(", ")}.`,
     },
     ...(g.accounts.length
@@ -91,7 +91,7 @@ function institutionFaqs(g: InstitutionGroup) {
     ...(g.loans.length
       ? [
           {
-            q: `What loans from ${g.brand} does LoanWise365 cover?`,
+            q: `What loans from ${g.brand} does USAccountGuide cover?`,
             a: `We cover ${g.loans.map((p) => `${displayName(p)} (${p.rate.value})`).join(", ")}. Your rate depends on credit, amount and term — confirm on ${g.brand}'s official page.`,
           },
         ]
@@ -106,9 +106,9 @@ function institutionFaqs(g: InstitutionGroup) {
 export function institutionHead(g: InstitutionGroup) {
   const path = `/institutions/${g.slug}`;
   const title = fitTitle(
-    `${g.brand} Review: Accounts, Cards & Loans | LoanWise365`,
-    `${g.brand}: Accounts & Credit Cards Compared | LoanWise365`,
-    `${g.brand}: Accounts & Cards Compared | LoanWise365`,
+    `${g.brand} Review: Accounts, Cards & Loans | USAccountGuide`,
+    `${g.brand}: Accounts & Credit Cards Compared | USAccountGuide`,
+    `${g.brand}: Accounts & Cards Compared | USAccountGuide`,
     `${g.brand}: Accounts & Credit Cards Compared`,
     `${g.brand} Accounts & Cards`,
   );
@@ -366,7 +366,7 @@ export function InstitutionPageView({ group }: { group: InstitutionGroup }) {
             </div>
           ))}
           <p className="text-xs">
-            Legal entities named on the product pages: {legalNames.join("; ")}. LoanWise365 is independent and not affiliated
+            Legal entities named on the product pages: {legalNames.join("; ")}. USAccountGuide is independent and not affiliated
             with {group.brand}.
           </p>
         </section>
@@ -392,7 +392,7 @@ export function InstitutionPageView({ group }: { group: InstitutionGroup }) {
   );
 }
 
-const INDEX_TITLE = "Banks & Card Issuers We Compare | LoanWise365";
+const INDEX_TITLE = "Banks & Card Issuers We Compare | USAccountGuide";
 const INDEX_DESC =
   "Browse every bank, credit union and card issuer we compare, with their accounts, credit cards, rates, fees and official links.";
 

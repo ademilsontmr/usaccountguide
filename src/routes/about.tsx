@@ -4,11 +4,11 @@ import { site, trustSignals } from "@/data/site";
 import { absoluteUrl, breadcrumbSchema, jsonLdScript, organizationRef, organizationSchema, pageSeo, WEBSITE_ID } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const TITLE = "About LoanWise365 — Editorial Policy & Methodology";
+const TITLE = "About USAccountGuide — Editorial Policy & Methodology";
 const DESC =
-  "Who we are, how our calculators are built and reviewed, and the editorial standards behind every LoanWise365 page.";
+  "Who we are, how our calculators are built and reviewed, and the editorial standards behind every USAccountGuide page.";
 const KEYWORDS = [
-  "about loanwise365",
+  "about usaccountguide",
   "editorial policy",
   "calculator methodology",
   "financial editorial standards",
