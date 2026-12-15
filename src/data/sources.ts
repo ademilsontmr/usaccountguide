@@ -42,6 +42,11 @@ export const SOURCES = {
     href: "https://www.myfico.com/credit-education/credit-reports/does-checking-credit-score-lower-it",
   },
   regZ: { label: "CFPB — Regulation Z (Truth in Lending), 12 CFR 1026", href: `${CFPB}/rules-policy/regulations/1026/` },
+  regZ4: { label: "CFPB — 12 CFR 1026.4: finance charge", href: `${CFPB}/rules-policy/regulations/1026/4/` },
+  regZ22: {
+    label: "CFPB — 12 CFR 1026.22: determination of annual percentage rate",
+    href: `${CFPB}/rules-policy/regulations/1026/22/`,
+  },
   regZAppJ: { label: "CFPB — Regulation Z Appendix J: APR calculation", href: `${CFPB}/rules-policy/regulations/1026/j/` },
   regZ55: {
     label: "CFPB — 12 CFR 1026.55: limits on raising card APRs and promotional rates",
@@ -171,6 +176,10 @@ const CITATION_RULES: [RegExp, string][] = [
   [/Primary Mortgage Market Survey/i, S.freddiePmms.href],
   [/1026\.43|Qualified Mortgage rule/i, S.qmRule.href],
   [/1026\.55/, S.regZ55.href],
+  [/1026\.4\b(?!\d)/, S.regZ4.href],
+  [/1026\.22\b/, S.regZ22.href],
+  [/difference between a mortgage interest rate and an APR/i, S.cfpbAprVsRate.href],
+  [/Regulation DD/i, S.regDD.href],
   [/Loan Estimate/i, S.cfpbLoanEstimate.href],
   [/B3-6-02/, S.fannieDti.href],
   [/Consumer Financial Protection Bureau — (What is a )?debt-to-income ratio/i, S.cfpbDti.href],
