@@ -35,8 +35,6 @@ import { Route as InstitutionsIndexRouteImport } from './routes/institutions.ind
 import { Route as InstitutionsSlugRouteImport } from './routes/institutions.$slug'
 import { Route as PaymentsIndexRouteImport } from './routes/payments.index'
 import { Route as PaymentsSlugRouteImport } from './routes/payments.$slug'
-import { Route as ScenariosIndexRouteImport } from './routes/scenarios.index'
-import { Route as ScenariosSlugRouteImport } from './routes/scenarios.$slug'
 import { Route as BestBanksAccountsIndexRouteImport } from './routes/best-banks.accounts.index'
 import { Route as BestBanksAccountsIdRouteImport } from './routes/best-banks.accounts.$id'
 import { Route as BestCreditCardsCardsIndexRouteImport } from './routes/best-credit-cards.cards.index'
@@ -176,16 +174,6 @@ const PaymentsSlugRoute = PaymentsSlugRouteImport.update({
   path: '/payments/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ScenariosIndexRoute = ScenariosIndexRouteImport.update({
-  id: '/scenarios/',
-  path: '/scenarios/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ScenariosSlugRoute = ScenariosSlugRouteImport.update({
-  id: '/scenarios/$slug',
-  path: '/scenarios/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const BestBanksAccountsIndexRoute = BestBanksAccountsIndexRouteImport.update({
   id: '/best-banks/accounts/',
   path: '/best-banks/accounts/',
@@ -248,7 +236,6 @@ export interface FileRoutesByFullPath {
   '/guides/$slug': typeof GuidesSlugRoute
   '/institutions/$slug': typeof InstitutionsSlugRoute
   '/payments/$slug': typeof PaymentsSlugRoute
-  '/scenarios/$slug': typeof ScenariosSlugRoute
   '/best-banks/': typeof BestBanksIndexRoute
   '/best-credit-cards/': typeof BestCreditCardsIndexRoute
   '/best-loans/': typeof BestLoansIndexRoute
@@ -257,7 +244,6 @@ export interface FileRoutesByFullPath {
   '/guides/': typeof GuidesIndexRoute
   '/institutions/': typeof InstitutionsIndexRoute
   '/payments/': typeof PaymentsIndexRoute
-  '/scenarios/': typeof ScenariosIndexRoute
   '/best-banks/accounts/$id': typeof BestBanksAccountsIdRoute
   '/best-credit-cards/cards/$id': typeof BestCreditCardsCardsIdRoute
   '/best-loans/lenders/$id': typeof BestLoansLendersIdRoute
@@ -286,7 +272,6 @@ export interface FileRoutesByTo {
   '/guides/$slug': typeof GuidesSlugRoute
   '/institutions/$slug': typeof InstitutionsSlugRoute
   '/payments/$slug': typeof PaymentsSlugRoute
-  '/scenarios/$slug': typeof ScenariosSlugRoute
   '/best-banks': typeof BestBanksIndexRoute
   '/best-credit-cards': typeof BestCreditCardsIndexRoute
   '/best-loans': typeof BestLoansIndexRoute
@@ -295,7 +280,6 @@ export interface FileRoutesByTo {
   '/guides': typeof GuidesIndexRoute
   '/institutions': typeof InstitutionsIndexRoute
   '/payments': typeof PaymentsIndexRoute
-  '/scenarios': typeof ScenariosIndexRoute
   '/best-banks/accounts/$id': typeof BestBanksAccountsIdRoute
   '/best-credit-cards/cards/$id': typeof BestCreditCardsCardsIdRoute
   '/best-loans/lenders/$id': typeof BestLoansLendersIdRoute
@@ -325,7 +309,6 @@ export interface FileRoutesById {
   '/guides/$slug': typeof GuidesSlugRoute
   '/institutions/$slug': typeof InstitutionsSlugRoute
   '/payments/$slug': typeof PaymentsSlugRoute
-  '/scenarios/$slug': typeof ScenariosSlugRoute
   '/best-banks/': typeof BestBanksIndexRoute
   '/best-credit-cards/': typeof BestCreditCardsIndexRoute
   '/best-loans/': typeof BestLoansIndexRoute
@@ -334,7 +317,6 @@ export interface FileRoutesById {
   '/guides/': typeof GuidesIndexRoute
   '/institutions/': typeof InstitutionsIndexRoute
   '/payments/': typeof PaymentsIndexRoute
-  '/scenarios/': typeof ScenariosIndexRoute
   '/best-banks/accounts/$id': typeof BestBanksAccountsIdRoute
   '/best-credit-cards/cards/$id': typeof BestCreditCardsCardsIdRoute
   '/best-loans/lenders/$id': typeof BestLoansLendersIdRoute
@@ -365,7 +347,6 @@ export interface FileRouteTypes {
     | '/guides/$slug'
     | '/institutions/$slug'
     | '/payments/$slug'
-    | '/scenarios/$slug'
     | '/best-banks/'
     | '/best-credit-cards/'
     | '/best-loans/'
@@ -374,7 +355,6 @@ export interface FileRouteTypes {
     | '/guides/'
     | '/institutions/'
     | '/payments/'
-    | '/scenarios/'
     | '/best-banks/accounts/$id'
     | '/best-credit-cards/cards/$id'
     | '/best-loans/lenders/$id'
@@ -403,7 +383,6 @@ export interface FileRouteTypes {
     | '/guides/$slug'
     | '/institutions/$slug'
     | '/payments/$slug'
-    | '/scenarios/$slug'
     | '/best-banks'
     | '/best-credit-cards'
     | '/best-loans'
@@ -412,7 +391,6 @@ export interface FileRouteTypes {
     | '/guides'
     | '/institutions'
     | '/payments'
-    | '/scenarios'
     | '/best-banks/accounts/$id'
     | '/best-credit-cards/cards/$id'
     | '/best-loans/lenders/$id'
@@ -441,7 +419,6 @@ export interface FileRouteTypes {
     | '/guides/$slug'
     | '/institutions/$slug'
     | '/payments/$slug'
-    | '/scenarios/$slug'
     | '/best-banks/'
     | '/best-credit-cards/'
     | '/best-loans/'
@@ -450,7 +427,6 @@ export interface FileRouteTypes {
     | '/guides/'
     | '/institutions/'
     | '/payments/'
-    | '/scenarios/'
     | '/best-banks/accounts/$id'
     | '/best-credit-cards/cards/$id'
     | '/best-loans/lenders/$id'
@@ -480,7 +456,6 @@ export interface RootRouteChildren {
   GuidesSlugRoute: typeof GuidesSlugRoute
   InstitutionsSlugRoute: typeof InstitutionsSlugRoute
   PaymentsSlugRoute: typeof PaymentsSlugRoute
-  ScenariosSlugRoute: typeof ScenariosSlugRoute
   BestBanksIndexRoute: typeof BestBanksIndexRoute
   BestCreditCardsIndexRoute: typeof BestCreditCardsIndexRoute
   BestLoansIndexRoute: typeof BestLoansIndexRoute
@@ -489,7 +464,6 @@ export interface RootRouteChildren {
   GuidesIndexRoute: typeof GuidesIndexRoute
   InstitutionsIndexRoute: typeof InstitutionsIndexRoute
   PaymentsIndexRoute: typeof PaymentsIndexRoute
-  ScenariosIndexRoute: typeof ScenariosIndexRoute
   BestBanksAccountsIdRoute: typeof BestBanksAccountsIdRoute
   BestCreditCardsCardsIdRoute: typeof BestCreditCardsCardsIdRoute
   BestLoansLendersIdRoute: typeof BestLoansLendersIdRoute
@@ -684,20 +658,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PaymentsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/scenarios/': {
-      id: '/scenarios/'
-      path: '/scenarios'
-      fullPath: '/scenarios/'
-      preLoaderRoute: typeof ScenariosIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/scenarios/$slug': {
-      id: '/scenarios/$slug'
-      path: '/scenarios/$slug'
-      fullPath: '/scenarios/$slug'
-      preLoaderRoute: typeof ScenariosSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/best-banks/accounts/': {
       id: '/best-banks/accounts/'
       path: '/best-banks/accounts'
@@ -776,7 +736,6 @@ const rootRouteChildren: RootRouteChildren = {
   GuidesSlugRoute: GuidesSlugRoute,
   InstitutionsSlugRoute: InstitutionsSlugRoute,
   PaymentsSlugRoute: PaymentsSlugRoute,
-  ScenariosSlugRoute: ScenariosSlugRoute,
   BestBanksIndexRoute: BestBanksIndexRoute,
   BestCreditCardsIndexRoute: BestCreditCardsIndexRoute,
   BestLoansIndexRoute: BestLoansIndexRoute,
@@ -785,7 +744,6 @@ const rootRouteChildren: RootRouteChildren = {
   GuidesIndexRoute: GuidesIndexRoute,
   InstitutionsIndexRoute: InstitutionsIndexRoute,
   PaymentsIndexRoute: PaymentsIndexRoute,
-  ScenariosIndexRoute: ScenariosIndexRoute,
   BestBanksAccountsIdRoute: BestBanksAccountsIdRoute,
   BestCreditCardsCardsIdRoute: BestCreditCardsCardsIdRoute,
   BestLoansLendersIdRoute: BestLoansLendersIdRoute,

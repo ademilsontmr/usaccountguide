@@ -1,5 +1,4 @@
 import { readFileSync, writeFileSync } from "node:fs";
-import { SCENARIO_SLUGS, SCENARIOS_UPDATED } from "../scenario-slugs.mjs";
 import { GLOSSARY_INSIGHT_SLUGS, GLOSSARY_INSIGHTS_UPDATED } from "../glossary-insight-slugs.mjs";
 
 const DOMAIN = "loanwise365.com";
@@ -214,13 +213,6 @@ const entries = [
           : path.endsWith("-house")
           ? HOUSE_PAGES_DATE
           : COMPARISONS_DATE,
-  })),
-  { path: "/scenarios", changefreq: "weekly", priority: "0.75", lastmod: CONTENT_DATE },
-  ...SCENARIO_SLUGS.map((slug) => ({
-    path: `/scenarios/${slug}`,
-    changefreq: "monthly",
-    priority: "0.7",
-    lastmod: SCENARIOS_UPDATED,
   })),
 ];
 

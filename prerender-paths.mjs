@@ -1,6 +1,5 @@
 /** Indexable paths for sitemap + post-build prerender (mirrors src/lib/prerender-paths.ts). */
 import { readFileSync } from "node:fs";
-import { SCENARIO_SLUGS } from "./scenario-slugs.mjs";
 
 const CATEGORY_IDS = ["loans", "mortgage", "auto", "student", "business", "debt", "interest", "insurance"];
 
@@ -123,6 +122,4 @@ export const PRERENDER_PATHS = [
   "/glossary",
   ...glossarySlugs.map((slug) => `/glossary/${slug}`),
   ...paymentPaths(),
-  "/scenarios",
-  ...SCENARIO_SLUGS.map((slug) => `/scenarios/${slug}`),
 ];

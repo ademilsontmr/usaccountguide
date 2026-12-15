@@ -1,5 +1,4 @@
 import { monthlyPayment } from "@/lib/finance";
-import { SCENARIO_CONFIGS } from "../../scenario-slugs.mjs";
 import {
   CARD_BALANCES,
   CARD_PAGES_UPDATED,
@@ -251,18 +250,6 @@ export function buildCardPage(slug: string, balance: number): PaymentPageData {
     note: "Personal loans may charge an origination fee and balance transfer offers need good credit and a credit limit high enough for the balance. Any amount left when a 0% period ends is charged the card's regular APR.",
   };
 
-  const debtScenarios = (
-    SCENARIO_CONFIGS as {
-      slug: string;
-      kind: string;
-      values: { balance?: number; rate?: number; payment?: number };
-    }[]
-  )
-    .filter((s) => s.kind === "debt" && s.values.balance === balance)
-    .map(
-      (s) => `[[${B} at ${s.values.rate}% paying $${s.values.payment}/month|/scenarios/${s.slug}]]`,
-    );
-
   const idx = CARD_BALANCES.indexOf(balance);
   const neighbors = [idx - 2, idx - 1, idx + 1, idx + 2]
     .map((i) => CARD_BALANCES[i])
@@ -315,7 +302,7 @@ export function buildCardPage(slug: string, balance: number): PaymentPageData {
         `**Pay a fixed amount, not the minimum** — the [[minimum payment|/glossary/minimum-payment]] falls as the balance falls, stretching the payoff; holding the payment steady does the opposite. See [[how credit card interest works|/guides/credit-card-interest-explained]].`,
         `**Move the balance to 0%** — a [[balance transfer|/glossary/balance-transfer]] stops interest for 12–21 months; the [[balance transfer calculator|/calculators/balance-transfer-calculator]] shows whether the fee is worth it, and the [[balance transfer guide|/guides/how-to-do-a-balance-transfer]] covers the catches.`,
         `**Consolidate at a lower rate** — a [[debt consolidation loan|/guides/debt-consolidation-loan-guide]] fixes the rate and end date; compare offers with the [[debt consolidation calculator|/calculators/debt-consolidation-calculator]].${PERSONAL_AMOUNTS.includes(balance) ? ` See the [[${B} personal loan payment|/payments/${paymentSlug("personal", balance)}]] table.` : ""}${HELOC_AMOUNTS.includes(balance) ? ` Homeowners can compare a [[${B} HELOC|/payments/${helocSlug(balance)}]], though it puts the home at risk.` : ""}`,
-        `**Several cards?** Choose an order with [[debt snowball vs avalanche|/guides/debt-snowball-vs-avalanche]] and plan it in the [[debt payoff calculator|/calculators/debt-payoff-calculator]].${debtScenarios.length ? ` Worked examples: ${debtScenarios.join(", ")}.` : ""}`,
+        `**Several cards?** Choose an order with [[debt snowball vs avalanche|/guides/debt-snowball-vs-avalanche]] and plan it in the [[debt payoff calculator|/calculators/debt-payoff-calculator]].`,
         `**Watch your utilization** — paying the balance down lowers your [[credit utilization|/glossary/credit-utilization]], one of the biggest factors in your [[credit score|/glossary/credit-score]].`,
       ],
     },

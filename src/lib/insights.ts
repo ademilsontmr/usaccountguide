@@ -1,5 +1,5 @@
 /**
- * Shared building blocks for computed content (scenario and glossary pages):
+ * Shared building blocks for computed content (glossary pages):
  * the table shape rendered by <InsightTableView>, number formatting and
  * amortization helpers. Figures use the same formulas as the calculators.
  */
@@ -42,15 +42,6 @@ export const duration = (months: number) => {
   if (!y) return `${m} mo`;
   return m ? `${y} yr ${m} mo` : `${y} yr`;
 };
-export const longDuration = (months: number) => {
-  const y = Math.floor(months / 12);
-  const m = months % 12;
-  const ys = y ? `${y} year${y === 1 ? "" : "s"}` : "";
-  const ms = m ? `${m} month${m === 1 ? "" : "s"}` : "";
-  return [ys, ms].filter(Boolean).join(" and ") || "0 months";
-};
-export const uniqSorted = (xs: number[]) =>
-  [...new Set(xs.map((x) => Math.round(x * 100) / 100))].sort((a, b) => a - b);
 
 export interface Amort {
   payment: number;
@@ -69,13 +60,6 @@ export function amort(principal: number, rate: number, months: number, extra = 0
     paid: t.paid,
   };
 }
-
-/** First month in which the principal share of the payment exceeds the interest share. */
-export const crossoverMonth = (rows: AmortRow[]) =>
-  rows.find((r) => r.principal > r.interest)?.period;
-/** First month by which at least half of the original principal has been repaid. */
-export const halfPaidMonth = (rows: AmortRow[], principal: number) =>
-  rows.find((r) => r.balance <= principal / 2)?.period;
 
 export const YEARLY_COLUMNS = [
   "Year",
