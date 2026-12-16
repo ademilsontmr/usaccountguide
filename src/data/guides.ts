@@ -5675,6 +5675,178 @@ export const guides: Guide[] = [
     related: ["international-student-money-checklist", "bank-account-for-immigrants", "send-money-abroad", "loans-for-immigrants"],
     terms: ["interest", "apy"],
   },
+  {
+    slug: "health-insurance-for-immigrants",
+    title: "Health Insurance for Immigrants: Marketplace, Medicaid and the 2027 Changes",
+    excerpt:
+      "Who can buy a Marketplace plan and who still gets savings from 2027, the Medicaid changes since October 2026, the 5-year wait, options for visa holders and students, and where to get care without insurance.",
+    category: "Fundamentals",
+    keywords: [
+      "health insurance for immigrants",
+      "can immigrants get Obamacare",
+      "Marketplace subsidies immigrants 2027",
+      "Medicaid for green card holders",
+      "health insurance on a work visa",
+      "J-1 health insurance requirements",
+      "health care without insurance",
+    ],
+    readTime: "11 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    keyTakeaways: [
+      "Lawfully present immigrants, including visa holders, refugees and TPS holders, can buy a Marketplace plan. Undocumented immigrants and DACA recipients cannot.",
+      "Starting January 1, 2027, only green card holders, Cuban or Haitian entrants and COFA migrants can get Marketplace savings. Other lawfully present immigrants pay full price.",
+      "Since October 1, 2026, full Medicaid and CHIP are limited to the same three groups, and green card holders generally wait 5 years.",
+      "For 2027 coverage on HealthCare.gov, enroll by December 22 for coverage from January 1. Open Enrollment ends January 31 this year. Moving to the US opens a 60-day Special Enrollment Period.",
+      "Without insurance, community health centers charge based on income, and hospital emergency rooms must screen and stabilize anyone regardless of ability to pay.",
+    ],
+    sections: [
+      {
+        id: "who-qualifies",
+        heading: "Who can get what, by immigration status",
+        body: [
+          "Two separate questions decide your options: whether you can buy a plan on the Health Insurance Marketplace at all, and whether you qualify for savings (the premium tax credit) or Medicaid. A 2025 federal law narrowed the second group sharply.",
+          {
+            type: "table",
+            caption: "Coverage options from January 1, 2027 (HealthCare.gov, checked December 2026)",
+            columns: ["Your situation", "Marketplace plan", "Marketplace savings", "Full Medicaid or CHIP"],
+            rows: [
+              ["Green card holder (LPR)", "Yes", "Yes, if income qualifies", "Yes, generally after a 5-year wait"],
+              ["Cuban or Haitian entrant; COFA migrant", "Yes", "Yes, if income qualifies", "Yes, if income qualifies"],
+              ["Refugee, asylee, TPS, other humanitarian status", "Yes", "No, from 2027", "No (some states cover lawfully residing children and pregnant people)"],
+              ["Work or student visa (H-1B, L-1, F-1, J-1 and similar)", "Yes", "No, from 2027", "No"],
+              ["DACA recipient", "No", "No", "No"],
+              ["Undocumented", "No", "No", "No; emergency Medicaid only"],
+            ],
+            note: "A refugee or asylee who later becomes a green card holder does not have to wait 5 years for Medicaid.",
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Lost your savings for 2027?",
+            text: "If you are lawfully present but not in one of the three groups, your 2026 premium tax credit ends with the year. Log in to HealthCare.gov or your state exchange, update your application and compare full-price plans, including bronze plans and any employer coverage.",
+          },
+        ],
+      },
+      {
+        id: "marketplace",
+        heading: "Buying a Marketplace plan",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Open Enrollment for 2027:** on HealthCare.gov, enroll by December 22 for coverage starting January 1. Open Enrollment ends January 31 this year. State-run exchanges set their own dates.",
+              "**Just arrived?** Moving to the US from another country can qualify you for a Special Enrollment Period, generally within 60 days of the move.",
+              "**Savings are based on income:** green card holders, Cuban or Haitian entrants and COFA migrants with income between 100% and 400% of the federal poverty level may qualify for the premium tax credit.",
+              "**Have your documents ready:** your green card, I-94, visa, EAD or other immigration document numbers are needed to verify your status.",
+            ],
+          },
+          "Undocumented family members can still apply for coverage on behalf of documented relatives, such as US-citizen children.",
+        ],
+      },
+      {
+        id: "medicaid",
+        heading: "Medicaid and CHIP after October 2026",
+        body: [
+          "Beginning October 1, 2026, federal Medicaid and CHIP funding is limited to US citizens and certain noncitizen groups. HealthCare.gov lists lawful permanent residents, Cuban or Haitian entrants and COFA migrants as the immigration statuses that generally qualify for full coverage, if you also meet your state's income and residency rules.",
+          {
+            type: "list",
+            items: [
+              "**5-year waiting period:** most green card holders become eligible 5 years after getting qualified status. People who were refugees or asylees before getting a green card are exempt.",
+              "**Children and pregnant people:** some states remove the 5-year wait for lawfully residing children and pregnant people. Check your state.",
+              "**Emergency Medicaid:** if you meet all other rules but not the immigration requirement, Medicaid may still pay for treatment of an emergency medical condition.",
+              "**State-funded programs:** some states use their own money to cover groups that lost federal Medicaid. Ask your state Medicaid agency.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "visa-students",
+        heading: "Work visas, students and exchange visitors",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Employer coverage first.** On a work visa, an employer plan is usually the best value, because the employer pays part of the premium. Losing that job usually opens a Special Enrollment Period on the Marketplace.",
+              "**F-1 students:** most universities require a student health plan or proof of comparable coverage. Check your school's requirement before buying anything else.",
+              "**J-1 exchange visitors** must carry insurance for the whole program, for themselves and any J-2 dependents. The minimum: $100,000 in medical benefits per accident or illness, $25,000 for repatriation of remains, $50,000 for medical evacuation, and a deductible of no more than $500 per accident or illness.",
+              "**Short-term travel or visitor plans** often exclude pre-existing conditions and don't meet Marketplace standards. Read what they exclude before relying on one.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "no-insurance",
+        heading: "Getting care without insurance",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Community health centers:** HRSA funds about 1,400 health centers with more than 16,000 sites. How much you pay depends on your income. Use the Find a Health Center tool.",
+              "**Emergency rooms:** under EMTALA, hospitals that take Medicare must give anyone a medical screening exam for an emergency, including active labor, and stabilize them, regardless of ability to pay.",
+              "**Ask about financial assistance:** nonprofit hospitals have charity care policies, and many bills can be reduced or paid in installments if you ask before they go to collections.",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "Medical bills and your credit",
+            text: "An unpaid medical bill sent to collections can still hurt you. Ask for an itemized bill, apply for financial assistance and set up a payment plan early. Building credit? See [[credit cards for immigrants|/guides/credit-cards-for-immigrants]].",
+          },
+        ],
+      },
+      {
+        id: "public-charge",
+        heading: "Will using health benefits affect my immigration case?",
+        body: [
+          "If you are applying for a visa or a green card, US Citizenship and Immigration Services may consider whether you are likely to become a \"public charge\", meaning someone who relies mainly on government help. HealthCare.gov notes there is new guidance on how this is determined. Read the current USCIS guidance, or ask an immigration attorney or accredited representative, before applying for Medicaid or CHIP if your case is pending.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can immigrants get Obamacare?",
+        a: "Lawfully present immigrants, including green card holders, visa holders, refugees and TPS holders, can buy a Marketplace plan. Undocumented immigrants and DACA recipients cannot.",
+      },
+      {
+        q: "Who still gets Marketplace subsidies in 2027?",
+        a: "Starting January 1, 2027, only lawful permanent residents, Cuban or Haitian entrants and COFA migrants can get the premium tax credit and other savings, if their income qualifies. Other lawfully present immigrants can buy plans at full price.",
+      },
+      {
+        q: "Can green card holders get Medicaid?",
+        a: "Yes, if they meet state income rules, but most must wait 5 years after getting qualified status. Former refugees and asylees don't have to wait, and some states waive the wait for children and pregnant people.",
+      },
+      {
+        q: "Can I get health insurance on an H-1B or F-1 visa?",
+        a: "Yes. Employer plans and student health plans are the usual options, and you can also buy a Marketplace plan, though from 2027 without savings.",
+      },
+      {
+        q: "What health insurance does a J-1 visa require?",
+        a: "At least $100,000 in medical benefits per accident or illness, $25,000 for repatriation of remains, $50,000 for medical evacuation, and a deductible no higher than $500 per accident or illness.",
+      },
+      {
+        q: "Where can I get care without insurance?",
+        a: "At community health centers, which charge based on income, and in hospital emergency rooms, which must screen and stabilize anyone with an emergency regardless of ability to pay.",
+      },
+    ],
+    sources: [
+      "HealthCare.gov — Coverage for lawfully present immigrants",
+      "HealthCare.gov — Health coverage for immigrants",
+      "HealthCare.gov — Immigration statuses that qualify for the Marketplace",
+      "HealthCare.gov — When can you get health insurance?",
+      "HealthCare.gov — Getting health coverage outside Open Enrollment",
+      "Centers for Medicare & Medicaid Services — Guidance on new limits on federal Medicaid and CHIP funding for certain noncitizens (April 2026)",
+      "22 CFR 62.14 — Insurance requirements for exchange visitors",
+      "HealthCare.gov — Low-cost care at community health centers",
+      "HRSA — Find a Health Center",
+      "Centers for Medicare & Medicaid Services — Emergency Medical Treatment & Labor Act (EMTALA)",
+    ],
+    calculators: ["debt-payoff-calculator", "debt-to-income-calculator"],
+    related: ["taxes-for-immigrants", "bank-account-for-immigrants", "international-student-money-checklist", "credit-cards-for-immigrants"],
+    terms: ["credit-score", "debt"],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);

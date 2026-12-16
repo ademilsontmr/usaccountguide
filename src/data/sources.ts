@@ -379,6 +379,36 @@ export const SOURCES = {
     label: "IRS — Free tax return preparation for qualifying taxpayers",
     href: "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
   },
+  // Immigrant health insurance guide: loaded and titles confirmed on 2026-12-16
+  // (healthcare.gov and hrsa.gov through the in-app browser).
+  hcLawfullyPresent: {
+    label: "HealthCare.gov — Coverage for lawfully present immigrants",
+    href: "https://www.healthcare.gov/immigrants/lawfully-present-immigrants/",
+  },
+  hcImmigrants: { label: "HealthCare.gov — Health coverage for immigrants", href: "https://www.healthcare.gov/immigrants/" },
+  hcImmigrationStatus: {
+    label: "HealthCare.gov — Immigration statuses that qualify for the Marketplace",
+    href: "https://www.healthcare.gov/immigrants/immigration-status/",
+  },
+  hcDates: { label: "HealthCare.gov — When can you get health insurance?", href: "https://www.healthcare.gov/quick-guide/dates-and-deadlines/" },
+  hcSep: {
+    label: "HealthCare.gov — Getting health coverage outside Open Enrollment",
+    href: "https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/",
+  },
+  cmsNoncitizenMedicaid: {
+    label: "CMS — Guidance on new limits on federal Medicaid and CHIP funding for certain noncitizens",
+    href: "https://www.cms.gov/newsroom/press-releases/cms-issues-guidance-implement-new-limits-federal-medicaid-chip-funding-certain-noncitizens",
+  },
+  ecfr6214: {
+    label: "22 CFR 62.14 — Insurance (exchange visitors)",
+    href: "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-G/part-62/subpart-A/section-62.14",
+  },
+  hcHealthCenters: { label: "HealthCare.gov — Low-cost care at community health centers", href: "https://www.healthcare.gov/community-health-centers/" },
+  hrsaFindHealthCenter: { label: "HRSA — Find a Health Center", href: "https://findahealthcenter.hrsa.gov/" },
+  cmsEmtala: {
+    label: "CMS — Emergency Medical Treatment & Labor Act (EMTALA)",
+    href: "https://www.cms.gov/medicare/regulations-guidance/legislation/emergency-medical-treatment-labor-act",
+  },
   ftcStudentLoanScams: {
     label: "FTC — Student loan scammers won't offer relief",
     href: "https://consumer.ftc.gov/consumer-alerts/2025/06/student-loan-scammers-wont-offer-relief",
@@ -570,6 +600,16 @@ const CITATION_RULES: [RegExp, string][] = [
   [/Comparison of Form 8938 and FBAR/i, S.irs8938VsFbar.href],
   [/^Internal Revenue Service — Tax treaties$/i, S.irsTaxTreaties.href],
   [/Free tax return preparation for qualifying taxpayers/i, S.irsVita.href],
+  [/Coverage for lawfully present immigrants/i, S.hcLawfullyPresent.href],
+  [/^HealthCare\.gov — Health coverage for immigrants$/i, S.hcImmigrants.href],
+  [/Immigration statuses that qualify for the Marketplace/i, S.hcImmigrationStatus.href],
+  [/^HealthCare\.gov — When can you get health insurance/i, S.hcDates.href],
+  [/Getting health coverage outside Open Enrollment/i, S.hcSep.href],
+  [/Medicaid and CHIP funding for certain noncitizens/i, S.cmsNoncitizenMedicaid.href],
+  [/22 CFR 62\.14/, S.ecfr6214.href],
+  [/community health centers/i, S.hcHealthCenters.href],
+  [/HRSA — Find a Health Center/i, S.hrsaFindHealthCenter.href],
+  [/EMTALA/, S.cmsEmtala.href],
 ];
 
 export function citationHref(text: string): string | undefined {
