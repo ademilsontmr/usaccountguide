@@ -94,7 +94,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "author", content: site.name },
-      { name: "theme-color", content: "#0f59f2" },
+      { name: "theme-color", content: "#0B2D5B" },
       { name: "robots", content: ROBOTS_INDEX },
       { name: "googlebot", content: ROBOTS_INDEX },
       ...(site.bingVerification ? [{ name: "msvalidate.01", content: site.bingVerification }] : []),
