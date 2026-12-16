@@ -280,7 +280,7 @@
     "officialUrl": "https://www.wealthfront.com/cash",
     "sourceUrls": [
       "https://www.wealthfront.com/cash",
-      "https://www.wealthfront.com/cash/features"
+      "https://www.wealthfront.com/cash"
     ],
     "asOf": "2026-12-15 (checked)",
     "editorial": {
@@ -972,10 +972,10 @@
       "Teens 16+ can be sole owner",
       "$25 minimum opening deposit"
     ],
-    "officialUrl": "https://info.bankofamerica.com/en/student-banking/banking-accounts.html",
+    "officialUrl": "https://info.bankofamerica.com/en/student-banking/banking-accounts",
     "sourceUrls": [
       "https://info.bankofamerica.com/en/student-banking",
-      "https://info.bankofamerica.com/en/student-banking/banking-accounts.html",
+      "https://info.bankofamerica.com/en/student-banking/banking-accounts",
       "https://www.bankofamerica.com/salesservices/deposits/resources/safebalance-clarity-statement/"
     ],
     "asOf": "2026-12-15 (checked)",
@@ -1053,7 +1053,7 @@
     "sourceUrls": [
       "https://www.usbank.com/bank-accounts/checking-accounts/student-checking-account.html",
       "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
-      "https://www.usbank.com/dam/documents/pdf/deposits/consumer-pricing-information/deposit-products.pdf"
+      "https://www.usbank.com/dam/en/documents/pdfs/disclosures/consumer-pricing-information.pdf"
     ],
     "asOf": "2026-12-15 (checked)",
     "editorial": {

@@ -193,7 +193,7 @@ const METHODS: Method[] = [
         label: "VA — Funding fee and closing costs",
         href: "https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/",
       },
-      { label: "SBA — Loans", href: "https://www.sba.gov/funding-programs/loans" },
+      { label: "SBA — Loans", href: "https://www.sba.gov/loans/" },
     ],
   },
   {
@@ -210,7 +210,7 @@ const METHODS: Method[] = [
     sources: [
       {
         label: "IRS — Guidance on the deduction for car loan interest",
-        href: "https://www.irs.gov/node/153796",
+        href: "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-on-the-new-deduction-for-car-loan-interest-under-the-one-big-beautiful-bill",
       },
       {
         label: "Federal Register — Car loan interest deduction (proposed regulations)",

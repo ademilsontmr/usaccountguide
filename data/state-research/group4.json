@@ -76,7 +76,7 @@
    "rate": "$1.95 for every $500 of the property's value or any fraction thereof",
    "localAddOns": "Washoe and Churchill add $0.10 per $500 ($2.05 total); Clark adds $0.60 per $500 ($2.55 total).",
    "sourceName": "Nevada Department of Taxation — Real Property Transfer Tax (RPTT)",
-   "sourceUrl": "https://tax.nv.gov/tax-types/real-property-transfer-tax",
+   "sourceUrl": "https://tax.nv.gov/tax-types/real-property-transfer-tax/",
    "asOf": null
   },
   "homestead": {

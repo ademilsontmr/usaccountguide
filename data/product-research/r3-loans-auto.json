@@ -8,25 +8,33 @@
     "category": "new",
     "rate": {
       "kind": "APR",
-      "value": "As low as 5.64% APR (new car, dealer, 60 months)",
-      "conditions": "Rates as of Nov. 19, 2026 for a 60-month fixed-rate loan; 'as low as' APR assumes excellent borrower credit history and varies by credit history, approved loan amount, term and state of residence. Displayed rates do not include the BofA Rewards discount of up to 0.50%."
+      "value": "As low as 5.74% APR (new car, dealer, 60 months)",
+      "conditions": "Rates as of Dec. 15, 2026 for a 60-month fixed-rate loan; 'as low as' APR assumes excellent borrower credit history and varies by credit history, approved loan amount, term and state of residence. Displayed rates do not include the BofA Rewards discount of up to 0.50%."
     },
     "rateTable": [
       {
         "label": "New car (dealer), 60 months",
-        "value": "as low as 5.64% APR"
+        "value": "as low as 5.74% APR"
       },
       {
         "label": "Used car (dealer), 60 months",
-        "value": "as low as 5.84% APR"
+        "value": "as low as 5.94% APR"
+      },
+      {
+        "label": "Refinance, 60 months",
+        "value": "as low as 6.59% APR"
       },
       {
         "label": "Example: new, $54,000, 60 months",
-        "value": "60 payments of $1,035 at 5.64% APR"
+        "value": "60 payments of $1,038 at 5.74% APR"
       },
       {
         "label": "Example: used, $34,000, 60 months",
-        "value": "60 payments of $655 at 5.84% APR"
+        "value": "60 payments of $657 at 5.94% APR"
+      },
+      {
+        "label": "Example: refinance, $32,000, 60 months",
+        "value": "60 payments of $628 at 6.59% APR"
       }
     ],
     "introApr": null,
@@ -85,7 +93,7 @@
     "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for existing Bank of America rewards members",
-      "why": "Published 60-month rates start at 5.64% APR for new and 5.84% for used dealer purchases, and BofA Rewards members can take up to 0.50% off. Rates are locked for 30 days.",
+      "why": "Published 60-month rates start at 5.74% APR for new and 5.94% for used dealer purchases, and BofA Rewards members can take up to 0.50% off. Rates are locked for 30 days.",
       "goodFor": "Bank of America customers buying from a dealer who want a rate locked before shopping.",
       "watchOut": "Minimum financed is $7,500, and vehicles over 10 years old, at 125,000 miles or more, valued under $6,000 or used for business are not eligible. It does not finance purchases from private sellers."
     },

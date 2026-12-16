@@ -7,7 +7,7 @@
    "rate": "Deeds – $.50 per $500 of value or fraction thereof",
    "localAddOns": "No separate local deed tax stated; one-third of the state deed tax is distributed to the county. Separate mortgage tax: $.15 per $100 of indebtedness or fraction thereof.",
    "sourceName": "Alabama Department of Revenue — Recordation Tax",
-   "sourceUrl": "https://www.revenue.alabama.gov/?p=56784",
+   "sourceUrl": "https://www.revenue.alabama.gov/tax-types/recordation-tax/",
    "asOf": null
   },
   "homestead": {
@@ -16,7 +16,7 @@
    "amount": "State: not more than $4,000 assessed value; County: not more than $2,000 assessed value (local taxing authorities may grant up to $4,000)",
    "condition": "Single-family owner-occupied primary residence on the first day of the tax year, up to 160 acres; apply at county office.",
    "sourceName": "Alabama Department of Revenue — Homestead Exemption",
-   "sourceUrl": "https://www.revenue.alabama.gov/property-tax/homestead-exemption/",
+   "sourceUrl": "https://www.revenue.alabama.gov/property-tax/homestead-exemptions/",
    "asOf": "Page links a 2025 Homestead Exemption Memorandum (2025-2026); no page date"
   },
   "confidence": "high",
@@ -99,7 +99,7 @@
    "rate": "none at state level (county documentary transfer tax: fifty-five cents ($0.55) for each five hundred dollars ($500) or fractional part thereof)",
    "localAddOns": "Cities may add one-half the county rate (credited against county tax); charter cities set higher rates, e.g., Los Angeles $2.25 per $500 plus 4%/5.5% on high-value sales, Santa Monica $3.00+ per $1,000.",
    "sourceName": "Los Angeles County Registrar-Recorder/County Clerk — Documentary Transfer Taxes; RTC §11911 (via california.public.law)",
-   "sourceUrl": "https://www.lavote.gov/home/records/property-document-recording/documentary-transfer-taxes",
+   "sourceUrl": "https://www.lavote.gov/home/recorder/property-document-recording/documentary-transfer-taxes/general-info",
    "asOf": "LA city rates effective 7/1/2025 and 7/1/2026"
   },
   "homestead": {
@@ -177,7 +177,7 @@
    "amount": "Senior school tax credit only: 50 percent (up to $500) of regular school property taxes",
    "condition": "Age 65+, primary residence; new domicile after Jan. 1, 2018 needs 10 consecutive years; apply by April 30.",
    "sourceName": "Delaware Department of Finance — Senior School Property Tax Relief",
-   "sourceUrl": "https://finance.delaware.gov/senior-relief",
+   "sourceUrl": "https://finance.delaware.gov/senior-relief/",
    "asOf": null
   },
   "confidence": "medium",
@@ -191,7 +191,7 @@
    "rate": "Recordation tax and transfer tax each: 1.1% of consideration or fair market value for residential transfers less than $400,000; 1.45% on the entire amount if $400,000 or greater",
    "localAddOns": null,
    "sourceName": "DC Office of Tax and Revenue — Deed Recordation and Transfer Tax rates",
-   "sourceUrl": "https://otr.cfo.dc.gov/node/1794781",
+   "sourceUrl": "https://otr.cfo.dc.gov/page/rod-faqs",
    "asOf": null
   },
   "homestead": {

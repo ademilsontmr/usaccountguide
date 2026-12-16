@@ -145,7 +145,7 @@
    "rate": "$3.75 per $500 (up from $2.30 per $500) on the consideration, effective October 1, 2025; Tier 2 at the same rate on the portion of the sales price over $800,000 for residential properties",
    "localAddOns": null,
    "sourceName": "City of Cranston, RI — State Notice of Real Estate Conveyance Tax Rate Change",
-   "sourceUrl": "https://cranstonri.gov/state-notice-of-real-estate-conveyance-tax-change",
+   "sourceUrl": "https://cranstonri.gov/state-notice-of-real-estate-conveyance-tax-change/",
    "asOf": "Effective October 1, 2025"
   },
   "homestead": {
@@ -168,7 +168,7 @@
    "rate": "$1.85 for each $500 of realty value (state portion $1.30; county portion $0.55)",
    "localAddOns": "County portion of $0.55 per $500 is included in the $1.85 total.",
    "sourceName": "South Carolina Department of Revenue — Deed Recording Fee",
-   "sourceUrl": "https://dor.sc.gov/tax/deed-recording-fee",
+   "sourceUrl": "https://dor.sc.gov/tax-index/deed-recording-fee",
    "asOf": "Page links the Deed Recording Fee Manual 2024"
   },
   "homestead": {
@@ -177,7 +177,7 @@
    "amount": "Special 4% assessment ratio for legal residence; plus complete exemption of taxes on the first $50,000 in Fair Market Value for 65+/disabled/blind",
    "condition": "Primary residence; apply to the county assessor for the 4% ratio (otherwise 6% applies).",
    "sourceName": "South Carolina Department of Revenue — Exempt Property",
-   "sourceUrl": "https://dor.sc.gov/tax/exempt-property",
+   "sourceUrl": "https://dor.sc.gov/property/property-tax-exemptions",
    "asOf": "Mentions a temporary additional homestead exemption for Tax Year 2026"
   },
   "confidence": "high",

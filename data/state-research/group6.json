@@ -131,7 +131,7 @@
    "amount": null,
    "condition": "Age 61+/disabled/qualifying veteran by Dec. 31 prior year; own and occupy primary residence; income ≤ county Threshold 3",
    "sourceName": "Washington State Department of Revenue — Property tax exemptions for senior citizens and people with disabilities",
-   "sourceUrl": "https://dor.wa.gov/PTexemptions",
+   "sourceUrl": "https://dor.wa.gov/taxes-rates/property-tax/property-tax-exemptions-and-deferrals",
    "asOf": null
   },
   "confidence": "high",
@@ -200,7 +200,7 @@
    "amount": "Removes 25% of the taxable value; applies to the first $1 million ($1,000,000) of fair market value",
    "condition": "Owner-occupied primary residence, lived in at least 8 months/year (tax year 2027); file affidavit with county assessor",
    "sourceName": "Wyoming Department of Revenue, Property Tax Division — Wyoming Residential Owner-Occupied Affidavit",
-   "sourceUrl": "https://ptd.wyo.gov/OWNEROCC",
+   "sourceUrl": "https://ptd.wyo.gov/OWNEROCC/pages/home",
    "asOf": "Tax year 2027"
   },
   "confidence": "medium",

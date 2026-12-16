@@ -371,7 +371,7 @@
     "minimumDeposit": null,
     "foreignTransactionFee": "None",
     "rewards": "Citi ThankYou points: 10x on hotels, car rentals and attractions booked on cititravel.com; 3x on air travel and other hotel purchases; 3x at restaurants; 3x at supermarkets; 3x at gas and EV charging stations; 1x on all other purchases.",
-    "welcomeBonus": null,
+    "welcomeBonus": "60,000 bonus points after spending $4,000 in the first 3 months of account opening; not available if you currently have or previously had a Citi Strata Premier or Citi Premier account. Offers may vary.",
     "perks": [
       "$100 Annual Hotel Benefit: once per calendar year, $100 off a single hotel stay of $500+ (excl. taxes/fees) booked through cititravel.com",
       "Travel protections (trip cancellation/interruption, trip delay, lost/damaged luggage, car rental coverage)",
@@ -401,7 +401,7 @@
     ],
     "asOf": "2026-12-15 (checked)",
     "confidence": "medium",
-    "gaps": "Welcome bonus amounts (points, spend, months) render blank on Citi's page in both fetch and live browser, so no bonus recorded. Late fee not stated on page. Transfer partner total count not stated ('and others')."
+    "gaps": "Welcome bonus read as visible text on Citi's card page on 2026-12-15. Late fee not stated on page. Transfer partner total count not stated ('and others')."
   },
   {
     "id": "bofa-travel-rewards",

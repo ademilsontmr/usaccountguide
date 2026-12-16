@@ -82,7 +82,7 @@ function PrivacyPage() {
               </a>
               , or opt out of some third-party vendors&apos; use of cookies for personalised advertising at{" "}
               <a
-                href="https://www.aboutads.info/choices"
+                href="https://optout.aboutads.info/"
                 rel="noopener noreferrer"
                 target="_blank"
                 className="text-accent-foreground hover:underline"

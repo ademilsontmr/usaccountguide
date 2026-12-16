@@ -7,7 +7,6 @@ import {
   ChevronDown,
   Menu,
   ShieldCheck,
-  TrendingUp,
 } from "lucide-react";
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
@@ -20,6 +19,7 @@ import {
   NAV,
 } from "@/data/nav-menu";
 import { site } from "@/data/site";
+import { BrandLogo } from "@/components/brand-logo";
 
 const nav = NAV;
 
@@ -32,24 +32,22 @@ export function SiteShell({ children, share = true }: { children: ReactNode; sha
       >
         Skip to content
       </a>
-      <header className="sticky top-0 z-50 border-b border-border/70 bg-background/85 backdrop-blur">
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4">
-          <Link to="/" className="flex items-center gap-2 font-semibold">
-            <span className="grid size-8 place-items-center rounded-lg bg-primary text-primary-foreground">
-              <TrendingUp className="size-4" aria-hidden="true" />
-            </span>
-            <span className="font-display text-lg tracking-tight">{site.name}</span>
+      <header className="sticky top-0 z-50 bg-white/95 shadow-[0_6px_20px_-8px_rgba(11,45,91,0.18)] backdrop-blur">
+        <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-4">
+          <Link to="/" className="flex items-center" aria-label={`${site.name} home`}>
+            <BrandLogo />
           </Link>
-          <nav aria-label="Primary" className="hidden items-center lg:flex">
+          <span className="hidden h-10 w-px bg-[#D6DCE6] xl:block" aria-hidden="true" />
+          <nav aria-label="Primary" className="hidden flex-1 items-center justify-center xl:flex">
             {nav.map((n) => (
               <div key={n.to} className="group relative">
                 <Link
                   to={n.to}
-                  className="flex items-center gap-1 rounded-md px-2.5 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
-                  activeProps={{ className: "text-foreground" }}
+                  className="flex items-center gap-1 rounded-md px-3 py-2 text-[15px] font-semibold text-[#0B2D5B] transition-colors hover:text-[#1E63C6]"
+                  activeProps={{ className: "text-[#1E63C6]" }}
                 >
                   {n.label}
-                  {n.menu ? <ChevronDown className="size-3.5" aria-hidden="true" /> : null}
+                  {n.menu ? <ChevronDown className="size-4" aria-hidden="true" /> : null}
                 </Link>
                 {n.menu ? (
                   <div className="invisible absolute left-0 top-full z-50 w-64 pt-1 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
@@ -58,7 +56,7 @@ export function SiteShell({ children, share = true }: { children: ReactNode; sha
                         <li key={m.href}>
                           <a
                             href={m.href}
-                            className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-accent hover:text-accent-foreground"
+                            className="block rounded-md px-3 py-2 text-sm text-[#4B5563] hover:bg-[#F4F6FA] hover:text-[#0B2D5B]"
                           >
                             {m.label}
                           </a>
@@ -71,15 +69,20 @@ export function SiteShell({ children, share = true }: { children: ReactNode; sha
             ))}
           </nav>
           <div className="flex items-center gap-2">
-            <Button asChild size="sm" className="hidden lg:inline-flex">
-              <Link to="/calculators/$slug/" params={{ slug: "loan-calculator" }}>Calculate now</Link>
-            </Button>
+            <Link
+              to="/calculators/$slug/"
+              params={{ slug: "loan-calculator" }}
+              className="hidden items-center gap-2 rounded-full bg-[#0B2D5B] px-6 py-3 text-[15px] font-bold text-white shadow-[0_6px_16px_-6px_rgba(11,45,91,0.55)] transition-colors hover:bg-[#1E63C6] xl:inline-flex"
+            >
+              <Calculator className="size-5" aria-hidden="true" />
+              Calculate Now
+            </Link>
             <Sheet>
               <SheetTrigger asChild>
                 <Button
                   variant="ghost"
                   size="icon"
-                  className="min-h-11 min-w-11 lg:hidden"
+                  className="min-h-11 min-w-11 text-[#0B2D5B] xl:hidden"
                   aria-label="Open menu"
                 >
                   <Menu className="size-5" />
@@ -148,11 +151,8 @@ function SiteFooter() {
         {/* Brand band */}
         <div className="grid gap-6 border-b border-border py-10 lg:grid-cols-[1.4fr_1fr] lg:items-center">
           <div>
-            <a href="/" className="inline-flex items-center gap-2 font-semibold">
-              <span className="grid size-8 place-items-center rounded-lg bg-primary text-primary-foreground">
-                <TrendingUp className="size-4" aria-hidden="true" />
-              </span>
-              <span className="font-display text-lg tracking-tight">{site.name}</span>
+            <a href="/" className="inline-flex items-center" aria-label={`${site.name} home`}>
+              <BrandLogo />
             </a>
             <p className="mt-3 max-w-md text-sm text-muted-foreground">
               {site.tagline}. Independent calculators, payment tables and plain-English guides, with

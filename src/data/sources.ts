@@ -89,9 +89,9 @@ export const SOURCES = {
     label: "USDA Rural Development — Single Family Housing Guaranteed Loan Program",
     href: "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loan-program",
   },
-  sbaLoans: { label: "U.S. Small Business Administration — Loans", href: "https://www.sba.gov/funding-programs/loans" },
+  sbaLoans: { label: "U.S. Small Business Administration — Loans", href: "https://www.sba.gov/loans/" },
   irsPub936: { label: "IRS Publication 936 — Home Mortgage Interest Deduction", href: "https://www.irs.gov/publications/p936" },
-  irsCarInterest: { label: "IRS — Deduction for car loan interest", href: "https://www.irs.gov/node/153796" },
+  irsCarInterest: { label: "IRS — Deduction for car loan interest", href: "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-on-the-new-deduction-for-car-loan-interest-under-the-one-big-beautiful-bill" },
   irsTopic403: { label: "IRS Topic No. 403 — Interest received", href: "https://www.irs.gov/taxtopics/tc403" },
   fdicInsurance: { label: "FDIC — Deposit insurance", href: "https://www.fdic.gov/resources/deposit-insurance" },
   investorCds: {

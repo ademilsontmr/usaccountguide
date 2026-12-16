@@ -15,7 +15,7 @@ export const NAV: NavItem[] = [
   { to: "/calculators", label: "Calculators" },
   {
     to: "/best-banks",
-    label: "Best Banks",
+    label: "Banking",
     menu: [
       { href: "/best-banks/", label: "Best banks overall" },
       { href: "/best-banks/online-banks/", label: "Online banks" },
@@ -36,7 +36,7 @@ export const NAV: NavItem[] = [
   },
   {
     to: "/best-credit-cards",
-    label: "Best Credit Cards",
+    label: "Credit Cards",
     menu: [
       { href: "/best-credit-cards/", label: "Best cards overall" },
       { href: "/best-credit-cards/cash-back/", label: "Cash back" },
@@ -55,11 +55,14 @@ export const NAV: NavItem[] = [
   },
   {
     to: "/best-loans",
-    label: "Best Loans",
+    label: "Loans",
     menu: [
       { href: "/best-loans/", label: "Best loans overall" },
       { href: "/best-loans/personal-loans/", label: "Personal loans" },
-      { href: "/best-loans/personal-loans-for-bad-credit/", label: "Personal loans for bad credit" },
+      {
+        href: "/best-loans/personal-loans-for-bad-credit/",
+        label: "Personal loans for bad credit",
+      },
       { href: "/best-loans/auto-loans/", label: "Auto loan rates" },
       { href: "/best-loans/used-car-loans/", label: "Used car loans" },
       { href: "/best-loans/auto-loan-refinance/", label: "Auto loan refinance" },
@@ -67,7 +70,26 @@ export const NAV: NavItem[] = [
       { href: "/best-loans/lenders/", label: "All lenders A–Z" },
     ],
   },
-  { to: "/guides", label: "Guides" },
+  {
+    to: "/guides",
+    label: "Guides",
+    menu: [
+      { href: "/guides/", label: "All guides" },
+      { href: "/guides/how-loan-interest-works/", label: "How loan interest works" },
+      { href: "/guides/apr-vs-interest-rate/", label: "APR vs interest rate" },
+      { href: "/guides/how-to-calculate-loan-payment/", label: "How to calculate a loan payment" },
+      {
+        href: "/guides/first-time-buyer-mortgage-guide/",
+        label: "First-time buyer mortgage guide",
+      },
+      { href: "/guides/how-much-house-can-i-afford/", label: "How much house can I afford?" },
+      {
+        href: "/guides/credit-score-and-borrowing-costs/",
+        label: "Credit score and borrowing costs",
+      },
+      { href: "/guides/debt-snowball-vs-avalanche/", label: "Debt snowball vs avalanche" },
+    ],
+  },
   { to: "/glossary", label: "Glossary" },
   { to: "/about", label: "About" },
 ];
@@ -110,7 +132,10 @@ export const FOOTER_COLUMNS: { heading: string; links: { href: string; label: st
     heading: "Mortgage & home",
     links: [
       { href: "/calculators/affordability-calculator/", label: "Home affordability" },
-      { href: "/payments/how-much-house-can-i-afford-on-100k-salary/", label: "House on a $100K salary" },
+      {
+        href: "/payments/how-much-house-can-i-afford-on-100k-salary/",
+        label: "House on a $100K salary",
+      },
       { href: "/payments/mortgage-on-400k-house/", label: "Mortgage on a $400K house" },
       { href: "/payments/300000-mortgage-payment/", label: "$300,000 mortgage payment" },
       { href: "/calculators/refinancing-calculator/", label: "Refinance calculator" },
@@ -162,8 +187,14 @@ export const FOOTER_COMPANY_LINKS: { href: string; label: string }[] = [
  */
 export const CATEGORY_RESOURCES: Record<CategoryId, { href: string; label: string }[]> = {
   loans: [
-    { href: "/payments/10000-personal-loan-payment/", label: "$10,000 personal loan payment table" },
-    { href: "/payments/25000-personal-loan-payment/", label: "$25,000 personal loan payment table" },
+    {
+      href: "/payments/10000-personal-loan-payment/",
+      label: "$10,000 personal loan payment table",
+    },
+    {
+      href: "/payments/25000-personal-loan-payment/",
+      label: "$25,000 personal loan payment table",
+    },
     { href: "/guides/how-to-calculate-loan-payment/", label: "How to calculate a loan payment" },
     { href: "/guides/how-loan-interest-works/", label: "How loan interest works" },
     { href: "/guides/apr-vs-interest-rate/", label: "APR vs interest rate" },
@@ -172,7 +203,10 @@ export const CATEGORY_RESOURCES: Record<CategoryId, { href: string; label: strin
     { href: "/best-loans/personal-loans/", label: "Compare personal loan lenders" },
   ],
   mortgage: [
-    { href: "/payments/how-much-house-can-i-afford-on-100k-salary/", label: "How much house on a $100K salary" },
+    {
+      href: "/payments/how-much-house-can-i-afford-on-100k-salary/",
+      label: "How much house on a $100K salary",
+    },
     { href: "/payments/mortgage-on-400k-house/", label: "Mortgage on a $400K house" },
     { href: "/payments/300000-mortgage-payment/", label: "$300,000 mortgage payment table" },
     { href: "/payments/heloc-payment-on-50k/", label: "HELOC payment on $50K" },
@@ -212,12 +246,18 @@ export const CATEGORY_RESOURCES: Record<CategoryId, { href: string; label: strin
   ],
   debt: [
     { href: "/guides/debt-snowball-vs-avalanche/", label: "Debt snowball vs avalanche" },
-    { href: "/guides/debt-consolidation-loan-guide/", label: "When debt consolidation saves money" },
+    {
+      href: "/guides/debt-consolidation-loan-guide/",
+      label: "When debt consolidation saves money",
+    },
     { href: "/guides/credit-card-interest-explained/", label: "How credit card interest works" },
     { href: "/guides/how-to-do-a-balance-transfer/", label: "How to do a balance transfer" },
     { href: "/guides/debt-to-income-ratio-explained/", label: "Debt-to-income ratio explained" },
     { href: "/glossary/minimum-payment/", label: "What is a minimum payment?" },
-    { href: "/payments/how-long-to-pay-off-5000-credit-card/", label: "How long to pay off $5,000 of card debt" },
+    {
+      href: "/payments/how-long-to-pay-off-5000-credit-card/",
+      label: "How long to pay off $5,000 of card debt",
+    },
     { href: "/best-credit-cards/balance-transfer/", label: "Compare balance transfer cards" },
   ],
   interest: [
@@ -235,7 +275,10 @@ export const CATEGORY_RESOURCES: Record<CategoryId, { href: string; label: strin
     { href: "/glossary/pmi/", label: "What is PMI?" },
     { href: "/glossary/escrow/", label: "What is escrow?" },
     { href: "/glossary/piti/", label: "What is PITI?" },
-    { href: "/guides/first-time-buyer-mortgage-guide/", label: "First-time buyer's mortgage guide" },
+    {
+      href: "/guides/first-time-buyer-mortgage-guide/",
+      label: "First-time buyer's mortgage guide",
+    },
     { href: "/calculators/mortgage-calculator/", label: "Mortgage calculator with insurance" },
   ],
 };

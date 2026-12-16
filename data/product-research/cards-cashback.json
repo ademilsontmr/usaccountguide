@@ -17,7 +17,7 @@
     "minimumDeposit": null,
     "foreignTransactionFee": "3% of each purchase transaction in U.S. dollars",
     "rewards": "Earn 2% cash back on purchases: 1 ThankYou Point per $1 spent on purchases plus 1 ThankYou Point per $1 paid on the purchase balance (Purchase Tracker). Additional 3 ThankYou Points per $1 on hotels, car rentals and attractions booked with Citi Travel (5 total). No caps, no category enrollment. Balance transfers do not earn cash back.",
-    "welcomeBonus": null,
+    "welcomeBonus": "$200 cash back bonus after $750 in purchases in the first 3 months of account opening (fulfilled as ThankYou Points; not available if you received a new account bonus for a Citi Double Cash account in the past 48 months). Offers may vary.",
     "creditRequirement": null,
     "eligibility": "Bonus ThankYou Points are not available if you have received a new account bonus for a Citi Double Cash account in the past 48 months or if you converted another Citi card on which you earned a new account bonus in the last 48 months into a Citi Double Cash account. New accounts only; must be 18+ (21+ in Puerto Rico).",
     "otherFees": [
@@ -45,7 +45,7 @@
     ],
     "asOf": "2026-12-15 (checked)",
     "confidence": "medium",
-    "gaps": "All APRs/fees come from Citi's rendered Pricing & Information terms page (high confidence). The welcome bonus amount did not render as visible text on the card page (placeholders were blank); the $200 / 20,000 points / $500 / 3 months figures were read from the pricing-offer data Citi's own card page loaded (offer 14226003RNDM2), and the terms page confirms only the 48-month bonus restriction. Verify the bonus before publishing. Welcome bonus removed: amount not visibly displayed on Citi page at check time."
+    "gaps": "All APRs/fees come from Citi's rendered Pricing & Information terms page (high confidence). Welcome bonus read as visible text on Citi's card page on 2026-12-15; Citi notes offers may vary by channel."
   },
   {
     "id": "chase-freedom-unlimited",

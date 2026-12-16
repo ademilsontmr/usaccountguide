@@ -944,7 +944,7 @@ export const moreComparisonPages: ComparisonPage[] = [
               ["Lets you work?", "It is tied to work authorization", "No"],
             ],
           },
-          "Homeland Security's [[Study in the States FAQ|https://studyinthestates.dhs.gov/tools-menu/frequently-asked-questions]] explains that students granted employment authorization need an SSN. The IRS describes who needs an ITIN on its [[ITIN page|https://www.irs.gov/individuals/individual-taxpayer-identification-number]], and the [[Form W-7 instructions|https://www.irs.gov/instructions/iw7]] list the exception for F, J and M visa holders with taxable scholarships or grants.",
+          "Homeland Security's [[Study in the States FAQ|https://studyinthestates.dhs.gov/tools-menu/frequently-asked-questions]] explains that students granted employment authorization need an SSN. The IRS describes who needs an ITIN on its [[ITIN page|https://www.irs.gov/tin/itin/individual-taxpayer-identification-number-itin]], and the [[Form W-7 instructions|https://www.irs.gov/instructions/iw7]] list the exception for F, J and M visa holders with taxable scholarships or grants.",
           {
             type: "callout",
             tone: "warning",

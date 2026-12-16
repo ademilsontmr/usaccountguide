@@ -659,7 +659,7 @@ export const loanComparisonPages: ComparisonPage[] = [
             items: [
               "**Payday loans**: the [[CFPB notes|https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-en-1567/]] that a typical two-week loan with a $15 per $100 fee equals an APR of almost 400%.",
               "**Car title loans**: short-term loans that put your vehicle at risk if you cannot repay in one payment.",
-              "**Servicemembers**: the [[Military Lending Act|https://www.consumerfinance.gov/ask-cfpb/what-are-my-rights-under-the-military-lending-act-en-1783/]] caps most consumer credit at a 36% Military Annual Percentage Rate.",
+              "**Servicemembers**: the [[Military Lending Act|https://www.consumerfinance.gov/consumer-tools/military-financial-lifecycle/military-lending-act-mla/]] caps most consumer credit at a 36% Military Annual Percentage Rate.",
               "**Alternatives**: a credit union loan, a [[secured credit card|/best-credit-cards/secured]] to rebuild, or a [[balance transfer card|/best-credit-cards/balance-transfer]] if you can qualify.",
             ],
           },
