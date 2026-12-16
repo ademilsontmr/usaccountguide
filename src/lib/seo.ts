@@ -28,7 +28,7 @@ export function absoluteUrl(path: string): string {
 }
 
 /** Bump when the OG image design changes, so CDNs and social networks refetch. */
-const OG_IMAGE_VERSION = 2;
+const OG_IMAGE_VERSION = 3;
 
 /**
  * Per-page Open Graph image, generated at build time from the prerendered page
