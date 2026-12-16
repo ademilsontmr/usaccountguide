@@ -1,7 +1,7 @@
 {
   "name": "USAccountGuide",
   "short_name": "USAccountGuide",
-  "description": "Independent loan and financial calculators, guides and glossary.",
+  "description": "Compare U.S. bank accounts, credit cards and loans, with free calculators and guides.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#ffffff",

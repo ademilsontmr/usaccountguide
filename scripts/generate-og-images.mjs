@@ -30,7 +30,7 @@ const escapeXml = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(
 
 /** Label shown in the chip above the title. */
 const LABELS = [
-  [/^$/, "Loan & financial calculators"],
+  [/^$/, "Independent financial guide"],
   [/^calculators\/mortgage-calculator\/[^/]+$/, "Mortgage calculator by state"],
   [/^calculators\/[^/]+-calculator$/, "Calculator"],
   [/^calculators(\/|$)/, "Calculators"],

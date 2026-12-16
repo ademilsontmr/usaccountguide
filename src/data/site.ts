@@ -1,9 +1,9 @@
 export const site = {
   name: "USAccountGuide",
   domain: "usaccountguide.com",
-  tagline: "Financial intelligence for every borrowing decision",
+  tagline: "Your guide to smarter money decisions in the United States",
   description:
-    "Independent loan and financial calculators, plain-English guides and a complete borrowing glossary. Free, ad-light and built on transparent methodology.",
+    "Independent comparisons of U.S. bank accounts, credit cards, loans and mortgages, with free financial calculators and plain-English guides. Free, ad-light and built on transparent methodology.",
   contactEmail: "smartxdigitalx@gmail.com",
   /** Google AdSense publisher ID (must match public/ads.txt). */
   adsenseClient: "ca-pub-7369074864505211",

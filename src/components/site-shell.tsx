@@ -163,8 +163,8 @@ function SiteFooter() {
               <BrandLogo />
             </a>
             <p className="mt-3 max-w-md text-sm text-muted-foreground">
-              {site.tagline}. Independent calculators, payment tables and plain-English guides, with
-              every formula and source published.
+              {site.tagline}. Independent comparisons, calculators and plain-English guides, with
+              every rate, formula and source published.
             </p>
             <ul className="mt-4 flex flex-wrap gap-2">
               {FOOTER_BADGES.map(({ icon: Icon, label }) => (

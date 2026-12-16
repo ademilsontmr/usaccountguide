@@ -23,16 +23,16 @@ import {
   websiteSchema,
 } from "@/lib/seo";
 
-const TITLE = "USAccountGuide — Loan & Financial Calculators You Can Trust";
+const TITLE = "USAccountGuide — Banking, Credit Cards, Loans & Calculators";
 const DESC =
-  "Free loan and financial calculators with published formulas with full amortization schedules, plain-English guides and a complete borrowing glossary.";
+  "Compare U.S. bank accounts, credit cards, loans and mortgages, use free financial calculators and read clear, independent guides.";
 const KEYWORDS = [
-  "loan calculator",
-  "financial calculator",
-  "mortgage calculator",
-  "debt calculator",
   "usaccountguide",
-  "free loan calculator",
+  "best bank accounts",
+  "best credit cards",
+  "personal loans",
+  "mortgage rates",
+  "financial calculators",
 ];
 
 /**
