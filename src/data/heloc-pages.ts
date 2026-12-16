@@ -1,6 +1,7 @@
 import { monthlyPayment } from "@/lib/finance";
 import {
   HELOC_AMOUNTS,
+  HELOC_PAGES_PUBLISHED,
   HELOC_PAGES_UPDATED,
   helocSlug,
   PAYMENT_KINDS,
@@ -206,6 +207,7 @@ export function buildHelocPage(slug: string, amount: number): PaymentPageData {
     h1: `HELOC payment on ${K}`,
     crumb: `${K} HELOC`,
     updated: HELOC_PAGES_UPDATED,
+    published: HELOC_PAGES_PUBLISHED,
     neighborsHeading: "Other HELOC amounts",
     description: `A ${K} HELOC at ${rateLabel(hr)} costs ${usd2(io)}/month interest-only, then ${usd2(repay)} over ${H.repayYears} years. Home equity loan payments by rate and term.`,
     keywords: [

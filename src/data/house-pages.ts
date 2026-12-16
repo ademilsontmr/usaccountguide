@@ -1,5 +1,6 @@
 import { monthlyPayment } from "@/lib/finance";
 import {
+  HOUSE_PAGES_PUBLISHED,
   HOUSE_PAGES_UPDATED,
   HOUSE_PRICES,
   houseSlug,
@@ -225,6 +226,7 @@ export function buildHousePage(slug: string, price: number): PaymentPageData {
     h1: `How much is a mortgage on a ${K} house?`,
     crumb: `${K} house`,
     updated: HOUSE_PAGES_UPDATED,
+    published: HOUSE_PAGES_PUBLISHED,
     neighborsHeading: "Other home prices",
     description: `A ${K} house costs about ${usd2(c20.total)}/month with 20% down at ${r} (30 years), or ${usd2(c10.total)} with 10% down. Payments by rate, income needed and cash to close.`,
     keywords: [

@@ -60,11 +60,66 @@ async function loadData(params: { slug: string }) {
   };
 }
 
+/**
+ * Countable terms read wrong without an article ("What Is Appraisal?"), so the
+ * title question adds one. Terms not listed are mass nouns or acronyms used
+ * without an article ("What Is Amortization?", "What Is APR?"). Add new
+ * countable glossary terms here.
+ */
+const TITLE_ARTICLE: Record<string, "a" | "an" | "the"> = {
+  "adjustable-rate-mortgage": "an",
+  appraisal: "an",
+  "balance-transfer": "a",
+  "balloon-payment": "a",
+  "benchmark-rate": "a",
+  "bridge-loan": "a",
+  "charge-off": "a",
+  "conventional-loan": "a",
+  cosigner: "a",
+  "credit-limit": "a",
+  "credit-report": "a",
+  "credit-score": "a",
+  "debt-to-income": "a",
+  "down-payment": "a",
+  "fha-loan": "an",
+  "fixed-rate": "a",
+  "grace-period": "a",
+  "hard-inquiry": "a",
+  heloc: "a",
+  "home-equity-loan": "a",
+  "index-rate": "an",
+  "installment-loan": "an",
+  "interest-only-loan": "an",
+  "jumbo-loan": "a",
+  lien: "a",
+  "line-of-credit": "a",
+  "loan-servicer": "a",
+  "loan-term": "a",
+  "margin-rate": "a",
+  "maturity-date": "a",
+  "minimum-payment": "a",
+  "origination-fee": "an",
+  "personal-loan": "a",
+  "prepayment-penalty": "a",
+  "prime-rate": "the",
+  "promissory-note": "a",
+  "rate-cap": "a",
+  "rate-lock": "a",
+  "secured-loan": "a",
+  "short-sale": "a",
+  "soft-inquiry": "a",
+  "unsecured-loan": "an",
+  "usda-loan": "a",
+  "va-loan": "a",
+  "variable-rate": "a",
+};
+
 function buildHead(term: GlossaryTerm, params: { slug: string }) {
   const loaderData = term;
   // Question form matches "what is …" / "… meaning" searches; plural terms take "are".
   const verb = /[^s]s$/i.test(loaderData.term) ? "Are" : "Is";
-  const q = `What ${verb} ${loaderData.term}?`;
+  const article = TITLE_ARTICLE[loaderData.slug];
+  const q = `What ${verb} ${article ? `${article} ` : ""}${loaderData.term}?`;
   const title = fitTitle(
     `${q} Meaning, Example & FAQs | USAccountGuide`,
     `${q} Meaning & Example | USAccountGuide`,

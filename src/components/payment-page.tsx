@@ -40,6 +40,8 @@ import {
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
 const UPDATED = "2026-11-19";
+/** First publication of the payment tables. Fixed: do not move it with updates. */
+const PUBLISHED = "2026-11-19";
 
 export function paymentHead(data: PaymentPageData) {
   const path = `/payments/${data.slug}`;
@@ -56,6 +58,7 @@ export function paymentHead(data: PaymentPageData) {
           url: absoluteUrl(path),
           name: title,
           description: data.description,
+          datePublished: data.published ?? PUBLISHED,
           dateModified: data.updated ?? UPDATED,
           publisher: organizationRef,
           ...(reviewer ? { reviewedBy: authorPersonSchema(reviewer) } : {}),
@@ -158,7 +161,7 @@ export function PaymentPageView({ data }: { data: PaymentPageData }) {
           ))}
         </div>
 
-        <EditorialByline author={authorBySlug(config.author)} reviewer={authorBySlug(config.reviewer)} updated={data.updated ?? UPDATED} />
+        <EditorialByline author={authorBySlug(config.author)} reviewer={authorBySlug(config.reviewer)} published={data.published ?? PUBLISHED} updated={data.updated ?? UPDATED} />
 
         <nav aria-label="On this page" className="mt-6 rounded-xl border border-border p-5">
           <h2 className="text-sm font-semibold">On this page</h2>
@@ -262,6 +265,7 @@ export function paymentsHubHead() {
           url: absoluteUrl("/payments"),
           inLanguage: "en-US",
           isPartOf: { "@id": WEBSITE_ID },
+          datePublished: PUBLISHED,
           dateModified: UPDATED,
           lastReviewed: UPDATED,
           publisher: organizationRef,

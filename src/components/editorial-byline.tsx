@@ -98,7 +98,7 @@ export function EditorialByline({
                 to="/methodology/"
                 className="text-accent-foreground underline-offset-2 hover:underline"
               >
-                How we calculate and source our figures
+                Our methodology
               </Link>
             </p>
             {secondReviewer ? (

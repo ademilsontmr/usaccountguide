@@ -8,6 +8,7 @@ import {
   paymentSlug,
   rateLabel,
   SALARY_INCOMES,
+  SALARY_PAGES_PUBLISHED,
   SALARY_PAGES_UPDATED,
   salarySlug,
   shortUsd,
@@ -226,6 +227,7 @@ export function buildSalaryPage(slug: string, income: number): PaymentPageData {
     h1: `How much house can I afford on a ${K} salary?`,
     crumb: `${K} salary`,
     updated: SALARY_PAGES_UPDATED,
+    published: SALARY_PAGES_PUBLISHED,
     neighborsHeading: "Other salaries",
     description: `On a ${K} salary you can afford about a ${usd(p10)} home with 10% down at ${r} (28% rule), or up to ${usd(p43)} at 43% DTI. Tables by down payment, debts and rate.`,
     keywords: [

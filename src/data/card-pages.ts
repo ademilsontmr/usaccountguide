@@ -1,6 +1,7 @@
 import { monthlyPayment } from "@/lib/finance";
 import {
   CARD_BALANCES,
+  CARD_PAGES_PUBLISHED,
   CARD_PAGES_UPDATED,
   cardSlug,
   HELOC_AMOUNTS,
@@ -272,6 +273,7 @@ export function buildCardPage(slug: string, balance: number): PaymentPageData {
     h1: `How long to pay off a ${B} credit card`,
     crumb: `${B} credit card`,
     updated: CARD_PAGES_UPDATED,
+    published: CARD_PAGES_PUBLISHED,
     neighborsHeading: "Other balances",
     description: `Minimum payments on ${B} at ${rateLabel(apr)} APR take ${duration(minOnly.months)} and cost ${usd(minOnly.interest)} interest; ${usd(fixed)}/month takes ${duration(fixedRun.months)}. Payoff and interest tables.`,
     keywords: [

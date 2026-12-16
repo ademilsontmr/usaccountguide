@@ -16,6 +16,8 @@ export const HOUSE_PRICES = [150000, 200000, 250000, 300000, 350000, 400000, 450
 
 /** Content date of the house-price pages; read by scripts/generate-sitemap.mjs. */
 export const HOUSE_PAGES_UPDATED = "2026-11-25";
+/** First publication of the house-price pages. Fixed: do not move it with updates. */
+export const HOUSE_PAGES_PUBLISHED = "2026-11-25";
 
 /** /payments/mortgage-on-400k-house, /payments/mortgage-on-1-million-house */
 export const houseSlug = (price: number) =>
@@ -26,6 +28,8 @@ export const SALARY_INCOMES = [40000, 50000, 60000, 70000, 75000, 80000, 85000, 
 
 /** Content date of the salary pages; read by scripts/generate-sitemap.mjs. */
 export const SALARY_PAGES_UPDATED = "2026-11-26";
+/** First publication of the salary pages. Fixed: do not move it with updates. */
+export const SALARY_PAGES_PUBLISHED = "2026-11-26";
 
 /** /payments/how-much-house-can-i-afford-on-100k-salary */
 export const salarySlug = (income: number) => `how-much-house-can-i-afford-on-${income / 1000}k-salary`;
@@ -35,6 +39,8 @@ export const HELOC_AMOUNTS = [10000, 15000, 20000, 25000, 30000, 35000, 40000, 5
 
 /** Content date of the HELOC pages; read by scripts/generate-sitemap.mjs. */
 export const HELOC_PAGES_UPDATED = "2026-11-26";
+/** First publication of the HELOC pages. Fixed: do not move it with updates. */
+export const HELOC_PAGES_PUBLISHED = "2026-11-26";
 
 /** /payments/heloc-payment-on-50k */
 export const helocSlug = (amount: number) => `heloc-payment-on-${amount / 1000}k`;
@@ -44,6 +50,8 @@ export const CARD_BALANCES = [1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 90
 
 /** Content date of the credit card payoff pages; read by scripts/generate-sitemap.mjs. */
 export const CARD_PAGES_UPDATED = "2026-11-26";
+/** First publication of the credit card payoff pages. Fixed: do not move it with updates. */
+export const CARD_PAGES_PUBLISHED = "2026-11-26";
 
 /** /payments/how-long-to-pay-off-5000-credit-card */
 export const cardSlug = (balance: number) => `how-long-to-pay-off-${balance}-credit-card`;
@@ -181,6 +189,8 @@ export interface PaymentPageData extends PaymentPage {
   crumb?: string;
   /** Overrides the shared content date of the payment tables. */
   updated?: string;
+  /** Overrides the shared first-publication date of the payment tables. */
+  published?: string;
   /** Heading above the neighbour links; defaults to "Other amounts". */
   neighborsHeading?: string;
   description: string;

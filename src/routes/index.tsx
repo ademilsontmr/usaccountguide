@@ -130,11 +130,14 @@ function Index() {
         </div>
         <div className="relative mx-auto max-w-7xl px-4 pb-10 pt-12 xl:pt-16">
           <div className="max-w-2xl xl:max-w-[36rem] 2xl:max-w-[42rem]">
-            <p className="inline-flex items-center gap-2.5 rounded-full border border-[#D5E0EE] bg-white/70 px-4 py-2 text-sm font-medium text-[#334155] sm:text-[15px]">
-              <ShieldCheck className="size-5 shrink-0 text-[#1E63C6]" aria-hidden="true" />
+            <p className="inline-flex max-w-full items-center gap-1.5 whitespace-nowrap rounded-full border border-[#D5E0EE] bg-white/70 px-2.5 py-2 text-[clamp(10px,3.05vw,14px)] font-medium text-[#334155] sm:gap-2.5 sm:px-4 sm:text-[15px]">
+              <ShieldCheck
+                className="size-4 shrink-0 text-[#1E63C6] sm:size-5"
+                aria-hidden="true"
+              />
               <span>
-                Independent <span className="mx-1 text-[#94A3B8]">·</span> Expert Guides{" "}
-                <span className="mx-1 text-[#94A3B8]">·</span> No Lender Payments
+                Independent <span className="mx-0.5 text-[#94A3B8] sm:mx-1">·</span> Expert Guides{" "}
+                <span className="mx-0.5 text-[#94A3B8] sm:mx-1">·</span> No Lender Payments
               </span>
             </p>
             <h1 className="mt-6 text-[2.5rem] font-semibold leading-[1.08] tracking-tight text-[#0B2D5B] sm:text-6xl 2xl:text-[4.25rem]">
