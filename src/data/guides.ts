@@ -5310,6 +5310,178 @@ export const guides: Guide[] = [
     related: ["bank-account-for-immigrants", "credit-cards-for-immigrants", "international-student-money-checklist", "how-to-switch-banks"],
     terms: ["apr", "grace-period"],
   },
+  {
+    slug: "loans-for-immigrants",
+    title: "Loans for Immigrants: Personal Loans, Car Loans and Mortgages by Immigration Status",
+    excerpt:
+      "What lenders may ask about your immigration status, which mortgage programs accept green card holders and visa holders after FHA's 2025 change, how to get a personal or car loan with little US credit, and what to have ready.",
+    category: "Credit",
+    keywords: [
+      "loans for immigrants",
+      "personal loan for non US citizen",
+      "mortgage for green card holder",
+      "mortgage on a work visa",
+      "FHA loan non-permanent resident",
+      "car loan for immigrants",
+      "ITIN loan",
+    ],
+    readTime: "11 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    keyTakeaways: [
+      "Federal rules let a lender consider your immigration status and anything it needs to know about its ability to collect the loan. It may not discriminate based on national origin.",
+      "Green card holders can use the same mortgage programs as citizens, including FHA. Since May 25, 2025, non-permanent residents such as work visa holders can no longer get FHA loans.",
+      "Fannie Mae still buys mortgages made to lawful non-permanent residents on the same terms as citizens, so a conventional loan is the main option on a visa.",
+      "Lenders increasingly ask for proof that your work authorization will continue: pay stubs, W-2s, tax returns and your visa or EAD dates.",
+      "With a thin US credit file, build it for six to twelve months first, add a co-signer, or borrow against a deposit at your own bank or credit union.",
+    ],
+    sections: [
+      {
+        id: "what-lenders-ask",
+        heading: "What a lender may ask about your status",
+        body: [
+          "Under Regulation B, which implements the Equal Credit Opportunity Act, a lender may consider your immigration status or permanent resident status, along with any information it needs to understand its rights to collect repayment. In practice, that means questions about how long you can stay and work in the US.",
+          "A lender may not treat you differently because of your national origin, race or the country you come from. Being asked about your visa is allowed; being refused because of your nationality is not.",
+          {
+            type: "callout",
+            tone: "info",
+            title: "Why lenders ask more questions in 2026",
+            text: "In July 2026, the FDIC, NCUA and OCC told banks and credit unions to consider whether a borrower's income could be interrupted by the loss of work authorization. They noted lenders might review pay stubs, W-2s, tax returns, employer verifications and evidence of continuing work authorization. Expect those requests, especially for loans longer than your visa.",
+          },
+        ],
+      },
+      {
+        id: "by-status",
+        heading: "Loan options by immigration status",
+        body: [
+          {
+            type: "table",
+            caption: "What is generally available (checked December 2026)",
+            columns: ["Your situation", "Personal and car loans", "Mortgages"],
+            rows: [
+              [
+                "Permanent resident (green card)",
+                "Treated like a citizen at most lenders, with an SSN and US credit history",
+                "Conventional, FHA, and other programs on the same terms as citizens",
+              ],
+              [
+                "Work visa or EAD (H-1B, L-1, O-1, asylum applicant and similar)",
+                "Available at some lenders; expect questions about your visa dates and income",
+                "Conventional loans through lenders that sell to Fannie Mae. No FHA since May 25, 2025.",
+              ],
+              [
+                "Student visa (F-1, J-1)",
+                "Harder: limited income and a defined stay. A co-signer or secured loan helps.",
+                "Rare",
+              ],
+              [
+                "ITIN only, no SSN",
+                "Some banks, credit unions and dealers lend with an ITIN",
+                "Outside the main programs; some community lenders and credit unions offer ITIN mortgages, usually with a larger down payment",
+              ],
+            ],
+            note: "Each lender sets its own rules on top of these programs. Ask before you apply, so you don't take a hard inquiry for a loan you can't get.",
+          },
+        ],
+      },
+      {
+        id: "mortgages",
+        heading: "Mortgages: FHA vs conventional",
+        body: [
+          "The biggest change for immigrant home buyers came in 2025. HUD's Mortgagee Letter 2025-09 removed non-permanent residents from FHA eligibility for case numbers assigned on or after May 25, 2025. FHA loans, with their 3.5% minimum down payment, are no longer available to borrowers on a visa or EAD; green card holders remain eligible.",
+          "Conventional loans did not change. Fannie Mae's Selling Guide says it buys mortgages made to non-US citizens who are lawful permanent or non-permanent residents under the same terms available to citizens. Fannie Mae does not list the exact documents; each lender decides how to verify that you are legally present.",
+          {
+            type: "list",
+            items: [
+              "**Green card holder:** compare FHA and conventional quotes, as a citizen would. See the [[first-time buyer mortgage guide|/guides/first-time-buyer-mortgage-guide]].",
+              "**Work visa or EAD:** look for a conventional loan. Expect to show a steady work history and signs your employment will continue, such as a renewal history or a pending green card application.",
+              "**ITIN only:** ask local credit unions and community lenders. A HUD-approved housing counselor, free or low cost, can point you to programs near you.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "personal-car",
+        heading: "Personal loans and car loans",
+        body: [
+          "Personal loan rules vary widely. Upgrade, for example, says applicants must be a US citizen, a permanent resident, or living in the US on a valid visa. Other online lenders ask for a valid SSN. Read the eligibility section, or call, before you check your rate.",
+          {
+            type: "list",
+            items: [
+              "**Start with your own bank or credit union.** A lender that already sees your deposits is more likely to approve a newcomer, and credit unions often offer share-secured loans backed by your savings.",
+              "**Car loans:** dealer financing and credit unions are often more flexible with thin credit files than online lenders. Get a preapproval first so you can compare the dealer's offer. See [[new vs used car financing|/guides/new-vs-used-car-financing]].",
+              "**A co-signer with US credit** can get you approved and a lower rate. They are fully responsible for the debt if you don't pay.",
+              "**Avoid high-cost shortcuts.** Payday and \"buy here, pay here\" loans are expensive and usually don't build your credit history.",
+            ],
+          },
+          "Compare offers by APR, not monthly payment, in [[how to get a personal loan|/guides/how-to-get-a-personal-loan]].",
+        ],
+      },
+      {
+        id: "get-ready",
+        heading: "Get ready before you apply",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Build a US credit file", text: "Six to twelve months with a secured or starter card. See [[credit cards for immigrants|/guides/credit-cards-for-immigrants]]." },
+              { title: "Gather income proof", text: "Two years of tax returns, recent pay stubs, W-2s and an employer letter if you can." },
+              { title: "Have your status documents ready", text: "Green card, visa and I-94, or EAD, with expiration dates and any renewal or pending application." },
+              { title: "Check your debt-to-income ratio", text: "Most lenders want total monthly debt payments under about 36% to 43% of gross income. Use the [[DTI calculator|/calculators/debt-to-income-calculator]]." },
+              { title: "Ask before applying", text: "Confirm the lender accepts your status and ID number, then use prequalification with a soft inquiry when offered." },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Upfront fees mean a scam",
+            text: "A legitimate lender does not guarantee approval or ask you to pay a fee before you get the loan. Offers aimed at immigrants with \"no credit check\" and a fee by wire or gift card are a common scam.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can a lender ask about my immigration status?",
+        a: "Yes. Regulation B allows a lender to consider your immigration or permanent resident status and information it needs to know about collecting repayment. It cannot discriminate based on national origin.",
+      },
+      {
+        q: "Can I get an FHA loan on a work visa?",
+        a: "Not anymore. For FHA case numbers assigned on or after May 25, 2025, non-permanent residents are not eligible. Green card holders still are. Visa holders can look at conventional loans instead.",
+      },
+      {
+        q: "Can I get a mortgage on an H-1B visa?",
+        a: "Yes, through a conventional loan. Fannie Mae buys mortgages made to lawful non-permanent residents on the same terms as citizens, though each lender sets its own documentation rules, such as proof of continuing employment.",
+      },
+      {
+        q: "Can I get a loan with an ITIN?",
+        a: "At some lenders. Some banks, credit unions and car dealers accept an ITIN for personal and auto loans, and some community lenders offer ITIN mortgages, usually with larger down payments and higher rates than standard programs.",
+      },
+      {
+        q: "How can I get a loan with no US credit history?",
+        a: "Build a credit file first with a secured card, borrow against your savings at your own bank or credit union, or apply with a co-signer who has good US credit.",
+      },
+      {
+        q: "Does my visa expiration date matter for a loan?",
+        a: "It can. Lenders may weigh whether your income will continue for the life of the loan, so they may ask for your visa or EAD dates, renewal history and any pending green card application.",
+      },
+    ],
+    sources: [
+      "12 CFR 1002.6 — Rules concerning evaluation of applications (Regulation B)",
+      "FDIC, NCUA and OCC — Interagency Guidance on Lending to Individuals Not Legally Authorized to Work in the United States (July 13, 2026)",
+      "HUD Mortgagee Letter 2025-09 — Revisions to Residency Requirements",
+      "Fannie Mae Selling Guide B2-2-02 — Non–U.S. Citizen Borrower Eligibility Requirements",
+      "Upgrade — Personal loans eligibility",
+      "Consumer Financial Protection Bureau — Find a housing counselor",
+      "Consumer Financial Protection Bureau — What are some ways to start or rebuild a good credit history?",
+      "Federal Trade Commission — What to know about advance-fee loans",
+    ],
+    calculators: ["personal-loan-calculator", "auto-loan-calculator", "mortgage-calculator", "debt-to-income-calculator"],
+    related: ["credit-cards-for-immigrants", "bank-account-for-immigrants", "how-to-get-a-personal-loan", "first-time-buyer-mortgage-guide"],
+    terms: ["apr", "debt-to-income", "cosigner", "credit-score", "fha-loan", "conventional-loan"],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);

@@ -324,6 +324,26 @@ export const SOURCES = {
     label: "FTC — A way to spot scams: how someone asks you to pay",
     href: "https://consumer.ftc.gov/consumer-alerts/2026/07/way-spot-scams-how-someone-asks-you-pay",
   },
+  // Loans for immigrants guide: loaded and titles confirmed on 2026-12-16. hud.gov refuses
+  // automated requests and the in-app browser; ML 2025-09 was confirmed via the search index.
+  ecfr10026: {
+    label: "12 CFR 1002.6 — Rules concerning evaluation of applications",
+    href: "https://www.ecfr.gov/current/title-12/chapter-X/part-1002/section-1002.6",
+  },
+  interagencyNonWorkAuth: {
+    label: "FDIC, NCUA and OCC — Interagency Guidance on Lending to Individuals Not Legally Authorized to Work (2026)",
+    href: "https://occ.gov/news-issuances/news-releases/2026/nr-ia-2026-57a.pdf",
+  },
+  hudMl202509: {
+    label: "HUD Mortgagee Letter 2025-09 — Revisions to Residency Requirements",
+    href: "https://www.hud.gov/sites/default/files/OCHCO/documents/2025-09hsgml.pdf",
+  },
+  fannieNonCitizen: {
+    label: "Fannie Mae Selling Guide B2-2-02 — Non–U.S. Citizen Borrower Eligibility Requirements",
+    href: "https://selling-guide.fanniemae.com/sel/b2-2-02/non-us-citizen-borrower-eligibility-requirements",
+  },
+  upgradePersonalLoans: { label: "Upgrade — Personal loans", href: "https://www.upgrade.com/personal-loans/" },
+  cfpbHousingCounselor: { label: "CFPB — Find a housing counselor", href: `${CFPB}/find-a-housing-counselor/` },
   ftcStudentLoanScams: {
     label: "FTC — Student loan scammers won't offer relief",
     href: "https://consumer.ftc.gov/consumer-alerts/2025/06/student-loan-scammers-wont-offer-relief",
@@ -499,6 +519,12 @@ const CITATION_RULES: [RegExp, string][] = [
   [/A CTR Reference Guide/i, S.fincenCtrNotice.href],
   [/questions regarding the Currency Transaction Report/i, S.fincenCtrFaq.href],
   [/how someone asks you to pay/i, S.ftcHowAskPay.href],
+  [/12 CFR 1002\.6\b/, S.ecfr10026.href],
+  [/Not Legally Authorized to Work in the United States/i, S.interagencyNonWorkAuth.href],
+  [/Mortgagee Letter 2025-09/i, S.hudMl202509.href],
+  [/B2-2-02/, S.fannieNonCitizen.href],
+  [/^Upgrade — Personal loans/i, S.upgradePersonalLoans.href],
+  [/Find a housing counselor/i, S.cfpbHousingCounselor.href],
 ];
 
 export function citationHref(text: string): string | undefined {
