@@ -302,6 +302,28 @@ export const SOURCES = {
     label: "CFPB — What are some ways to start or rebuild a good credit history?",
     href: `${CFPB}/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/`,
   },
+  // Sending money abroad guide: loaded and titles confirmed on 2026-12-16 (FinCEN pamphlet
+  // and FTC alert in the in-app browser).
+  irsRemittanceTax: {
+    label: "IRS — Treasury, IRS issue proposed regulations on the new remittance transfer tax",
+    href: "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
+  },
+  irsGiftTaxFaq: {
+    label: "IRS — Frequently asked questions on gift taxes",
+    href: "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes",
+  },
+  fincenCtrNotice: {
+    label: "FinCEN — Notice to Customers: A CTR Reference Guide",
+    href: "https://www.fincen.gov/system/files/shared/CTRPamphletBW.pdf",
+  },
+  fincenCtrFaq: {
+    label: "FinCEN — Frequently asked questions regarding the Currency Transaction Report",
+    href: "https://www.fincen.gov/resources/frequently-asked-questions-regarding-fincen-currency-transaction-report-ctr",
+  },
+  ftcHowAskPay: {
+    label: "FTC — A way to spot scams: how someone asks you to pay",
+    href: "https://consumer.ftc.gov/consumer-alerts/2026/07/way-spot-scams-how-someone-asks-you-pay",
+  },
   ftcStudentLoanScams: {
     label: "FTC — Student loan scammers won't offer relief",
     href: "https://consumer.ftc.gov/consumer-alerts/2025/06/student-loan-scammers-wont-offer-relief",
@@ -472,6 +494,11 @@ const CITATION_RULES: [RegExp, string][] = [
   [/What is a remittance transfer and what are my rights/i, S.cfpbRemittanceRights.href],
   [/^American Express — Global Card Relationship/i, S.amexGlobalCard.href],
   [/ways to start or rebuild a good credit history/i, S.cfpbStartCredit.href],
+  [/new remittance transfer tax/i, S.irsRemittanceTax.href],
+  [/Frequently asked questions on gift taxes/i, S.irsGiftTaxFaq.href],
+  [/A CTR Reference Guide/i, S.fincenCtrNotice.href],
+  [/questions regarding the Currency Transaction Report/i, S.fincenCtrFaq.href],
+  [/how someone asks you to pay/i, S.ftcHowAskPay.href],
 ];
 
 export function citationHref(text: string): string | undefined {

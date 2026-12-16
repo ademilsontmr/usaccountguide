@@ -5112,6 +5112,204 @@ export const guides: Guide[] = [
     related: ["bank-account-for-immigrants", "how-to-build-credit-score", "international-student-money-checklist", "credit-card-interest-explained"],
     terms: ["credit-score", "credit-utilization", "credit-limit", "hard-inquiry", "apr", "grace-period"],
   },
+  {
+    slug: "send-money-abroad",
+    title: "How to Send Money Abroad From the US: Costs, the 2026 Remittance Tax and Your Rights",
+    excerpt:
+      "How to compare bank wires and money transfer services by the amount that actually arrives, the 1% federal tax on cash-funded transfers since 2026, your rights to cancel and fix errors, and the rules for large amounts.",
+    category: "Banking",
+    keywords: [
+      "send money abroad",
+      "how to send money internationally",
+      "remittance tax 2026",
+      "1% remittance tax",
+      "international money transfer fees",
+      "wire money overseas",
+      "send money to family abroad gift tax",
+    ],
+    readTime: "10 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    keyTakeaways: [
+      "Compare the amount your recipient will receive, not the advertised fee: the exchange rate a provider uses is often where most of the cost sits.",
+      "Since January 1, 2026, a 1% federal tax applies when you pay for a transfer abroad with cash, a money order or a cashier's check. Funding it from a bank account or a US debit or credit card avoids it.",
+      "For most transfers over $15, federal rules give you a written price disclosure before you pay, 30 minutes to cancel and 180 days to report an error.",
+      "Banks and transfer companies report cash transactions over $10,000 a day. That is legal and routine; splitting cash into smaller amounts to avoid the report is a federal crime.",
+      "Gifts to one person over $19,000 in 2026 mean the sender files a gift tax return, but tax is rarely owed.",
+    ],
+    sections: [
+      {
+        id: "compare",
+        heading: "Compare by the amount that arrives",
+        body: [
+          "Every transfer has two costs: the fees you see and the exchange rate. A service with a $0 fee can still cost more than one charging $5 if it converts your dollars at a worse rate. The only number that settles it is how much the recipient gets in their currency.",
+          "That number is easy to find. For most transfers, federal rules require the provider to show you, before you pay, the exchange rate, its fees, any taxes it collects and the amount that will be received. Get that figure from two or three providers for the same amount and pick the highest.",
+          {
+            type: "table",
+            caption: "Common ways to send money abroad",
+            columns: ["Method", "How it works", "Usually best for"],
+            rows: [
+              [
+                "Bank wire",
+                "Your bank sends the money to the recipient's bank account using its SWIFT code and account number. Intermediary banks may take a fee along the way.",
+                "Large amounts to a bank account, such as a property payment or tuition",
+              ],
+              [
+                "Online or app transfer service",
+                "You pay from your bank account or card and the money goes to a bank account, mobile wallet or cash pickup.",
+                "Regular, smaller transfers to family",
+              ],
+              [
+                "Cash at an agent location",
+                "You hand over cash at a store or agent, and the recipient picks up cash or receives a deposit.",
+                "Senders without a bank account. Since 2026, this adds a 1% federal tax.",
+              ],
+            ],
+            note: "Many banks and services also show a lower price for slower delivery. If the money is not urgent, compare the standard option too.",
+          },
+          "Don't have a US bank account yet? Opening one makes transfers cheaper and avoids the cash tax. See [[how to open a bank account as an immigrant|/guides/bank-account-for-immigrants]].",
+        ],
+      },
+      {
+        id: "remittance-tax",
+        heading: "The 1% remittance tax since 2026",
+        body: [
+          "The One, Big, Beautiful Bill created a federal excise tax on certain transfers abroad. Beginning January 1, 2026, a 1% tax applies to remittances sent from the US to recipients in other countries when the sender gives the provider cash, a money order, a cashier's check or a similar physical instrument.",
+          {
+            type: "list",
+            items: [
+              "**Who pays:** the sender. The provider collects it with the transfer and pays it to the IRS.",
+              "**How much:** 1% of the amount sent. Sending $500 in cash costs an extra $5 in tax, on top of the provider's fees.",
+              "**How to avoid it:** pay from an account at a bank or credit union, or with a debit or credit card issued in the US. Those transfers are not subject to the tax.",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Check the card terms before paying by credit card",
+            text: "Avoiding the tax with a credit card can cost more if your issuer treats the transfer as a cash advance, which usually means an upfront fee and interest from day one. A bank account or debit card avoids both.",
+          },
+        ],
+      },
+      {
+        id: "your-rights",
+        heading: "Your rights when you send money",
+        body: [
+          "The Consumer Financial Protection Bureau's remittance rule covers transfers of more than $15 sent by a person in the US to someone abroad through a company that sends more than 500 transfers a year. Most banks, credit unions and money transfer companies qualify.",
+          {
+            type: "list",
+            items: [
+              "**A price disclosure before you pay**, with the exchange rate, fees, taxes and the amount to be received, and a receipt afterward.",
+              "**Your language:** the disclosures must be in the language the provider mainly uses to advertise or sell the service at that location.",
+              "**30 minutes to cancel:** in most cases you can cancel for a full refund within 30 minutes of paying, as long as the money has not been picked up or deposited.",
+              "**180 days to report an error:** for example, if less money arrived than promised or it never arrived. The provider generally has 90 days to investigate and must tell you the result.",
+            ],
+          },
+          "If a provider does not resolve a problem, you can submit a complaint to the CFPB.",
+        ],
+      },
+      {
+        id: "large-amounts",
+        heading: "Sending large amounts: reporting and gift tax",
+        body: [
+          "Large transfers are legal, but two rules apply.",
+          {
+            type: "table",
+            caption: "Rules that apply to large amounts",
+            columns: ["Rule", "When it applies", "What it means for you"],
+            rows: [
+              [
+                "Currency Transaction Report (CTR)",
+                "More than $10,000 in cash in one business day at one institution, counting all your cash transactions that day together",
+                "The bank or transfer company asks for your ID and files a report. Nothing is wrong, and the transfer goes ahead.",
+              ],
+              [
+                "Gift tax return (Form 709)",
+                "Gifts to one person above $19,000 in 2026 ($20,000 in 2027)",
+                "The sender files a return. Tax is rarely owed because the excess counts against a large lifetime exemption. The recipient does not pay US gift tax.",
+              ],
+            ],
+            note: "Tuition paid directly to a school and medical bills paid directly to the provider do not count toward the gift limit.",
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Never split cash to avoid the report",
+            text: "Breaking cash into smaller amounts to stay under $10,000 is called structuring. It is a federal crime even when the money itself is legal, with penalties of up to five years in prison and a fine of up to $250,000. If you need to send a large amount, send it in one go from your bank account.",
+          },
+        ],
+      },
+      {
+        id: "scams",
+        heading: "Avoid transfer scams",
+        body: [
+          "Money sent through a wire or a transfer company works like cash: once it is picked up, it is usually gone. Scammers ask for these payments for that reason.",
+          {
+            type: "list",
+            items: [
+              "**Anyone who says you can only pay by wire, transfer service, crypto or gift card** is almost certainly a scammer, whatever the reason they give.",
+              "**Only send to people you know.** Don't send money to an online love interest you have never met, or to collect a prize.",
+              "**Paid a scammer?** Contact the provider immediately, say it was fraud and ask it to stop or reverse the transfer. Then report it at ReportFraud.ftc.gov.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "checklist",
+        heading: "Checklist before every transfer",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Get two or three quotes", text: "Same amount, same delivery speed. Compare the amount received." },
+              { title: "Pay from your account", text: "A bank account or US debit card avoids the 1% cash tax and cash advance fees." },
+              { title: "Double-check the recipient", text: "Name exactly as on their ID or account, account number, SWIFT code or mobile wallet number." },
+              { title: "Keep the receipt", text: "You need it to cancel within 30 minutes or report an error within 180 days." },
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the cheapest way to send money abroad from the US?",
+        a: "It depends on the country, amount and speed. Ask two or three providers for a quote and compare the amount your recipient will receive, which includes both fees and the exchange rate. Paying from a bank account usually costs less than paying in cash.",
+      },
+      {
+        q: "What is the 1% remittance tax?",
+        a: "A federal tax in effect since January 1, 2026 on transfers abroad paid with cash, a money order, a cashier's check or a similar instrument. The sender pays it and the provider collects it. Transfers funded from a bank account or a US debit or credit card are not taxed.",
+      },
+      {
+        q: "Is there a limit on how much money I can send abroad?",
+        a: "There is no general federal limit, though providers set their own limits. Cash transactions over $10,000 in a day are reported, and gifts to one person over $19,000 in 2026 require a gift tax return from the sender.",
+      },
+      {
+        q: "Do I pay tax when I send money to my family abroad?",
+        a: "Only the 1% remittance tax if you pay in cash. Gift tax is rarely owed: above $19,000 per person in 2026 you file Form 709, and the excess counts against a lifetime exemption.",
+      },
+      {
+        q: "Can I cancel an international money transfer?",
+        a: "For most transfers over $15, you have 30 minutes after paying to cancel for a full refund, unless the money has already been picked up or deposited.",
+      },
+      {
+        q: "What if the money doesn't arrive?",
+        a: "Report it to the provider within 180 days. It generally has 90 days to investigate and must tell you the result. For some errors, such as money that never arrives, you may get a refund or have the transfer resent. If it doesn't resolve the problem, submit a complaint to the CFPB.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — What is a remittance transfer and what are my rights?",
+      "Internal Revenue Service — Treasury, IRS issue proposed regulations on the new remittance transfer tax",
+      "Internal Revenue Service — Frequently asked questions on gift taxes",
+      "FinCEN — Notice to Customers: A CTR Reference Guide",
+      "FinCEN — Frequently asked questions regarding the Currency Transaction Report",
+      "Federal Trade Commission — A way to spot scams: how someone asks you to pay",
+    ],
+    calculators: ["interest-calculator", "credit-card-payoff-calculator"],
+    related: ["bank-account-for-immigrants", "credit-cards-for-immigrants", "international-student-money-checklist", "how-to-switch-banks"],
+    terms: ["apr", "grace-period"],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);
