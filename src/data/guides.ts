@@ -5482,6 +5482,199 @@ export const guides: Guide[] = [
     related: ["credit-cards-for-immigrants", "bank-account-for-immigrants", "how-to-get-a-personal-loan", "first-time-buyer-mortgage-guide"],
     terms: ["apr", "debt-to-income", "cosigner", "credit-score", "fha-loan", "conventional-loan"],
   },
+  {
+    slug: "taxes-for-immigrants",
+    title: "US Taxes for Immigrants: Resident or Nonresident, What to File and Foreign Accounts",
+    excerpt:
+      "How the IRS decides whether you are a resident or nonresident for tax purposes, which return to file (1040 or 1040-NR) and when, reporting bank accounts back home (FBAR and Form 8938), tax treaties, and where to get free help.",
+    category: "Fundamentals",
+    keywords: [
+      "taxes for immigrants",
+      "substantial presence test",
+      "resident alien vs nonresident alien tax",
+      "1040-NR",
+      "FBAR foreign bank account",
+      "Form 8938",
+      "do immigrants pay taxes on foreign income",
+    ],
+    readTime: "12 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    keyTakeaways: [
+      "Your tax status is not your immigration status. The IRS treats you as a resident if you pass the green card test or the substantial presence test; otherwise you are a nonresident.",
+      "Residents are taxed like citizens, on worldwide income, and file Form 1040. Nonresidents are generally taxed only on US income and file Form 1040-NR.",
+      "Substantial presence: at least 31 days this year and 183 weighted days over three years. F-1 and J-1 students are generally exempt from counting days for their first five calendar years.",
+      "Residents with accounts abroad may need to file an FBAR when the combined balance exceeds $10,000 at any time in the year, and Form 8938 above higher thresholds.",
+      "The year you arrive or leave can be a dual-status year. Free help is available through the IRS VITA program.",
+    ],
+    sections: [
+      {
+        id: "resident-or-not",
+        heading: "Resident or nonresident: the two IRS tests",
+        body: [
+          "For US tax purposes, a non-citizen is a nonresident unless they meet one of two tests for the calendar year. This has nothing to do with your visa category or whether you plan to stay.",
+          {
+            type: "table",
+            caption: "How the IRS decides your tax residency",
+            columns: ["Test", "You are a resident if", "Typical example"],
+            rows: [
+              ["Green card test", "You were a lawful permanent resident at any time during the year", "Anyone with a green card"],
+              [
+                "Substantial presence test",
+                "You were in the US at least 31 days this year and at least 183 days over three years, counting all days this year, 1/3 of last year's days and 1/6 of the days the year before",
+                "An H-1B or L-1 worker after their first months in the US",
+              ],
+            ],
+            note: "Some days don't count, including days as an \"exempt individual\" (such as most F-1 and J-1 students) and days you could not leave because of a medical condition. You report those on Form 8843.",
+          },
+          {
+            type: "example",
+            title: "Example: counting days on an H-1B for 2026",
+            rows: [
+              { label: "Days in 2026 (count all)", value: "140" },
+              { label: "Days in 2025 (1/3 of 150)", value: "50" },
+              { label: "Days in 2024 (1/6 of 120)", value: "20" },
+              { label: "Total", value: "210 days" },
+            ],
+            text: "210 is at least 183, and 140 is over 31, so you are a resident for 2026.",
+          },
+        ],
+      },
+      {
+        id: "what-to-file",
+        heading: "What each status means for your return",
+        body: [
+          {
+            type: "table",
+            caption: "Resident vs nonresident for tax purposes",
+            columns: ["", "Resident", "Nonresident"],
+            rows: [
+              ["Income taxed", "Worldwide income, in the same way as a US citizen", "Generally only US-source income and income connected with a US business"],
+              ["Return", "Form 1040", "Form 1040-NR"],
+              ["Usual due date", "April 15", "April 15 if you had wages with US tax withheld; otherwise June 15"],
+              ["Bank account interest", "Report it", "Usually certify status on Form W-8BEN with the bank"],
+            ],
+            note: "Due dates move to the next business day when they fall on a weekend or holiday.",
+          },
+          "**The arrival or departure year** is often split: nonresident for part of the year and resident for the rest. That is a dual-status return, with its own rules on which form to use and which deductions apply. Check IRS Publication 519, U.S. Tax Guide for Aliens, or get help.",
+          "**No SSN?** If you have income that must be reported but cannot get a Social Security number, you file with an ITIN, which you request on Form W-7, usually together with your first return. See [[SSN or ITIN|/guides/bank-account-for-immigrants]].",
+        ],
+      },
+      {
+        id: "students",
+        heading: "Students on F-1 or J-1 visas",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Usually nonresidents for five years.** Students temporarily present in F-1, J-1 or M-1 status for less than five calendar years are generally nonresident aliens.",
+              "**No Social Security or Medicare tax** on wages for allowed work, such as on-campus jobs, while you are a nonresident student. If your paycheck shows those taxes, ask your employer to refund them.",
+              "**Form 8843 every year,** even with no income, to show why your days don't count toward substantial presence.",
+              "**Form 1040-NR** only if you have taxable income, such as wages or a taxable scholarship.",
+            ],
+          },
+          "More on banking and a first card in the [[international student money checklist|/guides/international-student-money-checklist]].",
+        ],
+      },
+      {
+        id: "foreign-accounts",
+        heading: "Bank accounts and assets back home",
+        body: [
+          "Once you are a US resident for tax purposes, two separate reports can apply to accounts and investments outside the US. Neither is a tax by itself, but penalties for not filing can be steep.",
+          {
+            type: "table",
+            caption: "FBAR and Form 8938 (individuals living in the US)",
+            columns: ["", "FBAR (FinCEN Form 114)", "Form 8938"],
+            rows: [
+              ["When it applies", "Combined value of foreign financial accounts over $10,000 at any time in the year", "Foreign financial assets over $50,000 on the last day of the year or $75,000 at any time (single). Joint filers: $100,000 or $150,000."],
+              ["Where you file", "Online with FinCEN, separately from your tax return", "Attached to your Form 1040"],
+              ["Due date", "April 15, with an automatic extension to October 15", "With your tax return"],
+            ],
+            note: "An account counts whether or not it earned income. Interest and other income from abroad must also be reported on your return.",
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "Moving money to the US",
+            text: "Bringing your own savings into the US is not income. Large transfers and gifts have their own reporting rules; see [[how to send money abroad|/guides/send-money-abroad]].",
+          },
+        ],
+      },
+      {
+        id: "treaties",
+        heading: "Tax treaties and double taxation",
+        body: [
+          "The US has income tax treaties with many countries. Under them, residents of those countries may be taxed at a reduced rate, or be exempt, on certain income from US sources. The benefits vary by country and type of income, and many have time limits, such as for students and researchers.",
+          "Residents who pay tax abroad on income the US also taxes can often claim a foreign tax credit, so the same income is not taxed twice in full.",
+        ],
+      },
+      {
+        id: "help",
+        heading: "Free help and avoiding scams",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**VITA:** the IRS Volunteer Income Tax Assistance program offers free basic return preparation, generally for people who meet the Earned Income Tax Credit income guidelines. Many universities run VITA sites that handle nonresident returns.",
+              "**Your employer or school** often provides access to nonresident tax software.",
+              "**State taxes are separate.** Most states have their own income tax and their own residency rules.",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "The IRS doesn't threaten you by phone",
+            text: "Callers who say they are from the IRS or immigration, threaten arrest or deportation, and demand payment by gift card, wire or crypto are scammers. The IRS normally contacts you first by mail.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do immigrants have to pay US taxes?",
+        a: "Anyone with US income may have to file. Residents for tax purposes, including green card holders, are taxed on worldwide income like citizens. Nonresidents are generally taxed only on US income.",
+      },
+      {
+        q: "What is the substantial presence test?",
+        a: "You are a US tax resident if you were in the US at least 31 days this year and 183 days over three years, counting all days this year, one-third of last year's and one-sixth of the year before. Some days, such as most days as an F-1 or J-1 student, don't count.",
+      },
+      {
+        q: "Do I pay US tax on income from my home country?",
+        a: "If you are a resident for tax purposes, yes: you report worldwide income, though a foreign tax credit or a tax treaty can reduce double taxation. Nonresidents generally don't pay US tax on foreign income.",
+      },
+      {
+        q: "Do I need to report my bank account back home?",
+        a: "As a US tax resident, file an FBAR if your foreign accounts together exceeded $10,000 at any time during the year, and Form 8938 if your foreign assets exceed its higher thresholds.",
+      },
+      {
+        q: "Do F-1 students pay Social Security tax?",
+        a: "Generally no. F-1, J-1 and M-1 students who are nonresidents, usually during their first five calendar years, are exempt from Social Security and Medicare taxes on wages for work their visa allows.",
+      },
+      {
+        q: "When is the tax deadline for nonresidents?",
+        a: "April 15 if you received wages with US income tax withheld. Otherwise, Form 1040-NR is due June 15.",
+      },
+    ],
+    sources: [
+      "Internal Revenue Service — Determining an individual's tax residency status",
+      "Internal Revenue Service — Substantial presence test",
+      "Internal Revenue Service — Taxation of U.S. residents",
+      "Internal Revenue Service — Taxation of nonresident aliens",
+      "Internal Revenue Service — Instructions for Form 1040-NR",
+      "Internal Revenue Service — Foreign student liability for Social Security and Medicare taxes",
+      "Internal Revenue Service — Report of Foreign Bank and Financial Accounts (FBAR)",
+      "Internal Revenue Service — Comparison of Form 8938 and FBAR requirements",
+      "Internal Revenue Service — Tax treaties",
+      "Internal Revenue Service — Individual Taxpayer Identification Number (ITIN)",
+      "Internal Revenue Service — Free tax return preparation for qualifying taxpayers",
+      "Federal Trade Commission — How to avoid a government impersonation scam",
+    ],
+    calculators: ["compound-interest-calculator", "debt-to-income-calculator"],
+    related: ["international-student-money-checklist", "bank-account-for-immigrants", "send-money-abroad", "loans-for-immigrants"],
+    terms: ["interest", "apy"],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);

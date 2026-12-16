@@ -344,6 +344,41 @@ export const SOURCES = {
   },
   upgradePersonalLoans: { label: "Upgrade — Personal loans", href: "https://www.upgrade.com/personal-loans/" },
   cfpbHousingCounselor: { label: "CFPB — Find a housing counselor", href: `${CFPB}/find-a-housing-counselor/` },
+  // Immigrant taxes guide: loaded and titles confirmed on 2026-12-16.
+  irsResidencyStatus: {
+    label: "IRS — Determining an individual's tax residency status",
+    href: "https://www.irs.gov/individuals/international-taxpayers/determining-an-individuals-tax-residency-status",
+  },
+  irsSubstantialPresence: {
+    label: "IRS — Substantial presence test",
+    href: "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test",
+  },
+  irsUsResidents: {
+    label: "IRS — Taxation of U.S. residents",
+    href: "https://www.irs.gov/individuals/international-taxpayers/taxation-of-us-residents",
+  },
+  irsNonresidents: {
+    label: "IRS — Taxation of nonresident aliens",
+    href: "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens",
+  },
+  irsI1040nr: { label: "IRS — Instructions for Form 1040-NR", href: "https://www.irs.gov/instructions/i1040nr" },
+  irsStudentFica: {
+    label: "IRS — Foreign student liability for Social Security and Medicare taxes",
+    href: "https://www.irs.gov/individuals/international-taxpayers/foreign-student-liability-for-social-security-and-medicare-taxes",
+  },
+  irsFbar: {
+    label: "IRS — Report of Foreign Bank and Financial Accounts (FBAR)",
+    href: "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+  },
+  irs8938VsFbar: {
+    label: "IRS — Comparison of Form 8938 and FBAR requirements",
+    href: "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+  },
+  irsTaxTreaties: { label: "IRS — Tax treaties", href: "https://www.irs.gov/individuals/international-taxpayers/tax-treaties" },
+  irsVita: {
+    label: "IRS — Free tax return preparation for qualifying taxpayers",
+    href: "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+  },
   ftcStudentLoanScams: {
     label: "FTC — Student loan scammers won't offer relief",
     href: "https://consumer.ftc.gov/consumer-alerts/2025/06/student-loan-scammers-wont-offer-relief",
@@ -525,6 +560,16 @@ const CITATION_RULES: [RegExp, string][] = [
   [/B2-2-02/, S.fannieNonCitizen.href],
   [/^Upgrade — Personal loans/i, S.upgradePersonalLoans.href],
   [/Find a housing counselor/i, S.cfpbHousingCounselor.href],
+  [/Determining an individual's tax residency status/i, S.irsResidencyStatus.href],
+  [/— Substantial presence test/i, S.irsSubstantialPresence.href],
+  [/Taxation of U\.S\. residents/i, S.irsUsResidents.href],
+  [/Taxation of nonresident aliens/i, S.irsNonresidents.href],
+  [/Instructions for Form 1040-NR/i, S.irsI1040nr.href],
+  [/Foreign student liability for Social Security/i, S.irsStudentFica.href],
+  [/Report of Foreign Bank and Financial Accounts/i, S.irsFbar.href],
+  [/Comparison of Form 8938 and FBAR/i, S.irs8938VsFbar.href],
+  [/^Internal Revenue Service — Tax treaties$/i, S.irsTaxTreaties.href],
+  [/Free tax return preparation for qualifying taxpayers/i, S.irsVita.href],
 ];
 
 export function citationHref(text: string): string | undefined {
