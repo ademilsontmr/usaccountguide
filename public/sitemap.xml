@@ -2287,6 +2287,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://usaccountguide.com/guides/page/6/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://usaccountguide.com/guides/how-loan-interest-works/</loc>
     <lastmod>2026-07-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -2462,6 +2468,12 @@
   </url>
   <url>
     <loc>https://usaccountguide.com/guides/credit-cards-for-immigrants/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaccountguide.com/guides/send-money-abroad/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
