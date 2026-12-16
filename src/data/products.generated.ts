@@ -2094,11 +2094,11 @@ export const products: FinancialProduct[] = [
       "Reports to all three bureaus"
     ],
     "sourceUrls": [
-      "https://www.chime.com/credit-builder/",
+      "https://www.chime.com/credit/credit-builder/",
       "https://www.chime.com/policies/stride/chime-card-agreement/"
     ],
     "rateTable": [],
-    "officialUrl": "https://www.chime.com/credit-builder/",
+    "officialUrl": "https://www.chime.com/credit/credit-builder/",
     "asOf": "2026-12-15 (checked)",
     "editorial": null
   },
@@ -4339,13 +4339,13 @@ export const products: FinancialProduct[] = [
       "Free cash deposits at Walgreens and Duane Reade"
     ],
     "sourceUrls": [
-      "https://www.chime.com/checking-account/",
-      "https://www.chime.com/spotme/",
-      "https://www.chime.com/fees/",
+      "https://www.chime.com/online-banking/checking-account/",
+      "https://www.chime.com/online-banking/spotme/",
+      "https://www.chime.com/online-banking/no-fees/",
       "https://www.chime.com/policies/bancorp/deposit-account-agreement/"
     ],
     "rateTable": [],
-    "officialUrl": "https://www.chime.com/checking-account/",
+    "officialUrl": "https://www.chime.com/online-banking/checking-account/",
     "asOf": "2026-12-15 (checked)",
     "editorial": {
       "bestFor": "Best for fee-free overdraft with direct deposit",

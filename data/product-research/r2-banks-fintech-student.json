@@ -51,11 +51,11 @@
       "Over 47,000 fee-free ATMs",
       "Free cash deposits at Walgreens and Duane Reade"
     ],
-    "officialUrl": "https://www.chime.com/checking-account/",
+    "officialUrl": "https://www.chime.com/online-banking/checking-account/",
     "sourceUrls": [
-      "https://www.chime.com/checking-account/",
-      "https://www.chime.com/spotme/",
-      "https://www.chime.com/fees/",
+      "https://www.chime.com/online-banking/checking-account/",
+      "https://www.chime.com/online-banking/spotme/",
+      "https://www.chime.com/online-banking/no-fees/",
       "https://www.chime.com/policies/bancorp/deposit-account-agreement/"
     ],
     "asOf": "2026-12-15 (checked)",
