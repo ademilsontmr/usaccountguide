@@ -2097,7 +2097,7 @@ export const calculators: Calculator[] = [
       { id: "value", label: "Home value", type: "currency", min: 50000, max: 5000000, step: 5000, default: 520000 },
       { id: "mortgage", label: "Mortgage balance", type: "currency", min: 0, max: 4000000, step: 1000, default: 295000 },
       { id: "ltv", label: "Max combined LTV", type: "percent", min: 50, max: 95, step: 1, default: 85 },
-      { id: "rate", label: "HELOC rate", type: "percent", min: 1, max: 20, step: 0.05, default: 8.6 },
+      { id: "rate", label: "HELOC rate", type: "percent", min: 1, max: 20, step: 0.05, default: 7.65 },
       { id: "draw", label: "Amount drawn", type: "currency", min: 0, max: 1000000, step: 1000, default: 60000 },
       { id: "repayYears", label: "Repayment period", type: "years", min: 5, max: 25, step: 1, default: 15 },
     ],
@@ -2136,7 +2136,7 @@ export const calculators: Calculator[] = [
       "For ready-made figures, see the [[HELOC payment on $50K|/payments/heloc-payment-on-50k]] or [[$100K|/payments/heloc-payment-on-100k]] tables, with home equity loan payments by term.",
     ],
     example:
-      "On a $520,000 home with a $295,000 mortgage and an 85% CLTV cap, about $147,000 of credit is available. Drawing $60,000 at 8.6% costs $430 a month interest-only.",
+      "On a $520,000 home with a $295,000 mortgage and an 85% CLTV cap, about $147,000 of credit is available. Drawing $60,000 at 7.65% costs about $383 a month interest-only.",
     pros: ["Draw only what you need", "Rates below unsecured credit", "Interest may be deductible for home improvements"],
     cons: ["Variable rates can rise sharply", "Payment shock after the draw period", "Your home is collateral"],
     faqs: [
