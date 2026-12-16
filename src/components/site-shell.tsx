@@ -147,7 +147,7 @@ const FOOTER_BADGES = [
 function SiteFooter() {
   return (
     <footer className="border-t border-border bg-surface">
-      <div className="mx-auto max-w-6xl px-4">
+      <div className="mx-auto max-w-7xl px-4">
         {/* Brand band */}
         <div className="grid gap-6 border-b border-border py-10 lg:grid-cols-[1.4fr_1fr] lg:items-center">
           <div>
@@ -253,7 +253,7 @@ function SiteFooter() {
 
       {/* Bottom bar */}
       <div className="mt-8 border-t border-border">
-        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 text-xs text-muted-foreground lg:flex-row lg:items-center lg:justify-between">
+        <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-6 text-xs text-muted-foreground lg:flex-row lg:items-center lg:justify-between">
           <p>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>

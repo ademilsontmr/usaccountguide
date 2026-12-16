@@ -71,7 +71,7 @@ function GuidesPage() {
   const { page } = Route.useLoaderData();
   return (
     <SiteShell>
-      <div className="mx-auto max-w-5xl px-4 py-14">
+      <div className="mx-auto max-w-7xl px-4 py-14">
         <PageBreadcrumb items={crumbs(page)} />
         <h1 className="mt-4 text-4xl">Financial guides — page {page}</h1>
         <p className="mt-3 text-sm text-muted-foreground">

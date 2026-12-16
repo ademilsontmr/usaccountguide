@@ -199,7 +199,7 @@ function Index() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 py-16">
+      <section className="mx-auto max-w-7xl px-4 py-16">
         <h2 className="font-display text-3xl">Featured calculators</h2>
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((c) => (
@@ -224,7 +224,7 @@ function Index() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 pb-16" aria-labelledby="compare-products">
+      <section className="mx-auto max-w-7xl px-4 pb-16" aria-labelledby="compare-products">
         <h2 id="compare-products" className="font-display text-3xl">
           Compare banks, credit cards and loans
         </h2>
@@ -264,7 +264,7 @@ function Index() {
       </section>
 
       <section className="border-y border-border bg-surface">
-        <div className="mx-auto grid max-w-6xl gap-6 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto grid max-w-7xl gap-6 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
           {trustSignals.map((t) => (
             <div key={t.label}>
               <p className="font-medium">{t.label}</p>
@@ -274,7 +274,7 @@ function Index() {
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-10 px-4 py-16 lg:grid-cols-2">
+      <section className="mx-auto grid max-w-7xl gap-10 px-4 py-16 lg:grid-cols-2">
         <div>
           <h2 className="font-display text-3xl">Latest guides</h2>
           <ul className="mt-6 grid gap-4">

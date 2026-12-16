@@ -439,7 +439,7 @@ export function institutionsIndexHead() {
 export function InstitutionsIndexView() {
   return (
     <SiteShell>
-      <div className="mx-auto max-w-5xl px-4 py-14">
+      <div className="mx-auto max-w-7xl px-4 py-14">
         <PageBreadcrumb items={INDEX_CRUMBS} />
         <h1 className="mt-4 text-4xl">Banks and card issuers we compare</h1>
         <p className="subtitle mt-3 max-w-2xl text-lg text-muted-foreground">{INDEX_DESC}</p>

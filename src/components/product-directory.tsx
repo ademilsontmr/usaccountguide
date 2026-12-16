@@ -115,7 +115,7 @@ export function ProductDirectoryView({ kind }: { kind: ProductKind }) {
   const third = (p: FinancialProduct) => (kind === "loan" ? p.loanAmount : kind === "card" ? p.annualFee : p.monthlyFee) ?? "Not stated";
   return (
     <SiteShell>
-      <div className="mx-auto max-w-5xl px-4 py-12">
+      <div className="mx-auto max-w-7xl px-4 py-12">
         <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
           <Link to="/" className="hover:text-foreground">
             Home

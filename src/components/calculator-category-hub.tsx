@@ -15,7 +15,7 @@ export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }
   const updated = latestDate(items.map((c) => c.updated));
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-14">
+    <div className="mx-auto max-w-7xl px-4 py-14">
       <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
         <Link to="/" className="hover:text-foreground">
           Home

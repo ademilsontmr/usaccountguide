@@ -276,7 +276,7 @@ function Page() {
 
   return (
     <SiteShell>
-      <article className="mx-auto max-w-6xl px-4 py-12">
+      <article className="mx-auto max-w-7xl px-4 py-12">
         <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
           <Link to="/" className="hover:text-foreground">
             Home

@@ -72,7 +72,7 @@ function GlossaryIndex() {
 
   return (
     <SiteShell>
-      <div className="mx-auto max-w-6xl px-4 py-14">
+      <div className="mx-auto max-w-7xl px-4 py-14">
         <PageBreadcrumb items={CRUMBS} />
         <h1 className="mt-4 text-4xl">Financial glossary</h1>
         <p className="mt-3 max-w-2xl text-muted-foreground">{DESC}</p>

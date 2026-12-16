@@ -292,7 +292,7 @@ export function paymentsHubHead() {
 export function PaymentsHubView() {
   return (
     <SiteShell>
-      <div className="mx-auto max-w-5xl px-4 py-14">
+      <div className="mx-auto max-w-7xl px-4 py-14">
         <PageBreadcrumb items={HUB_CRUMBS} />
         <h1 className="mt-4 text-4xl">Loan payment tables by amount</h1>
         <p className="subtitle mt-3 max-w-3xl text-lg text-muted-foreground">{HUB_DESC}</p>
