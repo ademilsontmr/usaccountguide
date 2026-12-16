@@ -277,6 +277,22 @@ export const SOURCES = {
     href: "https://www.federalregister.gov/documents/2025/10/31/2025-19729/william-d-ford-federal-direct-loan-direct-loan-program",
   },
   irsPub4681: { label: "IRS — Publication 4681, Canceled Debts", href: "https://www.irs.gov/publications/p4681" },
+  // Immigrant banking guide: loaded and titles confirmed on 2026-12-16 (ssa.gov and
+  // consumerfinance.gov through the in-app browser; they refuse automated requests).
+  ssaNoncitizens: { label: "SSA — Social Security Numbers for Noncitizens", href: "https://www.ssa.gov/pubs/EN-05-10096.pdf" },
+  bofaIntlProfessional: {
+    label: "Bank of America — How to open a bank account as an international professional",
+    href: "https://info.bankofamerica.com/en/international/professional-bank-account",
+  },
+  chaseAcceptableId: {
+    label: "Chase — Acceptable forms of identification",
+    href: "https://www.chase.com/content/dam/chase-ux/documents/personal/checking/acceptable-forms-of-identification.pdf",
+  },
+  bankOnAccounts: { label: "Bank On — Certified accounts", href: "https://joinbankon.org/accounts/" },
+  cfpbRemittanceRights: {
+    label: "CFPB — What is a remittance transfer and what are my rights?",
+    href: `${CFPB}/ask-cfpb/what-is-a-remittance-transfer-and-what-are-my-rights-en-1161/`,
+  },
   ftcStudentLoanScams: {
     label: "FTC — Student loan scammers won't offer relief",
     href: "https://consumer.ftc.gov/consumer-alerts/2025/06/student-loan-scammers-wont-offer-relief",
@@ -440,6 +456,11 @@ const CITATION_RULES: [RegExp, string][] = [
   [/90 FR 48966/, S.frDirectLoan2025.href],
   [/Publication 4681/, S.irsPub4681.href],
   [/Student loan scammers won't offer relief/i, S.ftcStudentLoanScams.href],
+  [/Social Security Numbers for Noncitizens/i, S.ssaNoncitizens.href],
+  [/^Bank of America — How to open a bank account as an international professional/i, S.bofaIntlProfessional.href],
+  [/^Chase — Acceptable forms of identification/i, S.chaseAcceptableId.href],
+  [/^Bank On — Certified accounts/i, S.bankOnAccounts.href],
+  [/What is a remittance transfer and what are my rights/i, S.cfpbRemittanceRights.href],
 ];
 
 export function citationHref(text: string): string | undefined {

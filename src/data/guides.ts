@@ -4636,6 +4636,263 @@ export const guides: Guide[] = [
     related: ["how-to-build-credit-score", "fdic-insurance-explained", "how-credit-card-rewards-work", "credit-card-interest-explained"],
     terms: ["credit-score", "credit-utilization", "credit-limit", "hard-inquiry", "apr", "grace-period"],
   },
+  {
+    slug: "bank-account-for-immigrants",
+    title: "How to Open a Bank Account as an Immigrant in the US: Documents by Status",
+    excerpt:
+      "Green card, work visa, asylum or no SSN at all: what to bring to the bank in each situation, low-cost accounts, your rights when sending money home, and how to start building US credit.",
+    category: "Banking",
+    keywords: [
+      "bank account for immigrants",
+      "how to open a bank account as an immigrant",
+      "open bank account without SSN",
+      "ITIN bank account",
+      "matricula consular bank account",
+      "bank account with green card",
+      "bank account for H-1B visa holders",
+      "send money home remittance rights",
+    ],
+    readTime: "11 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    keyTakeaways: [
+      "You do not need to be a US citizen or have a Social Security number to open a bank account. Federal rules let banks identify non-US persons with an ITIN, a passport number or another photo ID that shows nationality or residence.",
+      "What to bring depends on your situation: a green card, a work visa with an employment authorization card, a foreign passport, or a consular ID card at the banks that accept one.",
+      "Expect to open in person if you have no SSN, and call the branch first to confirm the documents it accepts.",
+      "Bank On certified accounts have no overdraft or NSF fees and low or no monthly fees, which makes them a safe first account.",
+      "When you send money abroad, federal law gives you a written breakdown of fees and the exchange rate, 30 minutes to cancel and 180 days to report an error.",
+    ],
+    sections: [
+      {
+        id: "what-the-law-requires",
+        heading: "What a bank is required to ask you",
+        body: [
+          "Every US bank must verify the identity of new customers under a federal Customer Identification Program. The rule sets out four pieces of information. None of them is citizenship, and for non-US persons the identification number does not have to be a Social Security number.",
+          {
+            type: "table",
+            caption: "Minimum information under 31 CFR 1020.220",
+            columns: ["What the bank must collect", "What it can be for a non-US person"],
+            rows: [
+              ["Name", "As shown on your ID"],
+              ["Date of birth", "As shown on your ID"],
+              ["Address", "A residential or business street address"],
+              [
+                "Identification number",
+                "One or more of: a taxpayer identification number (SSN or ITIN), a passport number and country of issuance, an alien identification card number, or the number and country of any other government-issued photo ID that shows nationality or residence",
+              ],
+            ],
+            note: "This is the federal minimum. Each bank writes its own list of acceptable documents, so two banks, or two branches of one bank, can ask for different things.",
+          },
+          "The Social Security Administration says the same from its side: banks may ask for your SSN, but you generally are not required to provide one if you do not have one.",
+        ],
+      },
+      {
+        id: "documents-by-status",
+        heading: "What to bring, by immigration situation",
+        body: [
+          {
+            type: "table",
+            caption: "Typical documents by situation",
+            columns: ["Your situation", "Identification number", "Photo ID banks commonly accept", "Good to know"],
+            rows: [
+              [
+                "Permanent resident (green card)",
+                "SSN",
+                "Permanent resident card",
+                "You can usually open online like a citizen once your SSN and US address are on file.",
+              ],
+              [
+                "Work visa (H-1B, L-1, O-1 and similar)",
+                "SSN, once issued",
+                "Passport with visa, or an employment authorization card",
+                "If your SSN has not arrived yet, open in person with your passport and add the number later.",
+              ],
+              [
+                "Asylum seeker or refugee with work authorization",
+                "SSN, once issued",
+                "Employment authorization card (EAD)",
+                "Work authorization lets you apply for an SSN. Bring the EAD and a second ID.",
+              ],
+              [
+                "No SSN, but an ITIN",
+                "ITIN",
+                "Foreign passport or consular ID card",
+                "Some banks accept an ITIN even online; Wells Fargo states it does.",
+              ],
+              [
+                "No SSN and no ITIN",
+                "Passport number, or the number of another government photo ID",
+                "Foreign passport, or a consular ID card where the bank accepts it",
+                "Usually in person only. Call ahead: acceptance varies most in this group.",
+              ],
+            ],
+            note: "Most banks also ask for a second ID and proof of address. A lease, utility bill or a letter from your employer usually works.",
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "SSN or ITIN?",
+            text: "The Social Security Administration generally issues SSNs only to noncitizens authorized to work by the Department of Homeland Security. People who need a US tax number but cannot get an SSN apply to the IRS for an ITIN with Form W-7. An ITIN does not authorize work, but many banks and some card issuers accept it.",
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Arriving on an immigrant visa?",
+            text: "You may be able to request an SSN on your immigrant visa application. The SSA then mails the card to your US address, with no separate office visit.",
+          },
+        ],
+      },
+      {
+        id: "which-banks",
+        heading: "What the big banks say they accept",
+        body: [
+          {
+            type: "table",
+            caption: "As stated on each bank's own pages (checked December 2026)",
+            columns: ["Bank", "Without an SSN", "Consular ID card", "How to open"],
+            rows: [
+              [
+                "[[Bank of America|/best-banks/accounts/bank-of-america-advantage-banking-newcomer]]",
+                "States an SSN is not required; two unexpired IDs, such as a foreign passport (with or without a US visa) or an employment authorization card",
+                "Not listed as a primary ID",
+                "Appointment at a financial center; interpretation in over 200 languages",
+              ],
+              [
+                "[[Chase|/best-banks/accounts/chase-total-checking-newcomer]]",
+                "Passport, Matrícula Consular card or employment authorization card as primary ID; one ID must show a US address",
+                "Matrícula Consular accepted as primary ID",
+                "At a branch",
+              ],
+              [
+                "[[Wells Fargo|/best-banks/accounts/wells-fargo-everyday-checking-newcomer]]",
+                "SSN or ITIN normally required; without one, a government ID showing nationality or residence",
+                "Consular cards from Colombia, Guatemala or Mexico accepted as primary ID",
+                "Online with an SSN or ITIN; otherwise at a branch",
+              ],
+            ],
+            note: "Summarised from each bank's own pages. Policies change and vary by branch, so confirm before you go. More options in [[best banks for foreigners and newcomers|/best-banks/banks-for-foreigners]].",
+          },
+          {
+            type: "list",
+            items: [
+              "**Credit unions** are member-owned and often serve local immigrant communities; some accept ITINs or consular IDs. Membership is usually based on where you live or work.",
+              "**Deposits are insured** by the FDIC (banks) or NCUA (credit unions) regardless of citizenship. See [[FDIC insurance explained|/guides/fdic-insurance-explained]].",
+              "**Denied because of a past banking record?** Banks check reports such as ChexSystems. You can request your report and dispute errors.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "low-cost-accounts",
+        heading: "Choose a low-cost first account",
+        body: [
+          "Without a bank account, cashing checks and paying bills through check cashers, money orders or prepaid cards adds fees on every transaction. A basic checking account removes most of them.",
+          {
+            type: "list",
+            items: [
+              "**Bank On certified accounts** meet national standards: no overdraft or NSF fees, low or no monthly fees, and tools to manage money. Hundreds of banks and credit unions offer one; search the Bank On account list for one near you.",
+              "**Check how to avoid the monthly fee.** Many accounts waive it with a direct deposit, a minimum balance, or for younger customers.",
+              "**Look for fee-free ATMs near your home and work.** Out-of-network ATMs can charge on both sides.",
+              "**Turn off overdraft coverage** if your account offers it, so a card purchase is declined instead of costing a fee.",
+            ],
+          },
+          "Moving your paycheck and bills over later? Follow the steps in [[how to switch banks|/guides/how-to-switch-banks]].",
+        ],
+      },
+      {
+        id: "send-money-home",
+        heading: "Sending money home: your rights",
+        body: [
+          "Federal law protects consumers in the US who send more than $15 abroad through a remittance transfer provider, including banks and money transfer companies that send more than 500 transfers a year.",
+          {
+            type: "steps",
+            items: [
+              { title: "Before you pay", text: "The provider must show you the fees and taxes it collects, the exchange rate, fees charged by its agents abroad and the amount expected to be delivered." },
+              { title: "In your language", text: "If the provider advertised or served you in your language, receipts and disclosures generally must be in that language too." },
+              { title: "Within 30 minutes", text: "You can cancel at no charge, unless the money has already been picked up or deposited." },
+              { title: "Within 180 days", text: "Report a mistake, counted from the date the provider said the money would be available. The provider must investigate." },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Compare the amount that arrives",
+            text: "A low fee can hide a poor exchange rate. Compare providers on how much the recipient gets in their currency, using the disclosure each provider must give you before you pay.",
+          },
+        ],
+      },
+      {
+        id: "build-credit",
+        heading: "Start a US credit history",
+        body: [
+          "Credit history from another country does not transfer to the US bureaus, and a bank account does not build credit by itself. Once you have an SSN or ITIN, a credit card that reports to the bureaus is the simplest start.",
+          {
+            type: "list",
+            items: [
+              "**With an ITIN:** Capital One lists cards you may be able to get with an ITIN, including its Platinum Secured card. Compare options in [[secured credit cards|/best-credit-cards/secured]].",
+              "**With an SSN:** compare [[first credit cards|/best-credit-cards/first-credit-card]] and secured cards.",
+              "**Use it lightly and pay in full on autopay.** The full plan is in [[how to build your credit score|/guides/how-to-build-credit-score]].",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Nobody can sell you a credit history",
+            text: "Be wary of anyone who charges to open an account for you, promises a credit score for a fee, or asks you to deposit money to unlock a loan. Advance-fee loan offers are a common scam.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can an immigrant open a bank account in the US?",
+        a: "Yes. Citizenship is not required. Federal rules ask banks to verify your name, date of birth, address and an identification number, which for non-US persons can be an ITIN, a passport number or another government photo ID.",
+      },
+      {
+        q: "Can I open a bank account without an SSN?",
+        a: "Yes at many banks. Bank of America states that an SSN is not required, and other banks accept an ITIN or a passport. Without an SSN you will usually need to open in person.",
+      },
+      {
+        q: "Do banks accept the Matrícula Consular?",
+        a: "Some do. Chase lists the Matrícula Consular card as a primary ID, and Wells Fargo accepts consular cards from Colombia, Guatemala and Mexico. Policies vary, so call the branch first.",
+      },
+      {
+        q: "Does a bank ask about my immigration status?",
+        a: "The federal identification rule asks for identity, not citizenship or immigration status. Banks can set their own document lists, and some ask for a visa or immigration document as one of your IDs.",
+      },
+      {
+        q: "Can I open a bank account with an ITIN?",
+        a: "Yes. Many banks accept an ITIN in place of an SSN; Wells Fargo states you can use one even when applying online.",
+      },
+      {
+        q: "Is my money safe in a US bank if I am not a citizen?",
+        a: "Yes. FDIC and NCUA insurance cover deposits up to $250,000 per depositor, per institution, per ownership category, regardless of citizenship or residency.",
+      },
+      {
+        q: "Can I cancel a money transfer to another country?",
+        a: "Usually yes, within 30 minutes of paying and at no charge, unless the money has already been picked up or deposited.",
+      },
+    ],
+    sources: [
+      "31 CFR 1020.220 — Customer Identification Program requirements for banks",
+      "Social Security Administration — Social Security Numbers for Noncitizens",
+      "Internal Revenue Service — Individual Taxpayer Identification Number (ITIN)",
+      "Bank of America — How to open a bank account as an international professional",
+      "Chase — Acceptable forms of identification",
+      "Wells Fargo — What you'll need to open an Everyday Checking account",
+      "Bank On — Certified accounts",
+      "Consumer Financial Protection Bureau — What is a remittance transfer and what are my rights?",
+      "Capital One — How to get a credit card with an ITIN",
+      "Federal Deposit Insurance Corporation — Deposit insurance coverage",
+      "Consumer Financial Protection Bureau — Chex Systems and checking account reports",
+      "Federal Trade Commission — What to know about advance-fee loans",
+    ],
+    calculators: ["credit-card-payoff-calculator", "compound-interest-calculator", "debt-to-income-calculator"],
+    related: ["international-student-money-checklist", "how-to-build-credit-score", "fdic-insurance-explained", "how-to-switch-banks"],
+    terms: ["credit-score", "credit-utilization", "credit-limit", "hard-inquiry", "apy"],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);
