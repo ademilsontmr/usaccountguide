@@ -78,3 +78,12 @@
 /robots.txt
   ! Cache-Control
   Cache-Control: public, max-age=86400
+
+# Cloudflare Pages also serves every deploy at <project>.pages.dev and at
+# preview URLs. Keep those copies out of search results; the canonical host is
+# usaccountguide.com.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
