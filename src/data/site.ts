@@ -42,7 +42,7 @@ export const authors: Author[] = [
     role: "Research & calculations",
     credentials: "Formulas and sources published on our methodology page",
     bio: "We build every calculator and table from standard amortization math and primary sources — the CFPB, IRS, Freddie Mac, the VA and the Tax Foundation — and show the formula on the page so you can check the result yourself.",
-    initials: "LW",
+    initials: "US",
     expertise: ["Loan calculations", "Mortgages", "Auto loans", "Personal loans", "Debt repayment", "Credit"],
   },
 ];

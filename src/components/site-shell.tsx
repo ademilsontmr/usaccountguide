@@ -124,6 +124,14 @@ export function SiteShell({ children, share = true }: { children: ReactNode; sha
                     ),
                   )}
                 </nav>
+                <Link
+                  to="/calculators/$slug/"
+                  params={{ slug: "loan-calculator" }}
+                  className="btn mt-6 flex min-h-12 items-center justify-center gap-2 rounded-full bg-cta px-6 text-base text-cta-foreground transition-colors hover:bg-cta/90"
+                >
+                  <Calculator className="size-5" aria-hidden="true" />
+                  Calculate Now
+                </Link>
               </SheetContent>
             </Sheet>
           </div>
