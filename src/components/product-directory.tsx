@@ -128,7 +128,7 @@ export function ProductDirectoryView({ kind }: { kind: ProductKind }) {
           <span className="text-foreground">{copy.h1}</span>
         </nav>
         <h1 className="mt-4 text-4xl">{copy.h1}</h1>
-        <p className="mt-3 max-w-3xl text-lg text-muted-foreground">
+        <p className="subtitle mt-3 max-w-3xl text-lg text-muted-foreground">
           {total} {KIND[kind].plural} with terms copied from each institution&apos;s official pages in {PRODUCTS_CHECKED}. Select a
           name for the full review: rates, fees, pros, cons, requirements and the official link.
         </p>

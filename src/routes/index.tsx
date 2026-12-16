@@ -137,11 +137,11 @@ function Index() {
                 <span className="mx-1 text-[#94A3B8]">·</span> No Lender Payments
               </span>
             </p>
-            <h1 className="mt-6 font-sans text-[2.5rem] font-extrabold leading-[1.08] tracking-tight text-[#0A1A3A] sm:text-6xl 2xl:text-[4.25rem]">
+            <h1 className="mt-6 text-[2.5rem] font-semibold leading-[1.08] tracking-tight text-[#0B2D5B] sm:text-6xl 2xl:text-[4.25rem]">
               Make Smarter <br className="hidden sm:block" />
               Financial Decisions <br className="hidden sm:block" />
               in the{" "}
-              <span className="whitespace-nowrap text-[#0B5FE6]">
+              <span className="whitespace-nowrap text-[#1E63C6]">
                 United{" "}
                 <span className="relative inline-block">
                   States
@@ -162,7 +162,7 @@ function Index() {
                 </span>
               </span>
             </h1>
-            <p className="mt-7 text-lg leading-relaxed text-[#4B5563] sm:text-xl">
+            <p className="subtitle mt-7 text-lg leading-relaxed text-[#4B5563] sm:text-xl">
               Compare banking, credit cards, loans and mortgages, use free financial calculators,
               and get clear, independent guides to reach your financial goals with confidence.
             </p>
@@ -183,10 +183,10 @@ function Index() {
                 <li key={href} className="xl:flex-auto">
                   <a
                     href={href}
-                    className="flex h-[4.5rem] items-center justify-center gap-3 whitespace-nowrap rounded-2xl border border-[#E3EAF4] bg-white/95 px-3 text-base font-bold text-[#0A1A3A] shadow-[0_8px_24px_-14px_rgba(11,45,91,0.35)] transition-shadow hover:shadow-[0_12px_28px_-12px_rgba(11,45,91,0.45)] sm:text-lg xl:h-[5.5rem] xl:px-6 xl:text-xl"
+                    className="flex h-[4.5rem] items-center justify-center gap-3 whitespace-nowrap rounded-2xl border border-[#E3EAF4] bg-white/95 px-3 font-display text-base font-semibold text-[#0B2D5B] shadow-[0_8px_24px_-14px_rgba(11,45,91,0.35)] transition-shadow hover:shadow-[0_12px_28px_-12px_rgba(11,45,91,0.45)] sm:text-lg xl:h-[5.5rem] xl:px-6 xl:text-xl"
                   >
                     <Icon
-                      className="size-8 shrink-0 text-[#0B3F9C] xl:size-10"
+                      className="size-8 shrink-0 text-[#1E63C6] xl:size-10"
                       strokeWidth={1.6}
                       aria-hidden="true"
                     />

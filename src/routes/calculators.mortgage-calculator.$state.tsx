@@ -201,7 +201,7 @@ function StateMortgagePage() {
         </nav>
 
         <h1 className="mt-4 text-4xl">{s.name} Mortgage Calculator</h1>
-        <p className="mt-3 max-w-3xl text-lg text-muted-foreground">
+        <p className="subtitle mt-3 max-w-3xl text-lg text-muted-foreground">
           Monthly payment with {s.name}&apos;s {pct(s.rate)} effective property tax rate built in.
         </p>
         <div className="max-w-3xl">

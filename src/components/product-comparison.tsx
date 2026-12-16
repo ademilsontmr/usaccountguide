@@ -355,7 +355,7 @@ export function ProductCard({
           href={product.officialUrl}
           target="_blank"
           rel="nofollow noopener noreferrer"
-          className="inline-flex min-h-11 items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90"
+          className="inline-flex min-h-11 items-center gap-2 btn rounded-md bg-cta px-4 py-2 text-sm text-cta-foreground hover:bg-cta/90"
         >
           Official {displayName(product)} page
           <ExternalLink className="size-4" aria-hidden="true" />

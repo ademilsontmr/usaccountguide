@@ -294,7 +294,7 @@ function Page() {
         </nav>
 
         <h1 className="mt-4 text-4xl">{calc.h1}</h1>
-        <p className="mt-3 max-w-3xl text-lg text-muted-foreground">{calc.tagline}</p>
+        <p className="subtitle mt-3 max-w-3xl text-lg text-muted-foreground">{calc.tagline}</p>
         <p className="mt-4 max-w-3xl text-foreground">{calc.description}</p>
         <p className="mt-3 text-sm text-muted-foreground">
           By the{" "}

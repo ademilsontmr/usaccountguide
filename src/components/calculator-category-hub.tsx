@@ -29,7 +29,7 @@ export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }
       </nav>
 
       <h1 className="mt-4 text-4xl">{category.title}</h1>
-      <p className="mt-3 max-w-3xl text-lg text-muted-foreground">{category.description}</p>
+      <p className="subtitle mt-3 max-w-3xl text-lg text-muted-foreground">{category.description}</p>
       <p className="mt-2 text-sm text-muted-foreground">
         {items.length} calculator{items.length === 1 ? "" : "s"} · Formulas published · Updated{" "}
         <time dateTime={updated}>{displayDate(updated)}</time>

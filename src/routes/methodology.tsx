@@ -334,7 +334,7 @@ function MethodologyPage() {
           <span className="text-foreground">Methodology</span>
         </nav>
         <h1 className="mt-4 text-4xl">Methodology & sources</h1>
-        <p className="mt-3 text-lg text-muted-foreground">{DESC}</p>
+        <p className="subtitle mt-3 text-lg text-muted-foreground">{DESC}</p>
         <p className="mt-2 text-sm text-muted-foreground">
           Updated <time dateTime={UPDATED}>{formatDate(UPDATED)}</time>
         </p>

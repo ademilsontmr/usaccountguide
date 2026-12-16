@@ -141,7 +141,7 @@ function GuidePage() {
           {g.readTime} read
         </p>
         <h1 className="mt-2 text-4xl">{g.title}</h1>
-        <p className="mt-3 text-lg text-muted-foreground">{g.excerpt}</p>
+        <p className="subtitle mt-3 text-lg text-muted-foreground">{g.excerpt}</p>
         <EditorialByline
           author={authorBySlug(g.author)}
           reviewer={authorBySlug(g.reviewer)}

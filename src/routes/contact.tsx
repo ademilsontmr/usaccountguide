@@ -53,7 +53,7 @@ function ContactPage() {
         <p className="mt-2 text-sm text-muted-foreground">
           Last updated: <time dateTime="2026-11-26">November 26, 2026</time>
         </p>
-        <p className="mt-3 text-lg text-muted-foreground">
+        <p className="subtitle mt-3 text-lg text-muted-foreground">
           We welcome corrections, methodology questions and feedback on how we can improve {site.name}.
         </p>
         <div className="mt-10 grid gap-6 sm:grid-cols-2">

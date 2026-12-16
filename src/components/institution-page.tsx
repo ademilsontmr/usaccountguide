@@ -244,7 +244,7 @@ export function InstitutionPageView({ group }: { group: InstitutionGroup }) {
         </nav>
 
         <h1 className="mt-4 text-4xl">{group.brand}: accounts, cards and loans compared</h1>
-        <p className="mt-3 text-lg text-muted-foreground">
+        <p className="subtitle mt-3 text-lg text-muted-foreground">
           Rates, fees and requirements for the {summary(group)} we cover from {group.brand}, copied from its official pages in{" "}
           {PRODUCTS_CHECKED}.
         </p>
@@ -442,7 +442,7 @@ export function InstitutionsIndexView() {
       <div className="mx-auto max-w-5xl px-4 py-14">
         <PageBreadcrumb items={INDEX_CRUMBS} />
         <h1 className="mt-4 text-4xl">Banks and card issuers we compare</h1>
-        <p className="mt-3 max-w-2xl text-lg text-muted-foreground">{INDEX_DESC}</p>
+        <p className="subtitle mt-3 max-w-2xl text-lg text-muted-foreground">{INDEX_DESC}</p>
         <p className="mt-2 text-sm text-muted-foreground">
           {institutions.length} institutions · Last reviewed{" "}
           <time dateTime={PRODUCT_PAGES_UPDATED}>{displayDate(PRODUCT_PAGES_UPDATED)}</time>

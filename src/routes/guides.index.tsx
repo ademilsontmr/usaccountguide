@@ -58,7 +58,7 @@ function GuidesIndex() {
       <div className="mx-auto max-w-5xl px-4 py-14">
         <PageBreadcrumb items={CRUMBS} />
         <h1 className="mt-4 text-4xl">Financial guides</h1>
-        <p className="mt-3 max-w-2xl text-lg text-muted-foreground">{DESC}</p>
+        <p className="subtitle mt-3 max-w-2xl text-lg text-muted-foreground">{DESC}</p>
         <p className="mt-2 text-sm text-muted-foreground">
           {sortedGuides.length} guides · written and reviewed by our credentialed specialists
           {guidesPageCount > 1 ? ` · Page 1 of ${guidesPageCount}` : ""} · Updated{" "}

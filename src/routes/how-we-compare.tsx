@@ -42,7 +42,7 @@ function HowWeCompare() {
         <PageBreadcrumb items={CRUMBS} />
         <h1 className="mt-4 text-4xl">How we compare banks and credit cards</h1>
         <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>November 26, 2026</time></p>
-        <p className="mt-3 text-lg text-muted-foreground">{DESC}</p>
+        <p className="subtitle mt-3 text-lg text-muted-foreground">{DESC}</p>
         <div className="prose-content mt-8">
           <h2 id="independence">Independence</h2>
           <p>

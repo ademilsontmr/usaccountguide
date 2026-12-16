@@ -1,6 +1,8 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "@fontsource-variable/montserrat/wght.css";
+@import "@fontsource-variable/inter/wght.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -25,6 +27,9 @@
   --color-success: var(--success);
   --color-warning: var(--warning);
   --color-primary-soft: var(--primary-soft);
+  --color-cta: var(--cta);
+  --color-cta-foreground: var(--cta-foreground);
+  --color-link: var(--link);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -70,54 +75,64 @@
 :root {
   --radius: 0.875rem;
   --background: oklch(1 0 0);
-  --surface: oklch(0.981 0.005 250);
-  --foreground: oklch(0.21 0.036 262);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.21 0.036 262);
+  --surface: oklch(0.9728 0.0057 264.53);
+  --foreground: oklch(0.3023 0.0912 257.41);
+  --card: oklch(0.9728 0.0057 264.53);
+  --card-foreground: oklch(0.3023 0.0912 257.41);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.21 0.036 262);
-  --primary: oklch(0.53 0.238 262.5);
-  --primary-foreground: oklch(0.99 0.005 250);
-  --primary-soft: oklch(0.955 0.028 260);
-  --secondary: oklch(0.7 0.115 183);
-  --secondary-foreground: oklch(0.19 0.04 200);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.5 0.03 258);
-  --accent: oklch(0.955 0.028 260);
-  --accent-foreground: oklch(0.42 0.19 262);
+  --popover-foreground: oklch(0.3023 0.0912 257.41);
+  --primary: oklch(0.3023 0.0912 257.41);
+  --primary-foreground: oklch(1 0 0);
+  --primary-soft: oklch(0.9401 0.0201 257.47);
+  --secondary: oklch(0.5152 0.1688 258.5);
+  --secondary-foreground: oklch(1 0 0);
+  --muted: oklch(0.9728 0.0057 264.53);
+  --muted-foreground: oklch(0.4461 0.0263 256.8);
+  --accent: oklch(0.9401 0.0201 257.47);
+  --accent-foreground: oklch(0.5152 0.1688 258.5);
   --success: oklch(0.72 0.19 145);
   --warning: oklch(0.77 0.16 74);
-  --destructive: oklch(0.63 0.23 27);
+  --destructive: oklch(0.5849 0.2265 22.24);
   --destructive-foreground: oklch(0.99 0.003 250);
-  --border: oklch(0.922 0.012 255);
-  --input: oklch(0.922 0.012 255);
-  --ring: oklch(0.53 0.238 262.5);
-  --chart-1: oklch(0.53 0.238 262.5);
-  --chart-2: oklch(0.7 0.115 183);
+  --border: oklch(0.9139 0.0139 258.35);
+  --input: oklch(0.9139 0.0139 258.35);
+  --ring: oklch(0.5152 0.1688 258.5);
+  --chart-1: oklch(0.3023 0.0912 257.41);
+  --chart-2: oklch(0.5152 0.1688 258.5);
   --chart-3: oklch(0.72 0.19 145);
   --chart-4: oklch(0.77 0.16 74);
-  --chart-5: oklch(0.63 0.23 27);
-  --sidebar: oklch(0.981 0.005 250);
-  --sidebar-foreground: oklch(0.21 0.036 262);
-  --sidebar-primary: oklch(0.53 0.238 262.5);
-  --sidebar-primary-foreground: oklch(0.99 0.005 250);
-  --sidebar-accent: oklch(0.955 0.028 260);
-  --sidebar-accent-foreground: oklch(0.42 0.19 262);
-  --sidebar-border: oklch(0.922 0.012 255);
-  --sidebar-ring: oklch(0.53 0.238 262.5);
-  --shadow-card: 0 1px 2px oklch(0.21 0.036 262 / 0.04), 0 8px 24px -12px oklch(0.21 0.036 262 / 0.12);
-  --shadow-lift: 0 2px 6px oklch(0.21 0.036 262 / 0.06), 0 24px 48px -24px oklch(0.21 0.036 262 / 0.24);
+  --chart-5: oklch(0.5849 0.2265 22.24);
+  --sidebar: oklch(0.9728 0.0057 264.53);
+  --sidebar-foreground: oklch(0.3023 0.0912 257.41);
+  --sidebar-primary: oklch(0.3023 0.0912 257.41);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.9401 0.0201 257.47);
+  --sidebar-accent-foreground: oklch(0.5152 0.1688 258.5);
+  --sidebar-border: oklch(0.9139 0.0139 258.35);
+  --sidebar-ring: oklch(0.5152 0.1688 258.5);
+  --shadow-card: 0 1px 2px oklch(0.3023 0.0912 257.41 / 0.04), 0 8px 24px -12px oklch(0.3023 0.0912 257.41 / 0.12);
+  --shadow-lift: 0 2px 6px oklch(0.3023 0.0912 257.41 / 0.06), 0 24px 48px -24px oklch(0.3023 0.0912 257.41 / 0.24);
   --gradient-hero: radial-gradient(
       1200px 500px at 12% -10%,
-      oklch(0.53 0.238 262.5 / 0.14),
+      oklch(0.5152 0.1688 258.5 / 0.14),
       transparent 60%
     ),
-    radial-gradient(900px 420px at 92% 0%, oklch(0.7 0.115 183 / 0.16), transparent 62%);
-  --font-display: "Fraunces", Georgia, serif;
-  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    radial-gradient(900px 420px at 92% 0%, oklch(0.5152 0.1688 258.5 / 0.1), transparent 62%);
+  /* Official palette: Navy #0B2D5B (main), Royal Blue #1E63C6 (links/highlights),
+     American Red #E31837 (buttons/CTAs), Light Gray #F4F6FA (backgrounds/cards),
+     Slate Gray #4B5563 (secondary text). */
+  --cta: oklch(0.5849 0.2265 22.24);
+  --cta-foreground: oklch(1 0 0);
+  --link: oklch(0.5152 0.1688 258.5);
+  /* Titles/buttons: Montserrat SemiBold; subtitles: Montserrat Medium; text: Inter Regular. */
+  --font-display: "Montserrat Variable", "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
 }
 
 .dark {
+  --cta: oklch(0.64 0.22 22.24);
+  --cta-foreground: oklch(1 0 0);
+  --link: oklch(0.72 0.14 258.5);
   --background: oklch(0.19 0.033 264);
   --surface: oklch(0.23 0.033 264);
   --foreground: oklch(0.97 0.006 250);
@@ -176,17 +191,47 @@
     -webkit-font-smoothing: antialiased;
   }
 
-  h1,
-  h2,
-  h3 {
-    font-family: var(--font-display);
-    letter-spacing: -0.02em;
+  body {
+    font-weight: 400;
+  }
+
+  a:not([class]) {
+    color: var(--color-link);
   }
 
   :focus-visible {
     outline: 2px solid var(--color-ring);
     outline-offset: 2px;
   }
+}
+
+/*
+ * Brand typography. Unlayered on purpose so it wins over utility classes:
+ * every title is Montserrat SemiBold, every subtitle Montserrat Medium and
+ * every button Montserrat SemiBold, whatever weight a component asks for.
+ */
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+h4,
+h5,
+h6,
+.subtitle {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+button,
+[role="button"],
+.btn {
+  font-family: var(--font-display);
+  font-weight: 600;
 }
 
 @utility hero-surface {

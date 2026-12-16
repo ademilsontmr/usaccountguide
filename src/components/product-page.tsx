@@ -322,7 +322,7 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
         </p>
         <h1 className="mt-1 text-4xl">{displayName(product)}</h1>
         {primary ? (
-          <p className="mt-3 text-lg text-muted-foreground">
+          <p className="subtitle mt-3 text-lg text-muted-foreground">
             <RichText text={primary.why} />
           </p>
         ) : null}

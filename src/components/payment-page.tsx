@@ -295,7 +295,7 @@ export function PaymentsHubView() {
       <div className="mx-auto max-w-5xl px-4 py-14">
         <PageBreadcrumb items={HUB_CRUMBS} />
         <h1 className="mt-4 text-4xl">Loan payment tables by amount</h1>
-        <p className="mt-3 max-w-3xl text-lg text-muted-foreground">{HUB_DESC}</p>
+        <p className="subtitle mt-3 max-w-3xl text-lg text-muted-foreground">{HUB_DESC}</p>
         <p className="mt-2 text-sm text-muted-foreground">
           Updated <time dateTime={UPDATED}>{displayDate(UPDATED)}</time>
         </p>

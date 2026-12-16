@@ -72,7 +72,7 @@ export function SiteShell({ children, share = true }: { children: ReactNode; sha
             <Link
               to="/calculators/$slug/"
               params={{ slug: "loan-calculator" }}
-              className="hidden items-center gap-2 rounded-full bg-[#0B2D5B] px-6 py-3 text-[15px] font-bold text-white shadow-[0_6px_16px_-6px_rgba(11,45,91,0.55)] transition-colors hover:bg-[#1E63C6] xl:inline-flex"
+              className="hidden items-center gap-2 rounded-full btn bg-cta px-6 py-3 text-[15px] text-cta-foreground shadow-[0_6px_16px_-6px_rgb(227_24_55/0.55)] transition-colors hover:bg-cta/90 xl:inline-flex"
             >
               <Calculator className="size-5" aria-hidden="true" />
               Calculate Now

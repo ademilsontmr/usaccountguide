@@ -221,7 +221,7 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
         </nav>
 
         <h1 className="mt-4 text-4xl">{page.h1}</h1>
-        <p className="mt-3 text-lg text-muted-foreground">{page.description}</p>
+        <p className="subtitle mt-3 text-lg text-muted-foreground">{page.description}</p>
         <EditorialByline
           author={authorBySlug(page.author)}
           reviewer={authorBySlug(page.reviewer)}
