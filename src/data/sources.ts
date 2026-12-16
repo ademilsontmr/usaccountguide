@@ -293,6 +293,15 @@ export const SOURCES = {
     label: "CFPB — What is a remittance transfer and what are my rights?",
     href: `${CFPB}/ask-cfpb/what-is-a-remittance-transfer-and-what-are-my-rights-en-1161/`,
   },
+  // Immigrant credit card guide: loaded and titles confirmed on 2026-12-16 (in-app browser).
+  amexGlobalCard: {
+    label: "American Express — Global Card Relationship",
+    href: "https://www.americanexpress.com/us/customer-service/global-card-relationship/",
+  },
+  cfpbStartCredit: {
+    label: "CFPB — What are some ways to start or rebuild a good credit history?",
+    href: `${CFPB}/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/`,
+  },
   ftcStudentLoanScams: {
     label: "FTC — Student loan scammers won't offer relief",
     href: "https://consumer.ftc.gov/consumer-alerts/2025/06/student-loan-scammers-wont-offer-relief",
@@ -461,6 +470,8 @@ const CITATION_RULES: [RegExp, string][] = [
   [/^Chase — Acceptable forms of identification/i, S.chaseAcceptableId.href],
   [/^Bank On — Certified accounts/i, S.bankOnAccounts.href],
   [/What is a remittance transfer and what are my rights/i, S.cfpbRemittanceRights.href],
+  [/^American Express — Global Card Relationship/i, S.amexGlobalCard.href],
+  [/ways to start or rebuild a good credit history/i, S.cfpbStartCredit.href],
 ];
 
 export function citationHref(text: string): string | undefined {

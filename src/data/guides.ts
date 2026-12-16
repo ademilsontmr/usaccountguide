@@ -4893,6 +4893,225 @@ export const guides: Guide[] = [
     related: ["international-student-money-checklist", "how-to-build-credit-score", "fdic-insurance-explained", "how-to-switch-banks"],
     terms: ["credit-score", "credit-utilization", "credit-limit", "hard-inquiry", "apy"],
   },
+  {
+    slug: "credit-cards-for-immigrants",
+    title: "Credit Cards for Immigrants: How to Get Approved With an ITIN or No US Credit History",
+    excerpt:
+      "Your credit history from home does not follow you to the US. Which cards accept an ITIN, what to do if you already have an American Express card abroad, secured vs unsecured cards, and a first-year plan to build a US score.",
+    category: "Credit",
+    keywords: [
+      "credit cards for immigrants",
+      "credit card with ITIN",
+      "credit card without SSN",
+      "credit card no credit history immigrant",
+      "secured credit card ITIN",
+      "first credit card new to the US",
+      "American Express Global Card Relationship",
+    ],
+    readTime: "10 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    keyTakeaways: [
+      "US credit bureaus do not import your history from abroad, so most newcomers start with no US credit file.",
+      "Most card applications ask for an SSN or ITIN. Capital One lists secured, starter and student cards you may get with an ITIN, and Discover's student cards accept an SSN or ITIN.",
+      "A secured card is the easiest approval: a refundable deposit sets your limit. Capital One's Platinum Secured starts at a $49, $99 or $200 deposit for a line of at least $200.",
+      "Already an American Express Card Member in another country? Amex says it may use your existing account history when you apply for a US card.",
+      "Pay the full statement balance on autopay and keep balances low: a FICO score usually appears after about six months.",
+    ],
+    sections: [
+      {
+        id: "why-start-over",
+        heading: "Why immigrants start with no US credit score",
+        body: [
+          "Equifax, Experian and TransUnion only hold information reported by US lenders. Years of on-time payments in Brazil, India or Mexico do not appear in your US file, so a card issuer sees no history at all, not bad history. Issuers treat that as unknown risk, which is why newcomers are often declined for mainstream cards in their first months.",
+          "The fix is to open one or two accounts that report to all three US bureaus and use them carefully. Within about six months of reported activity, a FICO score can be calculated.",
+          {
+            type: "table",
+            caption: "What builds US credit, and what does not",
+            columns: ["Builds credit (reported to the bureaus)", "Does not build credit"],
+            rows: [
+              ["Secured credit card", "Debit card and cash"],
+              ["Unsecured starter or student credit card", "Prepaid card"],
+              ["Credit-builder loan from a bank or credit union", "Payday loan"],
+              ["Retail or store credit card", "Credit history from another country"],
+            ],
+            note: "Based on the CFPB's guidance on starting or rebuilding credit history.",
+          },
+        ],
+      },
+      {
+        id: "ssn-or-itin",
+        heading: "Step 1: get an SSN or ITIN",
+        body: [
+          "Card applications ask for a taxpayer identification number. Which one you can get depends on your situation:",
+          {
+            type: "list",
+            items: [
+              "**Social Security number (SSN)** — issued to noncitizens authorized to work in the US, such as green card holders and work visa holders. With an SSN, you can apply for any card.",
+              "**ITIN** — issued by the IRS to people who have a federal tax filing requirement but cannot get an SSN. You apply with Form W-7, usually together with a tax return. Only some issuers accept it.",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Keep your ITIN active",
+            text: "ITINs can expire. Capital One notes an ITIN expires if it is not used on a federal tax return at least once every three years, and the IRS explains how to renew one. An expired ITIN can cause problems with an application or with tax forms from your bank.",
+          },
+        ],
+      },
+      {
+        id: "which-cards",
+        heading: "Step 2: choose a card that accepts your situation",
+        body: [
+          {
+            type: "table",
+            caption: "Cards to consider when you are new to US credit (checked December 2026)",
+            columns: ["Card", "Type", "Annual fee", "Foreign transaction fee", "ITIN"],
+            rows: [
+              [
+                "[[Capital One Platinum Secured|/best-credit-cards/cards/capital-one-platinum-secured]]",
+                "Secured: $49, $99 or $200 deposit for a line of at least $200",
+                "$0",
+                "None",
+                "Listed by Capital One as a card you may get with an ITIN",
+              ],
+              [
+                "[[Capital One Quicksilver Secured|/best-credit-cards/cards/capital-one-quicksilver-secured]]",
+                "Secured: $200 minimum deposit; 1.5% cash back",
+                "$0",
+                "None",
+                "Listed by Capital One as a card you may get with an ITIN",
+              ],
+              [
+                "[[Capital One Platinum|/best-credit-cards/cards/capital-one-platinum]]",
+                "Unsecured, for no credit history or fair credit",
+                "$0",
+                "None",
+                "Listed by Capital One as a card you may get with an ITIN",
+              ],
+              [
+                "[[Capital One Savor Student|/best-credit-cards/cards/capital-one-savor-student]] / [[Quicksilver Student|/best-credit-cards/cards/capital-one-quicksilver-student]]",
+                "Unsecured, for students",
+                "$0",
+                "None",
+                "Listed by Capital One as cards you may get with an ITIN",
+              ],
+              [
+                "[[Discover it Student Cash Back|/best-credit-cards/cards/discover-it-student-cash-back]]",
+                "Unsecured, for students",
+                "$0",
+                "None",
+                "Discover says student applicants need a valid SSN or ITIN",
+              ],
+            ],
+            note: "Terms from each issuer's own pages. With an SSN you can also compare every card in [[secured credit cards|/best-credit-cards/secured]] and [[first credit cards|/best-credit-cards/first-credit-card]].",
+          },
+          {
+            type: "list",
+            items: [
+              "**Check eligibility before you apply.** Capital One offers an eligibility check with no impact on your credit score. A declined application still costs a [[hard inquiry|/glossary/hard-inquiry]].",
+              "**Travel home often?** Every card in the table charges no foreign transaction fee, which on other cards is often 3% of each purchase abroad.",
+              "**Under 21?** Federal rules require issuers to see your own independent income or a co-signer aged 21 or older.",
+              "**Apply for one card at a time.** Wait a few months between applications.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "amex-global",
+        heading: "Already have an American Express card abroad?",
+        body: [
+          "American Express runs a Card Member-only service called Global Card Relationship. If you hold an Amex card issued in another country, you sign in to your existing account and apply for a US card with your new US address. Amex says it may use your account history to make a decision, and you can keep your original Member Since date.",
+          {
+            type: "callout",
+            tone: "info",
+            title: "What about using a foreign credit report?",
+            text: "For a few years, some issuers accepted credit reports from certain countries through third-party services. Those programs have changed, and the American Express newcomer page that described one now returns an error. Do not pay anyone who promises to transfer your credit history; check directly with the issuer.",
+          },
+        ],
+      },
+      {
+        id: "other-options",
+        heading: "No card yet? Other ways to start",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Credit-builder loan** — offered mainly by credit unions and banks. The loan amount is held in a savings account while you make small payments, usually over 6 to 24 months, and you receive the money at the end. Payments are reported to the bureaus.",
+              "**Authorized user** — a relative or partner with good credit adds you to their card. It only helps if the issuer reports authorized users to the bureaus, so ask first.",
+              "**Retail or store card** — often easier to get with a low limit, but usually with a high APR. Use it only for planned purchases you pay off in full.",
+            ],
+          },
+          "Some app-based cards advertise applications with only a passport. Before applying, check which bank issues the card, whether it reports to all three bureaus and what fees it charges.",
+        ],
+      },
+      {
+        id: "first-year",
+        heading: "Step 3: your first-year plan",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Month 1", text: "Open the card and put one small recurring bill on it, such as your phone plan." },
+              { title: "Every month", text: "Pay the full statement balance on autopay, so you never pay interest or miss a due date." },
+              { title: "Keep it low", text: "Keep the reported balance under 30% of your [[credit limit|/glossary/credit-limit]], and under 10% if you can." },
+              { title: "Around month 6", text: "A FICO score usually appears. Check your free credit reports and dispute any errors." },
+              { title: "Months 6–12", text: "Ask about a credit limit increase or moving from a secured to an unsecured card." },
+            ],
+          },
+          "The full plan, with score ranges and timelines, is in [[how to build your credit score|/guides/how-to-build-credit-score]]. Opening your first bank account too? See [[how to open a bank account as an immigrant|/guides/bank-account-for-immigrants]].",
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Avoid credit scams",
+            text: "Nobody can legally sell you a credit score or remove accurate negative information. Be wary of anyone who asks for a fee before helping, offers a loan if you pay a deposit first, or asks for your SSN or ITIN by phone.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can an immigrant get a credit card in the US?",
+        a: "Yes. You need a US address and, at most issuers, an SSN or ITIN. With no US credit history, a secured card or a starter card for people with no credit is the most likely approval.",
+      },
+      {
+        q: "Can I get a credit card with an ITIN?",
+        a: "Yes, at issuers that accept one. Capital One lists several secured, starter and student cards you may get with an ITIN, and Discover says its student cards accept an SSN or ITIN.",
+      },
+      {
+        q: "Can I get a credit card without an SSN or ITIN?",
+        a: "Rarely. Most mainstream issuers require one of the two. Some app-based cards advertise passport-only applications; check who issues them, the fees and whether they report to all three bureaus.",
+      },
+      {
+        q: "Does my credit history from my home country count in the US?",
+        a: "Generally no. US bureaus keep their own files. If you already hold an American Express card abroad, Amex's Global Card Relationship service may use that account's history when you apply for a US card.",
+      },
+      {
+        q: "What is the easiest credit card for an immigrant to get?",
+        a: "A secured card, because your refundable deposit sets the limit. Capital One's Platinum Secured starts at a $49, $99 or $200 deposit for a credit line of at least $200.",
+      },
+      {
+        q: "How long does it take to build credit as a newcomer?",
+        a: "About six months of reported activity for a FICO score, and typically one to two years of on-time payments and low balances to reach the good range.",
+      },
+    ],
+    sources: [
+      "Capital One — How to get a credit card with an ITIN",
+      "Discover — Student credit card requirements",
+      "American Express — Global Card Relationship",
+      "Consumer Financial Protection Bureau — What are some ways to start or rebuild a good credit history?",
+      "Consumer Financial Protection Bureau — Can a credit card company consider my age when deciding to lend me a card?",
+      "Internal Revenue Service — Individual Taxpayer Identification Number (ITIN)",
+      "Social Security Administration — Social Security Numbers for Noncitizens",
+      "Fair Isaac Corporation (FICO) — What is in my FICO Scores?",
+      "Federal Trade Commission — What to know about advance-fee loans",
+    ],
+    calculators: ["credit-card-payoff-calculator", "debt-to-income-calculator", "debt-payoff-calculator"],
+    related: ["bank-account-for-immigrants", "how-to-build-credit-score", "international-student-money-checklist", "credit-card-interest-explained"],
+    terms: ["credit-score", "credit-utilization", "credit-limit", "hard-inquiry", "apr", "grace-period"],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);
