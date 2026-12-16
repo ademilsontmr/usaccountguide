@@ -10,6 +10,8 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import montserratLatin from "@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2?url";
+import interLatin from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { ROBOTS_INDEX } from "../lib/seo";
 import { site } from "../data/site";
@@ -98,14 +100,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "robots", content: ROBOTS_INDEX },
       { name: "googlebot", content: ROBOTS_INDEX },
       ...(site.bingVerification ? [{ name: "msvalidate.01", content: site.bingVerification }] : []),
-      // AdSense site ownership check in the static HTML (the ad script itself loads after hydration).
-      { name: "google-adsense-account", content: site.adsenseClient },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
+      // The two Latin font files every page uses: fetch them with the CSS
+      // instead of after it, so the swap from the fallback happens sooner.
+      { rel: "preload", href: montserratLatin, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
+      { rel: "preload", href: interLatin, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
       { rel: "icon", href: "/favicon.svg?v=2", type: "image/svg+xml" },
       { rel: "icon", href: "/favicon.ico?v=2", sizes: "48x48" },
       { rel: "icon", href: "/favicon-32x32.png?v=2", type: "image/png", sizes: "32x32" },
@@ -134,24 +138,6 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
-/**
- * Load Google AdSense after hydration. Rendering the script in the SSR <head>
- * lets it mutate the document before React hydrates, which breaks hydration
- * (React error #418). Injecting it once on the client avoids that and keeps
- * the ad script off the critical rendering path.
- */
-function useAdSense() {
-  useEffect(() => {
-    if (document.querySelector("script[data-adsense-loader]")) return;
-    const script = document.createElement("script");
-    script.async = true;
-    script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`;
-    script.crossOrigin = "anonymous";
-    script.setAttribute("data-adsense-loader", "");
-    document.head.appendChild(script);
-  }, []);
-}
-
 /** Vite fires this when a chunk preload fails, before the import rejects. */
 function useReloadOnStaleChunks() {
   const router = useRouter();
@@ -167,7 +153,6 @@ function useReloadOnStaleChunks() {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
-  useAdSense();
   useReloadOnStaleChunks();
 
   return (

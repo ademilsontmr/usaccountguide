@@ -71,10 +71,6 @@
   ! Cache-Control
   Cache-Control: public, max-age=3600
 
-/ads.txt
-  ! Cache-Control
-  Cache-Control: public, max-age=3600
-
 /robots.txt
   ! Cache-Control
   Cache-Control: public, max-age=86400

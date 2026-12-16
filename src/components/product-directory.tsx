@@ -187,7 +187,7 @@ export function ProductDirectoryView({ kind }: { kind: ProductKind }) {
 
         <p className="mt-10 text-sm text-muted-foreground">
           Prefer to browse by brand? See{" "}
-          <a href="/institutions/" className="text-accent-foreground hover:underline">
+          <a href="/institutions/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
             all banks, lenders and issuers
           </a>
           .

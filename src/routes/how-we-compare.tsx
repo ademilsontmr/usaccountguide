@@ -49,11 +49,11 @@ function HowWeCompare() {
             No bank, credit union or card issuer pays to appear in our comparisons or to influence their order. We do not
             use affiliate links: every link goes to the institution&apos;s official page, and we earn nothing if you apply or
             open an account. The site is funded by display advertising, which is kept separate from our picks. Our{" "}
-            <a href="/affiliate-disclosure/" className="text-accent-foreground hover:underline">
+            <a href="/affiliate-disclosure/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               advertising and affiliate disclosure
             </a>{" "}
             explains this in full, and our{" "}
-            <a href="/terms/" className="text-accent-foreground hover:underline">
+            <a href="/terms/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               terms of use
             </a>{" "}
             cover how comparison data may be used.
@@ -108,11 +108,11 @@ function HowWeCompare() {
           <h2 id="people">Who reviews comparisons</h2>
           <p>
             Comparisons are researched and checked by the{" "}
-            <Link to="/methodology/" className="text-accent-foreground hover:underline">
+            <Link to="/methodology/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               USAccountGuide editorial team
             </Link>{" "}
             under our{" "}
-            <Link to="/about/" hash="editorial-policy" className="text-accent-foreground hover:underline">
+            <Link to="/about/" hash="editorial-policy" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               editorial policy
             </Link>
             .

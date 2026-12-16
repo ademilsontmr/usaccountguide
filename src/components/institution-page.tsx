@@ -265,7 +265,7 @@ export function InstitutionPageView({ group }: { group: InstitutionGroup }) {
             <dt className="text-xs text-muted-foreground">{group.loans.length ? `Loans covered: ${group.loans.length} · ` : ""}Official site</dt>
             <dd className="mt-1 text-sm">
               {site ? (
-                <a href={site} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1 text-accent-foreground hover:underline">
+                <a href={site} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1 text-accent-foreground underline underline-offset-2 hover:decoration-2">
                   {new URL(site).hostname.replace(/^www\./, "")}
                   <ExternalLink className="size-3.5" aria-hidden="true" />
                 </a>
@@ -462,11 +462,11 @@ export function InstitutionsIndexView() {
         </ul>
         <p className="mt-10 text-sm text-muted-foreground">
           Looking for a ranking instead? See the{" "}
-          <Link to="/best-banks/" className="text-accent-foreground hover:underline">
+          <Link to="/best-banks/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
             best banks
           </Link>{" "}
           and{" "}
-          <Link to="/best-credit-cards/" className="text-accent-foreground hover:underline">
+          <Link to="/best-credit-cards/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
             best credit cards
           </Link>
           .

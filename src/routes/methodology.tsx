@@ -448,7 +448,7 @@ function MethodologyPage() {
               {m.usedIn.map((u, i) => (
                 <span key={u.href}>
                   {i ? " · " : ""}
-                  <a href={u.href} className="text-accent-foreground hover:underline">
+                  <a href={u.href} className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
                     {u.label}
                   </a>
                 </span>
@@ -462,7 +462,7 @@ function MethodologyPage() {
                       href={s.href}
                       rel="noopener"
                       target="_blank"
-                      className="text-accent-foreground hover:underline"
+                      className="text-accent-foreground underline underline-offset-2 hover:decoration-2"
                     >
                       {s.label}
                     </a>

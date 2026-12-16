@@ -97,7 +97,7 @@ export function CalculatorCategoryHub({ categoryId }: { categoryId: CategoryId }
       ) : null}
 
       <p className="mt-12 text-sm text-muted-foreground">
-        <Link to="/calculators/" className="text-accent-foreground hover:underline">
+        <Link to="/calculators/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
           ← All calculators
         </Link>
       </p>

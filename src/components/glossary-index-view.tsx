@@ -205,7 +205,7 @@ export function GlossaryIndexView({ initialQuery = "" }: GlossaryIndexViewProps)
                 <button
                   type="button"
                   onClick={clearFilters}
-                  className="font-medium text-accent-foreground hover:underline"
+                  className="font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
                 >
                   Clear filters
                 </button>

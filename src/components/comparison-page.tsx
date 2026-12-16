@@ -306,14 +306,14 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
             <p className="mt-4 text-sm">
               <a
                 href={directory.path}
-                className="font-medium text-accent-foreground hover:underline"
+                className="font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
               >
                 {directory.label} →
               </a>
               <span className="px-2 text-muted-foreground">·</span>
               <a
                 href="/institutions/"
-                className="font-medium text-accent-foreground hover:underline"
+                className="font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
               >
                 Browse by bank or issuer →
               </a>
@@ -371,7 +371,7 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
 
         {page.slug ? (
           <p className="mt-8 text-sm">
-            <a href={directory.path} className="font-medium text-accent-foreground hover:underline">
+            <a href={directory.path} className="font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2">
               {directory.label} →
             </a>
           </p>

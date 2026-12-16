@@ -80,14 +80,14 @@ function AffiliatePage() {
             as advertising; we do not sell ad space directly, and advertisers cannot influence calculator methodology,
             comparison order or guide conclusions. How advertising cookies work, and how to opt out of personalised ads,
             is explained in our{" "}
-            <Link to="/privacy/" hash="advertising" className="text-accent-foreground hover:underline">
+            <Link to="/privacy/" hash="advertising" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               privacy policy
             </Link>
             .
           </p>
         </div>
         <p className="mt-8 text-sm text-muted-foreground">
-          Questions? <Link to="/contact/" className="text-accent-foreground hover:underline">Contact our editorial team</Link>.
+          Questions? <Link to="/contact/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">Contact our editorial team</Link>.
         </p>
       </div>
     </SiteShell>

@@ -65,7 +65,7 @@ function ContactPage() {
             </p>
             <a
               href={`mailto:${site.contactEmail}?subject=USAccountGuide%20editorial%20enquiry`}
-              className="mt-4 inline-block text-sm font-medium text-accent-foreground hover:underline"
+              className="mt-4 inline-block text-sm font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
             >
               {site.contactEmail}
             </a>
@@ -78,7 +78,7 @@ function ContactPage() {
             </p>
             <a
               href={`mailto:${site.contactEmail}?subject=USAccountGuide%20feedback`}
-              className="mt-4 inline-block text-sm font-medium text-accent-foreground hover:underline"
+              className="mt-4 inline-block text-sm font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
             >
               Send feedback
             </a>
@@ -101,13 +101,13 @@ function ContactPage() {
             To ask what personal data we hold, or to have it corrected or deleted, email{" "}
             <a
               href={`mailto:${site.contactEmail}?subject=USAccountGuide%20privacy%20request`}
-              className="text-accent-foreground hover:underline"
+              className="text-accent-foreground underline underline-offset-2 hover:decoration-2"
             >
               {site.contactEmail}
             </a>{" "}
             with "Privacy request" in the subject. Because calculators run in your browser, we do not hold your calculator
             inputs. See the{" "}
-            <Link to="/privacy/" className="text-accent-foreground hover:underline">
+            <Link to="/privacy/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               privacy policy
             </Link>{" "}
             for how to opt out of personalised ads.
@@ -116,11 +116,11 @@ function ContactPage() {
           <h3>Can you help with my loan application or tell me which lender to choose?</h3>
           <p>
             No — we are a publisher, not a lender or adviser, and cannot review individual applications. The{" "}
-            <a href="/calculators/" className="text-accent-foreground hover:underline">
+            <a href="/calculators/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               calculators
             </a>{" "}
             and{" "}
-            <a href="/guides/" className="text-accent-foreground hover:underline">
+            <a href="/guides/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               guides
             </a>{" "}
             are designed to help you compare offers yourself.
@@ -129,11 +129,11 @@ function ContactPage() {
           <p>
             Ads on the site are served by Google AdSense; we do not sell ad space, sponsored posts or rankings directly.
             See our{" "}
-            <a href="/affiliate-disclosure/" className="text-accent-foreground hover:underline">
+            <a href="/affiliate-disclosure/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               advertising disclosure
             </a>{" "}
             and{" "}
-            <a href="/terms/" className="text-accent-foreground hover:underline">
+            <a href="/terms/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               terms of use
             </a>
             .
@@ -142,7 +142,7 @@ function ContactPage() {
           <p>
             Lenders may add fees, round differently or use a different first-payment date. Each calculator shows its
             formula and the{" "}
-            <Link to="/methodology/" className="text-accent-foreground hover:underline">
+            <Link to="/methodology/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               methodology page
             </Link>{" "}
             lists our assumptions; if you still think our figure is wrong, send us your inputs and we will check it.
@@ -150,7 +150,7 @@ function ContactPage() {
         </div>
         <p className="mt-8 text-sm text-muted-foreground">
           Learn more about our standards on the{" "}
-          <Link to="/about/" className="text-accent-foreground hover:underline">about page</Link>.
+          <Link to="/about/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">about page</Link>.
         </p>
       </div>
     </SiteShell>

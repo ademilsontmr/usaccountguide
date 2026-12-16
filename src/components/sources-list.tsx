@@ -17,7 +17,7 @@ export function SourcesList({
       <ul>
         {sources.map((s) => (
           <li key={s.href}>
-            <a href={s.href} rel="noopener noreferrer" target="_blank" className="text-accent-foreground hover:underline">
+            <a href={s.href} rel="noopener noreferrer" target="_blank" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               {s.label}
             </a>
           </li>
@@ -26,7 +26,7 @@ export function SourcesList({
       <p className="text-xs">
         Figures on this page are our own calculations; these sources explain the rules and definitions behind them. See
         our{" "}
-        <a href="/methodology/" className="text-accent-foreground hover:underline">
+        <a href="/methodology/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
           methodology
         </a>{" "}
         for every assumption.

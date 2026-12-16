@@ -197,7 +197,7 @@ function GuidePage() {
               return (
                 <li key={s}>
                   {href ? (
-                    <a href={href} rel="noopener noreferrer" target="_blank" className="text-accent-foreground hover:underline">
+                    <a href={href} rel="noopener noreferrer" target="_blank" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
                       {s}
                     </a>
                   ) : (

@@ -43,7 +43,7 @@ function parseRichText(text: string, keyPrefix: string): ReactNode[] {
           href={href}
           target="_blank"
           rel="noopener noreferrer"
-          className="font-medium text-accent-foreground underline-offset-2 hover:underline"
+          className="font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
         >
           {label}
           <span className="sr-only"> (opens in a new tab)</span>
@@ -56,7 +56,7 @@ function parseRichText(text: string, keyPrefix: string): ReactNode[] {
       <Link
         key={`${keyPrefix}-${match.index}`}
         to={href}
-        className="font-medium text-accent-foreground underline-offset-2 hover:underline"
+        className="font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
       >
         {label}
       </Link>,

@@ -108,28 +108,53 @@ const HERO_SHORTCUTS = [
   { href: "/guides/", label: "Guides", icon: BookOpen },
 ];
 
+const HERO_WIDTHS = [640, 960, 1280, 1476];
+const heroSrcSet = (ext: "avif" | "webp") =>
+  HERO_WIDTHS.map((w) => `/hero/hero-usa-${w}.${ext} ${w}w`).join(", ");
+/*
+ * Rendered width of the photo: the fixed-height box on wide screens
+ * (40rem or 38.5rem tall x 1476/1066 = 886px or 853px), the full content
+ * width below that. Both hero
+ * pictures share these sizes so every screen downloads a single file, even
+ * though one of the two is hidden.
+ */
+const HERO_SIZES = "(min-width: 1536px) 886px, (min-width: 1280px) 853px, calc(100vw - 2rem)";
+
+/** Home hero photo (built by scripts/generate-hero-images.mjs): AVIF first, WebP fallback. */
+function HeroPicture({ className }: { className: string }) {
+  return (
+    <picture className="contents">
+      <source type="image/avif" srcSet={heroSrcSet("avif")} sizes={HERO_SIZES} />
+      <img
+        src="/hero/hero-usa-1280.webp"
+        srcSet={heroSrcSet("webp")}
+        sizes={HERO_SIZES}
+        alt=""
+        width={1476}
+        height={1066}
+        fetchPriority="high"
+        decoding="async"
+        className={className}
+      />
+    </picture>
+  );
+}
+
 function Index() {
   const { featured, trending, calculatorCount, guides, terms } = Route.useLoaderData().home;
   return (
     <SiteShell>
       <section className="relative overflow-hidden border-b border-border bg-[linear-gradient(180deg,#E2EDFD_0%,#F3F8FE_38%,#FAFCFE_100%)]">
-        {/* Photo: right half on wide screens, faded into the background on its left and bottom edges */}
+        {/* Photo: right half on wide screens, faded into the background on its left and bottom edges.
+            Fixed height (the section's height once fonts load) so it never resizes with the text. */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute right-0 top-0 hidden aspect-[1476/1066] h-[94%] xl:block 2xl:h-full [mask-composite:intersect] [mask-image:linear-gradient(to_right,transparent_2%,rgb(0_0_0/0.12)_12%,rgb(0_0_0/0.5)_26%,#000_44%),linear-gradient(to_bottom,#000_80%,transparent_100%)]"
+          className="pointer-events-none absolute right-0 top-0 hidden aspect-[1476/1066] h-[38.5rem] xl:block 2xl:h-[40rem] [mask-composite:intersect] [mask-image:linear-gradient(to_right,transparent_2%,rgb(0_0_0/0.12)_12%,rgb(0_0_0/0.5)_26%,#000_44%),linear-gradient(to_bottom,#000_80%,transparent_100%)]"
         >
-          <img
-            src="/hero-usa.webp"
-            alt=""
-            width={1476}
-            height={1066}
-            fetchPriority="high"
-            decoding="async"
-            className="size-full object-cover object-right-top"
-          />
+          <HeroPicture className="size-full object-cover object-right-top" />
         </div>
         <div className="relative mx-auto max-w-7xl px-4 pb-10 pt-12 xl:pt-16">
-          <div className="max-w-2xl xl:max-w-[36rem] 2xl:max-w-[42rem]">
+          <div className="max-w-2xl xl:max-w-[38rem] 2xl:max-w-[42rem]">
             <p className="inline-flex max-w-full items-center gap-1.5 whitespace-nowrap rounded-full border border-[#D5E0EE] bg-white/70 px-2.5 py-2 text-[clamp(10px,3.05vw,14px)] font-medium text-[#334155] sm:gap-2.5 sm:px-4 sm:text-[15px]">
               <ShieldCheck
                 className="size-4 shrink-0 text-[#1E63C6] sm:size-5"
@@ -171,15 +196,7 @@ function Index() {
             </p>
           </div>
           {/* Phones and tablets: the photo sits between the buttons and the shortcuts */}
-          <img
-            src="/hero-usa.webp"
-            alt=""
-            width={1476}
-            height={1066}
-            loading="lazy"
-            decoding="async"
-            className="mt-8 h-52 w-full rounded-2xl object-cover object-[70%_20%] sm:h-72 lg:h-80 xl:hidden"
-          />
+          <HeroPicture className="mt-8 h-52 w-full rounded-2xl object-cover object-[70%_20%] sm:h-72 lg:h-80 xl:hidden" />
           <nav aria-label="Browse by topic" className="mt-6 xl:mt-10">
             <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 xl:flex">
               {HERO_SHORTCUTS.map(({ href, label, icon: Icon }) => (

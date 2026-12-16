@@ -411,7 +411,7 @@ export function PaymentsHubView() {
         </section>
         <p className="mt-10 text-sm text-muted-foreground">
           Need a different amount or rate? Use the{" "}
-          <a href="/calculators/" className="text-accent-foreground hover:underline">
+          <a href="/calculators/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
             calculators
           </a>
           .

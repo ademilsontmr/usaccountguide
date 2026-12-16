@@ -75,46 +75,46 @@ function AboutPage() {
           <h2 id="what-we-publish">What we publish</h2>
           <ul>
             <li>
-              <a href="/calculators/" className="text-accent-foreground hover:underline">
+              <a href="/calculators/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
                 More than 30 calculators
               </a>{" "}
               for mortgages, car loans, personal loans, debt payoff, savings and interest — each with its formula and a worked
               example, and most with a year-by-year schedule.
             </li>
             <li>
-              <a href="/payments/" className="text-accent-foreground hover:underline">
+              <a href="/payments/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
                 More than 100 payment tables
               </a>{" "}
               by loan amount, home price, salary and HELOC size, covering every common rate and term on one page.
             </li>
             <li>
-              <a href="/guides/" className="text-accent-foreground hover:underline">
+              <a href="/guides/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
                 Guides
               </a>{" "}
               that explain borrowing decisions in plain English, from the 28/36 rule to refinancing break-even.
             </li>
             <li>
               A{" "}
-              <a href="/glossary/" className="text-accent-foreground hover:underline">
+              <a href="/glossary/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
                 glossary of more than 80 terms
               </a>
               , each with a definition, an example with real numbers and answers to common questions.
             </li>
             <li>
               Comparisons of{" "}
-              <a href="/best-banks/" className="text-accent-foreground hover:underline">
+              <a href="/best-banks/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
                 bank accounts
               </a>
               ,{" "}
-              <a href="/best-credit-cards/" className="text-accent-foreground hover:underline">
+              <a href="/best-credit-cards/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
                 credit cards
               </a>{" "}
               and{" "}
-              <a href="/best-loans/" className="text-accent-foreground hover:underline">
+              <a href="/best-loans/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
                 lenders
               </a>
               , built from each institution's published rates, fees and terms (see{" "}
-              <Link to="/how-we-compare/" className="text-accent-foreground hover:underline">
+              <Link to="/how-we-compare/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
                 how we compare
               </Link>
               ).
@@ -125,7 +125,7 @@ function AboutPage() {
             Every calculator publishes the formula it uses on the page itself, so results can be independently verified.
             Pages are produced and checked by the {site.name} editorial team. Rather than ask you to trust a byline, we
             publish the formula, the assumptions and the primary source behind every figure — see our{" "}
-            <Link to="/methodology/" className="text-accent-foreground hover:underline">
+            <Link to="/methodology/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               methodology and sources
             </Link>
             . Every page carries its publication and last-updated dates, and when a page changes materially a dated
@@ -144,7 +144,7 @@ function AboutPage() {
             <li>
               <strong>Check it against a primary source.</strong> Results are compared with worked examples from the
               CFPB, the IRS, Freddie Mac and other sources listed on the{" "}
-              <Link to="/methodology/" className="text-accent-foreground hover:underline">
+              <Link to="/methodology/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
                 methodology page
               </Link>
               .
@@ -165,11 +165,11 @@ function AboutPage() {
             write, how calculators work or how options are ranked. No lender pays for placement, ranking or favourable
             coverage on this site, and links to banks and lenders are ordinary links, not paid or affiliate links. If
             that ever changes, it will be disclosed clearly on the page concerned and on our{" "}
-            <Link to="/affiliate-disclosure/" className="text-accent-foreground hover:underline">
+            <Link to="/affiliate-disclosure/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               affiliate disclosure
             </Link>
             . See our{" "}
-            <Link to="/privacy/" hash="advertising" className="text-accent-foreground hover:underline">
+            <Link to="/privacy/" hash="advertising" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               privacy policy
             </Link>{" "}
             for how advertising cookies work.
@@ -177,12 +177,12 @@ function AboutPage() {
           <h2 id="corrections">Corrections and feedback</h2>
           <p>
             Spotted a number that looks wrong, or a rule that has changed? Email{" "}
-            <a href={`mailto:${site.contactEmail}`} className="text-accent-foreground hover:underline">
+            <a href={`mailto:${site.contactEmail}`} className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               {site.contactEmail}
             </a>{" "}
             with the page and the figure in question. We aim to reply to corrections within two business days and note
             material fixes on the page. More ways to reach us are on the{" "}
-            <Link to="/contact/" className="text-accent-foreground hover:underline">
+            <Link to="/contact/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               contact page
             </Link>
             .
@@ -192,11 +192,11 @@ function AboutPage() {
             {site.name} provides general educational information, not financial, legal or tax advice. Calculator outputs
             are estimates based on the inputs you provide and standard assumptions; your lender's figures are definitive.
             Read the full{" "}
-            <a href="/disclaimer/" className="text-accent-foreground hover:underline">
+            <a href="/disclaimer/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               disclaimer
             </a>{" "}
             and our{" "}
-            <a href="/terms/" className="text-accent-foreground hover:underline">
+            <a href="/terms/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               terms of use
             </a>
             .

@@ -76,7 +76,7 @@ function PrivacyPage() {
                 href="https://adssettings.google.com"
                 rel="noopener noreferrer"
                 target="_blank"
-                className="text-accent-foreground hover:underline"
+                className="text-accent-foreground underline underline-offset-2 hover:decoration-2"
               >
                 Google Ads Settings
               </a>
@@ -85,7 +85,7 @@ function PrivacyPage() {
                 href="https://optout.aboutads.info/"
                 rel="noopener noreferrer"
                 target="_blank"
-                className="text-accent-foreground hover:underline"
+                className="text-accent-foreground underline underline-offset-2 hover:decoration-2"
               >
                 aboutads.info
               </a>
@@ -97,7 +97,7 @@ function PrivacyPage() {
                 href="https://policies.google.com/technologies/partner-sites"
                 rel="noopener noreferrer"
                 target="_blank"
-                className="text-accent-foreground hover:underline"
+                className="text-accent-foreground underline underline-offset-2 hover:decoration-2"
               >
                 how Google uses information from sites that use its services
               </a>
@@ -150,11 +150,11 @@ function PrivacyPage() {
           <p>
             Our guides may reference external sources. Those sites have their own privacy policies; we are not
             responsible for their practices. See the{" "}
-            <a href="/terms/" className="text-accent-foreground hover:underline">
+            <a href="/terms/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               terms of use
             </a>{" "}
             and our{" "}
-            <a href="/affiliate-disclosure/" className="text-accent-foreground hover:underline">
+            <a href="/affiliate-disclosure/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               advertising disclosure
             </a>
             .
@@ -163,7 +163,7 @@ function PrivacyPage() {
           <p>
             Depending on your location, you may have rights to access, correct or delete personal data we hold about you.
             Contact us at{" "}
-            <a href={`mailto:${site.contactEmail}`} className="text-accent-foreground hover:underline">
+            <a href={`mailto:${site.contactEmail}`} className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               {site.contactEmail}
             </a>{" "}
             to make a request.
@@ -178,7 +178,7 @@ function PrivacyPage() {
               href="https://adssettings.google.com"
               rel="noopener noreferrer"
               target="_blank"
-              className="text-accent-foreground hover:underline"
+              className="text-accent-foreground underline underline-offset-2 hover:decoration-2"
             >
               Google Ads Settings
             </a>
@@ -201,8 +201,8 @@ function PrivacyPage() {
           <p>We may update this policy from time to time. Material changes will be noted on this page with a revised date.</p>
         </div>
         <p className="mt-8 text-sm text-muted-foreground">
-          Questions? See our <Link to="/contact/" className="text-accent-foreground hover:underline">contact page</Link> or{" "}
-          <Link to="/terms/" className="text-accent-foreground hover:underline">terms of use</Link>.
+          Questions? See our <Link to="/contact/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">contact page</Link> or{" "}
+          <Link to="/terms/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">terms of use</Link>.
         </p>
       </div>
     </SiteShell>

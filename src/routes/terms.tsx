@@ -91,8 +91,8 @@ function TermsPage() {
           </p>
         </div>
         <p className="mt-8 text-sm text-muted-foreground">
-          See also our <Link to="/privacy/" className="text-accent-foreground hover:underline">privacy policy</Link> and{" "}
-          <Link to="/about/" className="text-accent-foreground hover:underline">editorial policy</Link>.
+          See also our <Link to="/privacy/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">privacy policy</Link> and{" "}
+          <Link to="/about/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">editorial policy</Link>.
         </p>
       </div>
     </SiteShell>

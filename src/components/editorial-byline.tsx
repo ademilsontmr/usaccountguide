@@ -36,7 +36,7 @@ function AuthorLink({ person }: { person: Author }) {
   return (
     <Link
       to="/methodology/"
-      className="font-medium text-foreground underline-offset-2 hover:underline"
+      className="font-medium text-foreground underline underline-offset-2 hover:decoration-2"
     >
       {person.name}
     </Link>
@@ -96,7 +96,7 @@ export function EditorialByline({
             <p className="mt-2 text-sm">
               <Link
                 to="/methodology/"
-                className="text-accent-foreground underline-offset-2 hover:underline"
+                className="text-accent-foreground underline underline-offset-2 hover:decoration-2"
               >
                 Our methodology
               </Link>

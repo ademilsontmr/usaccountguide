@@ -381,7 +381,7 @@ function StateMortgagePage() {
             ))}
           </ul>
           <p className="mt-4 text-sm">
-            <Link to="/calculators/$slug/" params={{ slug: "mortgage-calculator" }} hash="by-state" className="text-accent-foreground hover:underline">
+            <Link to="/calculators/$slug/" params={{ slug: "mortgage-calculator" }} hash="by-state" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               See all 50 states and DC →
             </Link>
           </p>

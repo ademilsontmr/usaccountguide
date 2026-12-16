@@ -298,7 +298,7 @@ function Page() {
         <p className="mt-4 max-w-3xl text-foreground">{calc.description}</p>
         <p className="mt-3 text-sm text-muted-foreground">
           By the{" "}
-          <Link to="/methodology/" className="text-accent-foreground hover:underline">
+          <Link to="/methodology/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
             {reviewer.name}
           </Link>{" "}
           · Formula and sources published · Updated <time dateTime={calc.updated}>{calc.updated}</time>
@@ -357,7 +357,7 @@ function Page() {
                   <Link
                     to="/glossary/$slug/"
                     params={{ slug: term.slug }}
-                    className="font-medium text-accent-foreground hover:underline"
+                    className="font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
                   >
                     {term.term}
                   </Link>
@@ -417,11 +417,11 @@ function Page() {
         <p className="mt-12 rounded-xl border border-border bg-surface p-5 text-sm text-muted-foreground">
           {calc.name} outputs are estimates for educational purposes only, not financial advice. Every formula is
           published on this page so results can be verified independently. See our{" "}
-          <Link to="/about/" className="text-accent-foreground hover:underline">
+          <Link to="/about/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
             editorial policy
           </Link>{" "}
           and{" "}
-          <Link to="/disclaimer/" className="text-accent-foreground hover:underline">
+          <Link to="/disclaimer/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
             disclaimer
           </Link>
           .

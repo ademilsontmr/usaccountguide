@@ -28,7 +28,7 @@ export function EditorialDisclosure() {
         applying. See{" "}
         <Link
           to="/how-we-compare/"
-          className="text-accent-foreground underline-offset-2 hover:underline"
+          className="text-accent-foreground underline underline-offset-2 hover:decoration-2"
         >
           how we compare
         </Link>
@@ -363,7 +363,7 @@ export function ProductCard({
         </a>
         <div className="flex flex-wrap items-center gap-4">
           {variant === "list" ? (
-            <a href={href} className="text-sm font-medium text-accent-foreground hover:underline">
+            <a href={href} className="text-sm font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2">
               Full details →
             </a>
           ) : null}

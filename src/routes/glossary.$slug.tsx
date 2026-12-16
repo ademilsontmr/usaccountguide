@@ -326,7 +326,7 @@ function TermPage() {
                   <Link
                     to="/glossary/$slug/"
                     params={{ slug: r.slug }}
-                    className="text-accent-foreground hover:underline"
+                    className="text-accent-foreground underline underline-offset-2 hover:decoration-2"
                   >
                     {r.term}
                   </Link>
@@ -342,7 +342,7 @@ function TermPage() {
                   <Link
                     to="/calculators/$slug/"
                     params={{ slug: calc.slug }}
-                    className="text-accent-foreground hover:underline"
+                    className="text-accent-foreground underline underline-offset-2 hover:decoration-2"
                   >
                     {calc.name}
                   </Link>

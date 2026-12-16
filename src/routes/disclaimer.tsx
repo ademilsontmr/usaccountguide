@@ -73,8 +73,8 @@ function DisclaimerPage() {
           </p>
         </div>
         <p className="mt-8 text-sm text-muted-foreground">
-          See also our <Link to="/terms/" className="text-accent-foreground hover:underline">terms of use</Link> and{" "}
-          <Link to="/about/" className="text-accent-foreground hover:underline">editorial policy</Link>.
+          See also our <Link to="/terms/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">terms of use</Link> and{" "}
+          <Link to="/about/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">editorial policy</Link>.
         </p>
       </div>
     </SiteShell>

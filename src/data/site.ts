@@ -5,8 +5,6 @@ export const site = {
   description:
     "Independent comparisons of U.S. bank accounts, credit cards, loans and mortgages, with free financial calculators and plain-English guides. Free, ad-light and built on transparent methodology.",
   contactEmail: "smartxdigitalx@gmail.com",
-  /** Google AdSense publisher ID (must match public/ads.txt). */
-  adsenseClient: "ca-pub-7369074864505211",
   /**
    * Bing Webmaster Tools verification code (the content of its
    * <meta name="msvalidate.01"> tag). Leave empty if the site was verified by

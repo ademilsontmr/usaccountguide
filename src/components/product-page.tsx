@@ -456,7 +456,7 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
                   href={url}
                   target="_blank"
                   rel="nofollow noopener noreferrer"
-                  className="inline-flex items-start gap-1.5 text-accent-foreground hover:underline"
+                  className="inline-flex items-start gap-1.5 text-accent-foreground underline underline-offset-2 hover:decoration-2"
                 >
                   {sourceLabel(product, url)}
                   <ExternalLink className="mt-0.5 size-3.5 shrink-0" aria-hidden="true" />
