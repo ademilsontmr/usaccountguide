@@ -188,7 +188,7 @@ const METHODS: Method[] = [
       { label: "SBA loan calculator", href: "/calculators/sba-loan-calculator/" },
     ],
     sources: [
-      { label: "HUD Mortgagee Letter 2023-05 (FHA annual MIP)" },
+      { label: "HUD Mortgagee Letter 2023-05 (FHA annual MIP)", href: "https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf" },
       {
         label: "VA — Funding fee and closing costs",
         href: "https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/",

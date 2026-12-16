@@ -101,6 +101,186 @@ export const SOURCES = {
   myFico: { label: "myFICO — What's in your credit score", href: "https://www.myfico.com/credit-education/whats-in-your-credit-score" },
   naicLife: { label: "NAIC — Life insurance consumer guide", href: "https://content.naic.org/insurance-topics/life-insurance" },
   bankrateHeloc: { label: "Bankrate — Current HELOC rates", href: "https://www.bankrate.com/home-equity/heloc-rates/" },
+  // International student sources: each URL loaded and its title confirmed on 2026-12-16.
+  cip1020: {
+    label: "eCFR — 31 CFR 1020.220: Customer identification program requirements for banks",
+    href: "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1020/subpart-B/section-1020.220",
+  },
+  bofaIntlStudent: {
+    label: "Bank of America — How to open a bank account as an international student",
+    href: "https://info.bankofamerica.com/en/international/student-bank-account",
+  },
+  chaseIntlStudent: {
+    label: "Chase — Opening a bank account as an international student",
+    href: "https://www.chase.com/personal/banking/education/basics/bank-accounts-for-international-students",
+  },
+  wellsFargoIdRequired: {
+    label: "Wells Fargo — What you'll need to open an Everyday Checking account",
+    href: "https://www.wellsfargo.com/checking/everyday/identification-required-to-open/",
+  },
+  capitalOneItin: {
+    label: "Capital One — How to get a credit card with an ITIN",
+    href: "https://www.capitalone.com/learn-grow/money-management/what-is-an-itin/",
+  },
+  discoverStudentReqs: {
+    label: "Discover — Student credit card requirements",
+    href: "https://www.discover.com/credit-cards/card-smarts/are-student-credit-cards-only-for-students/",
+  },
+  cfpbCardAge: {
+    label: "CFPB — Can a credit card company consider my age when deciding to lend me a card?",
+    href: `${CFPB}/ask-cfpb/can-a-card-issuer-consider-my-age-when-deciding-whether-to-issue-a-credit-card-to-me-en-20/`,
+  },
+  studyInTheStatesFaq: {
+    label: "DHS Study in the States — Frequently asked questions",
+    href: "https://studyinthestates.dhs.gov/tools-menu/frequently-asked-questions",
+  },
+  cbpI94: { label: "CBP — I-94/I-95 official website", href: "https://i94.cbp.dhs.gov/" },
+  fsuBanking: {
+    label: "Florida State University Center for Global Engagement — Banking",
+    href: "https://cge.fsu.edu/living-tallahassee/banking",
+  },
+  irsItin: {
+    label: "IRS — Individual taxpayer identification number (ITIN)",
+    href: "https://www.irs.gov/tin/itin/individual-taxpayer-identification-number-itin",
+  },
+  irsW8ben: { label: "IRS — About Form W-8 BEN", href: "https://www.irs.gov/forms-pubs/about-form-w-8-ben" },
+  ftcGovImpersonation: {
+    label: "FTC — How to avoid a government impersonation scam",
+    href: "https://consumer.ftc.gov/articles/how-avoid-government-impersonation-scam",
+  },
+  // Guide citations: each URL loaded and its title confirmed on 2026-12-16, except where noted.
+  cfpbLoanKinds: {
+    label: "CFPB — Understand the different kinds of loans available",
+    href: `${CFPB}/owning-a-home/explore/understand-the-different-kinds-of-loans-available/`,
+  },
+  // The publisher (academic.oup.com) answers automated requests with a bot check; this
+  // EconPapers record of the same article (DOI 10.1093/jcr/ucw037) was loaded instead.
+  kettleRepayment: {
+    label: "Kettle, Trudel, Blanchard and Häubl — Repayment Concentration and Consumer Motivation to Get Out of Debt",
+    href: "https://econpapers.repec.org/article/oupjconrs/v_3a43_3ay_3a2016_3ai_3a3_3ap_3a460-477..htm",
+  },
+  cfpbAmortization: {
+    label: "CFPB — What is amortization and how could it affect my auto loan?",
+    href: `${CFPB}/ask-cfpb/what-is-amortization-and-how-could-it-affect-my-auto-loan-en-771/`,
+  },
+  msPmt: { label: "Microsoft Support — PMT function", href: "https://support.microsoft.com/en-us/excel/functions/pmt-function" },
+  cfpbExploreRates: { label: "CFPB — Explore interest rates", href: `${CFPB}/owning-a-home/explore-rates/` },
+  fannieFixedRate: {
+    label: "Fannie Mae Selling Guide — B2-1.4-01, Fixed-Rate Loans",
+    href: "https://selling-guide.fanniemae.com/sel/b2-1.4-01/fixed-rate-loans",
+  },
+  cfpbShouldRefi: {
+    label: "CFPB — Should I refinance? (handout)",
+    href: "https://files.consumerfinance.gov/f/documents/cfpb_should_i_refinance_handout.pdf",
+  },
+  cfpbPaymentChecklist: {
+    label: "CFPB — Checklist for making your monthly mortgage payment",
+    href: "https://files.consumerfinance.gov/f/documents/cfpb_checklist_monthly_mortgage_payment.pdf",
+  },
+  experianSafm: {
+    label: "Experian — State of the Automotive Finance Market, Q3 2026",
+    href: "https://www.experian.com/content/dam/noindex/na/us/automotive/finance-trends/2026/experian-safm-q3-2026.pdf",
+  },
+  fdicEdie: { label: "FDIC — Electronic Deposit Insurance Estimator (EDIE)", href: "https://edie.fdic.gov/" },
+  fdicBankFind: { label: "FDIC — BankFind Suite", href: "https://banks.data.fdic.gov/bankfind-suite/bankfind" },
+  fdicTrustRule: {
+    label: "Federal Register — Simplification of Deposit Insurance Rules (FDIC final rule, 87 FR 4455)",
+    href: "https://www.federalregister.gov/documents/2022/01/28/2022-01607/simplification-of-deposit-insurance-rules",
+  },
+  // ncua.gov answers automated requests and the in-app browser with 403; this URL and its
+  // title were confirmed from the search index instead of a direct page load.
+  ncuaShareInsurance: { label: "NCUA — Share insurance coverage", href: "https://ncua.gov/consumers/share-insurance-coverage" },
+  regD2042: {
+    label: "eCFR — 12 CFR 204.2: Regulation D definitions",
+    href: "https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-204/section-204.2",
+  },
+  cfpbCd: { label: "CFPB — What is a certificate of deposit (CD)?", href: `${CFPB}/ask-cfpb/what-is-a-certificate-of-deposit-cd-en-917/` },
+  fedRegII: {
+    label: "Federal Reserve — Regulation II (Debit Card Interchange Fees and Routing)",
+    href: "https://www.federalreserve.gov/paymentsystems/regii-about.htm",
+  },
+  irsAnn200218: { label: "IRS — Announcement 2002-18", href: "https://www.irs.gov/pub/irs-drop/a-02-18.pdf" },
+  regZ6: { label: "CFPB — 12 CFR 1026.6: account-opening disclosures", href: `${CFPB}/rules-policy/regulations/1026/6/` },
+  irsBusinessExpenses: {
+    label: "IRS — Guide to business expense resources",
+    href: "https://www.irs.gov/forms-pubs/guide-to-business-expense-resources",
+  },
+  fcra1681c: {
+    label: "15 U.S. Code § 1681c — Requirements relating to information contained in consumer reports",
+    href: "https://www.law.cornell.edu/uscode/text/15/1681c",
+  },
+  hpa4901: { label: "12 U.S. Code § 4901 — Homeowners Protection Act definitions", href: "https://www.law.cornell.edu/uscode/text/12/4901" },
+  freddiePmi: {
+    label: "Freddie Mac — What is private mortgage insurance?",
+    href: "https://myhome.freddiemac.com/blog/homeownership/20190913-private-mortgage-insurance",
+  },
+  fannieMiTermination: {
+    label: "Fannie Mae Servicing Guide — B-8.1-04, Termination of Conventional Mortgage Insurance",
+    href: "https://servicing-guide.fanniemae.com/svc/b-8.1-04/termination-conventional-mortgage-insurance",
+  },
+  // hud.gov answers automated requests and the in-app browser with a Cloudflare block; this
+  // URL and its title were confirmed from the search index instead of a direct page load.
+  hudMl202305: {
+    label: "HUD — Mortgagee Letter 2023-05: reduction of FHA annual mortgage insurance premium",
+    href: "https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf",
+  },
+  usdaSfhOverview: {
+    label: "USDA Rural Development — Single Family Housing Guaranteed Loan Program Overview 101 (January 2026)",
+    href: "https://www.rd.usda.gov/media/file/download/usda-rd-sfh-guarantee-loan-program-101-jan-2026.pdf",
+  },
+  cfpbCreditCheck: {
+    label: "CFPB — When will my lender run or obtain a copy of my credit report?",
+    href: `${CFPB}/ask-cfpb/when-will-a-lender-run-a-credit-check-or-obtain-a-copy-of-my-credit-report-en-322/`,
+  },
+  ftcAdvanceFee: { label: "FTC — What to know about advance-fee loans", href: "https://consumer.ftc.gov/articles/what-know-about-advance-fee-loans" },
+  cfpbHelocBrochure: {
+    label: "CFPB — What you should know about home equity lines of credit (HELOC)",
+    href: "https://files.consumerfinance.gov/f/documents/cfpb_heloc-brochure.pdf",
+  },
+  cfpbHelocFees: {
+    label: "CFPB — What fees can my lender charge if I take out a HELOC?",
+    href: `${CFPB}/ask-cfpb/what-fees-can-my-lender-charge-if-i-take-out-a-heloc-en-249/`,
+  },
+  cfpbHelocVsLoan: {
+    label: "CFPB — What is the difference between a home equity loan and a HELOC?",
+    href: `${CFPB}/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/`,
+  },
+  ftcHomeEquity: {
+    label: "FTC — Home equity loans and home equity lines of credit",
+    href: "https://consumer.ftc.gov/articles/home-equity-loans-and-home-equity-lines-credit",
+  },
+  regZ15: { label: "CFPB — 12 CFR 1026.15: right of rescission", href: `${CFPB}/rules-policy/regulations/1026/15/` },
+  regZ40: { label: "CFPB — 12 CFR 1026.40: requirements for home equity plans", href: `${CFPB}/rules-policy/regulations/1026/40/` },
+  fedH15: { label: "Federal Reserve — H.15 Selected Interest Rates", href: "https://www.federalreserve.gov/releases/h15/" },
+  fomc20261209: {
+    label: "Federal Reserve — FOMC statement, December 9, 2026",
+    href: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  },
+  plaw11921: { label: "Public Law 119-21 (GovInfo)", href: "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm" },
+  fsaObbbaDefinitions: {
+    label: "Federal Student Aid — One Big Beautiful Bill Act: important definitions",
+    href: "https://studentaid.gov/announcements-events/big-updates/definitions",
+  },
+  fsaIdrCourt: {
+    label: "Federal Student Aid — IDR plan court actions: impact on borrowers",
+    href: "https://studentaid.gov/announcements-events/idr-court-actions",
+  },
+  fsaIdr: { label: "Federal Student Aid — Income-driven repayment plans", href: "https://studentaid.gov/manage-loans/repayment/plans/income-driven" },
+  fsaPslf: { label: "Federal Student Aid — Public Service Loan Forgiveness", href: "https://studentaid.gov/manage-loans/forgiveness-cancellation/public-service" },
+  fsaDischarge: { label: "Federal Student Aid — Student loan discharge and forgiveness", href: "https://studentaid.gov/manage-loans/forgiveness-cancellation" },
+  fsaRates: { label: "Federal Student Aid — Interest rates and fees for federal student loans", href: "https://studentaid.gov/understand-aid/types/loans/interest-rates" },
+  fsaServicers: { label: "Federal Student Aid — Who's my student loan servicer?", href: "https://studentaid.gov/manage-loans/repayment/servicers" },
+  fsaConsolidation: { label: "Federal Student Aid — Consolidating student loans", href: "https://studentaid.gov/manage-loans/consolidation" },
+  fsaScams: { label: "Federal Student Aid — Avoiding student aid scams", href: "https://studentaid.gov/resources/scams" },
+  frDirectLoan2025: {
+    label: "Federal Register — William D. Ford Federal Direct Loan Program final rule (90 FR 48966)",
+    href: "https://www.federalregister.gov/documents/2025/10/31/2025-19729/william-d-ford-federal-direct-loan-direct-loan-program",
+  },
+  irsPub4681: { label: "IRS — Publication 4681, Canceled Debts", href: "https://www.irs.gov/publications/p4681" },
+  ftcStudentLoanScams: {
+    label: "FTC — Student loan scammers won't offer relief",
+    href: "https://consumer.ftc.gov/consumer-alerts/2025/06/student-loan-scammers-wont-offer-relief",
+  },
 } satisfies Record<string, Source>;
 
 const S = SOURCES;
@@ -196,6 +376,70 @@ const CITATION_RULES: [RegExp, string][] = [
   [/What is in my FICO Scores/i, S.myFico.href],
   [/^Truth in Lending Act \(Regulation Z\)/i, S.regZ.href],
   [/^Credit CARD Act of 2009 and Regulation Z \(12 CFR 1026\)/i, S.regZ.href],
+  [/31 CFR 1020\.220/, S.cip1020.href],
+  [/^Bank of America — How to open a bank account as an international student/i, S.bofaIntlStudent.href],
+  [/^Chase — Opening a bank account as an international student/i, S.chaseIntlStudent.href],
+  [/^Wells Fargo — What you'll need to open an Everyday Checking account/i, S.wellsFargoIdRequired.href],
+  [/^Capital One — How to get a credit card with an ITIN/i, S.capitalOneItin.href],
+  [/^Discover — Student credit card requirements/i, S.discoverStudentReqs.href],
+  [/consider my age when deciding/i, S.cfpbCardAge.href],
+  [/Study in the States/i, S.studyInTheStatesFaq.href],
+  [/I-94/, S.cbpI94.href],
+  [/^Florida State University Center for Global Engagement/i, S.fsuBanking.href],
+  [/^Internal Revenue Service — Individual Taxpayer Identification Number/i, S.irsItin.href],
+  [/^Internal Revenue Service — (About )?Form W-8 ?BEN/i, S.irsW8ben.href],
+  [/government impersonat/i, S.ftcGovImpersonation.href],
+  [/When can I remove private mortgage insurance/i, S.cfpbPmi.href],
+  [/Understand the different kinds of loans available/i, S.cfpbLoanKinds.href],
+  [/Repayment Concentration and Consumer Motivation/i, S.kettleRepayment.href],
+  [/What is amortization and how could it affect my auto loan/i, S.cfpbAmortization.href],
+  [/^Microsoft Support — PMT function/i, S.msPmt.href],
+  [/^Consumer Financial Protection Bureau — Explore interest rates/i, S.cfpbExploreRates.href],
+  [/B2-1\.4-01/, S.fannieFixedRate.href],
+  [/Should I refinance\?/i, S.cfpbShouldRefi.href],
+  [/Checklist for making your monthly mortgage payment/i, S.cfpbPaymentChecklist.href],
+  [/State of the Automotive Finance Market/i, S.experianSafm.href],
+  [/Electronic Deposit Insurance Estimator/i, S.fdicEdie.href],
+  [/BankFind Suite/i, S.fdicBankFind.href],
+  [/simplifying deposit insurance for trust accounts/i, S.fdicTrustRule.href],
+  [/^National Credit Union Administration — Share insurance/i, S.ncuaShareInsurance.href],
+  [/12 CFR 204\.2\b/, S.regD2042.href],
+  [/What is a certificate of deposit/i, S.cfpbCd.href],
+  [/Regulation II\b/, S.fedRegII.href],
+  [/Announcement 2002-18/, S.irsAnn200218.href],
+  [/1026\.6\b/, S.regZ6.href],
+  [/Guide to business expense resources/i, S.irsBusinessExpenses.href],
+  [/15 U\.S\.C\. 1681c/, S.fcra1681c.href],
+  [/Homeowners Protection Act/i, S.hpa4901.href],
+  [/^Freddie Mac — (What is )?private mortgage insurance/i, S.freddiePmi.href],
+  [/B-8\.1-04/, S.fannieMiTermination.href],
+  [/Mortgagee Letter 2023-05/i, S.hudMl202305.href],
+  [/VA funding fee/i, S.vaFundingFee.href],
+  [/Single Family Housing Guaranteed Loan Program/i, S.usdaSfhOverview.href],
+  [/Publication 936/, S.irsPub936.href],
+  [/When will (a|my) lender run/i, S.cfpbCreditCheck.href],
+  [/advance-fee loans/i, S.ftcAdvanceFee.href],
+  [/What you should know about home equity lines of credit/i, S.cfpbHelocBrochure.href],
+  [/What fees can my lender charge if I take out a HELOC/i, S.cfpbHelocFees.href],
+  [/difference between a home equity loan and a HELOC/i, S.cfpbHelocVsLoan.href],
+  [/^Federal Trade Commission — Home equity loans and home equity lines of credit/i, S.ftcHomeEquity.href],
+  [/1026\.15\b/, S.regZ15.href],
+  [/1026\.40\b/, S.regZ40.href],
+  [/\bH\.15\b/, S.fedH15.href],
+  [/FOMC statement of December 9, 2026/i, S.fomc20261209.href],
+  [/^Public Law 119-21/, S.plaw11921.href],
+  [/One Big Beautiful Bill Act updates and definitions/i, S.fsaObbbaDefinitions.href],
+  [/SAVE Plan has ended/i, S.fsaIdrCourt.href],
+  [/^Federal Student Aid — Income-driven repayment plans/i, S.fsaIdr.href],
+  [/^Federal Student Aid — Public Service Loan Forgiveness/i, S.fsaPslf.href],
+  [/^Federal Student Aid — Student loan discharge and forgiveness/i, S.fsaDischarge.href],
+  [/^Federal Student Aid — Interest rates and fees for federal student loans/i, S.fsaRates.href],
+  [/^Federal Student Aid — Loan servicers/i, S.fsaServicers.href],
+  [/^Federal Student Aid — Direct Consolidation Loan/i, S.fsaConsolidation.href],
+  [/^Federal Student Aid — Avoiding scams/i, S.fsaScams.href],
+  [/90 FR 48966/, S.frDirectLoan2025.href],
+  [/Publication 4681/, S.irsPub4681.href],
+  [/Student loan scammers won't offer relief/i, S.ftcStudentLoanScams.href],
 ];
 
 export function citationHref(text: string): string | undefined {
