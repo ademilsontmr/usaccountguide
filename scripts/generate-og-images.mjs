@@ -45,6 +45,8 @@ const LABELS = [
   [/^glossary$/, "Glossary"],
   [/^best-banks\/accounts\/[^/]+$/, "Bank account review"],
   [/^best-credit-cards\/cards\/[^/]+$/, "Credit card review"],
+  [/^best-(banks|credit-cards)\/compare\/[^/]+$/, "Head-to-head comparison"],
+  [/^best-(banks|credit-cards)\/compare$/, "Side-by-side comparison"],
   [/^best-loans\/lenders\/[^/]+$/, "Lender review"],
   [/^best-(banks|credit-cards|loans)\/(accounts|cards|lenders)$/, "Directory"],
   [/^best-(banks|credit-cards|loans)(\/[^/]+)?$/, "Comparison"],

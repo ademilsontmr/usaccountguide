@@ -95,6 +95,44 @@ export const NAV: NavItem[] = [
 ];
 
 /**
+ * Head-to-head boxes on the home page: the index page and the most-searched
+ * matchups. Static for the same reason as NAV; every slug must be listed in
+ * src/data/versus-pages.ts so the page is prerendered.
+ */
+export const HOME_VERSUS: {
+  to: string;
+  label: string;
+  links: { href: string; label: string }[];
+}[] = [
+  {
+    to: "/best-credit-cards/compare",
+    label: "Compare two cards",
+    links: [
+      ["chase-sapphire-preferred-vs-capital-one-venture", "Sapphire Preferred vs Venture"],
+      ["chase-sapphire-reserve-vs-amex-platinum", "Sapphire Reserve vs Amex Platinum"],
+      ["capital-one-venture-x-vs-amex-platinum", "Venture X vs Amex Platinum"],
+      ["citi-double-cash-vs-wells-fargo-active-cash", "Double Cash vs Active Cash"],
+      ["chase-freedom-unlimited-vs-citi-double-cash", "Freedom Unlimited vs Double Cash"],
+      ["amex-blue-cash-preferred-vs-amex-blue-cash-everyday", "Blue Cash Preferred vs Everyday"],
+      ["wells-fargo-reflect-card-vs-citi-simplicity-card", "Reflect vs Citi Simplicity"],
+    ].map(([slug, label]) => ({ href: `/best-credit-cards/compare/${slug}/`, label: label! })),
+  },
+  {
+    to: "/best-banks/compare",
+    label: "Compare two banks",
+    links: [
+      ["ally-online-savings-vs-marcus-online-savings", "Ally vs Marcus savings"],
+      ["synchrony-high-yield-savings-vs-marcus-online-savings", "Synchrony vs Marcus savings"],
+      ["marcus-online-savings-vs-amex-high-yield-savings", "Marcus vs Amex savings"],
+      ["capital-one-360-checking-vs-ally-spending-account", "Capital One 360 vs Ally checking"],
+      ["sofi-checking-vs-capital-one-360-checking", "SoFi vs Capital One 360 checking"],
+      ["chase-total-checking-vs-wells-fargo-everyday-checking", "Chase vs Wells Fargo checking"],
+      ["chime-checking-account-vs-varo-bank-account", "Chime vs Varo"],
+    ].map(([slug, label]) => ({ href: `/best-banks/compare/${slug}/`, label: label! })),
+  },
+];
+
+/**
  * Footer links to the calculator category hubs. Mirrors the `id`/`name` of
  * `categories` in data/calculators.ts, kept here so the site shell (rendered
  * on every page) does not pull all calculator content into the main bundle.

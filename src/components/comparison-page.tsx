@@ -317,6 +317,17 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
               >
                 Browse by bank or issuer →
               </a>
+              {page.hub !== "best-loans" ? (
+                <>
+                  <span className="px-2 text-muted-foreground">·</span>
+                  <a
+                    href={`/${page.hub}/compare/`}
+                    className="font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
+                  >
+                    Compare two side by side →
+                  </a>
+                </>
+              ) : null}
             </p>
           </section>
         )}

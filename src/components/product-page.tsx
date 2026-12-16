@@ -21,6 +21,7 @@ import {
 } from "@/data/product-pages";
 import { PRODUCTS_CHECKED } from "@/data/products.generated";
 import { authorBySlug } from "@/data/site";
+import { versusFor, versusPath } from "@/data/versus-pages";
 import {
   absoluteUrl,
   authorPersonSchema,
@@ -291,6 +292,7 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
   const institution = institutionFor(product);
   const similar = similarProducts(product);
   const faqs = productFaqs(product);
+  const matchups = versusFor(product.id);
 
   return (
     <SiteShell>
@@ -424,6 +426,34 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
                   </ComparisonLink>
                 </li>
               ))}
+            </ul>
+          </section>
+        ) : null}
+
+        {matchups.length ? (
+          <section className="mt-10" aria-labelledby="head-to-head">
+            <h2 id="head-to-head" className="font-display text-2xl">
+              Head-to-head comparisons
+            </h2>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+              {matchups.map((v) => {
+                const other = v.a.id === product.id ? v.b : v.a;
+                return (
+                  <li key={v.slug}>
+                    <a
+                      href={`${versusPath(v)}/`}
+                      className="block h-full rounded-xl border border-border p-4 transition-colors hover:bg-accent"
+                    >
+                      <span className="font-medium">
+                        {displayName(product)} vs {displayName(other)}
+                      </span>
+                      <span className="block text-sm text-muted-foreground">
+                        Fees, rates and our verdict, side by side
+                      </span>
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
           </section>
         ) : null}

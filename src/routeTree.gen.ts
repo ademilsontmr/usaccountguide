@@ -37,8 +37,12 @@ import { Route as PaymentsIndexRouteImport } from './routes/payments.index'
 import { Route as PaymentsSlugRouteImport } from './routes/payments.$slug'
 import { Route as BestBanksAccountsIndexRouteImport } from './routes/best-banks.accounts.index'
 import { Route as BestBanksAccountsIdRouteImport } from './routes/best-banks.accounts.$id'
+import { Route as BestBanksCompareIndexRouteImport } from './routes/best-banks.compare.index'
+import { Route as BestBanksCompareSlugRouteImport } from './routes/best-banks.compare.$slug'
 import { Route as BestCreditCardsCardsIndexRouteImport } from './routes/best-credit-cards.cards.index'
 import { Route as BestCreditCardsCardsIdRouteImport } from './routes/best-credit-cards.cards.$id'
+import { Route as BestCreditCardsCompareIndexRouteImport } from './routes/best-credit-cards.compare.index'
+import { Route as BestCreditCardsCompareSlugRouteImport } from './routes/best-credit-cards.compare.$slug'
 import { Route as BestLoansLendersIndexRouteImport } from './routes/best-loans.lenders.index'
 import { Route as BestLoansLendersIdRouteImport } from './routes/best-loans.lenders.$id'
 import { Route as CalculatorsMortgageCalculatorStateRouteImport } from './routes/calculators.mortgage-calculator.$state'
@@ -184,6 +188,16 @@ const BestBanksAccountsIdRoute = BestBanksAccountsIdRouteImport.update({
   path: '/best-banks/accounts/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BestBanksCompareIndexRoute = BestBanksCompareIndexRouteImport.update({
+  id: '/best-banks/compare/',
+  path: '/best-banks/compare/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BestBanksCompareSlugRoute = BestBanksCompareSlugRouteImport.update({
+  id: '/best-banks/compare/$slug',
+  path: '/best-banks/compare/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BestCreditCardsCardsIndexRoute =
   BestCreditCardsCardsIndexRouteImport.update({
     id: '/best-credit-cards/cards/',
@@ -195,6 +209,18 @@ const BestCreditCardsCardsIdRoute = BestCreditCardsCardsIdRouteImport.update({
   path: '/best-credit-cards/cards/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BestCreditCardsCompareIndexRoute =
+  BestCreditCardsCompareIndexRouteImport.update({
+    id: '/best-credit-cards/compare/',
+    path: '/best-credit-cards/compare/',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BestCreditCardsCompareSlugRoute =
+  BestCreditCardsCompareSlugRouteImport.update({
+    id: '/best-credit-cards/compare/$slug',
+    path: '/best-credit-cards/compare/$slug',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BestLoansLendersIndexRoute = BestLoansLendersIndexRouteImport.update({
   id: '/best-loans/lenders/',
   path: '/best-loans/lenders/',
@@ -245,12 +271,16 @@ export interface FileRoutesByFullPath {
   '/institutions/': typeof InstitutionsIndexRoute
   '/payments/': typeof PaymentsIndexRoute
   '/best-banks/accounts/$id': typeof BestBanksAccountsIdRoute
+  '/best-banks/compare/$slug': typeof BestBanksCompareSlugRoute
   '/best-credit-cards/cards/$id': typeof BestCreditCardsCardsIdRoute
+  '/best-credit-cards/compare/$slug': typeof BestCreditCardsCompareSlugRoute
   '/best-loans/lenders/$id': typeof BestLoansLendersIdRoute
   '/calculators/mortgage-calculator/$state': typeof CalculatorsMortgageCalculatorStateRoute
   '/guides/page/$page': typeof GuidesPagePageRoute
   '/best-banks/accounts/': typeof BestBanksAccountsIndexRoute
+  '/best-banks/compare/': typeof BestBanksCompareIndexRoute
   '/best-credit-cards/cards/': typeof BestCreditCardsCardsIndexRoute
+  '/best-credit-cards/compare/': typeof BestCreditCardsCompareIndexRoute
   '/best-loans/lenders/': typeof BestLoansLendersIndexRoute
 }
 export interface FileRoutesByTo {
@@ -281,12 +311,16 @@ export interface FileRoutesByTo {
   '/institutions': typeof InstitutionsIndexRoute
   '/payments': typeof PaymentsIndexRoute
   '/best-banks/accounts/$id': typeof BestBanksAccountsIdRoute
+  '/best-banks/compare/$slug': typeof BestBanksCompareSlugRoute
   '/best-credit-cards/cards/$id': typeof BestCreditCardsCardsIdRoute
+  '/best-credit-cards/compare/$slug': typeof BestCreditCardsCompareSlugRoute
   '/best-loans/lenders/$id': typeof BestLoansLendersIdRoute
   '/calculators/mortgage-calculator/$state': typeof CalculatorsMortgageCalculatorStateRoute
   '/guides/page/$page': typeof GuidesPagePageRoute
   '/best-banks/accounts': typeof BestBanksAccountsIndexRoute
+  '/best-banks/compare': typeof BestBanksCompareIndexRoute
   '/best-credit-cards/cards': typeof BestCreditCardsCardsIndexRoute
+  '/best-credit-cards/compare': typeof BestCreditCardsCompareIndexRoute
   '/best-loans/lenders': typeof BestLoansLendersIndexRoute
 }
 export interface FileRoutesById {
@@ -318,12 +352,16 @@ export interface FileRoutesById {
   '/institutions/': typeof InstitutionsIndexRoute
   '/payments/': typeof PaymentsIndexRoute
   '/best-banks/accounts/$id': typeof BestBanksAccountsIdRoute
+  '/best-banks/compare/$slug': typeof BestBanksCompareSlugRoute
   '/best-credit-cards/cards/$id': typeof BestCreditCardsCardsIdRoute
+  '/best-credit-cards/compare/$slug': typeof BestCreditCardsCompareSlugRoute
   '/best-loans/lenders/$id': typeof BestLoansLendersIdRoute
   '/calculators/mortgage-calculator/$state': typeof CalculatorsMortgageCalculatorStateRoute
   '/guides/page/$page': typeof GuidesPagePageRoute
   '/best-banks/accounts/': typeof BestBanksAccountsIndexRoute
+  '/best-banks/compare/': typeof BestBanksCompareIndexRoute
   '/best-credit-cards/cards/': typeof BestCreditCardsCardsIndexRoute
+  '/best-credit-cards/compare/': typeof BestCreditCardsCompareIndexRoute
   '/best-loans/lenders/': typeof BestLoansLendersIndexRoute
 }
 export interface FileRouteTypes {
@@ -356,12 +394,16 @@ export interface FileRouteTypes {
     | '/institutions/'
     | '/payments/'
     | '/best-banks/accounts/$id'
+    | '/best-banks/compare/$slug'
     | '/best-credit-cards/cards/$id'
+    | '/best-credit-cards/compare/$slug'
     | '/best-loans/lenders/$id'
     | '/calculators/mortgage-calculator/$state'
     | '/guides/page/$page'
     | '/best-banks/accounts/'
+    | '/best-banks/compare/'
     | '/best-credit-cards/cards/'
+    | '/best-credit-cards/compare/'
     | '/best-loans/lenders/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -392,12 +434,16 @@ export interface FileRouteTypes {
     | '/institutions'
     | '/payments'
     | '/best-banks/accounts/$id'
+    | '/best-banks/compare/$slug'
     | '/best-credit-cards/cards/$id'
+    | '/best-credit-cards/compare/$slug'
     | '/best-loans/lenders/$id'
     | '/calculators/mortgage-calculator/$state'
     | '/guides/page/$page'
     | '/best-banks/accounts'
+    | '/best-banks/compare'
     | '/best-credit-cards/cards'
+    | '/best-credit-cards/compare'
     | '/best-loans/lenders'
   id:
     | '__root__'
@@ -428,12 +474,16 @@ export interface FileRouteTypes {
     | '/institutions/'
     | '/payments/'
     | '/best-banks/accounts/$id'
+    | '/best-banks/compare/$slug'
     | '/best-credit-cards/cards/$id'
+    | '/best-credit-cards/compare/$slug'
     | '/best-loans/lenders/$id'
     | '/calculators/mortgage-calculator/$state'
     | '/guides/page/$page'
     | '/best-banks/accounts/'
+    | '/best-banks/compare/'
     | '/best-credit-cards/cards/'
+    | '/best-credit-cards/compare/'
     | '/best-loans/lenders/'
   fileRoutesById: FileRoutesById
 }
@@ -465,12 +515,16 @@ export interface RootRouteChildren {
   InstitutionsIndexRoute: typeof InstitutionsIndexRoute
   PaymentsIndexRoute: typeof PaymentsIndexRoute
   BestBanksAccountsIdRoute: typeof BestBanksAccountsIdRoute
+  BestBanksCompareSlugRoute: typeof BestBanksCompareSlugRoute
   BestCreditCardsCardsIdRoute: typeof BestCreditCardsCardsIdRoute
+  BestCreditCardsCompareSlugRoute: typeof BestCreditCardsCompareSlugRoute
   BestLoansLendersIdRoute: typeof BestLoansLendersIdRoute
   CalculatorsMortgageCalculatorStateRoute: typeof CalculatorsMortgageCalculatorStateRoute
   GuidesPagePageRoute: typeof GuidesPagePageRoute
   BestBanksAccountsIndexRoute: typeof BestBanksAccountsIndexRoute
+  BestBanksCompareIndexRoute: typeof BestBanksCompareIndexRoute
   BestCreditCardsCardsIndexRoute: typeof BestCreditCardsCardsIndexRoute
+  BestCreditCardsCompareIndexRoute: typeof BestCreditCardsCompareIndexRoute
   BestLoansLendersIndexRoute: typeof BestLoansLendersIndexRoute
 }
 
@@ -672,6 +726,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BestBanksAccountsIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/best-banks/compare/': {
+      id: '/best-banks/compare/'
+      path: '/best-banks/compare'
+      fullPath: '/best-banks/compare/'
+      preLoaderRoute: typeof BestBanksCompareIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/best-banks/compare/$slug': {
+      id: '/best-banks/compare/$slug'
+      path: '/best-banks/compare/$slug'
+      fullPath: '/best-banks/compare/$slug'
+      preLoaderRoute: typeof BestBanksCompareSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/best-credit-cards/cards/': {
       id: '/best-credit-cards/cards/'
       path: '/best-credit-cards/cards'
@@ -684,6 +752,20 @@ declare module '@tanstack/react-router' {
       path: '/best-credit-cards/cards/$id'
       fullPath: '/best-credit-cards/cards/$id'
       preLoaderRoute: typeof BestCreditCardsCardsIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/best-credit-cards/compare/': {
+      id: '/best-credit-cards/compare/'
+      path: '/best-credit-cards/compare'
+      fullPath: '/best-credit-cards/compare/'
+      preLoaderRoute: typeof BestCreditCardsCompareIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/best-credit-cards/compare/$slug': {
+      id: '/best-credit-cards/compare/$slug'
+      path: '/best-credit-cards/compare/$slug'
+      fullPath: '/best-credit-cards/compare/$slug'
+      preLoaderRoute: typeof BestCreditCardsCompareSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/best-loans/lenders/': {
@@ -745,13 +827,17 @@ const rootRouteChildren: RootRouteChildren = {
   InstitutionsIndexRoute: InstitutionsIndexRoute,
   PaymentsIndexRoute: PaymentsIndexRoute,
   BestBanksAccountsIdRoute: BestBanksAccountsIdRoute,
+  BestBanksCompareSlugRoute: BestBanksCompareSlugRoute,
   BestCreditCardsCardsIdRoute: BestCreditCardsCardsIdRoute,
+  BestCreditCardsCompareSlugRoute: BestCreditCardsCompareSlugRoute,
   BestLoansLendersIdRoute: BestLoansLendersIdRoute,
   CalculatorsMortgageCalculatorStateRoute:
     CalculatorsMortgageCalculatorStateRoute,
   GuidesPagePageRoute: GuidesPagePageRoute,
   BestBanksAccountsIndexRoute: BestBanksAccountsIndexRoute,
+  BestBanksCompareIndexRoute: BestBanksCompareIndexRoute,
   BestCreditCardsCardsIndexRoute: BestCreditCardsCardsIndexRoute,
+  BestCreditCardsCompareIndexRoute: BestCreditCardsCompareIndexRoute,
   BestLoansLendersIndexRoute: BestLoansLendersIndexRoute,
 }
 export const routeTree = rootRouteImport

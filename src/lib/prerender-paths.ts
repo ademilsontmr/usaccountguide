@@ -16,6 +16,7 @@ import { states } from "../data/states";
 import { comparisonPages, comparisonPath } from "../data/comparisons";
 import { institutions, pagedProducts, productKind, productPath } from "../data/product-pages";
 import { guidesPageCount } from "../components/guides-listing";
+import { VERSUS_BASE, versusPages, versusPath } from "../data/versus-pages";
 
 /** All indexable paths — prerendered at build time (scripts/prerender-static.mjs). */
 export function getPrerenderPaths(): string[] {
@@ -38,6 +39,8 @@ export function getPrerenderPaths(): string[] {
     ...(pagedProducts.some((p) => productKind(p) === "loan") ? ["/best-loans/lenders"] : []),
     "/best-banks/accounts",
     ...pagedProducts.map(productPath),
+    ...Object.values(VERSUS_BASE),
+    ...versusPages.map(versusPath),
     "/institutions",
     ...institutions.map((g) => `/institutions/${g.slug}`),
     "/guides",

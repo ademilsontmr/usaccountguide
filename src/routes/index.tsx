@@ -1,4 +1,4 @@
-import { NAV } from "@/data/nav-menu";
+import { HOME_VERSUS, NAV } from "@/data/nav-menu";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   ArrowRight,
@@ -253,7 +253,10 @@ function Index() {
           requirements and who each product suits.
         </p>
         <div className="mt-6 grid gap-4 md:grid-cols-3">
-          {NAV.filter((n) => n.menu).map((n) => (
+          {[
+            ...NAV.filter((n) => n.menu).map((n) => ({ ...n, links: n.menu!.slice(1, 8) })),
+            ...HOME_VERSUS,
+          ].map((n) => (
             <Card key={n.to} className="p-6 shadow-card">
               <h3 className="font-display text-xl">
                 <a href={`${n.to}/`} className="hover:underline">
@@ -261,7 +264,7 @@ function Index() {
                 </a>
               </h3>
               <ul className="mt-3 grid gap-2 text-sm">
-                {n.menu!.slice(1, 8).map((m) => (
+                {n.links.map((m) => (
                   <li key={m.href}>
                     <a
                       href={m.href}

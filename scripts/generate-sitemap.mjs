@@ -138,6 +138,28 @@ function productData() {
     institutions: Object.keys(counts).filter((s) => counts[s] >= 2).map((s) => `/institutions/${s}`),
   };
 }
+/** Head-to-head pages (/best-credit-cards/compare/<a>-vs-<b>, /best-banks/compare/<a>-vs-<b>), mirrors src/data/versus-pages.ts. */
+function versusPaths() {
+  const src = readFileSync("src/data/products.generated.ts", "utf8");
+  const all = JSON.parse(src.slice(src.indexOf("= [") + 2, src.lastIndexOf("];") + 1));
+  const picked = new Set(
+    [...readFileSync("src/data/comparison-picks.ts", "utf8").matchAll(/\b(?:p|auto)\(\s*"([a-z0-9-]+)"/g)].map((m) => m[1]),
+  );
+  const paged = new Map(all.filter((p) => picked.has(p.id) || p.editorial).map((p) => [p.id, p]));
+  const pairs = [...readFileSync("src/data/versus-pages.ts", "utf8").matchAll(/\bvs\("([a-z0-9-]+)", "([a-z0-9-]+)"\)/g)];
+  const paths = { card: [], bank: [] };
+  for (const [, ida, idb] of pairs) {
+    const a = paged.get(ida);
+    const b = paged.get(idb);
+    if (!a || !b || a.type !== b.type || LOAN_TYPES.includes(a.type)) continue;
+    const kind = a.type === "credit-card" ? "card" : "bank";
+    paths[kind].push(`/${kind === "card" ? "best-credit-cards" : "best-banks"}/compare/${ida}-vs-${idb}`);
+  }
+  return [
+    ...(paths.card.length ? ["/best-credit-cards/compare", ...paths.card] : []),
+    ...(paths.bank.length ? ["/best-banks/compare", ...paths.bank] : []),
+  ];
+}
 function productPagePaths() {
   const d = productData();
   return [...d.products, ...(d.institutions.length ? ["/institutions", ...d.institutions] : [])];
@@ -180,6 +202,7 @@ const entries = [
   { path: "/how-we-compare", changefreq: "monthly", priority: "0.4", lastmod: COMPARISONS_DATE },
   { path: "/methodology", changefreq: "monthly", priority: "0.5", lastmod: METHODOLOGY_DATE },
   ...productPagePaths().map((path) => ({ path, changefreq: "weekly", priority: "0.7", lastmod: COMPARISONS_DATE })),
+  ...versusPaths().map((path) => ({ path, changefreq: "weekly", priority: path.endsWith("/compare") ? "0.8" : "0.7", lastmod: COMPARISONS_DATE })),
   { path: "/guides", changefreq: "weekly", priority: "0.8", lastmod: GUIDES_DATE },
   ...Array.from({ length: guidePageCount - 1 }, (_, i) => ({
     path: `/guides/page/${i + 2}`,
