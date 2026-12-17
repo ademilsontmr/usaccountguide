@@ -409,6 +409,26 @@ export const SOURCES = {
     label: "CMS — Emergency Medical Treatment & Labor Act (EMTALA)",
     href: "https://www.cms.gov/medicare/regulations-guidance/legislation/emergency-medical-treatment-labor-act",
   },
+  // Renting guide: loaded and titles confirmed on 2026-12-17 (consumerfinance.gov,
+  // consumer.ftc.gov, fanniemae.com and naic.org through the in-app browser).
+  cfpbTenantScreening: {
+    label: "CFPB — What is a tenant screening report?",
+    href: `${CFPB}/ask-cfpb/what-is-a-tenant-screening-report-en-2102/`,
+  },
+  cfpbTenantDenied: {
+    label: "CFPB — What should I do if my rental application is denied because of a tenant screening report?",
+    href: `${CFPB}/ask-cfpb/what-should-i-do-if-my-rental-application-is-denied-because-of-a-tenant-screening-report-en-2105/`,
+  },
+  dojFairHousing: { label: "U.S. Department of Justice — The Fair Housing Act", href: "https://www.justice.gov/crt/fair-housing-act-1" },
+  ftcRentalScams: { label: "FTC — Rental listing scams", href: "https://consumer.ftc.gov/articles/rental-listing-scams" },
+  naicRenters: {
+    label: "NAIC — For rent: protecting your belongings with renters insurance",
+    href: "https://content.naic.org/article/consumer-insight-rent-protecting-your-belongings-renters-insurance",
+  },
+  fannieRentReporting: {
+    label: "Fannie Mae — Positive rent payment reporting",
+    href: "https://www.fanniemae.com/about-us/what-we-do/positive-rent-payment-reporting",
+  },
   ftcStudentLoanScams: {
     label: "FTC — Student loan scammers won't offer relief",
     href: "https://consumer.ftc.gov/consumer-alerts/2025/06/student-loan-scammers-wont-offer-relief",
@@ -610,6 +630,12 @@ const CITATION_RULES: [RegExp, string][] = [
   [/community health centers/i, S.hcHealthCenters.href],
   [/HRSA — Find a Health Center/i, S.hrsaFindHealthCenter.href],
   [/EMTALA/, S.cmsEmtala.href],
+  [/What is a tenant screening report/i, S.cfpbTenantScreening.href],
+  [/rental application is denied because of a tenant screening report/i, S.cfpbTenantDenied.href],
+  [/— The Fair Housing Act$/i, S.dojFairHousing.href],
+  [/Rental listing scams/i, S.ftcRentalScams.href],
+  [/protecting your belongings with renters insurance/i, S.naicRenters.href],
+  [/Positive rent payment reporting/i, S.fannieRentReporting.href],
 ];
 
 export function citationHref(text: string): string | undefined {

@@ -5847,6 +5847,179 @@ export const guides: Guide[] = [
     related: ["taxes-for-immigrants", "bank-account-for-immigrants", "international-student-money-checklist", "credit-cards-for-immigrants"],
     terms: ["credit-score", "debt"],
   },
+  {
+    slug: "renting-for-immigrants",
+    title: "Renting an Apartment as an Immigrant: No US Credit, Deposits and Your Rights",
+    excerpt:
+      "How landlords screen tenants, what to offer when you have no US credit history or SSN, your rights if a screening report gets you denied, rental scams aimed at newcomers, and how on-time rent can help you build credit and buy later.",
+    category: "Credit",
+    keywords: [
+      "renting an apartment as an immigrant",
+      "rent apartment without credit history",
+      "rent apartment without SSN",
+      "tenant screening report",
+      "rental scams",
+      "renters insurance",
+      "rent reporting build credit",
+    ],
+    readTime: "10 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    keyTakeaways: [
+      "Most landlords run a tenant screening report that can include your credit report, rental history and employment verification. Newcomers usually have no US file, not a bad one.",
+      "Offset a missing credit history with proof of income, savings, an employer letter, a co-signer or a larger deposit, where your state allows it.",
+      "If a screening report leads a landlord to deny you, require a co-signer or charge a higher deposit or rent, you must be told which company made the report and can get a free copy within 60 days.",
+      "Landlords can't discriminate based on national origin under the federal Fair Housing Act.",
+      "Never wire money, pay with gift cards or crypto, or hand over your SSN before you have seen the place and agreed to rent it.",
+    ],
+    sections: [
+      {
+        id: "screening",
+        heading: "How landlords screen tenants",
+        body: [
+          "When you apply, many landlords order a tenant screening report to decide whether to rent to you and how much to charge for the security deposit. According to the CFPB, it can include:",
+          {
+            type: "list",
+            items: [
+              "Credit reports",
+              "Rental history, including any eviction actions and lawsuits",
+              "Employment verification",
+              "Criminal history and other public records",
+              "A risk score or recommendation based on criteria the landlord chooses",
+            ],
+          },
+          "A newcomer's problem is usually a thin or missing US file: the report comes back with little or nothing. Your history from another country generally won't appear, so you need other ways to show you will pay.",
+        ],
+      },
+      {
+        id: "no-credit",
+        heading: "What to offer when you have no US credit",
+        body: [
+          {
+            type: "table",
+            caption: "Ways to strengthen an application without US credit history",
+            columns: ["Option", "What it shows the landlord", "What to have ready"],
+            rows: [
+              ["Proof of income", "You can afford the rent. Many landlords look for gross monthly income of about three times the rent.", "Offer letter, recent pay stubs or employment contract"],
+              ["Employer or school letter", "Your job or program is real and ongoing", "Letter on letterhead with your start date and salary or funding"],
+              ["Bank statements and savings", "A cushion if income stops", "Two or three months of US or foreign statements"],
+              ["Co-signer or guarantor", "Someone with US credit will pay if you don't", "A US-based co-signer, or a paid guarantor company some landlords accept"],
+              ["Larger deposit or prepaid rent", "Less risk for the landlord", "Only where your state allows it; check limits first"],
+              ["Rental references", "You paid rent before", "Letter from a previous landlord, even abroad, with contact details"],
+            ],
+            note: "If you have an SSN or ITIN, open a secured or starter credit card right away so you have a US file by your next lease. See [[credit cards for immigrants|/guides/credit-cards-for-immigrants]].",
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "No SSN?",
+            text: "Some landlords and screening companies can run a check with a passport, ITIN or visa instead of an SSN; others can't. Ask before you pay an application fee, and ask whether the fee is refundable if they can't screen you.",
+          },
+        ],
+      },
+      {
+        id: "your-rights",
+        heading: "Your rights as an applicant",
+        body: [
+          "Under the Fair Credit Reporting Act, a landlord who takes an adverse action because of a screening report must give you a notice. An adverse action includes not only a denial but also requiring a co-signer, or a larger deposit or higher rent than other applicants. The notice must:",
+          {
+            type: "list",
+            items: [
+              "Give the name, address and phone number of the company that provided the report",
+              "Explain your right to a free copy of the report if you ask within 60 days",
+              "Explain your right to dispute inaccurate information. The company generally has 30 days to investigate, sometimes 45.",
+            ],
+          },
+          "The federal Fair Housing Act also makes it illegal to refuse to rent, or set different terms, because of race, color, religion, sex, national origin, familial status or disability. If you believe you were turned away because of where you are from, you can file a complaint.",
+        ],
+      },
+      {
+        id: "money",
+        heading: "Deposits, fees and move-in costs",
+        body: [
+          "Budget for more than the first month's rent. Common upfront costs include an application or screening fee, a security deposit, sometimes the last month's rent, utility deposits and renters insurance.",
+          {
+            type: "list",
+            items: [
+              "**Security deposit limits and return deadlines are set by state law,** and many cities add rules. Check your state attorney general or housing agency before you pay.",
+              "**Get a receipt for every payment** and pay by check, bank transfer or card, never cash without a receipt.",
+              "**Document the unit's condition** with dated photos at move-in and move-out, so you can recover your deposit.",
+              "**Renters insurance** covers your belongings, which the landlord's policy does not, plus personal liability. The NAIC puts typical premiums at roughly $15 to $30 a month.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "scams",
+        heading: "Rental scams that target newcomers",
+        body: [
+          "Scammers copy real listings or invent ones, often priced below the market, and target people who can't easily see the place in person.",
+          {
+            type: "list",
+            items: [
+              "**They say they are abroad** and can't show the property, then pressure you to decide fast.",
+              "**They ask for payment by wire transfer, gift card or cryptocurrency** for the application fee, deposit or first month. That is always a scam; the money works like cash.",
+              "**They ask for your SSN, a photo of your ID and pay stubs** before you have agreed to rent. Until then, a landlord doesn't need your SSN or credit score, and landlords normally pull your credit themselves.",
+              "**Check the address online:** the same home listed for sale, or listed by a different owner, is a red flag.",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Already paid?",
+            text: "Contact the company you used to send the money right away, say it was fraud and ask for a reversal. Then report it at ReportFraud.ftc.gov. See also [[sending money safely|/guides/send-money-abroad]].",
+          },
+        ],
+      },
+      {
+        id: "build-credit",
+        heading: "Make your rent count toward buying a home",
+        body: [
+          "Rent is often your largest monthly bill, but it only helps your credit if it's reported. Ask your landlord or property manager whether they report on-time payments to the credit bureaus. Fannie Mae says positive rent payment reporting can help renters establish or improve a credit score and potentially improve mortgage eligibility later.",
+          "When you're ready to buy, see [[loans and mortgages for immigrants|/guides/loans-for-immigrants]] and [[how much house you can afford|/guides/how-much-house-can-i-afford]].",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can I rent an apartment without a US credit history?",
+        a: "Yes. Offer proof of income, bank statements, an employer letter, a co-signer or guarantor, or a larger deposit where your state allows it. Ask the landlord which they accept before applying.",
+      },
+      {
+        q: "Can I rent an apartment without an SSN?",
+        a: "Often, yes. Some landlords and screening companies can check you with a passport, ITIN or visa. Ask before paying an application fee, and don't give your SSN to anyone before you've agreed to rent.",
+      },
+      {
+        q: "What can I do if I'm denied because of a tenant screening report?",
+        a: "The landlord must tell you which company made the report. You can get a free copy if you ask within 60 days and dispute any errors; the company generally has 30 days to investigate.",
+      },
+      {
+        q: "Can a landlord refuse to rent to me because I'm an immigrant?",
+        a: "Not because of your national origin. The Fair Housing Act prohibits housing discrimination based on national origin, race, color, religion, sex, familial status or disability.",
+      },
+      {
+        q: "Do I need renters insurance?",
+        a: "Some leases require it, and it's usually inexpensive. The landlord's insurance covers the building, not your belongings or your liability if someone is hurt in your home.",
+      },
+      {
+        q: "Does paying rent build credit?",
+        a: "Only if the payments are reported to the credit bureaus. Ask your landlord whether they report on-time rent, or whether they work with a rent reporting service.",
+      },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — What is a tenant screening report?",
+      "Consumer Financial Protection Bureau — What should I do if my rental application is denied because of a tenant screening report?",
+      "U.S. Department of Justice — The Fair Housing Act",
+      "Federal Trade Commission — Rental listing scams",
+      "NAIC — For rent: protecting your belongings with renters insurance",
+      "Fannie Mae — Positive rent payment reporting",
+    ],
+    calculators: ["affordability-calculator", "debt-to-income-calculator"],
+    related: ["credit-cards-for-immigrants", "bank-account-for-immigrants", "loans-for-immigrants", "how-much-house-can-i-afford"],
+    terms: ["credit-score", "cosigner", "debt-to-income"],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);
