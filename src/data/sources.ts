@@ -429,6 +429,41 @@ export const SOURCES = {
     label: "Fannie Mae — Positive rent payment reporting",
     href: "https://www.fanniemae.com/about-us/what-we-do/positive-rent-payment-reporting",
   },
+  // Proof of funds guide: ecfr.gov, studyinthestates.dhs.gov, ice.gov and uscis.gov loaded and
+  // titles confirmed on 2026-12-18 in the in-app browser. travel.state.gov answers automated
+  // requests with a Cloudflare challenge; the Visitor Visa URL and its wording were confirmed
+  // from the search index instead of a direct page load.
+  dosVisitorVisa: {
+    label: "U.S. Department of State — Visitor visa",
+    href: "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
+  },
+  ecfr4161: {
+    label: "22 CFR 41.61 — Students, academic and nonacademic",
+    href: "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-41/subpart-G/section-41.61",
+  },
+  ecfr2142f: {
+    label: "8 CFR 214.2(f) — Academic and language students (F-1)",
+    href: "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/subpart-A/section-214.2#p-214.2(f)",
+  },
+  sitsFinancialAbility: {
+    label: "Study in the States (DHS) — Financial ability",
+    href: "https://studyinthestates.dhs.gov/students/prepare/financial-ability",
+  },
+  sitsI20Financial: {
+    label: "Study in the States (DHS) — What financial information should be included on the Form I-20?",
+    href: "https://studyinthestates.dhs.gov/2017/04/questions-designated-school-officials-what-financial-information-should-be-included-form-i",
+  },
+  iceI901: { label: "ICE — I-901 SEVIS fee", href: "https://www.ice.gov/sevis/i901" },
+  uscisAffidavit: {
+    label: "USCIS — Affidavit of support",
+    href: "https://www.uscis.gov/green-card/green-card-processes-and-procedures/affidavit-of-support",
+  },
+  uscisI864p: { label: "USCIS — I-864P, HHS poverty guidelines for affidavit of support", href: "https://www.uscis.gov/i-864p" },
+  ecfr213a2: {
+    label: "8 CFR 213a.2 — Use of affidavit of support",
+    href: "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-213a/section-213a.2",
+  },
+  uscisI134: { label: "USCIS — I-134, Declaration of Financial Support", href: "https://www.uscis.gov/i-134" },
   ftcStudentLoanScams: {
     label: "FTC — Student loan scammers won't offer relief",
     href: "https://consumer.ftc.gov/consumer-alerts/2025/06/student-loan-scammers-wont-offer-relief",
@@ -535,6 +570,9 @@ const CITATION_RULES: [RegExp, string][] = [
   [/^Capital One — How to get a credit card with an ITIN/i, S.capitalOneItin.href],
   [/^Discover — Student credit card requirements/i, S.discoverStudentReqs.href],
   [/consider my age when deciding/i, S.cfpbCardAge.href],
+  // Before the general Study in the States rule, which would otherwise match these.
+  [/Study in the States \(DHS\) — Financial ability/i, S.sitsFinancialAbility.href],
+  [/financial information should be included on the Form I-20/i, S.sitsI20Financial.href],
   [/Study in the States/i, S.studyInTheStatesFaq.href],
   [/I-94/, S.cbpI94.href],
   [/^Florida State University Center for Global Engagement/i, S.fsuBanking.href],
@@ -636,6 +674,14 @@ const CITATION_RULES: [RegExp, string][] = [
   [/Rental listing scams/i, S.ftcRentalScams.href],
   [/protecting your belongings with renters insurance/i, S.naicRenters.href],
   [/Positive rent payment reporting/i, S.fannieRentReporting.href],
+  [/^U\.S\. Department of State — Visitor visa$/i, S.dosVisitorVisa.href],
+  [/22 CFR 41\.61\b/, S.ecfr4161.href],
+  [/8 CFR 214\.2\(f\)/, S.ecfr2142f.href],
+  [/^ICE — I-901 SEVIS fee$/i, S.iceI901.href],
+  [/^USCIS — Affidavit of support$/i, S.uscisAffidavit.href],
+  [/I-864P, HHS poverty guidelines/i, S.uscisI864p.href],
+  [/8 CFR 213a\.2\b/, S.ecfr213a2.href],
+  [/I-134, Declaration of Financial Support/i, S.uscisI134.href],
 ];
 
 export function citationHref(text: string): string | undefined {

@@ -4633,7 +4633,7 @@ export const guides: Guide[] = [
       "Federal Trade Commission — How to avoid a government impersonation scam",
     ],
     calculators: ["credit-card-payoff-calculator", "compound-interest-calculator", "student-loan-calculator"],
-    related: ["how-to-build-credit-score", "fdic-insurance-explained", "how-credit-card-rewards-work", "credit-card-interest-explained"],
+    related: ["proof-of-funds-us-visa", "how-to-build-credit-score", "fdic-insurance-explained", "how-credit-card-rewards-work", "credit-card-interest-explained"],
     terms: ["credit-score", "credit-utilization", "credit-limit", "hard-inquiry", "apr", "grace-period"],
   },
   {
@@ -6019,6 +6019,255 @@ export const guides: Guide[] = [
     calculators: ["affordability-calculator", "debt-to-income-calculator"],
     related: ["credit-cards-for-immigrants", "bank-account-for-immigrants", "loans-for-immigrants", "how-much-house-can-i-afford"],
     terms: ["credit-score", "cosigner", "debt-to-income"],
+  },
+  {
+    slug: "proof-of-funds-us-visa",
+    title: "Proof of Funds for a US Visa: How Much You Need and How to Show It",
+    excerpt:
+      "How much money you need to show for a US visitor, student or immigrant visa, which bank statements and sponsor documents work, the 2026 income minimums for green card sponsors, and the mistakes that get applications refused.",
+    category: "Banking",
+    keywords: [
+      "proof of funds US visa",
+      "how much money to show for US visa",
+      "bank statement for US visa",
+      "B1/B2 visa proof of funds",
+      "F-1 visa financial requirements",
+      "I-20 proof of funds",
+      "I-864 income requirements 2026",
+      "affidavit of support minimum income",
+    ],
+    readTime: "11 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-18",
+    updated: "2026-12-18",
+    keyTakeaways: [
+      "There is no fixed minimum balance for a B-1/B-2 visitor visa. You need enough to pay for the trip you describe, from your own money or from someone who will pay for you.",
+      "F-1 and M-1 students need documentary evidence of funds in the amount printed on the Form I-20. The school sets that amount: tuition, fees and living costs for the program, one academic year or 12 months, whichever is shortest.",
+      "Family green card sponsors generally need household income of at least 125% of the HHS poverty guidelines: $24,650 for a household of two under the guidelines in effect from March 1, 2026.",
+      "Officers look for money that is really yours and has a clear history. A large deposit that appears just before you apply, with no explanation, raises questions.",
+      "Never borrow \"show money\" or buy a statement from an agent. False financial documents can get you refused and barred, and a false affidavit of support can lead to criminal prosecution.",
+    ],
+    sections: [
+      {
+        id: "by-visa",
+        heading: "How much money you need, by visa type",
+        body: [
+          "\"Proof of funds\" means something different for each visa. For a visit it is a judgment call by the consular officer. For students it is a specific figure on a form. For family green cards it is a legal income test the sponsor must pass.",
+          {
+            type: "table",
+            caption: "What counts as enough money for the most common US visas",
+            columns: ["Visa", "How much", "Who decides", "Main evidence"],
+            rows: [
+              ["B-1/B-2 visitor", "No fixed amount: enough to cover the trip you plan", "Consular officer at the interview", "Bank statements or tax returns, yours or your sponsor's"],
+              ["F-1 / M-1 student", "The amount on your Form I-20", "Your school (before issuing the I-20), then the consular officer", "Bank statements, sponsor documents, scholarship or financial aid letters"],
+              ["J-1 exchange visitor", "The funding shown on your Form DS-2019", "Your program sponsor, then the consular officer", "Funding letters from the program, scholarship or employer"],
+              ["K-1 fiancé(e)", "Enough that you won't need public support", "Consular officer; Form I-864 comes later, when you adjust status", "The consulate may ask for Form I-134 from your US fiancé(e)"],
+              ["Family-based green card", "Sponsor income of at least 125% of the poverty guidelines", "USCIS or the consular officer", "Form I-864, tax returns, pay stubs, proof of assets"],
+            ],
+            note: "Your embassy or consulate can ask for more, or different, documents. Always check its own instructions before the interview.",
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "This is not legal advice",
+            text: "This guide explains the money side of a visa application, using rules published by the State Department, DHS and USCIS as of December 2026. Immigration rules change often. For your own case, follow your embassy's instructions and consider an immigration attorney or accredited representative.",
+          },
+        ],
+      },
+      {
+        id: "visitor",
+        heading: "Visitor visa (B-1/B-2): show that the trip is affordable",
+        body: [
+          "No regulation sets a minimum bank balance for a tourist or business visa. The State Department says you can show that your transportation, medical and living costs are covered with bank statements or certified income tax returns, either your own or those of the person paying for the trip. If you can't cover everything yourself, you can show that someone else will pay some or all of it.",
+          "Money is only part of the picture. Every visitor applicant must also convince the officer that the visit is temporary, and a steady income, a job and family at home often say more than a large balance. A big balance with no job and no explanation can look worse than a modest one backed by a payslip.",
+          {
+            type: "example",
+            title: "Budgeting a two-week trip for two",
+            rows: [
+              { label: "Round-trip flights (2 × $900)", value: "$1,800" },
+              { label: "Hotel, 13 nights × $180", value: "$2,340" },
+              { label: "Food, transit and tickets (2 people × 14 days × $60)", value: "$1,680" },
+              { label: "Trip cost", value: "$5,820" },
+              { label: "20% cushion for emergencies", value: "$1,164" },
+              { label: "Comfortable amount to show", value: "about $7,000" },
+            ],
+            text: "The figures are illustrative. The point is to show money that clearly covers the trip you describe on your DS-160, plus a margin, without draining the savings you will come home to.",
+          },
+          {
+            type: "list",
+            items: [
+              "**Someone in the US is paying?** Bring a letter from them saying what they will cover, with their recent bank statements, pay stubs or tax return.",
+              "**Your employer is paying for a business trip?** A letter on company letterhead stating the purpose and who pays the costs is usually stronger than your personal balance.",
+              "**Traveling for medical treatment?** Expect to show the hospital's cost estimate and how you will pay it. Not being able to show the money is a common reason these applications fail.",
+              "**Visa bonds.** Under a State Department pilot program, some visitor visa applicants from designated countries have been required to post a bond of several thousand dollars, returned if they follow the visa's terms. The list of countries has changed several times, so check your embassy's page.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "students",
+        heading: "Student visa (F-1 and M-1): match the I-20",
+        body: [
+          "For students, the number is set before you ever reach the consulate. Your school's designated school official (DSO) must collect evidence of your financial ability before issuing the Form I-20. The I-20 shows the estimated tuition, fees and living expenses for the length of your program, one academic year or 12 months, whichever is shortest, and the sources of money that cover them.",
+          "Federal rules then require you to have documentary evidence of financial support in the amount on the I-20 when you are admitted to the US, and the consular officer must be satisfied that you have enough money for your expenses. DHS advises bringing the same evidence to the visa interview and keeping it with you when you enter the US, in case a Customs and Border Protection officer asks for it.",
+          {
+            type: "example",
+            title: "Reading the cost and funding sections of an I-20",
+            rows: [
+              { label: "Tuition and fees", value: "$32,000" },
+              { label: "Living expenses (set by the school for its area)", value: "$18,000" },
+              { label: "Health insurance and books", value: "$3,000" },
+              { label: "Total estimated costs", value: "$53,000" },
+              { label: "Funding: personal savings", value: "$10,000" },
+              { label: "Funding: parents (sponsor)", value: "$35,000" },
+              { label: "Funding: school scholarship", value: "$8,000" },
+              { label: "Total funding", value: "$53,000" },
+            ],
+            text: "Your documents must add up to the funding total: a $10,000 statement in your name, statements and a support letter from your parents showing at least $35,000, and the scholarship letter. If you bring a spouse or children on F-2 visas, the school adds their costs and you must show more.",
+          },
+          "DHS lists family bank statements, documentation from a sponsor, financial aid letters, scholarship letters and a letter from an employer showing annual salary as common evidence. Some schools set stricter rules, such as how recent the statements must be, so ask the international student office.",
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Budget for the fees too",
+            text: "Before the interview you pay the I-901 SEVIS fee: $350 for F and M students and $220 for most J exchange visitors, according to ICE. It is separate from the visa application fee, and spouses and children on F-2, M-2 or J-2 visas don't pay it.",
+          },
+          "For what to do with the money once you arrive, see the [[bank account and credit card checklist for international students|/guides/international-student-money-checklist]].",
+        ],
+      },
+      {
+        id: "green-card",
+        heading: "Green card sponsors: the 125% income test",
+        body: [
+          "Most family-based immigrants, and employment-based immigrants whose petition was filed by a relative or by a company a relative owns 5% or more of, need a sponsor to sign Form I-864, the Affidavit of Support. The sponsor's household income generally must be at least 125% of the federal poverty guidelines for their household size, which counts the sponsor, their dependents and the immigrants being sponsored.",
+          {
+            type: "table",
+            caption: "Minimum sponsor income on Form I-864, guidelines effective March 1, 2026",
+            columns: ["Household size", "125% (most sponsors)", "100% (active-duty military sponsoring a spouse or child)"],
+            rows: [
+              ["2", "$24,650", "$19,720"],
+              ["3", "$31,075", "$24,860"],
+              ["4", "$37,500", "$30,000"],
+              ["5", "$43,925", "$35,140"],
+              ["6", "$50,350", "$40,280"],
+              ["7", "$56,775", "$45,420"],
+              ["8", "$63,200", "$50,560"],
+              ["Each additional person", "+$6,425", "+$5,140"],
+            ],
+            note: "Figures for the 48 contiguous states, DC, Puerto Rico, the US Virgin Islands, Guam and the Northern Mariana Islands. Alaska and Hawaii have higher minimums; see USCIS Form I-864P.",
+          },
+          "If income falls short, the sponsor has two main options:",
+          {
+            type: "list",
+            items: [
+              "**Use assets.** Savings, stocks, bonds, CDs and real estate can count at their cash value, minus what is owed on them. The total generally must be at least five times the income shortfall, or three times when the immigrant is the spouse of a US citizen or a citizen's child aged 18 or older. The immigrant's own assets can also count.",
+              "**Add a joint sponsor.** A US citizen or permanent resident who need not be related to the immigrant can sign a separate I-864. The joint sponsor must reach the 125% minimum alone; their income can't be added to yours.",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Signing an I-864 is a long-term financial contract",
+            text: "The sponsor's obligation usually lasts until the immigrant becomes a citizen or is credited with 40 quarters of work, about 10 years. Divorce does not end it. If the immigrant receives means-tested public benefits, the agency can ask the sponsor to repay them and sue if they don't. The current edition of the form also authorizes USCIS to check the sponsor's credit reports, so lift any credit freeze promptly if asked.",
+          },
+        ],
+      },
+      {
+        id: "how-to-show",
+        heading: "How to present your bank statements and documents",
+        body: [
+          "Officers see thousands of statements. The ones that work are easy to read, clearly genuine and tell a consistent story.",
+          {
+            type: "steps",
+            items: [
+              {
+                title: "Use official statements covering several months",
+                text: "Print them from the bank or get them stamped at a branch, with your name, account number and the bank's details. A balance letter from the bank is a useful extra, not a substitute for the history.",
+              },
+              {
+                title: "Explain every large deposit",
+                text: "Money from selling a car or property, a bonus or a family gift is fine, but bring the proof: a sale contract, a payslip or a signed gift letter with the giver's own statement.",
+              },
+              {
+                title: "Show the sponsor's side, too",
+                text: "A sponsor letter should say who they are, how they are related to you, what they will pay and for how long. Attach their statements and proof of income such as pay stubs, an employment letter or a tax return.",
+              },
+              {
+                title: "Make the numbers easy to follow",
+                text: "Add a one-page summary that converts each balance to US dollars, with the date and exchange rate you used. Bring English translations of documents in other languages.",
+              },
+              {
+                title: "Prefer money you can actually use",
+                text: "Cash in checking, savings and term deposits is the clearest evidence. Property and retirement funds show stability, but they don't pay tuition next month.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "mistakes",
+        heading: "Mistakes that get applications refused",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Parking borrowed money.** A relative's lump sum deposited the week before the interview, with no explanation, suggests the money isn't really available to you.",
+              "**Buying a bank statement or \"show money\" service.** Agents who sell statements, fake balance letters or temporary deposits are selling fraud. Misrepresenting facts to get a visa can make you permanently inadmissible, and false statements on an affidavit of support can lead to criminal prosecution.",
+              "**Showing too much for the story.** A visitor who claims a modest salary but presents a huge balance will be asked where it came from.",
+              "**Ignoring the I-20 math.** If your documents add up to less than the I-20's funding total, ask the school to reissue the I-20 or get more evidence before the interview.",
+              "**Forgetting dependents.** Spouses and children need their own costs covered, for students and for green card sponsors alike.",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Moving the money later",
+            text: "Once you have the visa, plan how the money will reach you. Compare transfer costs and exchange rates before you fly; see [[how to send money from abroad and the 2026 remittance tax|/guides/send-money-abroad]] and [[how to open a US bank account as an immigrant|/guides/bank-account-for-immigrants]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much money do I need in the bank for a US tourist visa?",
+        a: "There is no official minimum. Show enough to cover the flights, lodging, food and other costs of the trip you describe, plus a margin, either in your own accounts or from a sponsor who documents their support.",
+      },
+      {
+        q: "How many months of bank statements do I need for a US visa?",
+        a: "The State Department doesn't fix a number for visitor visas. Several recent months of statements show that the money has been there over time; some schools and consulates set their own requirement, so check their instructions.",
+      },
+      {
+        q: "How much money do I need to show for an F-1 student visa?",
+        a: "The amount on your Form I-20. Your school calculates it from tuition, fees and living costs for one academic year or the program length if shorter, and lists the funding sources that must cover it.",
+      },
+      {
+        q: "Can my parents or a relative be my sponsor?",
+        a: "Yes. For visitor and student visas, bring a letter from the sponsor explaining what they will pay, plus their bank statements and proof of income. For green cards, the petitioner must sign Form I-864, and a joint sponsor can help if the petitioner's income is too low.",
+      },
+      {
+        q: "What is the minimum income to sponsor a spouse for a green card in 2026?",
+        a: "For a household of two in the 48 contiguous states, $24,650 a year, which is 125% of the poverty guidelines in effect from March 1, 2026. Active-duty military sponsoring a spouse need 100%, or $19,720.",
+      },
+      {
+        q: "Can I use money that a relative deposits right before the interview?",
+        a: "Money that appears suddenly with no explanation weakens your application. If a relative is helping, present them as a sponsor with their own documents, or keep a gift letter and proof of where the money came from.",
+      },
+    ],
+    sources: [
+      "U.S. Department of State — Visitor visa",
+      "22 CFR 41.61 — Students, academic and nonacademic (consular requirements)",
+      "8 CFR 214.2(f) — Academic and language students (F-1)",
+      "Study in the States (DHS) — Financial ability",
+      "Study in the States (DHS) — What financial information should be included on the Form I-20?",
+      "ICE — I-901 SEVIS fee",
+      "USCIS — Affidavit of support",
+      "USCIS — I-864P, HHS poverty guidelines for affidavit of support",
+      "8 CFR 213a.2 — Use of affidavit of support",
+      "USCIS — I-134, Declaration of Financial Support",
+    ],
+    calculators: ["compound-interest-calculator"],
+    related: ["international-student-money-checklist", "bank-account-for-immigrants", "send-money-abroad", "taxes-for-immigrants"],
   },
 ];
 
