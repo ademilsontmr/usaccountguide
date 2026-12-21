@@ -463,7 +463,7 @@ export const guides: Guide[] = [
     author: "editorial-team",
     reviewer: "editorial-team",
     published: "2026-04-16",
-    updated: "2026-07-28",
+    updated: "2026-12-21",
     sections: [
       {
         id: "budget",
@@ -479,6 +479,7 @@ export const guides: Guide[] = [
         body: [
           "Twenty percent avoids [[PMI|/glossary/pmi]] and usually unlocks better rate bands. Below that, PMI adds roughly 0.3–1.5% of the balance annually until you amortize back to 80% [[loan-to-value|/glossary/loan-to-value]].",
           "Do not drain your emergency fund to reach 20%. Owning a home creates new unavoidable costs, and being illiquid on completion day is a worse position than paying PMI for two years.",
+          "The minimum depends on the loan type: 3% on some conventional loans, 3.5% on FHA with a 580+ score, and nothing on VA and USDA loans. Compare them in [[conventional, FHA, VA, USDA and jumbo loans|/guides/types-of-mortgage-loans]].",
         ],
       },
       {
@@ -6618,6 +6619,202 @@ export const guides: Guide[] = [
     calculators: ["heloc-calculator", "debt-to-income-calculator", "affordability-calculator", "mortgage-calculator"],
     related: ["what-is-a-heloc", "how-much-house-can-i-afford", "first-time-buyer-mortgage-guide", "debt-to-income-ratio-explained"],
     terms: ["bridge-loan", "heloc", "home-equity-loan", "equity", "loan-to-value", "interest-only-loan", "debt-to-income"],
+  },  {
+    slug: "types-of-mortgage-loans",
+    title: "Conventional, FHA, VA, USDA and Jumbo Loans Compared (2027 Limits)",
+    excerpt:
+      "The five main mortgage types side by side: minimum down payment, credit score, DTI, mortgage insurance and who qualifies, with the 2027 conforming loan limit that separates conventional from jumbo loans.",
+    category: "Mortgages",
+    keywords: [
+      "types of mortgage loans",
+      "conventional loan",
+      "what is a conventional loan",
+      "conventional vs fha",
+      "jumbo loans",
+      "what is a va loan",
+      "usda loan requirements",
+      "conforming loan limit 2027",
+    ],
+    readTime: "9 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    keyTakeaways: [
+      "Conventional loans follow Fannie Mae and Freddie Mac rules; they need as little as 3% down and private mortgage insurance above 80% loan-to-value.",
+      "The 2027 conforming loan limit is $855,400 in most of the country and up to $1,283,100 in high-cost areas; anything larger is a jumbo loan.",
+      "FHA loans allow 3.5% down with a credit score of 580 or more, or 10% down with 500 to 579.",
+      "VA loans need no down payment and no monthly mortgage insurance, but most borrowers pay a one-time funding fee of 1.25% to 3.3%.",
+      "USDA guaranteed loans need no down payment but are limited to rural areas and moderate-income households.",
+    ],
+    sections: [
+      {
+        id: "at-a-glance",
+        heading: "The main mortgage types at a glance",
+        body: [
+          {
+            type: "table",
+            caption: "Core rules by loan type",
+            columns: ["Loan type", "Minimum down payment", "Credit score", "Mortgage insurance", "Who it suits"],
+            rows: [
+              ["Conventional (conforming)", "3% (97% LTV) for first-time buyers or HomeReady / Home Possible; 5% otherwise", "620 for manually underwritten fixed-rate loans; no set minimum in Fannie Mae's automated system", "Private mortgage insurance above 80% LTV, removable later", "Good credit and steady income"],
+              ["Jumbo", "Set by each lender", "Set by each lender", "Set by each lender", "Loans above the conforming limit"],
+              ["FHA", "3.5% with a 580+ score; 10% with 500–579", "500 minimum", "Upfront and annual premium, often for the life of the loan", "Lower scores or small savings"],
+              ["VA", "None", "No VA minimum; lenders set their own", "None monthly; one-time funding fee unless exempt", "Veterans, service members and eligible surviving spouses"],
+              ["USDA guaranteed", "None", "Lender and USDA underwriting", "Upfront guarantee fee and annual fee", "Moderate incomes in USDA-designated rural areas"],
+            ],
+            note: "Sources: Fannie Mae Selling Guide B3-5.1-01 (11/04/2026), B2-1.3-01, B5-6-01 and B7-1-01; Freddie Mac Home Possible; FHA risk-management rule (Federal Register, 2010); VA funding fee page (updated December 7, 2026); 7 CFR part 3555.",
+          },
+          "Lenders can be stricter than these program minimums, a practice called overlays, so the score or down payment one lender requires can differ from another's.",
+        ],
+      },
+      {
+        id: "conventional",
+        heading: "Conventional loans",
+        body: [
+          "A [[conventional loan|/glossary/conventional-loan]] is any mortgage not insured or guaranteed by a government agency. Most are \"conforming\": they meet Fannie Mae or Freddie Mac standards so the lender can sell them, which keeps rates competitive.",
+          {
+            type: "list",
+            items: [
+              "**Down payment.** Fannie Mae allows 97% loan-to-value (3% down) on a fixed-rate, one-unit home when at least one borrower is a first-time buyer. HomeReady (Fannie Mae) and Home Possible (Freddie Mac) also allow 3% down for borrowers earning up to 80% of the area median income.",
+              "**Credit score.** Fannie Mae's guide sets 620 for manually underwritten fixed-rate loans and 640 for ARMs; for loans run through its Desktop Underwriter system, a minimum score \"is not required\" and the system weighs overall risk instead.",
+              "**DTI.** Up to 36% when manually underwritten, 45% with strong credit and reserves, and 50% through Desktop Underwriter.",
+              "**Mortgage insurance.** Required when the loan is more than 80% of the home's value, and it can be cancelled later. See [[how to get rid of PMI|/guides/how-to-get-rid-of-pmi]].",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Usually cheapest for strong borrowers",
+            text: "With a good score and 20% down, a conventional loan carries no mortgage insurance at all, which is often why it beats an FHA loan on total cost. Compare both in the [[mortgage calculator|/calculators/mortgage-calculator]] and [[PMI calculator|/calculators/pmi-calculator]].",
+          },
+        ],
+      },
+      {
+        id: "jumbo",
+        heading: "Jumbo loans and the 2027 conforming limit",
+        body: [
+          "Fannie Mae and Freddie Mac can only buy loans up to the conforming loan limit set each year by the FHFA. Loans above it are [[jumbo loans|/glossary/jumbo-loan]], and each lender sets its own rules for them.",
+          {
+            type: "table",
+            caption: "2027 conforming loan limits for one-unit homes (FHFA)",
+            columns: ["Area", "2027 limit"],
+            rows: [
+              ["Most of the United States (baseline)", "$855,400 (up $22,650 from 2026)"],
+              ["High-cost area ceiling", "$1,283,100 (150% of the baseline)"],
+              ["Alaska, Hawaii, Guam and the U.S. Virgin Islands (baseline)", "$1,283,100"],
+              ["Alaska, Hawaii, Guam and the U.S. Virgin Islands (ceiling)", "$1,924,650"],
+            ],
+            note: "The limits apply to loans Fannie Mae and Freddie Mac acquire in 2027. Counties between the baseline and the ceiling have their own limit on FHFA's conforming loan limit map.",
+          },
+          {
+            type: "example",
+            title: "$1,000,000 home in a county at the $855,400 baseline",
+            rows: [
+              { label: "20% down ($200,000)", value: "$800,000 loan: conforming" },
+              { label: "10% down ($100,000)", value: "$900,000 loan: jumbo, $44,600 over the limit" },
+              { label: "Down payment needed to stay conforming", value: "$144,600 (14.46%)" },
+            ],
+            text: "A slightly bigger down payment can move a loan from jumbo to conforming. Some buyers instead pair a conforming first mortgage with a second loan for the gap.",
+          },
+        ],
+      },
+      {
+        id: "fha",
+        heading: "FHA loans",
+        body: [
+          "An [[FHA loan|/glossary/fha-loan]] is made by a private lender and insured by the Federal Housing Administration. That insurance lets lenders accept lower credit scores and smaller down payments.",
+          {
+            type: "table",
+            caption: "FHA down payment by credit score",
+            columns: ["Credit score", "Maximum loan-to-value", "Minimum down payment"],
+            rows: [
+              ["580 or higher", "96.5%", "3.5%"],
+              ["500 to 579", "90%", "10%"],
+              ["Below 500", "Not eligible", "—"],
+            ],
+            note: "Federal Housing Administration risk-management rule, Federal Register, September 3, 2010.",
+          },
+          "The trade-off is mortgage insurance: FHA charges an upfront premium plus an annual premium, and with less than 10% down the annual premium lasts for the life of the loan. Our [[PMI guide|/guides/how-to-get-rid-of-pmi]] covers how FHA premiums differ, and the [[FHA loan calculator|/calculators/fha-loan-calculator]] includes them in the payment.",
+          {
+            type: "callout",
+            tone: "info",
+            title: "FHA loan limits",
+            text: "FHA sets its own county-by-county loan limits, which are lower than the conforming limit in most counties. Check the limit for your county with your lender or HUD's FHA loan limit lookup before you shop.",
+          },
+        ],
+      },
+      {
+        id: "va",
+        heading: "VA loans",
+        body: [
+          "A [[VA loan|/glossary/va-loan]] is guaranteed by the Department of Veterans Affairs for eligible veterans, service members and surviving spouses. VA says the program \"doesn't require down payments or monthly mortgage insurance\", and with full entitlement there is no VA loan limit as long as you can afford the loan and the appraisal supports the price.",
+          {
+            type: "table",
+            caption: "VA funding fee on a purchase loan (effective April 7, 2023)",
+            columns: ["Down payment", "First use", "After first use"],
+            rows: [
+              ["Less than 5%", "2.15%", "3.3%"],
+              ["5% or more", "1.5%", "1.5%"],
+              ["10% or more", "1.25%", "1.25%"],
+            ],
+            note: "Source: VA, funding fee and closing costs (last updated December 7, 2026).",
+          },
+          "On a $400,000 home bought with no down payment on first use, the funding fee is $8,600. Veterans receiving VA compensation for a service-connected disability, surviving spouses receiving Dependency and Indemnity Compensation and active-duty Purple Heart recipients are among those exempt. Estimate a payment in the [[VA loan calculator|/calculators/va-loan-calculator]].",
+        ],
+      },
+      {
+        id: "usda",
+        heading: "USDA guaranteed loans",
+        body: [
+          "USDA's Section 502 Guaranteed loan lets the loan equal the home's market value plus the upfront guarantee fee, so no down payment is required. Two limits decide who qualifies:",
+          {
+            type: "list",
+            items: [
+              "**Location.** USDA only guarantees loans in areas Rural Development designates as rural, which include many small towns and outer suburbs.",
+              "**Income.** Household adjusted income must not exceed USDA's moderate-income limit for the area.",
+            ],
+          },
+          "Instead of private mortgage insurance, the loan carries an upfront guarantee fee and an annual fee. Federal rules cap them at 3.5% and 0.5% of the loan; USDA sets the current rates below those caps. Read more under [[USDA loan|/glossary/usda-loan]].",
+        ],
+      },
+      {
+        id: "choose",
+        heading: "How to choose",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Check VA and USDA eligibility first", text: "If you qualify, no down payment and no monthly mortgage insurance are hard to beat." },
+              { title: "Compare conventional and FHA with your real score", text: "With 620 or more and a few percent down, price both: FHA's insurance often lasts longer, while conventional PMI depends heavily on your score." },
+              { title: "Check the loan amount against your county limit", text: "Above the conforming limit you are in jumbo territory, where rules and pricing vary by lender." },
+              { title: "Get Loan Estimates from several lenders", text: "Compare rate, points, mortgage insurance and closing costs on the same loan type and amount." },
+            ],
+          },
+          "Work out the price range that fits your income first in [[how much house can I afford|/guides/how-much-house-can-i-afford]], and see every step in the [[first-time buyer mortgage guide|/guides/first-time-buyer-mortgage-guide]].",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is a conventional loan?", a: "A mortgage not insured or guaranteed by a government agency. Most follow Fannie Mae or Freddie Mac rules, allow as little as 3% down for eligible borrowers and require private mortgage insurance above 80% loan-to-value." },
+      { q: "What is the conforming loan limit for 2027?", a: "$855,400 for a one-unit home in most of the United States and up to $1,283,100 in high-cost areas, according to the FHFA. In Alaska, Hawaii, Guam and the U.S. Virgin Islands the baseline is $1,283,100." },
+      { q: "What is a jumbo loan?", a: "A mortgage larger than the conforming loan limit, so Fannie Mae and Freddie Mac cannot buy it. Each lender sets its own down payment, credit score and reserve requirements." },
+      { q: "Is FHA or conventional better?", a: "FHA accepts lower scores and 3.5% down, but its mortgage insurance often lasts for the life of the loan. Borrowers with good credit usually pay less overall with a conventional loan, especially with 20% down." },
+      { q: "Do VA loans have a down payment?", a: "No. VA does not require a down payment or monthly mortgage insurance. Most borrowers pay a one-time funding fee of 1.25% to 3.3% of the loan, unless exempt." },
+      { q: "Who qualifies for a USDA loan?", a: "Households under USDA's moderate-income limit buying in an area Rural Development designates as rural. No down payment is required." },
+    ],
+    sources: [
+      "Fannie Mae Selling Guide — B3-5.1-01 General Requirements for Credit Scores (11/04/2026), B3-6-02 Debt-to-Income Ratios, B2-1.3-01 Purchase Transactions, B5-6-01 HomeReady, B7-1-01 Provision of Mortgage Insurance",
+      "Freddie Mac — Home Possible mortgage",
+      "Federal Housing Finance Agency — FHFA Announces Conforming Loan Limit for 2027 (November 24, 2026) and Conforming Loan Limit data page",
+      "Federal Register — Federal Housing Administration Risk Management Initiatives: New Loan-to-Value and Credit Score Requirements (September 3, 2010)",
+      "U.S. Department of Veterans Affairs — VA funding fee and loan closing costs (updated December 7, 2026); VA home loan limits",
+      "Code of Federal Regulations — 7 CFR part 3555, Guaranteed Rural Housing Program",
+      "Consumer Financial Protection Bureau — Explore loan options",
+    ],
+    calculators: ["mortgage-calculator", "fha-loan-calculator", "va-loan-calculator", "pmi-calculator"],
+    related: ["first-time-buyer-mortgage-guide", "how-to-get-rid-of-pmi", "how-much-house-can-i-afford", "student-loans-and-mortgage-approval"],
+    terms: ["conventional-loan", "jumbo-loan", "fha-loan", "va-loan", "usda-loan", "pmi", "loan-to-value", "down-payment"],
   },
 ];
 
