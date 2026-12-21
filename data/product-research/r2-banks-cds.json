@@ -90,7 +90,7 @@
       "https://www.marcus.com/us/en/savings/high-yield-cds",
       "https://www.marcus.com/us/en/savings/cd-info-guide"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a wide range of terms",
       "why": "Nine terms from 6 months to 6 years, with 4.60% APY at 12 months and 4.70% APY from 18 months up. A 10-day guarantee gives the higher rate if the term's rate rises after opening.",
@@ -166,7 +166,7 @@
       "https://www.marcus.com/us/en/savings/no-penalty-cds",
       "https://www.marcus.com/us/en/savings/cd-info-guide"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for penalty-free access with term choice",
       "why": "Three no-penalty terms (7, 11 and 13 months) at 3.75% to 4.00% APY. The full balance and interest can be withdrawn without penalty starting 7 days after funding.",
@@ -344,7 +344,7 @@
     "category": "online",
     "rate": {
       "kind": "APY",
-      "value": "4.45% APY (12-month)",
+      "value": "4.70% APY (12-month)",
       "conditions": "Rate is fixed upon opening and stays fixed until maturity. No minimum deposit. APY applies to the entire balance."
     },
     "rateTable": [
@@ -358,7 +358,7 @@
       },
       {
         "label": "12-month",
-        "value": "4.45% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "18-month",
@@ -416,17 +416,17 @@
     "highlights": [
       "No minimum deposit",
       "Nine terms from 6 to 60 months",
-      "4.45% APY on the 12-month term and up to 4.70% APY on the 60-month term",
+      "4.70% APY on the 12-month and 60-month terms",
       "Flexible interest payout options"
     ],
     "officialUrl": "https://www.capitalone.com/bank/cds/online-cds/",
     "sourceUrls": [
       "https://www.capitalone.com/bank/cds/online-cds/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no-minimum CDs from 1 to 5 years",
-      "why": "Terms of 12 months and longer pay 4.45% to 4.70% APY with no minimum deposit and no monthly fee. Nine terms run from 6 to 60 months, and interest can be paid out monthly, annually or at maturity.",
+      "why": "Terms of 12 months and longer pay 4.50% to 4.70% APY with no minimum deposit and no monthly fee. Nine terms run from 6 to 60 months, and interest can be paid out monthly, annually or at maturity.",
       "goodFor": "Savers who want to lock a rate for one to five years and start with any amount.",
       "watchOut": "The 6- and 9-month terms pay only 3.30% and 3.75% APY. Early withdrawal costs 3 months of interest (terms up to 12 months) or 6 months (longer terms); partial withdrawals are not allowed."
     },
@@ -550,7 +550,7 @@
       "https://www.synchrony.com/banking/products/cd",
       "https://www.synchrony.com/banking/products/ratesandterms"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for many term choices, no minimum",
       "why": "No minimum deposit and standard terms from 3 to 60 months, with 4.60% APY at 12 months, 4.85% at 15 months and 5.00% at 60 months. Interest paid during the term can be withdrawn without penalty.",
@@ -645,7 +645,7 @@
       "https://banking.us.barclays/online-cds.html",
       "https://banking.us.barclays/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a 24-month CD with small penalty",
       "why": "The 24-month term pays 5.00% APY with no minimum deposit, and the early withdrawal penalty on terms of 24 months or less is 90 days of simple interest. The grace period at maturity is 14 days.",
@@ -785,7 +785,7 @@
       "https://www.cit.com/cit-bank/resources/faqs",
       "https://www.cit.com/cit-bank/resources/products-and-rates"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for short terms only",
       "why": "The 6-month and 1-year terms pay 3.75% and 4.00% APY with daily compounding and no opening or maintenance fees. A 10-day grace period applies at maturity.",
@@ -850,7 +850,7 @@
       "https://www.cit.com/cit-bank/bank/cds/no-penalty-cd",
       "https://www.cit.com/cit-bank/resources/faqs"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a higher-rate no-penalty CD",
       "why": "An 11-month CD at 3.90% APY that allows withdrawal of the total balance and interest without penalty beginning 7 days after funding. No opening or maintenance fees.",
@@ -953,7 +953,7 @@
     "sourceUrls": [
       "https://www.americanexpress.com/en-us/banking/online-savings/cd-account/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a rate lock before funding",
       "why": "No minimum balance, and the fixed rate is the higher of the rate at application or at funding. The 10- and 22-month terms pay 4.60% APY and the 60-month term pays 4.50%; the 11-, 12-, 14-, 18- and 24-month terms pay 3.85% and the 36- and 48-month terms pay 3.75%.",
@@ -1096,7 +1096,7 @@
       "https://www.navyfederal.org/membership/eligibility.html",
       "https://www.navyfederal.org/checking-savings/savings/certificates.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for military families wanting long terms",
       "why": "Terms run from 3 months to 7 years, with 4.15% APY on the 12-month term at a $1,000 minimum. The grace period after maturity is 21 days.",
@@ -1225,7 +1225,7 @@
       "https://www.alliantcreditunion.org/bank/credit-union-certificate",
       "https://www.alliantcreditunion.org/membership"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best credit union CD open to anyone",
       "why": "Pays 4.45% APY on the 12-month term with a $1,000 minimum, and membership is open through an employer, another member or the Alliant Credit Union Foundation. Early withdrawal penalties are capped at 90 to 180 days of dividends.",

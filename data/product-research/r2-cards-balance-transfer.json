@@ -72,7 +72,7 @@
       "https://creditcards.wellsfargo.com/reflect-visa-credit-card/",
       "https://www.wellsfargo.com/credit-cards/documents/reflect-visa-terms/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for 21 months at 0% on both",
       "why": "It gives 0% intro APR for 21 months from account opening on both purchases and qualifying balance transfers, with a $0 annual fee and cell phone protection of up to $600.",
@@ -91,7 +91,7 @@
     "category": "balance-transfer",
     "rate": {
       "kind": "APR",
-      "value": "17.74% - 28.49% variable APR",
+      "value": "17.99% - 28.74% variable APR",
       "conditions": "Based on creditworthiness; applies after the intro period."
     },
     "rateTable": [
@@ -105,7 +105,7 @@
       },
       {
         "label": "Regular purchase and balance transfer APR",
-        "value": "17.74% - 28.49% variable"
+        "value": "17.99% - 28.74% variable"
       },
       {
         "label": "Cash advance APR",
@@ -160,15 +160,15 @@
     "sourceUrls": [
       "https://www.citi.com/credit-cards/citi-simplicity-credit-card"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no late fees or penalty rate",
       "why": "Citi states the card has no late fee, no penalty rate and no annual fee, plus 0% intro APR for 18 months on purchases and balance transfers.",
       "goodFor": "Someone paying down a balance who wants protection from late fees and penalty rates if a payment slips.",
-      "watchOut": "Transfers must be completed in the first 4 months, and a balance transfer fee applies — check the current amount on Citi's page. No rewards, a 3% foreign purchase fee, and 17.74% - 28.49% variable APR after the intro period."
+      "watchOut": "Transfers must be completed in the first 4 months, and a balance transfer fee applies — check the current amount on Citi's page. No rewards, a 3% foreign purchase fee, and 17.99% - 28.74% variable APR after the intro period."
     },
     "confidence": "medium",
-    "gaps": "Citi's product page renders its numbers by script; in this session the visible page showed blanks, so the numbers were read from the pricing data Citi's own page loads (default offer for this product): 18-month 0% intro on purchases and transfers, 17.74%-28.49% APR, 4-month transfer window, 3% foreign fee, cash advance terms. The balance transfer fee figures (3% intro / 5% after, $5 minimum) are my reading of that raw data (encoded as 30.0 / 50.0 / 0.5) and should be re-checked visually on the page. Issuer legal name not shown on this page (Citibank, N.A. is named as issuer on Citi's card terms pages). Offers may vary by channel."
+    "gaps": "Citi's product page renders its numbers by script; in this session the visible page showed blanks, so the numbers were read from the pricing data Citi's own page loads (default offer for this product): 18-month 0% intro on purchases and transfers, 17.99%-28.74% APR, 4-month transfer window, 3% foreign fee, cash advance terms. The balance transfer fee figures (3% intro / 5% after, $5 minimum) are my reading of that raw data (encoded as 30.0 / 50.0 / 0.5) and should be re-checked visually on the page. Issuer legal name not shown on this page (Citibank, N.A. is named as issuer on Citi's card terms pages). Offers may vary by channel."
   },
   {
     "id": "citi-diamond-preferred-card",
@@ -179,7 +179,7 @@
     "category": "balance-transfer",
     "rate": {
       "kind": "APR",
-      "value": "16.74% - 27.49% variable APR",
+      "value": "16.99% - 27.74% variable APR",
       "conditions": "Based on creditworthiness; applies after the intro periods."
     },
     "rateTable": [
@@ -193,7 +193,7 @@
       },
       {
         "label": "Regular purchase and balance transfer APR",
-        "value": "16.74% - 27.49% variable"
+        "value": "16.99% - 27.74% variable"
       },
       {
         "label": "Cash advance APR",
@@ -249,7 +249,7 @@
     "sourceUrls": [
       "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a 21-month balance transfer window",
       "why": "It pairs 0% intro APR for 21 months on balance transfers with a $0 annual fee.",
@@ -333,7 +333,7 @@
       "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/",
       "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079406&productoffercode=5Y&locale=en_US"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for 21 cycles with no penalty APR",
       "why": "It offers 0% intro APR for 21 billing cycles on purchases and on transfers made within 60 days, states no penalty APR, and its regular APR range starts at 15.24% variable.",
@@ -352,7 +352,7 @@
     "category": "balance-transfer",
     "rate": {
       "kind": "APR",
-      "value": "17.24% - 28.24% variable APR",
+      "value": "17.49% - 28.49% variable APR",
       "conditions": "Applies after the 21-billing-cycle intro period."
     },
     "rateTable": [
@@ -366,7 +366,7 @@
       },
       {
         "label": "Regular APR",
-        "value": "17.24% - 28.24% variable"
+        "value": "17.49% - 28.49% variable"
       },
       {
         "label": "Penalty APR",
@@ -418,7 +418,7 @@
       "https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
       "https://onboarding.usbank.com/gateway/partner/credit-card/begin?locationCode=8069&offerId=7HDBW6317B&sourceCode=88592&page=terms"
     ],
-    "asOf": "Terms accurate as of 11/2026; checked 2026-11-19",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for 21 billing cycles plus small perks",
       "why": "It combines 0% intro APR for the first 21 billing cycles on purchases and balance transfers with no penalty APR, cell phone protection up to $600 and 4% cash back on Travel Center bookings.",
@@ -589,7 +589,7 @@
       "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
       "https://www.capitalone.com/apply/credit-cards/discover/?marketableOfferId=43100"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for earning rewards while paying down",
       "why": "It adds 5% rotating-category cash back and a first-year Cashback Match to a 0% intro APR for 18 months on balance transfers, with a 3% transfer fee and no annual fee.",
@@ -681,7 +681,7 @@
       "https://www.navyfederal.org/content/dam/nfculibs/pdfs/credit-debit-cards/nfcu_573plat.pdf",
       "https://www.navyfederal.org/membership/eligibility.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no transfer fee, military families",
       "why": "It charges no balance transfer fee, no annual fee and no foreign transaction fee, with a 0.99% intro APR for 12 months on transfers and a regular APR of 10.49% to 18.00% variable.",

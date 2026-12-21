@@ -80,7 +80,7 @@
     "sourceUrls": [
       "https://www.marcus.com/us/en/savings/high-yield-savings"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Eligibility (age/residency) and maximum balance amount not on product page; no ATM or cash deposit access stated; fee schedule not opened."
   },
@@ -118,7 +118,7 @@
       "https://www.americanexpress.com/en-us/banking/online-savings/account/",
       "https://www.americanexpress.com/en-us/banking/online-savings/support/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "medium",
     "gaps": "FAQ answers (ATM/debit card, withdrawal methods, withdrawal limits) load dynamically and could not be read; other fees (wire, excessive withdrawal) and eligibility not found; Consumer Deposit Account Agreement not opened."
   },
@@ -158,7 +158,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/bank/savings-accounts/online-performance-savings-account/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Zelle and cash deposit for savings not stated; fee schedule for wires not opened. Server-rendered HTML shows 'NaN' for the APY; the 3.20% was read from the browser-rendered page."
   },
@@ -198,7 +198,7 @@
     "sourceUrls": [
       "https://www.synchrony.com/banking/products/high-yield-savings"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Outgoing wire and excessive-withdrawal fees not on product page; account agreement not opened. synchronybank.com URL now redirects to synchrony.com."
   },
@@ -243,7 +243,7 @@
     "sourceUrls": [
       "https://www.sofi.com/banking/"
     ],
-    "asOf": "10/20/2026 (rates 'current as of 10/20/26'; page checked 2026-11-19)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "SoFi fee sheet (sofi.com/legal/banking-fees) and rate sheet blocked by bot challenge, so exact wire/Instant Transfer fee amounts are null. Zelle not confirmed on page read."
   },
@@ -286,7 +286,7 @@
       "https://banking.us.barclays/online-savings.html",
       "https://banking.us.barclays/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Site moved from banking.barclaysus.com to banking.us.barclays. Eligibility not on page. Barclays now also markets a Tiered Savings account (not researched)."
   },
@@ -329,7 +329,7 @@
       "https://www.cit.com/cit-bank/platinum-savings",
       "https://www.cit.com/cit-bank/resources/schedule-of-fees"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "An automated fetch returned a cached version dated July 1, 2026 with the same rates; the live browser page shows October 19, 2026. Zelle availability for Platinum Savings specifically not confirmed."
   },
@@ -372,7 +372,7 @@
     "sourceUrls": [
       "https://www.varomoney.com/savings-account/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Page read via automated fetch summarizer. Zelle not mentioned; full fee schedule not opened."
   }

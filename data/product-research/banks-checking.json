@@ -42,7 +42,7 @@
       "https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf",
       "https://www.chase.com/personal/offers/chase-total-checking-account-offer"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Minimum opening deposit not stated on the product page, offer page, or fee schedule opened. Bonus expiration date not shown. Branch count not captured."
   },
@@ -85,7 +85,7 @@
     "sourceUrls": [
       "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Bank of America product pages did not render via fetch (ZIP prompt / 404), so eligibility, current sign-up bonus and ATM/branch counts were not verified; all figures are from the official Personal Schedule of Fees PDF."
   },
@@ -129,7 +129,7 @@
     "sourceUrls": [
       "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Product page not readable via fetch; ATM/branch counts and any promotions not verified."
   },
@@ -174,7 +174,7 @@
       "https://www.wellsfargo.com/help/checking-savings/open-close-account-faqs/",
       "https://accountoffers.wellsfargo.com/checkingoffer/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Opening deposit is from Wells Fargo's general FAQ ($25 for checking/savings) and the offer page, not the product page. Full Consumer Account Fee and Information Schedule PDF not opened (consumer-disclosures host unreachable)."
   },
@@ -219,7 +219,7 @@
       "https://www.wellsfargo.com/checking/clear-access-banking/account-fees-summary/",
       "https://www.wellsfargo.com/help/checking-savings/open-close-account-faqs/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Opening deposit is from Wells Fargo's general FAQ ($25 for any checking/savings), not a product-specific page."
   },
@@ -262,7 +262,7 @@
       "https://www.citi.com/banking/checking-account",
       "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "No sign-up bonus listed on the page opened."
   },
@@ -307,7 +307,7 @@
       "https://www.citi.com/banking/checking-account",
       "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": null
   },
@@ -441,7 +441,7 @@
       "https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/",
       "https://www.capitalone.com/updates/discover/checking/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Foreign transaction fee on debit card not stated on pages opened (disclosure only describes currency conversion). APY was only visible after JavaScript rendering in a browser."
   },
@@ -485,7 +485,7 @@
     "sourceUrls": [
       "https://www.ally.com/bank/interest-checking-account/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Eligibility (age/residency) not stated on product page; ATM network name not stated."
   },
@@ -573,7 +573,7 @@
     "sourceUrls": [
       "https://www.sofi.com/banking/checking-account/"
     ],
-    "asOf": "Rates current as of 10/20/2026; checked 2026-11-19",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "medium",
     "gaps": "sofi.com blocks automated fetching; product page read in a browser. Fee sheet (sofi.com/legal/banking-fees/) downloads as a file and was not opened, so foreign transaction fee and wire/instant transfer fee amounts are unverified."
   }

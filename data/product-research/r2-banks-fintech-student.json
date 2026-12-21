@@ -58,7 +58,7 @@
       "https://www.chime.com/online-banking/no-fees/",
       "https://www.chime.com/policies/bancorp/deposit-account-agreement/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for fee-free overdraft with direct deposit",
       "why": "Chime charges no monthly or overdraft fees and requires no opening deposit. Members with $200 or more in monthly qualifying direct deposits can overdraw up to $200 fee-free through SpotMe.",
@@ -139,7 +139,7 @@
       "https://cdn.current.com/agreements/current_fee-free_overdraft_terms_11_03_2026.pdf",
       "https://cdn.current.com/agreements/rate-fees-information_12_08_2026.pdf"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for savings bonus tied to payroll deposit",
       "why": "Current pairs a spending account with Savings Pods that earn a 4.00% bonus on up to $6,000 total when a $200 or larger payroll deposit arrives, plus fee-free overdraft and access to over 40,000 Allpoint ATMs.",
@@ -206,7 +206,7 @@
       "https://www.varomoney.com/privacy-legal/fees/",
       "https://www.varomoney.com/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a fee-free account at a chartered bank",
       "why": "Varo holds its own bank charter, so deposits are FDIC-insured directly with Varo up to $250,000. The account has no monthly or overdraft fees and allows free cash deposits at stand-alone CVS stores.",
@@ -282,7 +282,7 @@
       "https://www.wealthfront.com/cash",
       "https://www.wealthfront.com/cash"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for high yield with checking features",
       "why": "The Cash Account pays a 3.80% base APY as of 12/11/2026 with zero account fees, while offering a debit card, routing number and up to $8M in FDIC insurance eligibility through program banks.",
@@ -351,7 +351,7 @@
       "https://www.axosbank.com/personal/bank/checking-accounts",
       "https://www.axosbank.com/personal/bank/checking-accounts/axos-checking"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for unlimited domestic ATM fee refunds",
       "why": "Axos Checking has no monthly maintenance or overdraft fees, reimburses domestic ATM fees without a cap, and pays a promotional 1.00% APY when at least $1 in qualifying direct deposits arrives each month.",
@@ -755,7 +755,7 @@
     "access": "5,000 branches and 14,000 ATMs; Chase Mobile app; no paper checks. Fees may be charged by Chase and the ATM owner for non-Chase ATMs.",
     "creditRequirement": null,
     "rewards": null,
-    "welcomeBonus": "Get $175 as a new Chase banking customer: open a new Chase Secure Banking account and complete at least 10 qualifying transactions within 60 days of coupon enrollment. Offer expires 01/27/2027.",
+    "welcomeBonus": "Get $175 as a new Chase banking customer: open a new Chase Secure Banking account and complete at least 10 qualifying transactions within 90 days. Offer expires 04/14/2027.",
     "perks": [
       "Eligible direct deposits up to two business days early",
       "No fees to cash checks"
@@ -782,9 +782,10 @@
       "https://personal.chase.com/personal/secure-banking",
       "https://personal.chase.com/personal/checking",
       "https://media.chase.com/news/chase-accelerates-support-for-the-next-generation-with-modern-banking-solutions",
-      "https://www.chase.com/personal/offers/chase-college-checking-offer"
+      "https://www.chase.com/personal/offers/chase-college-checking-offer",
+      "https://www.chase.com/personal/offers/chase-secure-banking-starter-account-offer"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for young adults wanting branch access",
       "why": "Chase waives the $4.95 monthly fee for any account owner age 17 to 24, student or not. The account has no overdraft fees, no minimum deposit and access to 5,000 branches and 14,000 ATMs.",
@@ -792,7 +793,7 @@
       "watchOut": "No paper checks. After age 24 the $4.95 fee applies unless you receive $250 in qualifying electronic deposits per statement period. Non-Chase ATM use can cost fees."
     },
     "confidence": "medium",
-    "gaps": "Not in the requested list: added as the account Chase now offers 17-24 year-olds in place of College Checking (Chase press release dated May 5, 2026 says the fee waiver was expanded to all customers ages 17-24). Non-Chase ATM fee amount not captured. Two different bonus amounts appear on Chase pages ($175 expiring 01/27/2027 on the offer page; $100 with a stale 04/30/2022 date on the product page)."
+    "gaps": "Not in the requested list: added as the account Chase now offers 17-24 year-olds in place of College Checking (Chase press release dated May 5, 2026 says the fee waiver was expanded to all customers ages 17-24). Non-Chase ATM fee amount not captured. Two different bonus amounts appear on Chase pages ($175 expiring 04/14/2027 on the offer page; $100 with a stale 04/30/2022 date on the product page)."
   },
   {
     "id": "chase-high-school-checking",
@@ -841,7 +842,7 @@
       "https://www.chase.com/personal/checking/high-school-checking",
       "https://personal.chase.com/personal/checking"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for teens whose parents bank at Chase",
       "why": "Chase High School Checking has a $0 monthly service fee and no overdraft fees for teens ages 13 to 17, co-owned by a parent with a linked Chase checking account.",
@@ -910,7 +911,7 @@
       "https://www.capitalone.com/bank/checking-accounts/teen-checking-account/",
       "https://www.capitalone.com/bank/disclosures/checking-accounts/teen-checking-account/"
     ],
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for kids under 13",
       "why": "MONEY Teen Checking can be opened for children as young as 6 with a parent joint owner, charges no monthly fees, requires no minimum deposit and pays 0.10% APY on all balances.",
@@ -978,7 +979,7 @@
       "https://info.bankofamerica.com/en/student-banking/banking-accounts",
       "https://www.bankofamerica.com/salesservices/deposits/resources/safebalance-clarity-statement/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for under-25s who want no overdraft fees",
       "why": "The $4.95 monthly fee is waived while an account owner is under 25, and the account declines transactions rather than charging overdraft item fees. Teens 16 and older can open it as sole owner.",
@@ -1055,7 +1056,7 @@
       "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
       "https://www.usbank.com/dam/en/documents/pdfs/disclosures/consumer-pricing-information.pdf"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for students wanting branches and ATM waivers",
       "why": "U.S. Bank waives the $12 monthly fee on Smartly Checking for account owners ages 13 to 24 and waives its own fee on the first four non-U.S. Bank ATM transactions each statement period.",

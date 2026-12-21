@@ -37,7 +37,7 @@
     "sourceUrls": [
       "https://www.discover.com/credit-cards/secured/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "medium",
     "gaps": "Still offered but renamed 'Discover it Secured Cash Back' and the page now states 'You are now on a Capital One webpage'; deposit structure now mirrors Capital One ($49/$99/$200). Purchase APR, foreign transaction fee, late fee, cash advance fee and 5% quarterly cap were not shown on the official page fetched. Do not use older 'automatic reviews starting at 7 months' language; it no longer appears."
   },
@@ -80,7 +80,7 @@
       "https://www.capitalone.com/credit-cards/platinum-secured/",
       "https://www.capitalone.com/credit-cards/compare/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Late fee, cash advance fee and balance transfer fee amounts not shown on the fetched product page (Rate and fee section rendered empty)."
   },
@@ -170,7 +170,7 @@
     "sourceUrls": [
       "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "medium",
     "gaps": "Fetched page displayed 'This card is unavailable' (ZIP-code panel) and 'this page is temporarily unavailable' notices, so current availability is uncertain. Foreign transaction fee, late/cash advance fees, bureau reporting and eligibility not shown on page (refers to Terms and Conditions, not retrieved)."
   },
@@ -217,7 +217,7 @@
       "https://www.chime.com/credit/credit-builder/",
       "https://www.chime.com/policies/stride/chime-card-agreement/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Renamed 'Chime Card'. Product page cites issuers as The Bancorp Bank or Stride Bank; only the Stride agreement was read. Cash-back cap period for $1,500 not specified in what was read."
   },
@@ -292,7 +292,7 @@
       "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
       "https://www.usbank.com/credit-cards.html"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "medium",
     "gaps": "APR, foreign transaction fee, balance transfer, cash advance and late fees not rendered on page (dynamic values blank). Hub page also mentions a $15 annual streaming credit, not confirmed on product page. Both Altitude Go Secured and Cash+ Secured exist.",
     "perks": [
@@ -337,7 +337,7 @@
       "https://www.usbank.com/credit-cards/cash-plus-secured-visa-credit-card.html",
       "https://www.usbank.com/credit-cards.html"
     ],
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "medium",
     "gaps": "Annual fee amount blank on page (FAQ text garbled: 'No.' then '$ annual fee'); APR, foreign transaction, balance transfer, cash advance and late fees not rendered."
   },
@@ -377,7 +377,7 @@
       "https://www.capitalone.com/credit-cards/platinum/",
       "https://www.capitalone.com/credit-cards/compare/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Bureau reporting statement, late/cash advance/balance transfer fee amounts not shown on fetched page."
   },
@@ -503,7 +503,7 @@
     "sourceUrls": [
       "https://www.discover.com/credit-cards/student-credit-card/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Still offered; page now marked as a Capital One webpage. Foreign transaction fee and late fee not stated on fetched page."
   },
@@ -549,7 +549,7 @@
       "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
       "https://www.bankofamerica.com/credit-cards/student-credit-cards/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "medium",
     "gaps": "Page showed 'This card is unavailable' and 'temporarily unavailable' notices; availability uncertain. Foreign transaction fee, other fees, credit requirement and bureau reporting not on page. Bank of America Travel Rewards for Students not researched (student hub page listed no specific cards)."
   }

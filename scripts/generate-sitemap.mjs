@@ -112,6 +112,16 @@ function paymentPaths() {
 
 const LOAN_TYPES = ["personal-loan", "auto-loan", "mortgage"];
 
+/** Keep in sync with PRODUCT_PAGES_UPDATED in src/data/site.ts. */
+const PRODUCT_PAGES_DATE = readFileSync("src/data/site.ts", "utf8").match(/PRODUCT_PAGES_UPDATED = "([\d-]+)"/)[1];
+
+/** Mirrors productPageUpdated in src/data/product-pages.ts: the later of the product's check date and PRODUCT_PAGES_DATE. */
+function productPageDate(p) {
+  const checked = /^(\d{4}-\d{2}-\d{2})\b/.exec(String(p.asOf ?? "").trim())?.[1];
+  return checked && checked > PRODUCT_PAGES_DATE ? checked : PRODUCT_PAGES_DATE;
+}
+const latestDate = (list) => list.map(productPageDate).reduce((a, b) => (b > a ? b : a), PRODUCT_PAGES_DATE);
+
 function productData() {
   const src = readFileSync("src/data/products.generated.ts", "utf8");
   const all = JSON.parse(src.slice(src.indexOf("= [") + 2, src.lastIndexOf("];") + 1));
@@ -120,22 +130,29 @@ function productData() {
   );
   const paged = all.filter((p) => picked.has(p.id) || p.editorial);
   const slug = (b) => b.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-  const counts = {};
-  for (const p of paged) counts[slug(p.brand)] = (counts[slug(p.brand)] ?? 0) + 1;
+  const byBrand = {};
+  for (const p of paged) (byBrand[slug(p.brand)] ??= []).push(p);
+  const cards = paged.filter((p) => p.type === "credit-card");
+  const loans = paged.filter((p) => LOAN_TYPES.includes(p.type));
+  const banks = paged.filter((p) => p.type !== "credit-card" && !LOAN_TYPES.includes(p.type));
+  const institutionSlugs = Object.keys(byBrand).filter((s) => byBrand[s].length >= 2);
   return {
     products: [
-      "/best-credit-cards/cards",
-      "/best-banks/accounts",
-      ...(paged.some((p) => LOAN_TYPES.includes(p.type)) ? ["/best-loans/lenders"] : []),
-      ...paged.map((p) =>
-        p.type === "credit-card"
-          ? `/best-credit-cards/cards/${p.id}`
-          : LOAN_TYPES.includes(p.type)
-            ? `/best-loans/lenders/${p.id}`
-            : `/best-banks/accounts/${p.id}`,
-      ),
+      { path: "/best-credit-cards/cards", lastmod: latestDate(cards) },
+      { path: "/best-banks/accounts", lastmod: latestDate(banks) },
+      ...(loans.length ? [{ path: "/best-loans/lenders", lastmod: latestDate(loans) }] : []),
+      ...paged.map((p) => ({
+        path:
+          p.type === "credit-card"
+            ? `/best-credit-cards/cards/${p.id}`
+            : LOAN_TYPES.includes(p.type)
+              ? `/best-loans/lenders/${p.id}`
+              : `/best-banks/accounts/${p.id}`,
+        lastmod: productPageDate(p),
+      })),
     ],
-    institutions: Object.keys(counts).filter((s) => counts[s] >= 2).map((s) => `/institutions/${s}`),
+    institutions: institutionSlugs.map((s) => ({ path: `/institutions/${s}`, lastmod: latestDate(byBrand[s]) })),
+    institutionsDate: latestDate(institutionSlugs.flatMap((s) => byBrand[s])),
   };
 }
 /** Head-to-head pages (/best-credit-cards/compare/<a>-vs-<b>, /best-banks/compare/<a>-vs-<b>), mirrors src/data/versus-pages.ts. */
@@ -148,21 +165,23 @@ function versusPaths() {
   const paged = new Map(all.filter((p) => picked.has(p.id) || p.editorial).map((p) => [p.id, p]));
   const pairs = [...readFileSync("src/data/versus-pages.ts", "utf8").matchAll(/\bvs\("([a-z0-9-]+)", "([a-z0-9-]+)"\)/g)];
   const paths = { card: [], bank: [] };
+  const used = { card: [], bank: [] };
   for (const [, ida, idb] of pairs) {
     const a = paged.get(ida);
     const b = paged.get(idb);
     if (!a || !b || a.type !== b.type || LOAN_TYPES.includes(a.type)) continue;
     const kind = a.type === "credit-card" ? "card" : "bank";
-    paths[kind].push(`/${kind === "card" ? "best-credit-cards" : "best-banks"}/compare/${ida}-vs-${idb}`);
+    used[kind].push(a, b);
+    paths[kind].push({ path: `/${kind === "card" ? "best-credit-cards" : "best-banks"}/compare/${ida}-vs-${idb}`, lastmod: latestDate([a, b]) });
   }
   return [
-    ...(paths.card.length ? ["/best-credit-cards/compare", ...paths.card] : []),
-    ...(paths.bank.length ? ["/best-banks/compare", ...paths.bank] : []),
+    ...(paths.card.length ? [{ path: "/best-credit-cards/compare", lastmod: latestDate(used.card) }, ...paths.card] : []),
+    ...(paths.bank.length ? [{ path: "/best-banks/compare", lastmod: latestDate(used.bank) }, ...paths.bank] : []),
   ];
 }
 function productPagePaths() {
   const d = productData();
-  return [...d.products, ...(d.institutions.length ? ["/institutions", ...d.institutions] : [])];
+  return [...d.products, ...(d.institutions.length ? [{ path: "/institutions", lastmod: d.institutionsDate }, ...d.institutions] : [])];
 }
 
 const entries = [
@@ -201,8 +220,8 @@ const entries = [
   ...researchPagePaths().map((path) => ({ path, changefreq: "weekly", priority: "0.8", lastmod: COMPARISONS_DATE })),
   { path: "/how-we-compare", changefreq: "monthly", priority: "0.4", lastmod: COMPARISONS_DATE },
   { path: "/methodology", changefreq: "monthly", priority: "0.5", lastmod: METHODOLOGY_DATE },
-  ...productPagePaths().map((path) => ({ path, changefreq: "weekly", priority: "0.7", lastmod: COMPARISONS_DATE })),
-  ...versusPaths().map((path) => ({ path, changefreq: "weekly", priority: path.endsWith("/compare") ? "0.8" : "0.7", lastmod: COMPARISONS_DATE })),
+  ...productPagePaths().map(({ path, lastmod }) => ({ path, changefreq: "weekly", priority: "0.7", lastmod })),
+  ...versusPaths().map(({ path, lastmod }) => ({ path, changefreq: "weekly", priority: path.endsWith("/compare") ? "0.8" : "0.7", lastmod })),
   { path: "/guides", changefreq: "weekly", priority: "0.8", lastmod: GUIDES_DATE },
   ...Array.from({ length: guidePageCount - 1 }, (_, i) => ({
     path: `/guides/page/${i + 2}`,

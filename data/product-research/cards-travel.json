@@ -147,7 +147,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/venture/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Application terms disclosure has no 'as of' date. Authorized user fee not stated. Rates and fees read from the Capital One Application Terms disclosure modal on the official product page."
   },
@@ -197,7 +197,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/venture-x/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "No 'as of' date on disclosures. Authorized user fee not stated as a dollar amount (page says some benefits may require additional fees). Rates and fees read from the Capital One Application Terms disclosure modal on the official product page."
   },
@@ -244,7 +244,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/ventureone/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Card page does not mention transfer partners; not confirmed for this card. No 'as of' date on disclosures. Rates and fees read from the Capital One Application Terms disclosure modal on the official product page."
   },
@@ -296,7 +296,7 @@
       "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
       "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/gold-card/25330-10-0/#FeeTable"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Welcome offer is personalized ('as high as 100,000'); actual offer varies by applicant. Rates & Fees page shows no 'as of' date."
   },
@@ -349,7 +349,7 @@
       "https://www.americanexpress.com/us/credit-cards/card/platinum/",
       "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/platinum-card/25330-10-0/#FeeTable"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Welcome offer personalized ('as high as 175,000'; pre-qualification banner lists 100,000, 125,000 or 150,000 offers). Platinum page did not state transfer partner count (Gold page states Membership Rewards transfers to 20 partners)."
   },
@@ -447,7 +447,7 @@
       "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
       "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079333&productoffercode=75&locale=en_US"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "An earlier text-only fetch of the card page showed 17.49%–27.49%; the live page and terms showed 17.74%–27.74% (recorded). Exact BofA Rewards boost percentage not stated on card page. No transfer partners."
   },
@@ -495,7 +495,7 @@
     "sourceUrls": [
       "https://creditcards.wellsfargo.com/autograph-visa-credit-card/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "medium",
     "gaps": "Wells Fargo 'Important Credit Terms' page returned an error ('cannot process your request') in both fetch and live browser, so balance transfer APR/fee, late fee and cash advance terms are not confirmed (null/empty). Transfer partners not named or counted on the card page."
   }

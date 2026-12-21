@@ -8,13 +8,14 @@ import { RichText } from "@/components/rich-text";
 import type { FinancialProduct } from "@/data/product-types";
 import {
   KIND,
-  PRODUCT_PAGES_UPDATED,
   asOfLabel,
   displayName,
   featuredIn,
   institutionFor,
   isCardProduct,
+  productCheckedDate,
   productKind,
+  productPageUpdated,
   productPath,
   sentence,
   similarProducts,
@@ -55,8 +56,6 @@ const TEAM = {
     label: "Best Loans",
   },
 } as const;
-
-const UPDATED = PRODUCT_PAGES_UPDATED;
 
 /** Descriptive anchor text for an official source link, from what the URL points to. */
 function sourceLabel(p: FinancialProduct, url: string): string {
@@ -260,8 +259,8 @@ export function productHead(p: FinancialProduct) {
           description,
           inLanguage: "en-US",
           isPartOf: { "@id": WEBSITE_ID },
-          dateModified: UPDATED,
-          lastReviewed: UPDATED,
+          dateModified: productPageUpdated(p),
+          lastReviewed: productPageUpdated(p),
           ...(reviewer ? { reviewedBy: authorPersonSchema(reviewer) } : {}),
           publisher: organizationRef,
           mainEntity: { "@id": productId },
@@ -283,6 +282,7 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
   const kind = productKind(product);
   const loan = kind === "loan";
   const team = TEAM[kind];
+  const checked = productCheckedDate(product);
   const pros = product.highlights.slice(0, 6);
   const cons = product.restrictions.slice(0, 5);
   const features = featuredIn(product.id);
@@ -349,11 +349,17 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
             </div>
           ))}
         </dl>
+        {checked ? (
+          <p className="mt-3 text-sm text-muted-foreground">
+            Rates and fees checked on {product.brand}&apos;s official site on{" "}
+            <time dateTime={checked}>{asOfLabel(product.asOf)}</time>.
+          </p>
+        ) : null}
 
         <EditorialByline
           author={authorBySlug(team.author)}
           reviewer={authorBySlug(team.reviewer)}
-          updated={UPDATED}
+          updated={productPageUpdated(product)}
         />
         <EditorialDisclosure />
 
@@ -474,7 +480,7 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
           </h2>
           <p className="mt-2 text-sm text-muted-foreground">
             Every rate, fee and condition on this page was copied from these {product.brand}{" "}
-            pages in {PRODUCTS_CHECKED}. Approval and terms are at the institution&apos;s discretion
+            pages{checked ? <> and last checked on {asOfLabel(product.asOf)}</> : <> in {PRODUCTS_CHECKED}</>}. Approval and terms are at the institution&apos;s discretion
             and can change, so confirm them there before you apply.
           </p>
           <ul className="mt-3 grid gap-2 text-sm">

@@ -51,7 +51,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/savor/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for dining, grocery and entertainment spending",
       "why": "It earns unlimited 3% cash back at grocery stores and on dining, entertainment and popular streaming services with a $0 annual fee and no foreign transaction fees.",
@@ -118,7 +118,7 @@
       "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
       "https://onboarding.usbank.com/gateway/partner/credit-card/begin?locationCode=8069&offerId=WRH8D23H2R&sourceCode=88256&page=terms"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for choosing your own 5% categories",
       "why": "Cardholders pick two categories that earn 5% cash back on the first $2,000 in combined purchases each quarter, plus one 2% everyday category, with a $0 annual fee.",
@@ -189,7 +189,7 @@
       "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
       "https://onboarding.usbank.com/gateway/partner/credit-card/begin?locationCode=18569&offerId=8BB5BD89H1&sourceCode=88416&page=terms"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no-annual-fee travel points",
       "why": "It earns 4X points on travel and 4X at gas stations on the first $1,000 each quarter with a $0 annual fee and no foreign transaction fees.",
@@ -208,7 +208,7 @@
     "category": "travel",
     "rate": {
       "kind": "APR",
-      "value": "18.74% to 28.74% variable APR",
+      "value": "18.99% to 28.99% variable APR",
       "conditions": "Based on creditworthiness, after the 0% introductory APR for 15 months; accurate based on a 7.0% Prime Rate"
     },
     "rateTable": [
@@ -262,7 +262,7 @@
       "https://www.citi.com/credit-cards/citi-strata-credit-card",
       "https://online.citi.com/US/nga/cards/displayterms?app=UNSOL&HKOP=694a2bccaa4fab7c7710d9d9f1f36fbac5552a971559393761b722e87102c50f"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no-annual-fee everyday points",
       "why": "It has no annual fee and earns 3x points at supermarkets, gas and EV charging stations, select transit and one category you choose, plus a 0% introductory APR for 15 months.",
@@ -347,7 +347,7 @@
       "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
       "https://www.synchronybankterms.com/syfterms/html/PayPalCashbackApplyTerms_combo.htm"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for frequent PayPal checkout users",
       "why": "It earns unlimited 3% cash back when you check out with PayPal and 1.5% on all other purchases, with no annual fee and no rotating categories.",
@@ -515,13 +515,13 @@
     "category": "store",
     "rate": {
       "kind": "APR",
-      "value": "18.99% to 27.49% variable APR",
+      "value": "19.24% to 27.74% variable APR",
       "conditions": "Based on creditworthiness; accurate based on a 7.0% Prime Rate"
     },
     "rateTable": [
       {
         "label": "Balance transfer APR (transfers within 2 months of opening)",
-        "value": "18.99% to 27.49%"
+        "value": "19.24% to 27.74%"
       },
       {
         "label": "Cash advance APR",
@@ -577,7 +577,7 @@
       "https://www.citi.com/credit-cards/costco-anywhere-visa-card",
       "https://online.citi.com/US/nga/cards/displayterms?app=UNSOL&HKOP=ff482def0edca8c2a95edc6cbf1c3246f07e5c1ab1868aa4e1c07c3775d5f45d"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for Costco members who buy gas",
       "why": "It earns 5% on gas at Costco and 4% on other eligible gas and EV charging on the first $7,000 per year, 3% on restaurants and eligible travel, and has no foreign transaction fee.",
@@ -638,7 +638,7 @@
     "sourceUrls": [
       "https://www.apple.com/apple-card/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for iPhone users who pay with Apple Pay",
       "why": "It has no annual, foreign transaction or late fees and pays 3% Daily Cash at Apple and select merchants and 2% on other Apple Pay purchases.",
@@ -657,13 +657,13 @@
     "category": "store",
     "rate": {
       "kind": "APR",
-      "value": "28.20% variable APR",
+      "value": "28.45% variable APR",
       "conditions": "From Target's mail-in credit application disclosure F9100 (R01/2026); varies with the Prime Rate; current rate may differ"
     },
     "rateTable": [
       {
         "label": "Target Mastercard cash advance APR (R01/2026 disclosure)",
-        "value": "29.40%"
+        "value": "29.65%"
       }
     ],
     "introApr": null,
@@ -707,17 +707,18 @@
     "sourceUrls": [
       "https://www.target.com/circlecard",
       "https://www.target.com/c/redcard-target-credit-card-rates-fees/-/N-4tgiz?stof=true",
-      "https://digitalcontent.target.com/vault/1769580000/CLOUD_d7063cdc-709f-4802-a0ed-65ebf66fc34d.pdf"
+      "https://digitalcontent.target.com/vault/1769580000/CLOUD_d7063cdc-709f-4802-a0ed-65ebf66fc34d.pdf",
+      "https://www.target.com/circlecard/credit-rates-and-fees"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for regular Target shoppers",
       "why": "It takes 5% off Target purchases at checkout in store and online and has no annual fee.",
       "goodFor": "Shoppers who buy at Target often and pay the balance in full each month.",
-      "watchOut": "The disclosed purchase APR is 28.20% variable. The bank decides whether you receive the store-only card or the Mastercard, and some purchases are excluded from the 5% discount."
+      "watchOut": "The disclosed purchase APR is 28.45% variable. The bank decides whether you receive the store-only card or the Mastercard, and some purchases are excluded from the 5% discount."
     },
     "confidence": "medium",
-    "gaps": "APR comes from the January 2026 mail-in application disclosure PDF (values extracted from an unlabeled text layer: 28.20% purchases for both cards, 29.40% cash advances); Target's live rates-and-fees page was unavailable in the browser and showed no numbers when fetched, so the current APR may differ. Foreign transaction fee for the Target Mastercard not verified. Welcome offer has no stated end date."
+    "gaps": "APR read from Target's live rates-and-fees page (target.com/circlecard/credit-rates-and-fees) on 2026-12-21: 28.45% purchases for both cards, 29.65% cash advances (Target Mastercard)."
   },
   {
     "id": "capital-one-quicksilverone",
@@ -763,7 +764,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/quicksilverone/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for flat cash back with fair credit",
       "why": "It earns unlimited 1.5% cash back on every purchase and is labeled by the issuer for fair credit, with automatic credit line reviews in as little as 6 months.",

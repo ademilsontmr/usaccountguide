@@ -7,7 +7,7 @@ import {
   displayName,
   featuredIn,
   institutions,
-  PRODUCT_PAGES_UPDATED,
+  latestProductUpdated,
   productPath,
   type InstitutionGroup,
 } from "@/data/product-pages";
@@ -25,6 +25,10 @@ import {
   WEBSITE_ID,
 } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
+
+/** Latest date any of an institution's products was checked. */
+const groupUpdated = (g: InstitutionGroup) => latestProductUpdated([...g.accounts, ...g.cards, ...g.loans]);
+const allInstitutionsUpdated = () => latestProductUpdated(institutions.flatMap((g) => [...g.accounts, ...g.cards, ...g.loans]));
 
 const TYPE_LABEL: Record<FinancialProduct["type"], string> = {
   savings: "Savings",
@@ -131,8 +135,8 @@ export function institutionHead(g: InstitutionGroup) {
           description,
           inLanguage: "en-US",
           isPartOf: { "@id": WEBSITE_ID },
-          dateModified: PRODUCT_PAGES_UPDATED,
-          lastReviewed: PRODUCT_PAGES_UPDATED,
+          dateModified: groupUpdated(g),
+          lastReviewed: groupUpdated(g),
           publisher: organizationRef,
           about: { "@id": `${absoluteUrl(path)}#institution` },
           mainEntity: {
@@ -249,7 +253,7 @@ export function InstitutionPageView({ group }: { group: InstitutionGroup }) {
           {PRODUCTS_CHECKED}.
         </p>
         <p className="mt-2 text-sm text-muted-foreground">
-          Last reviewed <time dateTime={PRODUCT_PAGES_UPDATED}>{displayDate(PRODUCT_PAGES_UPDATED)}</time>
+          Last reviewed <time dateTime={groupUpdated(group)}>{displayDate(groupUpdated(group))}</time>
         </p>
 
         <dl className="mt-6 grid gap-3 sm:grid-cols-3">
@@ -415,8 +419,8 @@ export function institutionsIndexHead() {
           url: absoluteUrl("/institutions"),
           inLanguage: "en-US",
           isPartOf: { "@id": WEBSITE_ID },
-          dateModified: PRODUCT_PAGES_UPDATED,
-          lastReviewed: PRODUCT_PAGES_UPDATED,
+          dateModified: allInstitutionsUpdated(),
+          lastReviewed: allInstitutionsUpdated(),
           publisher: organizationRef,
           mainEntity: {
             "@type": "ItemList",
@@ -445,7 +449,7 @@ export function InstitutionsIndexView() {
         <p className="subtitle mt-3 max-w-2xl text-lg text-muted-foreground">{INDEX_DESC}</p>
         <p className="mt-2 text-sm text-muted-foreground">
           {institutions.length} institutions · Last reviewed{" "}
-          <time dateTime={PRODUCT_PAGES_UPDATED}>{displayDate(PRODUCT_PAGES_UPDATED)}</time>
+          <time dateTime={allInstitutionsUpdated()}>{displayDate(allInstitutionsUpdated())}</time>
         </p>
         <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {institutions.map((g) => (

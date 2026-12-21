@@ -67,7 +67,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.chase.com/personal/checking/total-checking",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -124,7 +124,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.bankofamerica.com/deposits/checking/advantage-banking/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -182,7 +182,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.bankofamerica.com/deposits/checking/advantage-banking/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -241,7 +241,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.wellsfargo.com/checking/everyday/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -300,7 +300,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.wellsfargo.com/checking/clear-access-banking/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -357,7 +357,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.citi.com/banking/checking-account",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -416,7 +416,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.citi.com/banking/access-checking",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -592,7 +592,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -650,7 +650,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.ally.com/bank/interest-checking-account/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -766,7 +766,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.sofi.com/banking/checking-account/",
-    "asOf": "Rates current as of 10/20/2026",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -883,7 +883,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -937,7 +937,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.americanexpress.com/en-us/banking/online-savings/account/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -993,7 +993,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/bank/savings-accounts/online-performance-savings-account/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1049,7 +1049,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.synchrony.com/banking/products/high-yield-savings",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1110,7 +1110,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.sofi.com/banking/",
-    "asOf": "10/20/2026 (rates 'current as of 10/20/26'; page checked 2026-11-19)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1169,7 +1169,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://banking.us.barclays/online-savings.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1228,7 +1228,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.cit.com/cit-bank/platinum-savings",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1287,7 +1287,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.varomoney.com/savings-account/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1298,8 +1298,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.49%–28.74% variable",
-      "conditions": "Purchase APR based on creditworthiness; Prime (7.0%) + 11.49% to 21.74%. Cash advance APR 29.99% variable. Penalty APR up to 29.99% (late or returned payment), may apply indefinitely."
+      "value": "18.74%–28.99% variable",
+      "conditions": "Purchase APR based on creditworthiness; Prime (7.25%) + 11.49% to 21.74%. Cash advance APR 29.99% variable. Penalty APR up to 29.99% (late or returned payment), may apply indefinitely."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -1307,7 +1307,7 @@ export const products: FinancialProduct[] = [
     "originationFee": null,
     "fundingTime": null,
     "category": "cash-back",
-    "introApr": "Balance transfers only: 0% intro APR for 18 months from date of account opening on transfers completed within 4 months of account opening; then 18.49%–28.74% variable. No intro APR on purchases.",
+    "introApr": "Balance transfers only: 0% intro APR for 18 months from date of account opening on transfers completed within 4 months of account opening; then 18.74%–28.99% variable. No intro APR on purchases.",
     "balanceTransferFee": "Intro fee of either $5 or 3% of each transfer (whichever is greater) for transfers made within 4 months of account opening; after that, either $5 or 5% (whichever is greater).",
     "annualFee": "$0",
     "monthlyFee": null,
@@ -1320,7 +1320,7 @@ export const products: FinancialProduct[] = [
     "access": null,
     "creditRequirement": null,
     "rewards": "Earn 2% cash back on purchases: 1 ThankYou Point per $1 spent on purchases plus 1 ThankYou Point per $1 paid on the purchase balance (Purchase Tracker). Additional 3 ThankYou Points per $1 on hotels, car rentals and attractions booked with Citi Travel (5 total). No caps, no category enrollment. Balance transfers do not earn cash back.",
-    "welcomeBonus": "$200 cash back bonus after $750 in purchases in the first 3 months of account opening (fulfilled as ThankYou Points; not available if you received a new account bonus for a Citi Double Cash account in the past 48 months). Offers may vary.",
+    "welcomeBonus": "$200 cash back bonus after $1,500 in purchases in the first 6 months of account opening (fulfilled as ThankYou Points; not available if you received a new account bonus for a Citi Double Cash account in the past 48 months). Offers may vary.",
     "graduation": null,
     "reportsToBureaus": null,
     "eligibility": "Bonus ThankYou Points are not available if you have received a new account bonus for a Citi Double Cash account in the past 48 months or if you converted another Citi card on which you earned a new account bonus in the last 48 months into a Citi Double Cash account. New accounts only; must be 18+ (21+ in Puerto Rico).",
@@ -1349,7 +1349,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1525,7 +1525,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1581,7 +1581,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/quicksilver/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1641,7 +1641,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.discover.com/credit-cards/cash-back/it-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1701,7 +1701,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1759,7 +1759,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1818,7 +1818,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1872,7 +1872,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.discover.com/credit-cards/secured/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1927,7 +1927,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/platinum-secured/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2041,7 +2041,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2100,7 +2100,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.chime.com/credit/credit-builder/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2157,7 +2157,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2211,7 +2211,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.usbank.com/credit-cards/cash-plus-secured-visa-credit-card.html",
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2263,7 +2263,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/platinum/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2425,7 +2425,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.discover.com/credit-cards/student-credit-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2483,7 +2483,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2674,7 +2674,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/venture/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2737,7 +2737,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/venture-x/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2797,7 +2797,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/ventureone/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2862,7 +2862,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2928,7 +2928,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -3052,7 +3052,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -3113,7 +3113,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -3211,7 +3211,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.marcus.com/us/en/savings/high-yield-cds",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a wide range of terms",
       "why": "Nine terms from 6 months to 6 years, with 4.60% APY at 12 months and 4.70% APY from 18 months up. A 10-day guarantee gives the higher rate if the term's rate rises after opening.",
@@ -3289,7 +3289,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.marcus.com/us/en/savings/no-penalty-cds",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for penalty-free access with term choice",
       "why": "Three no-penalty terms (7, 11 and 13 months) at 3.75% to 4.00% APY. The full balance and interest can be withdrawn without penalty starting 7 days after funding.",
@@ -3468,7 +3468,7 @@ export const products: FinancialProduct[] = [
     "type": "cd",
     "rate": {
       "kind": "APY",
-      "value": "4.45% APY (12-month)",
+      "value": "4.70% APY (12-month)",
       "conditions": "Rate is fixed upon opening and stays fixed until maturity. No minimum deposit. APY applies to the entire balance."
     },
     "earlyWithdrawalPenalty": "Terms of 12 months or less: 3 months of interest. Terms longer than 12 months: 6 months of interest. Partial withdrawals are not allowed during the term. Penalty also applies to withdrawals made after the 10-day grace period.",
@@ -3507,7 +3507,7 @@ export const products: FinancialProduct[] = [
     "highlights": [
       "No minimum deposit",
       "Nine terms from 6 to 60 months",
-      "4.45% APY on the 12-month term and up to 4.70% APY on the 60-month term",
+      "4.70% APY on the 12-month and 60-month terms",
       "Flexible interest payout options"
     ],
     "sourceUrls": [
@@ -3524,7 +3524,7 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "12-month",
-        "value": "4.45% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "18-month",
@@ -3552,10 +3552,10 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.capitalone.com/bank/cds/online-cds/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no-minimum CDs from 1 to 5 years",
-      "why": "Terms of 12 months and longer pay 4.45% to 4.70% APY with no minimum deposit and no monthly fee. Nine terms run from 6 to 60 months, and interest can be paid out monthly, annually or at maturity.",
+      "why": "Terms of 12 months and longer pay 4.50% to 4.70% APY with no minimum deposit and no monthly fee. Nine terms run from 6 to 60 months, and interest can be paid out monthly, annually or at maturity.",
       "goodFor": "Savers who want to lock a rate for one to five years and start with any amount.",
       "watchOut": "The 6- and 9-month terms pay only 3.30% and 3.75% APY. Early withdrawal costs 3 months of interest (terms up to 12 months) or 6 months (longer terms); partial withdrawals are not allowed."
     }
@@ -3681,7 +3681,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.synchrony.com/banking/products/cd",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for many term choices, no minimum",
       "why": "No minimum deposit and standard terms from 3 to 60 months, with 4.60% APY at 12 months, 4.85% at 15 months and 5.00% at 60 months. Interest paid during the term can be withdrawn without penalty.",
@@ -3778,7 +3778,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://banking.us.barclays/online-cds.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a 24-month CD with small penalty",
       "why": "The 24-month term pays 5.00% APY with no minimum deposit, and the early withdrawal penalty on terms of 24 months or less is 90 days of simple interest. The grace period at maturity is 14 days.",
@@ -3877,7 +3877,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.cit.com/cit-bank/bank/cds/term-cds",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for short terms only",
       "why": "The 6-month and 1-year terms pay 3.75% and 4.00% APY with daily compounding and no opening or maintenance fees. A 10-day grace period applies at maturity.",
@@ -3944,7 +3944,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.cit.com/cit-bank/bank/cds/no-penalty-cd",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a higher-rate no-penalty CD",
       "why": "An 11-month CD at 3.90% APY that allows withdrawal of the total balance and interest without penalty beginning 7 days after funding. No opening or maintenance fees.",
@@ -4049,7 +4049,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.americanexpress.com/en-us/banking/online-savings/cd-account/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a rate lock before funding",
       "why": "No minimum balance, and the fixed rate is the higher of the rate at application or at funding. The 10- and 22-month terms pay 4.60% APY and the 60-month term pays 4.50%; the 11-, 12-, 14-, 18- and 24-month terms pay 3.85% and the 36- and 48-month terms pay 3.75%.",
@@ -4145,7 +4145,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.navyfederal.org/checking-savings/savings/certificates/certificate-accounts.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for military families wanting long terms",
       "why": "Terms run from 3 months to 7 years, with 4.15% APY on the 12-month term at a $1,000 minimum. The grace period after maturity is 21 days.",
@@ -4276,7 +4276,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.alliantcreditunion.org/bank/credit-union-certificate",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best credit union CD open to anyone",
       "why": "Pays 4.45% APY on the 12-month term with a $1,000 minimum, and membership is open through an employer, another member or the Alliant Credit Union Foundation. Early withdrawal penalties are capped at 90 to 180 days of dividends.",
@@ -4347,7 +4347,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.chime.com/online-banking/checking-account/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for fee-free overdraft with direct deposit",
       "why": "Chime charges no monthly or overdraft fees and requires no opening deposit. Members with $200 or more in monthly qualifying direct deposits can overdraw up to $200 fee-free through SpotMe.",
@@ -4430,7 +4430,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://current.com/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for savings bonus tied to payroll deposit",
       "why": "Current pairs a spending account with Savings Pods that earn a 4.00% bonus on up to $6,000 total when a $200 or larger payroll deposit arrives, plus fee-free overdraft and access to over 40,000 Allpoint ATMs.",
@@ -4499,7 +4499,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.varomoney.com/bank-account/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a fee-free account at a chartered bank",
       "why": "Varo holds its own bank charter, so deposits are FDIC-insured directly with Varo up to $250,000. The account has no monthly or overdraft fees and allows free cash deposits at stand-alone CVS stores.",
@@ -4577,7 +4577,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.wealthfront.com/cash",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for high yield with checking features",
       "why": "The Cash Account pays a 3.80% base APY as of 12/11/2026 with zero account fees, while offering a debit card, routing number and up to $8M in FDIC insurance eligibility through program banks.",
@@ -4648,7 +4648,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.axosbank.com/personal/bank/checking-accounts/axos-checking",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for unlimited domestic ATM fee refunds",
       "why": "Axos Checking has no monthly maintenance or overdraft fees, reimburses domestic ATM fees without a cap, and pays a promotional 1.00% APY when at least $1 in qualifying direct deposits arrives each month.",
@@ -4686,7 +4686,7 @@ export const products: FinancialProduct[] = [
     "access": "5,000 branches and 14,000 ATMs; Chase Mobile app; no paper checks. Fees may be charged by Chase and the ATM owner for non-Chase ATMs.",
     "creditRequirement": null,
     "rewards": null,
-    "welcomeBonus": "Get $175 as a new Chase banking customer: open a new Chase Secure Banking account and complete at least 10 qualifying transactions within 60 days of coupon enrollment. Offer expires 01/27/2027.",
+    "welcomeBonus": "Get $175 as a new Chase banking customer: open a new Chase Secure Banking account and complete at least 10 qualifying transactions within 90 days. Offer expires 04/14/2027.",
     "graduation": null,
     "reportsToBureaus": null,
     "eligibility": "Monthly fee waived for any account owner age 17-24 (no student status required). 17-year-olds must open at a Chase branch.",
@@ -4712,11 +4712,12 @@ export const products: FinancialProduct[] = [
       "https://personal.chase.com/personal/secure-banking",
       "https://personal.chase.com/personal/checking",
       "https://media.chase.com/news/chase-accelerates-support-for-the-next-generation-with-modern-banking-solutions",
-      "https://www.chase.com/personal/offers/chase-college-checking-offer"
+      "https://www.chase.com/personal/offers/chase-college-checking-offer",
+      "https://www.chase.com/personal/offers/chase-secure-banking-starter-account-offer"
     ],
     "rateTable": [],
     "officialUrl": "https://personal.chase.com/personal/secure-banking",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for young adults wanting branch access",
       "why": "Chase waives the $4.95 monthly fee for any account owner age 17 to 24, student or not. The account has no overdraft fees, no minimum deposit and access to 5,000 branches and 14,000 ATMs.",
@@ -4775,7 +4776,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.chase.com/personal/checking/high-school-checking",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for teens whose parents bank at Chase",
       "why": "Chase High School Checking has a $0 monthly service fee and no overdraft fees for teens ages 13 to 17, co-owned by a parent with a linked Chase checking account.",
@@ -4846,7 +4847,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.capitalone.com/bank/checking-accounts/teen-checking-account/",
-    "asOf": "11/19/2026",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for kids under 13",
       "why": "MONEY Teen Checking can be opened for children as young as 6 with a parent joint owner, charges no monthly fees, requires no minimum deposit and pays 0.10% APY on all balances.",
@@ -4916,7 +4917,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://info.bankofamerica.com/en/student-banking/banking-accounts",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for under-25s who want no overdraft fees",
       "why": "The $4.95 monthly fee is waived while an account owner is under 25, and the account declines transactions rather than charging overdraft item fees. Teens 16 and older can open it as sole owner.",
@@ -4995,7 +4996,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.usbank.com/bank-accounts/checking-accounts/student-checking-account.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for students wanting branches and ATM waivers",
       "why": "U.S. Bank waives the $12 monthly fee on Smartly Checking for account owners ages 13 to 24 and waives its own fee on the first four non-U.S. Bank ATM transactions each statement period.",
@@ -5081,7 +5082,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.ufbdirect.com/savings/high-yield-savings-account",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a savings account with ATM card",
       "why": "UFB Portfolio Savings pays 3.26% APY on every balance tier with no maintenance fees, no minimum deposit and a complimentary ATM card. New customers using code UFB75 by 02/01/27 can earn 4.01% APY for up to six months.",
@@ -5145,7 +5146,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.everbank.com/banking/performance-savings",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a single rate on any balance",
       "why": "EverBank Performance Savings pays 4.20% APY on all balances for new accounts, with $0 to open, no minimum balance and a $0 monthly maintenance fee. Mobile check deposits are allowed up to $50,000 a day.",
@@ -5213,7 +5214,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.secure.citizensaccess.com/Citizens/personal/savings-cds/savings",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a no-fee, penny-minimum savings",
       "why": "Citizens Access Savings pays 2.80% APY on all balances with no service fees or account opening fees and a $0.01 minimum deposit. It is an online-only division of Citizens Bank, N.A.",
@@ -5278,7 +5279,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.openbank.us/banking/high-yield-savings-account",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a high standard savings rate",
       "why": "Openbank High Yield Savings lists a 4.00% standard variable APY. Openbank is a division of Santander Bank, N.A., Member FDIC.",
@@ -5357,7 +5358,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.axosbank.com/personal/bank/axos-one",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for direct depositors bundling checking",
       "why": "Axos ONE Savings pays a boosted 4.21% APY on the first $249,999.99 when the linked Axos ONE Checking meets deposit and balance requirements, with no monthly maintenance fees and 95,000+ fee-free ATMs through the bundle.",
@@ -5419,7 +5420,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.salliemae.com/savings/money-market-account/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for check writing with no minimum",
       "why": "The Sallie Mae Money Market Account pays 3.70% APY with no minimum deposit, no minimum balance and no monthly maintenance fees, and it lets you write checks from the account.",
@@ -5555,7 +5556,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.cit.com/cit-bank/bank/money-market-account",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for Bill Pay from savings",
       "why": "CIT Bank's Money Market Account pays 1.55% APY with no monthly service fees and a $100 minimum opening deposit, and it supports Bill Pay, Zelle and PayPal transfers. CIT Bank is a division of First-Citizens Bank & Trust Company.",
@@ -5626,7 +5627,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for occasional Delta flyers checking bags",
       "why": "Offers a first checked bag free on Delta flights, 15% off Delta award travel and 2X miles on Delta, restaurants and U.S. supermarkets, with a $0 introductory annual fee in the first year.",
@@ -5715,7 +5716,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "19.49%–27.99% variable APR",
+      "value": "19.74%–28.24% variable APR",
       "conditions": null
     },
     "earlyWithdrawalPenalty": null,
@@ -5762,7 +5763,8 @@ export const products: FinancialProduct[] = [
       "No foreign transaction fee"
     ],
     "sourceUrls": [
-      "https://creditcards.chase.com/travel-credit-cards/southwest/plus"
+      "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63968.html"
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
@@ -5901,7 +5903,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for Alaska and Hawaiian Airlines flyers",
       "why": "Earns 3 points per $1 on Alaska and Hawaiian purchases and offers a $99 Companion Fare each anniversary after $6,000 in spending, plus a free checked bag for the cardholder and up to 6 guests.",
@@ -5970,7 +5972,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for frequent JetBlue flyers",
       "why": "Earns 6X points on JetBlue purchases and adds a first checked bag free for the cardmember and up to 3 companions, 5,000 anniversary points and 10% of points back on award flights.",
@@ -5986,7 +5988,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "19.49%–27.99% variable APR",
+      "value": "19.74%–28.24% variable APR",
       "conditions": null
     },
     "earlyWithdrawalPenalty": null,
@@ -6032,11 +6034,12 @@ export const products: FinancialProduct[] = [
       "No foreign transaction fee"
     ],
     "sourceUrls": [
-      "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless"
+      "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65195.html"
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for an annual Marriott free night",
       "why": "For a $95 annual fee it provides a yearly Free Night Award at properties up to 35,000 points, automatic Silver Elite status and 15 Elite Night Credits, and earns 6X points at Marriott Bonvoy hotels.",
@@ -6102,7 +6105,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no-annual-fee Hilton rewards",
       "why": "Charges no annual fee and no foreign transaction fee while earning 7X points at Hilton properties and 5X at U.S. restaurants, supermarkets and gas stations, with complimentary Silver status.",
@@ -6171,7 +6174,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for Hilton Gold status",
       "why": "Includes complimentary Hilton Honors Gold status, up to $200 a year in Hilton statement credits and 12X points at Hilton properties for a $150 annual fee.",
@@ -6187,7 +6190,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "19.49%–27.99% variable APR",
+      "value": "19.74%–28.24% variable APR",
       "conditions": null
     },
     "earlyWithdrawalPenalty": null,
@@ -6232,7 +6235,8 @@ export const products: FinancialProduct[] = [
       "No foreign transaction fee"
     ],
     "sourceUrls": [
-      "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
+      "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC61032.html"
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
@@ -6252,7 +6256,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "19.49%–27.99% variable APR",
+      "value": "19.74%–28.24% variable APR",
       "conditions": null
     },
     "earlyWithdrawalPenalty": null,
@@ -6303,11 +6307,12 @@ export const products: FinancialProduct[] = [
       "No foreign transaction fee"
     ],
     "sourceUrls": [
-      "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
+      "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+      "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65909.html"
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for IHG stays and reward nights",
       "why": "Combines an anniversary free night at hotels up to 50,000 points, automatic Gold Elite status and a fourth night free on reward stays, and earns 10X points at IHG hotels.",
@@ -6392,7 +6397,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://creditcards.wellsfargo.com/reflect-visa-credit-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for 21 months at 0% on both",
       "why": "It gives 0% intro APR for 21 months from account opening on both purchases and qualifying balance transfers, with a $0 annual fee and cell phone protection of up to $600.",
@@ -6408,7 +6413,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "17.74% - 28.49% variable APR",
+      "value": "17.99% - 28.74% variable APR",
       "conditions": "Based on creditworthiness; applies after the intro period."
     },
     "earlyWithdrawalPenalty": null,
@@ -6474,7 +6479,7 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "Regular purchase and balance transfer APR",
-        "value": "17.74% - 28.49% variable"
+        "value": "17.99% - 28.74% variable"
       },
       {
         "label": "Cash advance APR",
@@ -6482,12 +6487,12 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.citi.com/credit-cards/citi-simplicity-credit-card",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no late fees or penalty rate",
       "why": "Citi states the card has no late fee, no penalty rate and no annual fee, plus 0% intro APR for 18 months on purchases and balance transfers.",
       "goodFor": "Someone paying down a balance who wants protection from late fees and penalty rates if a payment slips.",
-      "watchOut": "Transfers must be completed in the first 4 months, and a balance transfer fee applies — check the current amount on Citi's page. No rewards, a 3% foreign purchase fee, and 17.74% - 28.49% variable APR after the intro period."
+      "watchOut": "Transfers must be completed in the first 4 months, and a balance transfer fee applies — check the current amount on Citi's page. No rewards, a 3% foreign purchase fee, and 17.99% - 28.74% variable APR after the intro period."
     }
   },
   {
@@ -6498,7 +6503,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "16.74% - 27.49% variable APR",
+      "value": "16.99% - 27.74% variable APR",
       "conditions": "Based on creditworthiness; applies after the intro periods."
     },
     "earlyWithdrawalPenalty": null,
@@ -6561,7 +6566,7 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "Regular purchase and balance transfer APR",
-        "value": "16.74% - 27.49% variable"
+        "value": "16.99% - 27.74% variable"
       },
       {
         "label": "Cash advance APR",
@@ -6573,7 +6578,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a 21-month balance transfer window",
       "why": "It pairs 0% intro APR for 21 months on balance transfers with a $0 annual fee.",
@@ -6659,7 +6664,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for 21 cycles with no penalty APR",
       "why": "It offers 0% intro APR for 21 billing cycles on purchases and on transfers made within 60 days, states no penalty APR, and its regular APR range starts at 15.24% variable.",
@@ -6675,7 +6680,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "17.24% - 28.24% variable APR",
+      "value": "17.49% - 28.49% variable APR",
       "conditions": "Applies after the 21-billing-cycle intro period."
     },
     "earlyWithdrawalPenalty": null,
@@ -6738,7 +6743,7 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "Regular APR",
-        "value": "17.24% - 28.24% variable"
+        "value": "17.49% - 28.49% variable"
       },
       {
         "label": "Penalty APR",
@@ -6746,7 +6751,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
-    "asOf": "Terms accurate as of 11/2026",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for 21 billing cycles plus small perks",
       "why": "It combines 0% intro APR for the first 21 billing cycles on purchases and balance transfers with no penalty APR, cell phone protection up to $600 and 4% cash back on Travel Center bookings.",
@@ -6921,7 +6926,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for earning rewards while paying down",
       "why": "It adds 5% rotating-category cash back and a first-year Cashback Match to a 0% intro APR for 18 months on balance transfers, with a 3% transfer fee and no annual fee.",
@@ -7015,7 +7020,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.navyfederal.org/loans-cards/credit-cards/platinum.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no transfer fee, military families",
       "why": "It charges no balance transfer fee, no annual fee and no foreign transaction fee, with a 0.99% intro APR for 12 months on transfers and a regular APR of 10.49% to 18.00% variable.",
@@ -7342,7 +7347,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no-fee Membership Rewards points",
       "why": "Earns 2X Membership Rewards points on the first $50,000 in purchases each calendar year with a $0 annual fee and a 0% intro APR on purchases for 12 months.",
@@ -7419,7 +7424,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for automatic 2% cash back",
       "why": "Pays 2% cash back on the first $50,000 in purchases each calendar year, credited automatically to the statement, with a $0 annual fee and a 0% intro APR on purchases for 12 months.",
@@ -7502,7 +7507,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for adaptive 4X bonus categories",
       "why": "Automatically earns 4X points in the two of six eligible categories where the business spends most each billing period, up to $150,000 per calendar year, with no foreign transaction fees and several enrollment-based statement credits.",
@@ -7578,7 +7583,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for high spenders wanting 2% back",
       "why": "Earns unlimited 2% cash back on every purchase with no foreign transaction fees, plus a $2,000 cash bonus after $30,000 in spending in the first 3 months and free employee cards.",
@@ -7654,7 +7659,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no-fee cash back abroad",
       "why": "Combines a $0 annual fee and unlimited 1.5% cash back with no foreign transaction fees, a 0% intro APR on purchases for 9 months and a $750 cash bonus after $6,000 in purchases in 3 months.",
@@ -7728,7 +7733,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for 0% APR on balance transfers",
       "why": "Offers a 0% intro APR on both purchases and balance transfers for 12 billing cycles, 3% cash back in four everyday business categories with no total cap, and a $0 annual fee.",
@@ -7811,7 +7816,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for Bank of America business customers",
       "why": "Earns unlimited 1.5% cash back with a $0 annual fee, rising to as much as 2.62% for Preferred Rewards for Business Platinum Honors members, plus a $500 bonus after $5,000 in purchases within 90 days.",
@@ -7897,7 +7902,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for uncapped 2% with no fee",
       "why": "Pays unlimited 2% cash rewards on business purchases with no caps or categories and a $0 annual fee, plus a 0% intro APR on purchases for 12 months and a $500 bonus after $5,000 in purchases in 3 months.",
@@ -7961,7 +7966,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/savor/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for dining, grocery and entertainment spending",
       "why": "It earns unlimited 3% cash back at grocery stores and on dining, entertainment and popular streaming services with a $0 annual fee and no foreign transaction fees.",
@@ -8030,7 +8035,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for choosing your own 5% categories",
       "why": "Cardholders pick two categories that earn 5% cash back on the first $2,000 in combined purchases each quarter, plus one 2% everyday category, with a $0 annual fee.",
@@ -8103,7 +8108,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no-annual-fee travel points",
       "why": "It earns 4X points on travel and 4X at gas stations on the first $1,000 each quarter with a $0 annual fee and no foreign transaction fees.",
@@ -8119,7 +8124,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.74% to 28.74% variable APR",
+      "value": "18.99% to 28.99% variable APR",
       "conditions": "Based on creditworthiness, after the 0% introductory APR for 15 months; accurate based on a 7.0% Prime Rate"
     },
     "earlyWithdrawalPenalty": null,
@@ -8178,7 +8183,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.citi.com/credit-cards/citi-strata-credit-card",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no-annual-fee everyday points",
       "why": "It has no annual fee and earns 3x points at supermarkets, gas and EV charging stations, select transit and one category you choose, plus a 0% introductory APR for 15 months.",
@@ -8265,7 +8270,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for frequent PayPal checkout users",
       "why": "It earns unlimited 3% cash back when you check out with PayPal and 1.5% on all other purchases, with no annual fee and no rotating categories.",
@@ -8434,7 +8439,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.99% to 27.49% variable APR",
+      "value": "19.24% to 27.74% variable APR",
       "conditions": "Based on creditworthiness; accurate based on a 7.0% Prime Rate"
     },
     "earlyWithdrawalPenalty": null,
@@ -8489,7 +8494,7 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "Balance transfer APR (transfers within 2 months of opening)",
-        "value": "18.99% to 27.49%"
+        "value": "19.24% to 27.74%"
       },
       {
         "label": "Cash advance APR",
@@ -8501,7 +8506,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.citi.com/credit-cards/costco-anywhere-visa-card",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for Costco members who buy gas",
       "why": "It earns 5% on gas at Costco and 4% on other eligible gas and EV charging on the first $7,000 per year, 3% on restaurants and eligible travel, and has no foreign transaction fee.",
@@ -8564,7 +8569,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.apple.com/apple-card/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for iPhone users who pay with Apple Pay",
       "why": "It has no annual, foreign transaction or late fees and pays 3% Daily Cash at Apple and select merchants and 2% on other Apple Pay purchases.",
@@ -8580,7 +8585,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "28.20% variable APR",
+      "value": "28.45% variable APR",
       "conditions": "From Target's mail-in credit application disclosure F9100 (R01/2026); varies with the Prime Rate; current rate may differ"
     },
     "earlyWithdrawalPenalty": null,
@@ -8628,21 +8633,22 @@ export const products: FinancialProduct[] = [
     "sourceUrls": [
       "https://www.target.com/circlecard",
       "https://www.target.com/c/redcard-target-credit-card-rates-fees/-/N-4tgiz?stof=true",
-      "https://digitalcontent.target.com/vault/1769580000/CLOUD_d7063cdc-709f-4802-a0ed-65ebf66fc34d.pdf"
+      "https://digitalcontent.target.com/vault/1769580000/CLOUD_d7063cdc-709f-4802-a0ed-65ebf66fc34d.pdf",
+      "https://www.target.com/circlecard/credit-rates-and-fees"
     ],
     "rateTable": [
       {
         "label": "Target Mastercard cash advance APR (R01/2026 disclosure)",
-        "value": "29.40%"
+        "value": "29.65%"
       }
     ],
     "officialUrl": "https://www.target.com/circlecard",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for regular Target shoppers",
       "why": "It takes 5% off Target purchases at checkout in store and online and has no annual fee.",
       "goodFor": "Shoppers who buy at Target often and pay the balance in full each month.",
-      "watchOut": "The disclosed purchase APR is 28.20% variable. The bank decides whether you receive the store-only card or the Mastercard, and some purchases are excluded from the 5% discount."
+      "watchOut": "The disclosed purchase APR is 28.45% variable. The bank decides whether you receive the store-only card or the Mastercard, and some purchases are excluded from the 5% discount."
     }
   },
   {
@@ -8693,7 +8699,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/quicksilverone/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for flat cash back with fair credit",
       "why": "It earns unlimited 1.5% cash back on every purchase and is labeled by the issuer for fair credit, with automatic credit line reviews in as little as 6 months.",
@@ -8759,7 +8765,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.chase.com/business/banking/checking/business-complete-banking",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for built-in card acceptance",
       "why": "The $15 monthly fee can be waived five ways, including a $2,000 minimum daily balance, and the account includes Chase QuickAccept with same-day deposits at no additional fee.",
@@ -8824,7 +8830,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://business.bankofamerica.com/en/deposits/checking-accounts",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a fee-free first year",
       "why": "There is no monthly fee for the first 12 months, and afterward the $16 fee is waived with $500 in monthly business debit card purchases or a $5,000 combined average balance.",
@@ -8961,7 +8967,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/business-essentials.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best no-monthly-fee account at a branch bank",
       "why": "It has a $0 monthly maintenance fee with no waiver to meet, unlimited digital transactions, and a free first mobile card reader with same-day access to card payment funds.",
@@ -9031,7 +9037,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/small-business/bank/products/checking/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no-fee digital transactions",
       "why": "Digital transactions, ACH payments and mobile deposits carry no fee, cash deposits at Capital One and select Allpoint ATMs are free, and the $15 monthly fee is waived with a $2,000 minimum balance.",
@@ -9113,7 +9119,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.bluevine.com/business-checking",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for earning interest on business checking",
       "why": "The Standard plan has no monthly fee, no transaction limit and pays 1.3% APY on balances up to $250,000 when you meet a monthly activity requirement, with FDIC insurance up to $3,000,000 through program banks.",
@@ -9180,7 +9186,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.axosbank.com/business/business-checking-accounts/basic-business-checking",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best free account with unlimited transactions",
       "why": "It has no monthly maintenance fees, no minimum deposit, unlimited transactions without transaction fees and unlimited domestic ATM fee reimbursements, plus free incoming wires.",
@@ -9246,7 +9252,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.novo.co/business-checking",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for freelancers wanting built-in invoicing",
       "why": "There is no monthly service fee or minimum balance, and the account includes invoicing with automatic reminders, up to 20 Reserves sub-accounts and integrations with Stripe, QuickBooks, Shopify, Square and Xero.",
@@ -9322,7 +9328,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://relayfi.com/pricing/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for splitting cash across many accounts",
       "why": "The $0 Starter plan includes up to 20 checking accounts with no minimum balance and up to 50 debit cards per cardholder per account, with deposits qualifying for up to $3,000,000 in FDIC coverage.",
@@ -9410,7 +9416,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.navyfederal.org/checking-savings/checking/everyday-checking.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for military families wanting no-fee checking",
       "why": "It has a $0.00 monthly service fee and no minimum deposit, charges nothing at Navy Federal and CO-OP Network ATMs, and declines overdrawing debit card transactions at no cost unless you opt in to overdraft coverage.",
@@ -9476,7 +9482,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.navyfederal.org/checking-savings/savings.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best as the entry account to Navy Federal",
       "why": "A $5.00 deposit opens the share savings account that establishes Navy Federal membership, and it pays 0.25% APY with dividends compounded and credited monthly.",
@@ -9542,7 +9548,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.dcu.org/bank/checking/free-checking.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for free checking with wide ATM access",
       "why": "There is no monthly maintenance fee and no minimum to open, with 80k+ surcharge-free ATMs, 5,900+ shared branches and ATM fee reimbursements of up to $25 per month at the Relationship benefit level.",
@@ -9612,7 +9618,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.dcu.org/bank/savings/primary-savings.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best rate on a first $1,000",
       "why": "It pays 5.00% APY on the first $1,000.00 with a $5.00 opening deposit, no minimum to earn and no monthly maintenance fees.",
@@ -9691,7 +9697,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.connexuscu.org/accounts/checking",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for high-yield checking with open membership",
       "why": "It pays up to 4.50% APY on balances up to $25,000 with no monthly fee, and anyone in the U.S. can join through a one-time $5 Connexus Association donation.",
@@ -9756,7 +9762,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.connexuscu.org/accounts/savings",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best as the membership account for Connexus",
       "why": "A $5.00 deposit opens the share account that makes you a Connexus member-owner, which is the gateway to Xtraordinary Checking and other Connexus products.",
@@ -9821,7 +9827,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.firsttechfed.com/bank/rewards-checking",
-    "asOf": "2026-11-19 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no-overdraft-fee credit union checking",
       "why": "It charges no monthly fees and no overdraft fees, includes no-fee access to 30,000+ CO-OP ATMs, and pays cash back on First Tech credit card purchases and loan autopayments when monthly qualifications are met.",
@@ -9894,7 +9900,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.firsttechfed.com/bank/savings/membership-savings",
-    "asOf": "Rates effective as of 11/01/2026 (Rewards Savings); product page checked 2026-11-19",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best as the entry account to First Tech",
       "why": "A $5 minimum balance establishes First Tech membership with no monthly maintenance fees, and members can add Rewards Savings, which pays 3.00% APY on the entire balance.",
@@ -9955,7 +9961,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://info.bankofamerica.com/en/international/professional-bank-account",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for opening with a foreign passport",
       "why": "Bank of America states it does not require an SSN, accepts a foreign passport as primary ID with or without a U.S. visa, and accepts a foreign tax ID number where a tax ID applies.",
@@ -10018,7 +10024,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.chase.com/personal/checking/total-checking",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for a clear published ID list",
       "why": "Chase publishes an ID list for non-citizens without a Green Card: a passport, Matrícula Consular Card or U.S. Employment Authorization Card as primary ID, plus a secondary ID such as a utility bill or I-20.",
@@ -10081,7 +10087,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.wellsfargo.com/checking/everyday/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for applying online with an ITIN",
       "why": "Wells Fargo accepts an ITIN instead of an SSN, including online, and lists passports and consular cards from Colombia, Guatemala or Mexico among primary IDs for branch applications.",
@@ -10141,7 +10147,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.citi.com/banking/access-checking",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best low-fee option for resident aliens",
       "why": "Access Checking costs $5.00 a month, waived with $250 in qualifying monthly deposits, has no minimum opening deposit, and Citi charges no overdraft or returned item fees. An ITIN may be used.",
@@ -10203,7 +10209,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.us.hsbc.com/account-opening/frequently-asked-questions/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for opening before you arrive",
       "why": "HSBC states you can open a U.S. Premier checking account before or after you move, from a published list of countries, using a passport and proof of your permanent address.",

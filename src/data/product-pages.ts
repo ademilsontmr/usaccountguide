@@ -2,6 +2,7 @@ import { COMPARISON_PICKS } from "@/data/comparison-picks";
 import { comparisonPages } from "@/data/comparisons";
 import type { ComparisonPage, FinancialProduct, ProductPick } from "@/data/product-types";
 import { products } from "@/data/products.generated";
+import { PRODUCT_PAGES_UPDATED } from "@/data/site";
 
 const pickedIds = new Set(Object.values(COMPARISON_PICKS).flatMap((list) => list.map((p) => p.productId)));
 
@@ -110,6 +111,29 @@ export const institutionBySlug = (slug: string) => institutions.find((g) => g.sl
 export const institutionFor = (p: Pick<FinancialProduct, "brand">) => institutionBySlug(brandSlug(p.brand));
 
 export { PRODUCT_PAGES_UPDATED } from "@/data/site";
+
+/** ISO date (YYYY-MM-DD) a product's terms were checked, from asOf ("2026-12-21 (checked)"); null for free-text notes. */
+export function productCheckedDate(p: Pick<FinancialProduct, "asOf">): string | null {
+  return /^(\d{4}-\d{2}-\d{2})\b/.exec(p.asOf.trim())?.[1] ?? null;
+}
+
+/**
+ * Date a product page was last updated: the day its terms were last checked on
+ * the institution's site, or the date the product pages were last rebuilt,
+ * whichever is later. Keep in sync with productPageDate in scripts/generate-sitemap.mjs.
+ */
+export function productPageUpdated(p: Pick<FinancialProduct, "asOf">): string {
+  const checked = productCheckedDate(p);
+  return checked && checked > PRODUCT_PAGES_UPDATED ? checked : PRODUCT_PAGES_UPDATED;
+}
+
+/** Latest page date among several products, for listings and comparisons that show them. */
+export function latestProductUpdated(list: Pick<FinancialProduct, "asOf">[]): string {
+  return list.reduce((max, p) => {
+    const d = productPageUpdated(p);
+    return d > max ? d : max;
+  }, PRODUCT_PAGES_UPDATED);
+}
 
 const AS_OF_DATE = new Intl.DateTimeFormat("en-US", {
   year: "numeric",

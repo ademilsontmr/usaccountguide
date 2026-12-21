@@ -8,10 +8,10 @@ import { RichText } from "@/components/rich-text";
 import type { FinancialProduct, ProductPick } from "@/data/product-types";
 import {
   KIND,
-  PRODUCT_PAGES_UPDATED,
   asOfLabel,
   displayName,
   featuredIn,
+  latestProductUpdated,
   productPath,
   productsOfKind,
 } from "@/data/product-pages";
@@ -39,8 +39,6 @@ import {
   pageSeo,
   WEBSITE_ID,
 } from "@/lib/seo";
-
-const UPDATED = PRODUCT_PAGES_UPDATED;
 
 const HUB = {
   card: { label: "Best Credit Cards", path: "/best-credit-cards", index: "Card vs card" },
@@ -123,8 +121,8 @@ export function versusHead(v: VersusPage) {
           description,
           inLanguage: "en-US",
           isPartOf: { "@id": WEBSITE_ID },
-          dateModified: UPDATED,
-          lastReviewed: UPDATED,
+          dateModified: latestProductUpdated([v.a, v.b]),
+          lastReviewed: latestProductUpdated([v.a, v.b]),
           ...(reviewer ? { reviewedBy: authorPersonSchema(reviewer) } : {}),
           publisher: organizationRef,
           about: [v.a, v.b].map((p) => ({
@@ -405,7 +403,7 @@ export function VersusPageView({ v }: { v: VersusPage }) {
           <ProductSummary p={v.b} winner={h.overall === "b"} />
         </div>
 
-        <EditorialByline author={team} reviewer={team} updated={UPDATED} />
+        <EditorialByline author={team} reviewer={team} updated={latestProductUpdated([v.a, v.b])} />
         <EditorialDisclosure />
 
         <VerdictPanel a={v.a} b={v.b} h={h} />
@@ -763,7 +761,11 @@ export function VersusIndexView({ kind }: { kind: VersusKind }) {
         />
         <h1 className="mt-4 text-4xl">{copy.h1}</h1>
         <p className="subtitle mt-3 text-lg text-muted-foreground">{copy.intro}</p>
-        <EditorialByline author={team} reviewer={team} updated={UPDATED} />
+        <EditorialByline
+          author={team}
+          reviewer={team}
+          updated={latestProductUpdated(pages.flatMap((pg) => [pg.a, pg.b]))}
+        />
         <EditorialDisclosure />
         <VersusPicker kind={kind} />
         <section className="mt-10" aria-labelledby="popular-matchups">

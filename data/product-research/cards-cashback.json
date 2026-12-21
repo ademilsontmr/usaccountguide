@@ -7,17 +7,17 @@
     "category": "cash-back",
     "rate": {
       "kind": "APR",
-      "value": "18.49%–28.74% variable",
-      "conditions": "Purchase APR based on creditworthiness; Prime (7.0%) + 11.49% to 21.74%. Cash advance APR 29.99% variable. Penalty APR up to 29.99% (late or returned payment), may apply indefinitely."
+      "value": "18.74%–28.99% variable",
+      "conditions": "Purchase APR based on creditworthiness; Prime (7.25%) + 11.49% to 21.74%. Cash advance APR 29.99% variable. Penalty APR up to 29.99% (late or returned payment), may apply indefinitely."
     },
-    "introApr": "Balance transfers only: 0% intro APR for 18 months from date of account opening on transfers completed within 4 months of account opening; then 18.49%–28.74% variable. No intro APR on purchases.",
+    "introApr": "Balance transfers only: 0% intro APR for 18 months from date of account opening on transfers completed within 4 months of account opening; then 18.74%–28.99% variable. No intro APR on purchases.",
     "balanceTransferFee": "Intro fee of either $5 or 3% of each transfer (whichever is greater) for transfers made within 4 months of account opening; after that, either $5 or 5% (whichever is greater).",
     "annualFee": "$0",
     "monthlyFee": null,
     "minimumDeposit": null,
     "foreignTransactionFee": "3% of each purchase transaction in U.S. dollars",
     "rewards": "Earn 2% cash back on purchases: 1 ThankYou Point per $1 spent on purchases plus 1 ThankYou Point per $1 paid on the purchase balance (Purchase Tracker). Additional 3 ThankYou Points per $1 on hotels, car rentals and attractions booked with Citi Travel (5 total). No caps, no category enrollment. Balance transfers do not earn cash back.",
-    "welcomeBonus": "$200 cash back bonus after $750 in purchases in the first 3 months of account opening (fulfilled as ThankYou Points; not available if you received a new account bonus for a Citi Double Cash account in the past 48 months). Offers may vary.",
+    "welcomeBonus": "$200 cash back bonus after $1,500 in purchases in the first 6 months of account opening (fulfilled as ThankYou Points; not available if you received a new account bonus for a Citi Double Cash account in the past 48 months). Offers may vary.",
     "creditRequirement": null,
     "eligibility": "Bonus ThankYou Points are not available if you have received a new account bonus for a Citi Double Cash account in the past 48 months or if you converted another Citi card on which you earned a new account bonus in the last 48 months into a Citi Double Cash account. New accounts only; must be 18+ (21+ in Puerto Rico).",
     "otherFees": [
@@ -43,7 +43,7 @@
       "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
       "https://online.citi.com/US/nga/cards/displayterms?app=UNSOL&HKOP=15285310c43842f6cd97b169bc6a9231b9cd0cc28cf0ff30cff381a63ea15f7d"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "medium",
     "gaps": "All APRs/fees come from Citi's rendered Pricing & Information terms page (high confidence). Welcome bonus read as visible text on Citi's card page on 2026-12-15; Citi notes offers may vary by channel."
   },
@@ -177,7 +177,7 @@
       "https://creditcards.wellsfargo.com/active-cash-credit-card/",
       "https://www.wellsfargo.com/credit-cards/documents/active-cash-terms/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Returned payment fee not listed in the disclosure table viewed."
   },
@@ -219,7 +219,7 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/quicksilver/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Rate & fee table read from the in-page 'Important disclosures' modal (screenshot), not a standalone URL. No returned payment fee listed. Capital One also sells 'Quicksilver for Good Credit' and QuicksilverOne versions with different terms; this entry is the Excellent-credit Quicksilver."
   },
@@ -265,7 +265,7 @@
       "https://www.discover.com/credit-cards/cash-back/it-card/",
       "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Still offered after the Capital One acquisition, now presented as 'Discover by Capital One' (page footer © 2026 Capital One). Rate & fee table read from the in-page modal, not a standalone URL. Foreign transaction fee is not explicitly stated; it is inferred as none because the fee table lists no such fee."
   },
@@ -311,7 +311,7 @@
       "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
       "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/blue-cash-preferred-credit-card/25200-10-0#FeeTable"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Intro APR length is variable (6–18 months), decided at application."
   },
@@ -355,7 +355,7 @@
       "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
       "https://www.americanexpress.com/en-us/credit-cards/apply/terms/personal/blue-cash-everyday-credit-card/25200-10-0#FeeTable"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Intro APR length is variable (6–18 months), decided at application."
   },
@@ -400,7 +400,7 @@
       "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
       "https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079537&productoffercode=8H&locale=en_US"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Terms page didn't show a returned payment fee. Preferred Rewards (BofA Rewards) boosts aren't quantified here."
   }

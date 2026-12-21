@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { ComparisonLink } from "@/components/comparison-page";
 import { EditorialDisclosure } from "@/components/product-comparison";
-import { KIND, displayName, productPath, productsOfKind, type ProductKind, PRODUCT_PAGES_UPDATED } from "@/data/product-pages";
+import { KIND, displayName, latestProductUpdated, productPath, productsOfKind, type ProductKind } from "@/data/product-pages";
 import type { FinancialProduct } from "@/data/product-types";
 import { PRODUCTS_CHECKED } from "@/data/products.generated";
 import {
@@ -14,6 +14,9 @@ import {
   pageSeo,
   WEBSITE_ID,
 } from "@/lib/seo";
+
+/** Latest date any product in this directory was checked. */
+const directoryUpdated = (kind: ProductKind) => latestProductUpdated(productsOfKind(kind));
 
 const COPY = {
   card: {
@@ -87,8 +90,8 @@ export function directoryHead(kind: ProductKind) {
           description: copy.description,
           inLanguage: "en-US",
           isPartOf: { "@id": WEBSITE_ID },
-          dateModified: PRODUCT_PAGES_UPDATED,
-          lastReviewed: PRODUCT_PAGES_UPDATED,
+          dateModified: directoryUpdated(kind),
+          lastReviewed: directoryUpdated(kind),
           publisher: organizationRef,
           mainEntity: {
             "@type": "ItemList",
@@ -133,7 +136,7 @@ export function ProductDirectoryView({ kind }: { kind: ProductKind }) {
           name for the full review: rates, fees, pros, cons, requirements and the official link.
         </p>
         <p className="mt-2 text-sm text-muted-foreground">
-          Last reviewed <time dateTime={PRODUCT_PAGES_UPDATED}>{displayDate(PRODUCT_PAGES_UPDATED)}</time>
+          Last reviewed <time dateTime={directoryUpdated(kind)}>{displayDate(directoryUpdated(kind))}</time>
         </p>
         <EditorialDisclosure />
 
