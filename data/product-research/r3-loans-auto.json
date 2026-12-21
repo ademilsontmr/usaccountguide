@@ -90,7 +90,7 @@
       "https://www.bankofamerica.com/auto-loans/auto-loan-faq/",
       "https://www.bankofamerica.com/auto-loans/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for existing Bank of America rewards members",
       "why": "Published 60-month rates start at 5.74% APR for new and 5.94% for used dealer purchases, and BofA Rewards members can take up to 0.50% off. Rates are locked for 30 days.",
@@ -166,17 +166,17 @@
     "category": "new",
     "rate": {
       "kind": "APR",
-      "value": "6.14% APR (new car purchase, 60 months, online application); 6.19% APR (used car purchase, 60 months)",
-      "conditions": "Rates last updated 12/10/2026, for online applicants with excellent credit history; may vary based on credit history, vehicle, amount and term. Dealership rates and terms may differ; manufacturer promotions not included."
+      "value": "6.09% APR (new car purchase, 60 months, online application); 6.14% APR (used car purchase, 60 months)",
+      "conditions": "Rates last updated 12/21/2026, for online applicants with excellent credit history; may vary based on credit history, vehicle, amount and term. Dealership rates and terms may differ; manufacturer promotions not included."
     },
     "rateTable": [
       {
         "label": "New car purchase, 60 months, $45,000",
-        "value": "6.14% APR ($872.91/month, $0 down)"
+        "value": "6.09% APR ($871.86/month, $0 down)"
       },
       {
         "label": "Used car purchase (2022 vehicle), 60 months, $30,000",
-        "value": "6.19% APR ($582.64/month, $0 down)"
+        "value": "6.14% APR ($581.94/month, $0 down)"
       },
       {
         "label": "Refinance (2022 vehicle), 48 months, $30,000",
@@ -228,10 +228,11 @@
       "https://www.chase.com/personal/auto/auto-loans",
       "https://www.chase.com/personal/auto/auto-loan-rates"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for dealer purchases within Chase's network",
-      "why": "Chase publishes 6.14% APR for a 60-month new car purchase, 6.19% for a 60-month used car purchase and 6.79% for a 48-month refinance, with a 0.25% relationship discount and a 30-day rate lock.",
+      "why": "Chase publishes 6.09% APR for a 60-month new car purchase, 6.14% for a 60-month used car purchase and 6.79% for a 48-month refinance, with a 0.25% relationship discount and a 30-day rate lock.",
       "goodFor": "Buyers with excellent credit shopping at a Chase-network dealer, or refinancing a payoff of $4,000 to $99,999.",
       "watchOut": "No private party financing. Vehicles must be 10 years old or newer with no more than 120,000 miles, and Indiana applications carry a $195 origination fee."
     },
@@ -317,7 +318,7 @@
     "sourceUrls": [
       "https://www.usbank.com/vehicle-loans/auto-loans.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for lease buyouts from any lessor",
       "why": "U.S. Bank publishes starting APRs of 6.91% for dealer purchases, 7.13% for lease buyouts and 6.51% for refinancing, and buys out leases held by other institutions.",
@@ -657,8 +658,7 @@
       "Purchase loans on automobiles with fewer than 125,000 miles",
       "Vehicle weight and mileage restrictions apply",
       "No internal refinances of an existing PenFed auto loan",
-      "Used car advance determined by PenFed using a JD Power value",
-      "Used auto refinance not offered at 84 months"
+      "Used car advance determined by PenFed using a JD Power value"
     ],
     "highlights": [
       "Pre-qualification with a soft pull that does not affect credit score",
@@ -671,7 +671,8 @@
       "https://www.penfed.org/auto",
       "https://www.penfed.org/auto/refinance"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for low published credit-union rates",
       "why": "PenFed publishes new-car rates from 4.19% APR and refinance rates from 4.19% at 36 months, dropping to 3.39% through its TrueCar-powered Car Buying Service, with loans up to $150,000.",
@@ -787,7 +788,7 @@
       "https://www.navyfederal.org/loans-cards/auto-loans/auto-rates.html",
       "https://www.navyfederal.org/loans-cards/auto-loans.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for military families wanting long terms",
       "why": "Navy Federal publishes new-vehicle rates from 4.19% APR and used from 5.09%, offers terms up to 96 months on new vehicles, and pays a $250 bonus on qualifying refinances through 01/31/2027.",
@@ -1001,7 +1002,7 @@
       "https://www.dcu.org/borrow/vehicle-loans/auto-loans.html",
       "https://www.dcu.org/borrow/vehicle-loans/auto-refinance-loans.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for used cars at new-car rates",
       "why": "DCU publishes one rate table for new and used vehicles, from 5.24% APR up to 65 months, and the same rates for refinancing. It finances up to 130% loan-to-value.",
@@ -1070,7 +1071,7 @@
       "https://www.ally.com/auto/auto-refinance/",
       "https://www.ally.com/auto/car-lease-buyout/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for soft-pull refinance and lease buyout quotes",
       "why": "Ally lets borrowers pre-qualify for a refinance or lease buyout with a soft credit pull, charges no application or document fees, and offers terms of 36 to 75 months.",

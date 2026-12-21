@@ -10458,7 +10458,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.bankofamerica.com/auto-loans/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for existing Bank of America rewards members",
@@ -10475,8 +10475,8 @@ export const products: FinancialProduct[] = [
     "type": "auto-loan",
     "rate": {
       "kind": "APR",
-      "value": "6.14% APR (new car purchase, 60 months, online application); 6.19% APR (used car purchase, 60 months)",
-      "conditions": "Rates last updated 12/10/2026, for online applicants with excellent credit history; may vary based on credit history, vehicle, amount and term. Dealership rates and terms may differ; manufacturer promotions not included."
+      "value": "6.09% APR (new car purchase, 60 months, online application); 6.14% APR (used car purchase, 60 months)",
+      "conditions": "Rates last updated 12/21/2026, for online applicants with excellent credit history; may vary based on credit history, vehicle, amount and term. Dealership rates and terms may differ; manufacturer promotions not included."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "Refinance payoff between $4,000 and $99,999",
@@ -10530,11 +10530,11 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "New car purchase, 60 months, $45,000",
-        "value": "6.14% APR ($872.91/month, $0 down)"
+        "value": "6.09% APR ($871.86/month, $0 down)"
       },
       {
         "label": "Used car purchase (2022 vehicle), 60 months, $30,000",
-        "value": "6.19% APR ($582.64/month, $0 down)"
+        "value": "6.14% APR ($581.94/month, $0 down)"
       },
       {
         "label": "Refinance (2022 vehicle), 48 months, $30,000",
@@ -10542,11 +10542,11 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.chase.com/personal/auto/auto-loans",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for dealer purchases within Chase's network",
-      "why": "Chase publishes 6.14% APR for a 60-month new car purchase, 6.19% for a 60-month used car purchase and 6.79% for a 48-month refinance, with a 0.25% relationship discount and a 30-day rate lock.",
+      "why": "Chase publishes 6.09% APR for a 60-month new car purchase, 6.14% for a 60-month used car purchase and 6.79% for a 48-month refinance, with a 0.25% relationship discount and a 30-day rate lock.",
       "goodFor": "Buyers with excellent credit shopping at a Chase-network dealer, or refinancing a payoff of $4,000 to $99,999.",
       "watchOut": "No private party financing. Vehicles must be 10 years old or newer with no more than 120,000 miles, and Indiana applications carry a $195 origination fee."
     }
@@ -10630,7 +10630,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.usbank.com/vehicle-loans/auto-loans.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for lease buyouts from any lessor",
@@ -10685,8 +10685,7 @@ export const products: FinancialProduct[] = [
       "Purchase loans on automobiles with fewer than 125,000 miles",
       "Vehicle weight and mileage restrictions apply",
       "No internal refinances of an existing PenFed auto loan",
-      "Used car advance determined by PenFed using a JD Power value",
-      "Used auto refinance not offered at 84 months"
+      "Used car advance determined by PenFed using a JD Power value"
     ],
     "highlights": [
       "Pre-qualification with a soft pull that does not affect credit score",
@@ -10821,8 +10820,8 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.penfed.org/auto",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for low published credit-union rates",
       "why": "PenFed publishes new-car rates from 4.19% APR and refinance rates from 4.19% at 36 months, dropping to 3.39% through its TrueCar-powered Car Buying Service, with loans up to $150,000.",
@@ -10936,7 +10935,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.navyfederal.org/loans-cards/auto-loans.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for military families wanting long terms",
@@ -11043,7 +11042,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.dcu.org/borrow/vehicle-loans/auto-loans.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for used cars at new-car rates",
@@ -11111,7 +11110,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.ally.com/auto/auto-refinance/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for soft-pull refinance and lease buyout quotes",
@@ -11128,8 +11127,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed: 7.25% rate / 7.599% APR",
-      "conditions": "Sample purchase rate current as of 11:13 PM UTC on December 15, 2026, with 2 points ($7,000) on a $350,000 loan. Assumes 80% loan-to-value, single-family primary residence, closing costs paid up front, debt-to-income below 43%, credit score of 740 and an escrow account. Rocket says figures are for estimation only."
+      "value": "30-year fixed: 7.375% rate / 7.727% APR",
+      "conditions": "Sample purchase rate current as of 4:42 PM UTC on December 21, 2026, with 2 points ($7,000) on a $350,000 loan. Assumes 80% loan-to-value, single-family primary residence, closing costs paid up front, debt-to-income below 43%, credit score of 740 and an escrow account. Rocket says figures are for estimation only."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "Jumbo Smart loans start at $832,751 (lower 48) and $1,249,126 (AK and HI); no overall minimum stated",
@@ -11175,32 +11174,32 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "30-year fixed (2 points, $350k loan)",
-        "value": "7.25% rate / 7.599% APR"
+        "value": "7.375% rate / 7.727% APR"
       },
       {
-        "label": "30-year FHA (1.75 points, $350k loan)",
-        "value": "6.625% rate / 7.477% APR"
+        "label": "30-year FHA (2 points, $350k loan)",
+        "value": "6.75% rate / 7.635% APR"
       },
       {
-        "label": "30-year VA (1.875 points, $350k loan)",
-        "value": "6.625% rate / 7.037% APR"
+        "label": "30-year VA (1.75 points, $350k loan)",
+        "value": "6.875% rate / 7.282% APR"
       },
       {
         "label": "30-year jumbo fixed (1.75 points, $1,100k loan, 70% LTV)",
-        "value": "6.75% rate / 6.986% APR"
+        "value": "6.875% rate / 7.113% APR"
       },
       {
-        "label": "15-year fixed (2 points, $350k loan)",
-        "value": "6.375% rate / 6.916% APR"
+        "label": "15-year fixed (1.875 points, $350k loan)",
+        "value": "6.625% rate / 7.15% APR"
       },
       {
-        "label": "5-year ARM (2 points, $350k loan; adjusts every 6 months after year 5, 5% lifetime cap)",
-        "value": "6.99% rate / 7.338% APR"
+        "label": "5-year ARM (1.875 points, $350k loan; adjusts every 6 months after year 5, 5% lifetime cap)",
+        "value": "7.5% rate / 7.545% APR"
       }
     ],
     "officialUrl": "https://www.rocketmortgage.com/home-loans",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for a fully online mortgage process",
       "why": "Rocket Mortgage publishes daily sample rates with points and states its credit minimums: 620 for most conventional loans and 580 for FHA and VA. Its ONE+ loan needs 1% down, with Rocket covering another 2%.",
@@ -11216,8 +11215,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed conventional: 6.875% rate / 7.061% APR",
-      "conditions": "Sample shown for demonstration purposes: $350,000 loan, 30-year fixed-rate conventional, ZIP code 60629, with 1.862 discount points ($6,517). Rates as of 10:01 AM ET, December 15th, 2026."
+      "value": "30-year fixed conventional: 6.990% rate / 7.181% APR",
+      "conditions": "Sample shown for demonstration purposes: $350,000 loan, 30-year fixed-rate conventional, ZIP code 60629, with 1.9 discount points. Rates as of 9:41 AM ET, December 21st, 2026."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -11263,13 +11262,13 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "30-year fixed conventional, $350,000 loan, ZIP 60629, 1.862 points",
-        "value": "6.875% rate / 7.061% APR"
+        "label": "30-year fixed conventional, $350,000 loan, ZIP 60629, 1.9 points",
+        "value": "6.990% rate / 7.181% APR"
       }
     ],
     "officialUrl": "https://www.chase.com/personal/mortgage/mortgage-rates",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for grants in eligible neighborhoods",
       "why": "Chase offers a $2,500 or $5,000 Homebuyer Grant in eligible census tracts, a 3% down DreaMaker mortgage, and a closing guarantee that pays $5,000 if an eligible loan does not close on time.",
@@ -11285,8 +11284,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed: 7.375% rate / 7.583% APR",
-      "conditions": "Sample with 0.526 points, based on a $200,000 loan in ZIP code 95464, valid as of 15 Dec 2026 (page rendered 11:54 a.m. Brasília Standard Time, i.e. about 9:54 a.m. ET). Assumes excellent credit, including a credit score of 740 or higher. The rate tool requires a down payment of 5% or more of the purchase price."
+      "value": "30-year fixed: 7.375% rate / 7.620% APR",
+      "conditions": "Sample with 0.873 points, based on a $200,000 loan in ZIP code 95464, valid as of 21 Dec 2026 (page rendered 11:56 a.m. Brasília Standard Time, i.e. about 9:56 a.m. ET). Assumes excellent credit, including a credit score of 740 or higher. The rate tool requires a down payment of 5% or more of the purchase price."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "Rate tool accepts purchase prices of $60,000 - $2.5 million",
@@ -11337,33 +11336,33 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "30-year fixed (0.526 points)",
-        "value": "7.375% rate / 7.583% APR"
+        "label": "30-year fixed (0.873 points)",
+        "value": "7.375% rate / 7.620% APR"
       },
       {
-        "label": "20-year fixed (0.963 points)",
-        "value": "7.000% rate / 7.323% APR"
+        "label": "20-year fixed (0.956 points)",
+        "value": "7.125% rate / 7.449% APR"
       },
       {
-        "label": "15-year fixed (0.713 points)",
-        "value": "6.500% rate / 6.855% APR"
+        "label": "15-year fixed (0.987 points)",
+        "value": "6.500% rate / 6.899% APR"
       },
       {
-        "label": "10y/6m ARM (0.718 points)",
-        "value": "6.625% rate / 6.884% APR"
+        "label": "10y/6m ARM (0.904 points)",
+        "value": "6.750% rate / 6.989% APR"
       },
       {
-        "label": "7y/6m ARM (0.923 points)",
-        "value": "6.375% rate / 6.790% APR"
+        "label": "7y/6m ARM (0.878 points)",
+        "value": "6.500% rate / 6.852% APR"
       },
       {
-        "label": "5y/6m ARM (0.977 points)",
-        "value": "6.250% rate / 6.790% APR"
+        "label": "5y/6m ARM (0.851 points)",
+        "value": "6.375% rate / 6.829% APR"
       }
     ],
     "officialUrl": "https://www.bankofamerica.com/mortgage/home-mortgage/",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for stacking closing and down payment grants",
       "why": "Bank of America lists a closing cost grant of up to $7,500 and a down payment grant of up to $10,000 in select markets, plus origination fee reductions of $100 to $600 for Preferred Rewards members.",
@@ -11379,8 +11378,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed: 7.000% rate / 7.174% APR",
-      "conditions": "Purchase sample based on a home in Austin, TX with a purchase price of $400,000 and a down payment of $80,000; points $3,200. Rates, terms and fees as of 12/15/2026 10:15 AM Eastern Standard Time. Credit score assumption not shown on the summary page."
+      "value": "30-year fixed: 7.125% rate / 7.288% APR",
+      "conditions": "Purchase sample based on a home in Austin, TX with a purchase price of $400,000 and a down payment of $80,000; points $2,800. Rates, terms and fees as of 12/21/2026 10:15 AM Eastern Standard Time. Credit score assumption not shown on the summary page."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -11430,25 +11429,25 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "30-year fixed rate (points $3,200)",
-        "value": "7.000% rate / 7.174% APR"
+        "label": "30-year fixed rate (points $2,800)",
+        "value": "7.125% rate / 7.288% APR"
       },
       {
-        "label": "15-year fixed rate (points $2,400)",
-        "value": "6.375% rate / 6.611% APR"
+        "label": "15-year fixed rate (points $2,800)",
+        "value": "6.375% rate / 6.631% APR"
       },
       {
-        "label": "30-year fixed-rate VA (points $2,430)",
-        "value": "6.500% rate / 6.720% APR"
+        "label": "30-year fixed-rate VA (points $3,240)",
+        "value": "6.500% rate / 6.745% APR"
       },
       {
-        "label": "7/6-month ARM (points $2,800)",
-        "value": "6.750% rate / 6.909% APR"
+        "label": "7/6-month ARM (points $3,200)",
+        "value": "6.750% rate / 6.921% APR"
       }
     ],
     "officialUrl": "https://www.wellsfargo.com/mortgage/",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for down payment grants",
       "why": "Wells Fargo offers a Homebuyer Access down payment grant starting at $5,000 and a Dream. Plan. Home. closing cost credit of up to $5,000 in certain areas, along with a 3% down fixed-rate mortgage.",
@@ -11464,8 +11463,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year conventional fixed: 6.625% rate / 6.797% APR (as low as)",
-      "conditions": "\"As low as\" rates effective 12/15/2026; 0.750 discount points included. Assumes single-family primary residence, 780 FICO and 25% down up to the conforming loan limit. Most loans carry a 1% origination fee. Rates vary by creditworthiness, loan-to-value, occupancy, property type and loan purpose."
+      "value": "30-year conventional fixed: 6.750% rate / 6.924% APR (as low as)",
+      "conditions": "\"As low as\" rates effective 12/21/2026; 0.750 discount points included. Assumes single-family primary residence, 780 FICO and 25% down up to the conforming loan limit. Most loans carry a 1% origination fee. Rates vary by creditworthiness, loan-to-value, occupancy, property type and loan purpose."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "Jumbo loans are amounts above $832,750 in most states",
@@ -11516,57 +11515,57 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "VA loan, 30-year (0.500 point)",
-        "value": "6.375% rate / 6.816% APR"
+        "label": "VA loan, 30-year (0.250 point)",
+        "value": "6.500% rate / 6.918% APR"
       },
       {
-        "label": "VA loan, 15-year (0.250 point)",
-        "value": "5.875% rate / 6.537% APR"
+        "label": "VA loan, 15-year (0.375 point)",
+        "value": "6.000% rate / 6.686% APR"
       },
       {
         "label": "Conventional fixed, 30-year (0.750 point)",
-        "value": "6.625% rate / 6.797% APR"
+        "value": "6.750% rate / 6.924% APR"
       },
       {
         "label": "Conventional fixed, 15-year (0.250 point)",
-        "value": "6.000% rate / 6.198% APR"
+        "value": "6.125% rate / 6.323% APR"
       },
       {
         "label": "Conventional fixed, 30-year jumbo (0.750 point)",
-        "value": "6.875% rate / 7.050% APR"
+        "value": "7.000% rate / 7.176% APR"
       },
       {
         "label": "Conventional fixed, 15-year jumbo (0.250 point)",
-        "value": "6.500% rate / 6.700% APR"
+        "value": "6.625% rate / 6.826% APR"
       },
       {
         "label": "Homebuyers Choice, 30-year (0.500 point, 0% down)",
-        "value": "7.500% rate / 7.841% APR"
+        "value": "7.625% rate / 7.969% APR"
       },
       {
         "label": "Homebuyers Choice, 30-year jumbo (0.500 point)",
-        "value": "7.875% rate / 8.224% APR"
+        "value": "8.000% rate / 8.352% APR"
       },
       {
         "label": "Military Choice, 30-year (0.500 point, 0% down)",
-        "value": "7.375% rate / 7.714% APR"
+        "value": "7.500% rate / 7.841% APR"
       },
       {
         "label": "Military Choice, 30-year jumbo (0.500 point)",
-        "value": "7.750% rate / 8.097% APR"
+        "value": "7.875% rate / 8.224% APR"
       },
       {
         "label": "3/5 ARM, conforming or jumbo (0.250 point)",
-        "value": "5.500% rate / 6.563% APR"
+        "value": "5.625% rate / 6.594% APR"
       },
       {
         "label": "5/5 ARM, conforming or jumbo (0.250 point)",
-        "value": "5.750% rate / 6.483% APR"
+        "value": "5.875% rate / 6.532% APR"
       }
     ],
     "officialUrl": "https://www.navyfederal.org/loans-cards/mortgage.html",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for military families wanting 0% down",
       "why": "Navy Federal publishes daily rates for VA, conventional and two no-down-payment Choice loans, and backs them with a $1,000 Rate Match Guarantee and a $250 No-Refi Rate Drop on select loans.",
@@ -11582,8 +11581,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year conventional fixed: 6.990% rate / 7.161% APR",
-      "conditions": "Current as of 12/15/2026 with 0.838 points, a $405,000 loan and a down payment of at least 25%. Assumes a FICO Score of 740+ (680+ for FHA loans), a single-family primary residence, a 45-day lock and purchase of up to one discount point."
+      "value": "30-year conventional fixed: 7.125% rate / 7.297% APR",
+      "conditions": "Current as of 12/21/2026 with 0.842 points, a $405,000 loan and a down payment of at least 25%. Assumes a FICO Score of 740+ (680+ for FHA loans), a single-family primary residence, a 45-day lock and purchase of up to one discount point."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -11632,65 +11631,65 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "Conventional fixed 30-year (0.838 points)",
-        "value": "6.990% rate / 7.161% APR"
+        "label": "Conventional fixed 30-year (0.842 points)",
+        "value": "7.125% rate / 7.297% APR"
       },
       {
-        "label": "Conventional fixed 20-year (0.759 points)",
-        "value": "6.625% rate / 6.834% APR"
+        "label": "Conventional fixed 20-year (0.580 points)",
+        "value": "6.990% rate / 7.178% APR"
       },
       {
-        "label": "Conventional fixed 15-year (0.986 points)",
-        "value": "6.375% rate / 6.671% APR"
+        "label": "Conventional fixed 15-year (0.911 points)",
+        "value": "6.490% rate / 6.775% APR"
       },
       {
-        "label": "Conventional fixed 10-year (0.669 points)",
-        "value": "6.490% rate / 6.835% APR"
+        "label": "Conventional fixed 10-year (0.999 points)",
+        "value": "6.490% rate / 6.911% APR"
       },
       {
-        "label": "Conforming ARM 10/6 mo (0.885 points)",
-        "value": "6.750% rate / 6.923% APR"
+        "label": "Conforming ARM 10/6 mo (0.983 points)",
+        "value": "7.000% rate / 7.104% APR"
       },
       {
-        "label": "Conforming ARM 7/6 mo (0.917 points)",
-        "value": "6.500% rate / 6.794% APR"
+        "label": "Conforming ARM 7/6 mo (0.803 points)",
+        "value": "6.750% rate / 6.915% APR"
       },
       {
-        "label": "FHA 30-year ($270,019 loan, 3.5% down, 0.622 points)",
-        "value": "7.125% rate / 8.008% APR"
+        "label": "FHA 30-year ($270,019 loan, 3.5% down, 0.892 points)",
+        "value": "7.125% rate / 8.038% APR"
       },
       {
-        "label": "VA 30-year ($383,625 loan, no down payment, 0.898 points)",
-        "value": "6.750% rate / 7.139% APR"
+        "label": "VA 30-year ($383,625 loan, no down payment, 0.875 points)",
+        "value": "6.990% rate / 7.382% APR"
       },
       {
-        "label": "Jumbo fixed 30-year ($940,000 loan, 25% down, 0.740 points)",
-        "value": "7.375% rate / 7.539% APR"
+        "label": "Jumbo fixed 30-year ($940,000 loan, 25% down, 0.825 points)",
+        "value": "7.500% rate / 7.675% APR"
       },
       {
-        "label": "Jumbo fixed 20-year (0.920 points)",
-        "value": "7.250% rate / 7.486% APR"
+        "label": "Jumbo fixed 20-year (0.630 points)",
+        "value": "7.500% rate / 7.699% APR"
       },
       {
-        "label": "Jumbo fixed 15-year (0.655 points)",
-        "value": "7.125% rate / 7.373% APR"
+        "label": "Jumbo fixed 15-year (0.740 points)",
+        "value": "7.250% rate / 7.513% APR"
       },
       {
-        "label": "Jumbo ARM 10/1 yr (0.710 points)",
-        "value": "7.000% rate / 7.320% APR"
+        "label": "Jumbo ARM 10/1 yr (0.785 points)",
+        "value": "7.125% rate / 7.413% APR"
       },
       {
-        "label": "Jumbo ARM 7/1 yr (0.675 points)",
-        "value": "6.750% rate / 7.256% APR"
+        "label": "Jumbo ARM 7/1 yr (0.720 points)",
+        "value": "6.875% rate / 7.327% APR"
       },
       {
-        "label": "Jumbo ARM 5/1 yr (0.950 points)",
-        "value": "6.500% rate / 7.272% APR"
+        "label": "Jumbo ARM 5/1 yr (0.995 points)",
+        "value": "6.625% rate / 7.328% APR"
       }
     ],
     "officialUrl": "https://www.usbank.com/home-loans/mortgage.html",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for transparent rates across loan types",
       "why": "U.S. Bank posts daily rates, APRs and points for conventional, FHA, VA and jumbo loans, and its Access Home Loan pairs 3% down with up to $12,500 in assistance and a lender credit of up to $5,000.",
@@ -11756,7 +11755,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.pnc.com/en/personal-banking/borrowing/home-lending/mortgages.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for no-PMI low down payment loans",
@@ -11773,8 +11772,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed VA purchase: 6.375% rate / 6.82% APR",
-      "conditions": "Rates as of December 15, 2026, with 1.5630 points ($4610.85). Assumes a 720 credit score, $295,000 loan, no down payment, 30-day lock, owner-occupied primary residence, 181 days of active regular service, no service-connected disability and no prior VA loan use. APR includes the VA Funding Fee."
+      "value": "30-year fixed VA purchase: 6.375% rate / 6.855% APR",
+      "conditions": "Rates as of December 21, 2026, with 1.9380 points ($5,717.10). Assumes a 720 credit score, $295,000 loan, no down payment, 30-day lock, owner-occupied primary residence, 181 days of active regular service, no service-connected disability and no prior VA loan use. APR includes the VA Funding Fee."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "Sample rates use a $295,000 loan; jumbo is above the conforming limit",
@@ -11818,44 +11817,44 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "30-year fixed VA purchase (1.5630 points)",
-        "value": "6.375% rate / 6.82% APR"
+        "label": "30-year fixed VA purchase (1.9380 points)",
+        "value": "6.375% rate / 6.855% APR"
       },
       {
-        "label": "20-year fixed VA purchase (1.5630 points)",
-        "value": "6.375% rate / 6.962% APR"
+        "label": "20-year fixed VA purchase (1.9380 points)",
+        "value": "6.375% rate / 7.008% APR"
       },
       {
-        "label": "15-year fixed VA purchase (1.8130 points)",
-        "value": "5.625% rate / 6.382% APR"
+        "label": "15-year fixed VA purchase (1.5630 points)",
+        "value": "5.875% rate / 6.599% APR"
       },
       {
-        "label": "30-year fixed VA jumbo purchase (0.6250 points)",
-        "value": "6.625% rate / 6.988% APR"
+        "label": "30-year fixed VA jumbo purchase (0.5000 points)",
+        "value": "6.875% rate / 7.231% APR"
       },
       {
-        "label": "30-year VA cash-out refinance (0.8750 points)",
-        "value": "6.625% rate / 7.012% APR"
-      },
-      {
-        "label": "30-year VA cash-out jumbo refinance (0.1250 points)",
+        "label": "30-year VA cash-out refinance (0.1250 points)",
         "value": "6.990% rate / 7.312% APR"
       },
       {
-        "label": "30-year Streamline (IRRRL) refinance (1.8750 points)",
-        "value": "6.500% rate / 6.822% APR"
+        "label": "30-year VA cash-out jumbo refinance (0.2500 points)",
+        "value": "6.990% rate / 7.324% APR"
       },
       {
-        "label": "30-year Streamline (IRRRL) jumbo refinance (1.1250 points)",
-        "value": "6.990% rate / 7.249% APR"
+        "label": "30-year Streamline (IRRRL) refinance (2.0000 points)",
+        "value": "6.625% rate / 6.961% APR"
+      },
+      {
+        "label": "30-year Streamline (IRRRL) jumbo refinance (1.3750 points)",
+        "value": "6.990% rate / 7.273% APR"
       }
     ],
     "officialUrl": "https://www.veteransunited.com/",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for VA loan specialists",
-      "why": "Veterans United says it provided more VA home loans by volume than any other lender as of Oct. 2025, and it publishes daily VA purchase, jumbo and refinance rates with the points behind them.",
+      "why": "Veterans United says it provided more VA home loans by volume than any other lender as of Oct. 2026, and it publishes daily VA purchase, jumbo and refinance rates with the points behind them.",
       "goodFor": "Veterans, service members and surviving spouses who want a VA purchase loan or IRRRL from a lender focused on VA lending.",
       "watchOut": "Advertised rates assume a 720 score and include up to about 1.8 discount points."
     }
@@ -11868,8 +11867,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year conventional fixed: 6.625% rate / 6.800% APR",
-      "conditions": "Rates are updated Monday through Friday at 10:15 a.m. ET (read 12/15/2026). Based on 1.0 discount point, purchase of an existing single-family primary residence, $400,000 loan, 75% loan-to-value, 760 credit score and DTI of 18% or less. Rates quoted require a loan origination fee of 1%, not to exceed $1,995."
+      "value": "30-year conventional fixed: 6.750% rate / 6.952% APR",
+      "conditions": "Rates are updated Monday through Friday at 10:15 a.m. ET (read 12/21/2026). Based on 1.25 discount points, purchase of an existing single-family primary residence, $400,000 loan, 75% loan-to-value, 760 credit score and DTI of 18% or less. Rates quoted require a loan origination fee of 1%, not to exceed $1,995."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "Sample jumbo loan amount $1,009,000; no overall limits stated",
@@ -11921,24 +11920,24 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "Conventional 30-year fixed (1.0 point, $400,000, 75% LTV)",
-        "value": "6.625% rate / 6.800% APR"
+        "label": "Conventional 30-year fixed (1.25 points, $400,000, 75% LTV)",
+        "value": "6.750% rate / 6.952% APR"
       },
       {
         "label": "FHA 30-year fixed (1.25 points, $400,000, 96.5% LTV)",
-        "value": "6.125% rate / 7.044% APR"
+        "value": "6.250% rate / 7.172% APR"
       },
       {
         "label": "VA 30-year fixed (1.375 points, $450,000, 95% LTV)",
-        "value": "6.125% rate / 6.445% APR"
+        "value": "6.250% rate / 6.573% APR"
       },
       {
-        "label": "Jumbo 7/6 ARM (1.0 point, $1,009,000, 70% LTV)",
-        "value": "5.750% rate / 6.359% APR"
+        "label": "Jumbo ARM (1.375 points, $1,009,000, 70% LTV)",
+        "value": "5.750% rate / 6.394% APR"
       },
       {
-        "label": "VA Streamline refinance (IRRRL), 30-year (1.0 point)",
-        "value": "6.750% rate / 6.923% APR"
+        "label": "VA Streamline refinance (IRRRL), 30-year (1.0 point, $450,000, 95% LTV)",
+        "value": "7.000% rate / 7.176% APR"
       },
       {
         "label": "HELOC (variable; Prime 7.250% as of December 11, 2026)",
@@ -11946,8 +11945,8 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.penfed.org/mortgage",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for capped origination fees",
       "why": "PenFed states its quoted rates require an origination fee of 1%, not to exceed $1,995, or a flat $995 on VA loans, and it waives lender fees for buyers who use its network agent program.",
@@ -12009,7 +12008,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.loandepot.com/home-loans/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for repeat refinancers",
@@ -12026,8 +12025,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed: 6.500% rate / 6.786% APR",
-      "conditions": "Estimated rate current as of Dec 15, 2026 (7:25 a.m. GMT-3, i.e. 5:25 a.m. ET) with 2.45 points ($8,589), shown for the site's default ZIP code 37501. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
+      "value": "30-year fixed: 6.750% rate / 6.999% APR",
+      "conditions": "Estimated rate current as of Dec 21, 2026 (2:11 p.m. GMT-3, i.e. 12:11 p.m. ET) with 2.05 points ($7,176), shown for the site's default ZIP code 37501. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -12074,41 +12073,41 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "30-year fixed (2.45 points, $8,589)",
-        "value": "6.500% rate / 6.786% APR"
+        "label": "30-year fixed (2.05 points, $7,176)",
+        "value": "6.750% rate / 6.999% APR"
       },
       {
-        "label": "30-year fixed FHA (2.35 points, $8,230)",
-        "value": "6.250% rate / 7.324% APR"
+        "label": "30-year fixed FHA (2.48 points, $8,686)",
+        "value": "6.250% rate / 7.338% APR"
       },
       {
-        "label": "20-year fixed (2.05 points, $7,161)",
-        "value": "6.250% rate / 6.570% APR"
+        "label": "20-year fixed (2.16 points, $7,563)",
+        "value": "6.375% rate / 6.711% APR"
       },
       {
-        "label": "15-year fixed (2.12 points, $7,417)",
-        "value": "5.990% rate / 6.400% APR"
+        "label": "15-year fixed (2.17 points, $7,606)",
+        "value": "6.000% rate / 6.418% APR"
       },
       {
-        "label": "10-year fixed (2.21 points, $7,721)",
-        "value": "5.875% rate / 6.473% APR"
+        "label": "10-year fixed (2.03 points, $7,095)",
+        "value": "6.000% rate / 6.558% APR"
       },
       {
-        "label": "10/6m ARM (2.30 points, $8,040)",
-        "value": "6.625% rate / 6.939% APR"
+        "label": "10/6m ARM (2.19 points, $7,672)",
+        "value": "6.625% rate / 6.928% APR"
       },
       {
-        "label": "7/6m ARM (2.16 points, $7,557)",
-        "value": "6.490% rate / 6.991% APR"
+        "label": "7/6m ARM (2.01 points, $7,039)",
+        "value": "6.500% rate / 6.862% APR"
       },
       {
-        "label": "5/6m ARM (2.15 points, $7,518)",
-        "value": "6.250% rate / 6.954% APR"
+        "label": "5/6m ARM (2.08 points, $7,267)",
+        "value": "6.375% rate / 6.848% APR"
       }
     ],
     "officialUrl": "https://better.com/mortgage-rates",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for fast online rate quotes",
       "why": "Better shows rates, APRs and the dollar cost of points for eight loan types and offers a personalized quote in as little as 3 minutes with no impact to your credit score.",
@@ -12168,7 +12167,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.discover.com/personal-loans/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for no-fee loans up to $40,000",
@@ -12236,7 +12235,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.upgrade.com/personal-loans/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for small loans with long terms",
@@ -12298,7 +12297,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.bestegg.com/personal-loans/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for mid-size loans from an online lender",
@@ -12364,7 +12363,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.wellsfargo.com/personal-loans/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for existing Wells Fargo customers",
@@ -12382,7 +12381,7 @@ export const products: FinancialProduct[] = [
     "rate": {
       "kind": "APR",
       "value": "10.24% - 17.49% APR",
-      "conditions": "Rates as of 12-02-2026; if you are in default, your APR may increase by 2.00%"
+      "conditions": "Rates as of 12-02-2026; the lowest APR assumes excellent credit, a 36- or 48-month term and a 0.25% autopay discount. Your APR also depends on an optional origination fee deducted from the loan proceeds. If you are in default, your APR may increase by 2.00%"
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "$2,000 - $30,000; up to $50,000 exclusively for customers holding Citi credit cards or eligible Citi checking and savings accounts",
@@ -12412,15 +12411,17 @@ export const products: FinancialProduct[] = [
       "Citi banking Relationship Tier customers may be eligible for a discount (only the highest applicable discount applies)"
     ],
     "otherFees": [
+      "Optional origination fee, deducted from the loan proceeds; options with $0 fees are available",
       "No late fees",
       "No prepayment penalty"
     ],
     "restrictions": [
       "Co-applicants not permitted",
-      "Loan amounts above $30,000 limited to customers holding Citi credit cards or eligible Citi checking and savings accounts"
+      "Loan amounts above $30,000 limited to customers holding Citi credit cards or eligible Citi checking and savings accounts",
+      "Citi credit card customers with less than 12 months as a Citi customer and no Citi deposit account are not eligible"
     ],
     "highlights": [
-      "No origination fees, late fees or prepayment penalties",
+      "Options with $0 fees available; no late fees or prepayment penalties",
       "Rate check uses a soft credit inquiry",
       "Same-business-day funding to a Citibank account",
       "Maximum APR of 17.49%"
@@ -12430,13 +12431,13 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.citi.com/personal-loans",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
-      "bestFor": "Best for avoiding fees, including late fees",
-      "why": "Citi charges no origination fees, no late fees and no prepayment penalty, and its published APR range tops out at 17.49%.",
+      "bestFor": "Best for low late-fee risk from a big bank",
+      "why": "Citi charges no late fees and no prepayment penalty, offers loan options with $0 fees, and its published APR range tops out at 17.49%.",
       "goodFor": "Borrowers who need $2,000 to $30,000 and want predictable costs, especially existing Citi customers.",
-      "watchOut": "Loans above $30,000 are limited to Citi credit card holders, co-applicants are not allowed, and the APR may increase by 2.00% if you default."
+      "watchOut": "Some offers carry an optional origination fee that is deducted from the proceeds and raises the APR. Loans above $30,000 are limited to existing Citi customers, co-applicants are not allowed, and the APR may increase by 2.00% if you default."
     }
   },
   {
@@ -12494,7 +12495,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.usbank.com/loans-credit-lines/personal-loans-and-lines-of-credit/personal-loan.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best bank loan open to non-customers",
@@ -12570,7 +12571,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.navyfederal.org/loans-cards/personal-loans.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for military members and small loans",
@@ -12630,7 +12631,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.prosper.com/personal-loans",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for fair credit with a co-applicant",
@@ -12695,7 +12696,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.truist.com/loans/personal-loans/unsecured-personal-loans",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for fast funding from a bank",
@@ -12754,7 +12755,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.avant.com/personal-loans/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for next-day funding on smaller loans",
@@ -12772,7 +12773,7 @@ export const products: FinancialProduct[] = [
     "rate": {
       "kind": "APR",
       "value": "8.95% - 35.99% APR",
-      "conditions": "Rates accurate as of December 7, 2026 and assume Autopay; without Autopay the rate and APR will be higher. The minimum loan amount and APR may vary by state"
+      "conditions": "Rates accurate as of December 7, 2026 and assume Autopay; without Autopay the rate and APR will be higher. The minimum rate for loan amounts above $15,000 is 8.89% APR. The minimum loan amount and APR may vary by state"
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "$5,000 - $50,000",
@@ -12820,8 +12821,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://happymoney.com/",
-    "asOf": "2026-12-15 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for paying off credit card debt",
       "why": "Happy Money markets its loan for paying off credit cards, with $5,000 to $50,000, terms of two to seven years and no prepayment fees.",

@@ -47,7 +47,7 @@
     "sourceUrls": [
       "https://www.discover.com/personal-loans/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for no-fee loans up to $40,000",
       "why": "Discover advertises no fees of any kind, terms from 36 to 84 months and funds as early as the next business day after acceptance.",
@@ -116,7 +116,7 @@
       "https://www.upgrade.com/personal-loans/",
       "https://www.upgrade.com/bank-partners/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for small loans with long terms",
       "why": "Upgrade lends from $1,000 to $75,000 with terms from 24 to 84 months and can fund within one business day of clearing verifications.",
@@ -179,7 +179,7 @@
     "sourceUrls": [
       "https://www.bestegg.com/personal-loans/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for mid-size loans from an online lender",
       "why": "Best Egg offers $2,000 to $50,000 with APRs starting at 7.99%, a rate check that does not affect credit scores and no prepayment penalty.",
@@ -246,7 +246,7 @@
       "https://www.wellsfargo.com/personal-loans/",
       "https://www.wellsfargo.com/personal-loans/rates/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for existing Wells Fargo customers",
       "why": "Wells Fargo lends $3,000 to $100,000 with no origination fee, terms from 12 to 84 months, and most customers funded the day they sign.",
@@ -270,7 +270,7 @@
     "rate": {
       "kind": "APR",
       "value": "10.24% - 17.49% APR",
-      "conditions": "Rates as of 12-02-2026; if you are in default, your APR may increase by 2.00%"
+      "conditions": "Rates as of 12-02-2026; the lowest APR assumes excellent credit, a 36- or 48-month term and a 0.25% autopay discount. Your APR also depends on an optional origination fee deducted from the loan proceeds. If you are in default, your APR may increase by 2.00%"
     },
     "rateTable": [],
     "introApr": null,
@@ -296,15 +296,17 @@
     "reportsToBureaus": null,
     "eligibility": "New and existing customers who meet credit and income requirements; at least 18 (21 in Puerto Rico). Co-applicants are not permitted. Existing Citi credit card customers with less than 12 months as a Citi customer and no Citi deposit account are not eligible.",
     "otherFees": [
+      "Optional origination fee, deducted from the loan proceeds; options with $0 fees are available",
       "No late fees",
       "No prepayment penalty"
     ],
     "restrictions": [
       "Co-applicants not permitted",
-      "Loan amounts above $30,000 limited to customers holding Citi credit cards or eligible Citi checking and savings accounts"
+      "Loan amounts above $30,000 limited to customers holding Citi credit cards or eligible Citi checking and savings accounts",
+      "Citi credit card customers with less than 12 months as a Citi customer and no Citi deposit account are not eligible"
     ],
     "highlights": [
-      "No origination fees, late fees or prepayment penalties",
+      "Options with $0 fees available; no late fees or prepayment penalties",
       "Rate check uses a soft credit inquiry",
       "Same-business-day funding to a Citibank account",
       "Maximum APR of 17.49%"
@@ -313,12 +315,13 @@
     "sourceUrls": [
       "https://www.citi.com/personal-loans"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
-      "bestFor": "Best for avoiding fees, including late fees",
-      "why": "Citi charges no origination fees, no late fees and no prepayment penalty, and its published APR range tops out at 17.49%.",
+      "bestFor": "Best for low late-fee risk from a big bank",
+      "why": "Citi charges no late fees and no prepayment penalty, offers loan options with $0 fees, and its published APR range tops out at 17.49%.",
       "goodFor": "Borrowers who need $2,000 to $30,000 and want predictable costs, especially existing Citi customers.",
-      "watchOut": "Loans above $30,000 are limited to Citi credit card holders, co-applicants are not allowed, and the APR may increase by 2.00% if you default."
+      "watchOut": "Some offers carry an optional origination fee that is deducted from the proceeds and raises the APR. Loans above $30,000 are limited to existing Citi customers, co-applicants are not allowed, and the APR may increase by 2.00% if you default."
     },
     "confidence": "high",
     "gaps": "No minimum credit score or income figure stated.",
@@ -378,7 +381,7 @@
     "sourceUrls": [
       "https://www.usbank.com/loans-credit-lines/personal-loans-and-lines-of-credit/personal-loan.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best bank loan open to non-customers",
       "why": "U.S. Bank charges no origination fee, lends from $1,000, and accepts applicants who are not current clients, with same-day funding possible.",
@@ -455,7 +458,7 @@
     "sourceUrls": [
       "https://www.navyfederal.org/loans-cards/personal-loans.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for military members and small loans",
       "why": "Navy Federal lends as little as $250 with no application or origination fees, a maximum APR of 18.00% and funding in as little as 24 hours.",
@@ -516,7 +519,7 @@
     "sourceUrls": [
       "https://www.prosper.com/personal-loans"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for fair credit with a co-applicant",
       "why": "Prosper states a minimum credit score of 600, accepts co-applicants, and can deliver funds one business day after an offer is accepted.",
@@ -638,7 +641,7 @@
     "sourceUrls": [
       "https://www.truist.com/loans/personal-loans/unsecured-personal-loans"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for fast funding from a bank",
       "why": "Truist says most unsecured loans are funded the same business day, with fixed APRs from 10.34% to 18.74% and no penalty for early repayment.",
@@ -698,7 +701,7 @@
     "sourceUrls": [
       "https://www.avant.com/personal-loans/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for next-day funding on smaller loans",
       "why": "Avant lends $2,000 to $35,000 over 24 to 60 months and generally sends funds for next-business-day delivery when approved by 4:30pm CT on weekdays.",
@@ -722,7 +725,7 @@
     "rate": {
       "kind": "APR",
       "value": "8.95% - 35.99% APR",
-      "conditions": "Rates accurate as of December 7, 2026 and assume Autopay; without Autopay the rate and APR will be higher. The minimum loan amount and APR may vary by state"
+      "conditions": "Rates accurate as of December 7, 2026 and assume Autopay; without Autopay the rate and APR will be higher. The minimum rate for loan amounts above $15,000 is 8.89% APR. The minimum loan amount and APR may vary by state"
     },
     "rateTable": [],
     "introApr": null,
@@ -765,7 +768,8 @@
       "https://happymoney.com/",
       "https://happymoney.com/rates-and-terms"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "editorial": {
       "bestFor": "Best for paying off credit card debt",
       "why": "Happy Money markets its loan for paying off credit cards, with $5,000 to $50,000, terms of two to seven years and no prepayment fees.",
