@@ -115,10 +115,9 @@ const LOAN_TYPES = ["personal-loan", "auto-loan", "mortgage"];
 /** Keep in sync with PRODUCT_PAGES_UPDATED in src/data/site.ts. */
 const PRODUCT_PAGES_DATE = readFileSync("src/data/site.ts", "utf8").match(/PRODUCT_PAGES_UPDATED = "([\d-]+)"/)[1];
 
-/** Mirrors productPageUpdated in src/data/product-pages.ts: the later of the product's check date and PRODUCT_PAGES_DATE. */
+/** Mirrors productPageUpdated in src/data/product-pages.ts: the later of the date the product's terms last changed and PRODUCT_PAGES_DATE. */
 function productPageDate(p) {
-  const checked = /^(\d{4}-\d{2}-\d{2})\b/.exec(String(p.asOf ?? "").trim())?.[1];
-  return checked && checked > PRODUCT_PAGES_DATE ? checked : PRODUCT_PAGES_DATE;
+  return p.termsChanged && p.termsChanged > PRODUCT_PAGES_DATE ? p.termsChanged : PRODUCT_PAGES_DATE;
 }
 const latestDate = (list) => list.map(productPageDate).reduce((a, b) => (b > a ? b : a), PRODUCT_PAGES_DATE);
 

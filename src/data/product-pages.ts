@@ -118,17 +118,17 @@ export function productCheckedDate(p: Pick<FinancialProduct, "asOf">): string | 
 }
 
 /**
- * Date a product page was last updated: the day its terms were last checked on
- * the institution's site, or the date the product pages were last rebuilt,
- * whichever is later. Keep in sync with productPageDate in scripts/generate-sitemap.mjs.
+ * Date a product page was last updated: the day its published terms last
+ * actually changed (termsChanged), or the date the product pages were last
+ * rebuilt, whichever is later. A re-check that finds no change leaves the date;
+ * the check itself is shown separately (productCheckedDate). Keep in sync with productPageDate in scripts/generate-sitemap.mjs.
  */
-export function productPageUpdated(p: Pick<FinancialProduct, "asOf">): string {
-  const checked = productCheckedDate(p);
-  return checked && checked > PRODUCT_PAGES_UPDATED ? checked : PRODUCT_PAGES_UPDATED;
+export function productPageUpdated(p: Pick<FinancialProduct, "termsChanged">): string {
+  return p.termsChanged && p.termsChanged > PRODUCT_PAGES_UPDATED ? p.termsChanged : PRODUCT_PAGES_UPDATED;
 }
 
 /** Latest page date among several products, for listings and comparisons that show them. */
-export function latestProductUpdated(list: Pick<FinancialProduct, "asOf">[]): string {
+export function latestProductUpdated(list: Pick<FinancialProduct, "termsChanged">[]): string {
   return list.reduce((max, p) => {
     const d = productPageUpdated(p);
     return d > max ? d : max;
