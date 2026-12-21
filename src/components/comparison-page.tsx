@@ -27,6 +27,19 @@ import {
   WEBSITE_ID,
 } from "@/lib/seo";
 
+/**
+ * A comparison page's date moves only when the page itself changes: its own
+ * editorial date, or later if a product it picks had its published terms change
+ * (termsChanged). Re-checking a product without finding a change leaves the date.
+ * scripts/sync-sitemap-dates.mjs copies this date into the sitemap after prerender.
+ */
+function comparisonUpdated(page: ComparisonPage, products: FinancialProduct[]): string {
+  return products.reduce(
+    (max, p) => (p.termsChanged && p.termsChanged > max ? p.termsChanged : max),
+    page.updated,
+  );
+}
+
 const HUB_LABEL = {
   "best-banks": "Best Banks",
   "best-credit-cards": "Best Credit Cards",
@@ -110,6 +123,7 @@ export function comparisonHead(page: ComparisonPage) {
   const author = authorBySlug(page.author);
   const reviewer = authorBySlug(page.reviewer);
   const picks = resolvePicks(page.picks);
+  const updated = comparisonUpdated(page, picks.map(({ product }) => product));
   const title = fitTitle(`${page.title} | USAccountGuide`, page.title);
   return {
     ...pageSeo({
@@ -119,7 +133,7 @@ export function comparisonHead(page: ComparisonPage) {
       keywords: page.keywords,
       ogType: "article",
       published: page.published,
-      modified: page.updated,
+      modified: updated,
     }),
     scripts: [
       jsonLdScript([
@@ -134,7 +148,7 @@ export function comparisonHead(page: ComparisonPage) {
           inLanguage: "en-US",
           isPartOf: { "@id": WEBSITE_ID },
           datePublished: page.published,
-          dateModified: page.updated,
+          dateModified: updated,
           ...(author ? { author: authorPersonSchema(author) } : {}),
           publisher: organizationRef,
           mainEntityOfPage: absoluteUrl(path),
@@ -149,8 +163,8 @@ export function comparisonHead(page: ComparisonPage) {
           inLanguage: "en-US",
           isPartOf: { "@id": WEBSITE_ID },
           publisher: organizationRef,
-          dateModified: page.updated,
-          lastReviewed: page.updated,
+          dateModified: updated,
+          lastReviewed: updated,
           mainEntity: { "@id": `${absoluteUrl(path)}#article` },
           ...(reviewer ? { reviewedBy: authorPersonSchema(reviewer) } : {}),
         },
@@ -187,6 +201,7 @@ export function comparisonHead(page: ComparisonPage) {
 
 export function ComparisonPageView({ page }: { page: ComparisonPage }) {
   const picks = resolvePicks(page.picks);
+  const updated = comparisonUpdated(page, picks.map(({ product }) => product));
   const siblings = comparisonsInHub(page.hub).filter((p) => p.slug !== page.slug);
   const related = page.related
     .map((r) => pageBy(r.hub, r.slug))
@@ -226,7 +241,7 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
           author={authorBySlug(page.author)}
           reviewer={authorBySlug(page.reviewer)}
           published={page.published}
-          updated={page.updated}
+          updated={updated}
         />
         <EditorialDisclosure />
 

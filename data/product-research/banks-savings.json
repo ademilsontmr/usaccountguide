@@ -40,6 +40,7 @@
       "https://www.ally.com/bank/online-savings-account/"
     ],
     "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "confidence": "high",
     "gaps": "FDIC certificate number not on page. ATM access for savings not stated. Page read via automated fetch summarizer, not a full raw-text read."
   },

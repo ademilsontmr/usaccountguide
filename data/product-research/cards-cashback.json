@@ -44,6 +44,7 @@
       "https://online.citi.com/US/nga/cards/displayterms?app=UNSOL&HKOP=15285310c43842f6cd97b169bc6a9231b9cd0cc28cf0ff30cff381a63ea15f7d"
     ],
     "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "confidence": "medium",
     "gaps": "All APRs/fees come from Citi's rendered Pricing & Information terms page (high confidence). Welcome bonus read as visible text on Citi's card page on 2026-12-15; Citi notes offers may vary by channel."
   },
@@ -88,6 +89,7 @@
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65873.html"
     ],
     "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "confidence": "high",
     "gaps": null
   },
@@ -133,6 +135,7 @@
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC60938.html"
     ],
     "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "confidence": "high",
     "gaps": "Rotating categories change quarterly; Q4 2026 categories listed. The no-foreign-transaction-fee feature is marked 'NEW' on the Chase page."
   },

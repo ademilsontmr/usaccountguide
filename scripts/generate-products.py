@@ -101,6 +101,8 @@ for path in sorted(glob.glob(f"{research_dir}/*.json")):
         ]
         item["officialUrl"] = raw["officialUrl"]
         item["asOf"] = clean(raw.get("asOf")) or "checked"
+        # Date the published terms last actually changed (YYYY-MM-DD), as opposed to asOf, the last check.
+        item["termsChanged"] = clean(raw.get("termsChanged")) or None
         item["editorial"] = editorial_for(raw)
         products.append(item)
 

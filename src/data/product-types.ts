@@ -47,6 +47,8 @@ export interface FinancialProduct {
   officialUrl: string;
   sourceUrls: string[];
   asOf: string;
+  /** Date (YYYY-MM-DD) the published terms last actually changed; null if unchanged since the pages were built. */
+  termsChanged: string | null;
   /** Default editorial summary, used where a comparison page has no custom pick text. */
   editorial: Omit<ProductPick, "productId"> | null;
 }

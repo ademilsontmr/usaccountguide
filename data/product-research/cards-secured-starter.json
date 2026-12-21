@@ -126,6 +126,7 @@
       "https://www.capitalone.com/credit-cards/compare/"
     ],
     "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "confidence": "high",
     "gaps": "Late fee, cash advance fee and balance transfer fee amounts not shown on the fetched page. Compare page names it 'Quicksilver Secured Rewards'."
   },
@@ -418,6 +419,7 @@
       "https://www.capitalone.com/credit-cards/students/"
     ],
     "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "confidence": "high",
     "gaps": "Bureau reporting and fee amounts not on page."
   },
@@ -460,6 +462,7 @@
       "https://www.capitalone.com/credit-cards/students/"
     ],
     "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "confidence": "high",
     "gaps": "Bureau reporting and fee amounts not on page. Both Savor and Quicksilver student versions exist."
   },

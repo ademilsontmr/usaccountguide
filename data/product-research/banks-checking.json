@@ -353,6 +353,7 @@
       "https://www.usbank.com/splash/checking/2026-all-market-checking-offer.html"
     ],
     "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "confidence": "medium",
     "gaps": "APY on product page is dated 11/24/2025 (possibly stale); pricing PDF lists interest tiers but no rates. $450 bonus requirements not opened. Age/military waivers come from the product page, not the pricing PDF's waiver list."
   },

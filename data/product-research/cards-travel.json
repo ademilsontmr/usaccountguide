@@ -47,6 +47,7 @@
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65222.html"
     ],
     "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "confidence": "high",
     "gaps": "Transfer partners: card page names 10 airline and 4 hotel partners (14 total); no total count stated by Chase. Authorized user fee not listed on pricing page (none shown)."
   },
@@ -101,6 +102,7 @@
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC64842.html"
     ],
     "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "confidence": "high",
     "gaps": "Reserve page does not name transfer partners or give a count (only 'leading airline and hotel loyalty programs'); credit dollar values are as marketed on the page and many are capped per period."
   },
@@ -400,6 +402,7 @@
       "https://www.citi.com/credit-cards/citi-strata-premier-credit-card/additional-information"
     ],
     "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
     "confidence": "medium",
     "gaps": "Welcome bonus read as visible text on Citi's card page on 2026-12-15. Late fee not stated on page. Transfer partner total count not stated ('and others')."
   },
