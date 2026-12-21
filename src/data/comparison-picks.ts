@@ -388,6 +388,7 @@ export const COMPARISON_PICKS: Record<string, ProductPick[]> = {
   "money-market-accounts": list(...["sallie-mae-money-market", "ally-money-market", "cit-bank-money-market"].map((id) => auto(id))),
   "banking-apps": list(...["chime-checking-account", "varo-bank-account", "current-account", "wealthfront-cash-account"].map((id) => auto(id))),
   "student-checking-accounts": list(...["chase-secure-banking-young-adult", "bofa-advantage-safebalance-under-25", "us-bank-smartly-checking-student", "chase-high-school-checking", "capital-one-money-teen-checking"].map((id) => auto(id))),
+  "teen-checking-accounts": list(...["capital-one-money-teen-checking", "chase-high-school-checking", "us-bank-teen-checking", "huntington-teen-banking-checking", "wells-fargo-clear-access-banking", "bofa-advantage-safebalance-under-25"].map((id) => auto(id))),
   "balance-transfer": list(...["wells-fargo-reflect-card", "citi-diamond-preferred-card", "chase-slate-card", "citi-simplicity-card", "us-bank-shield-visa-card", "bankamericard-credit-card", "discover-it-balance-transfer", "navy-federal-platinum-card"].map((id) => auto(id))),
   airline: list(...["delta-skymiles-gold-amex", "chase-united-explorer", "citi-aadvantage-platinum-select", "chase-southwest-rapid-rewards-plus", "atmos-rewards-ascent-visa-signature", "barclays-jetblue-plus"].map((id) => auto(id))),
   hotel: list(...["chase-marriott-bonvoy-boundless", "amex-hilton-honors", "amex-hilton-honors-surpass", "chase-world-of-hyatt", "chase-ihg-one-rewards-premier"].map((id) => auto(id))),

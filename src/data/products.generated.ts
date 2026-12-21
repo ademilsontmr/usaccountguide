@@ -300,13 +300,19 @@ export const products: FinancialProduct[] = [
     "sourceUrls": [
       "https://www.wellsfargo.com/checking/clear-access-banking/",
       "https://www.wellsfargo.com/checking/clear-access-banking/account-fees-summary/",
-      "https://www.wellsfargo.com/help/checking-savings/open-close-account-faqs/"
+      "https://www.wellsfargo.com/help/checking-savings/open-close-account-faqs/",
+      "https://www.wellsfargo.com/checking/clear-access-banking/clear-access-monthly-service-fee/"
     ],
     "rateTable": [],
     "officialUrl": "https://www.wellsfargo.com/checking/clear-access-banking/",
     "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
-    "editorial": null
+    "termsChanged": "2026-12-21",
+    "editorial": {
+      "bestFor": "Best for 17-year-olds opening an account on their own",
+      "why": "Wells Fargo Clear Access Banking can be opened from age 13, and 17-year-olds can open it without a parent. The $5 monthly fee is waived while the primary owner is 13 to 24, and there are no overdraft fees: transactions without enough money are declined.",
+      "goodFor": "Teens near a Wells Fargo branch who want a checkless debit account with no overdraft fees that keeps working into college.",
+      "watchOut": "Under 18 must open it in a branch, and teens 13 to 16 need an adult co-owner. It has no checks and pays no interest, and the $5 fee applies from age 25 unless you meet another waiver."
+    }
   },
   {
     "id": "citi-regular-checking",
@@ -5077,6 +5083,154 @@ export const products: FinancialProduct[] = [
       "why": "U.S. Bank waives the $12 monthly fee on Smartly Checking for account owners ages 13 to 24 and waives its own fee on the first four non-U.S. Bank ATM transactions each statement period.",
       "goodFor": "Students and young adults who live near U.S. Bank branches and want a full-service checking account.",
       "watchOut": "Overdraft Paid Fees are $36.00 per item, up to three per day, when overdrawn more than $50. The age-based waiver ends after 24, and international transactions carry a 3% processing fee."
+    }
+  },
+  {
+    "id": "us-bank-teen-checking",
+    "brand": "U.S. Bank",
+    "institution": "U.S. Bank National Association",
+    "product": "Teen Checking (U.S. Bank Smartly Checking for ages 13-17)",
+    "type": "checking",
+    "rate": {
+      "kind": "APY",
+      "value": "Not stated",
+      "conditions": null
+    },
+    "earlyWithdrawalPenalty": null,
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null,
+    "category": "teen",
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$0 for clients under 18 (standard $12 Monthly Maintenance Fee is waived for clients age 13-24)",
+    "monthlyFeeWaiver": "Waived for Youth (ages 13-17) and Young Adult (ages 18-24) account owners; otherwise $12 unless one of: $1,500+ combined monthly direct deposits, $1,500+ average account balance, owner of a U.S. Bank Smartly Visa Signature Card, owner of an eligible small business checking account, or a qualifying Smart Rewards tier.",
+    "minimumDeposit": "$25 opening deposit (internal or external transfer, or credit or debit card)",
+    "minimumBalanceForRate": null,
+    "overdraft": "Overdraft Paid Fee $36 per item ($5.00 or less: no charge); Overdraft Fee Forgiven waives the fee(s) if the Available Balance is $0 or more by 11 p.m. ET with qualifying deposits. Overdraft Protection Transfer Fees from linked deposit accounts are waived on Smartly Checking.",
+    "foreignTransactionFee": "International Processing Fee: 3% of transaction (U.S. dollars or international currency)",
+    "insurance": "Deposit products are offered by U.S. Bank National Association. Member FDIC.",
+    "access": "Over 4,000 fee-free U.S. Bank ATMs; MoneyPass surcharge-free network (surcharge refunds on request); contactless U.S. Bank Visa Debit Card; U.S. Bank Mobile App and online banking; works with Venmo, Zelle, Apple Pay and Cash App.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "graduation": "At 18 the account can continue to be used as before; it does not automatically change. The teen can work with a banker to move to an individual account, and the parent can keep or remove access. The fee waiver continues for ages 18-24.",
+    "reportsToBureaus": null,
+    "eligibility": "Teens ages 13-17 with a parent or adult co-owner (shared ownership). Opening requires Social Security numbers for both the adult and the teen and proof of identity for the teen (such as a birth certificate or photo ID). Can be applied for online.",
+    "perks": [
+      "Youth owners (13-17): non-U.S. Bank ATM transaction fees waived on the first four transactions per statement period",
+      "Two debit cards on request, one for the parent and one for the teen",
+      "Parents can set ATM and purchase limits and alerts in mobile and online banking",
+      "Monthly Maintenance Fee waived on U.S. Bank Smartly Savings for youth owners"
+    ],
+    "otherFees": [
+      "Non-U.S. Bank ATM transaction: $3.00 (first four per statement period waived for youth owners); ATM owners may add a surcharge",
+      "Overdraft Protection Transfer Fee from a linked credit account: $12.50",
+      "Cashier's check: $10.00",
+      "Debit card cash advance: $2.00",
+      "Dormant account: $5.00 per month (unless excluded or restricted by state law)"
+    ],
+    "restrictions": [
+      "Account closes automatically after four consecutive months with a zero balance and no activity",
+      "Mobile check deposits do not qualify for Overdraft Fee Forgiven"
+    ],
+    "highlights": [
+      "$0 monthly maintenance fee for teens 13-17",
+      "$25 to open, can be applied for online",
+      "4 non-U.S. Bank ATM fees waived per statement period",
+      "Account continues after 18 with no fee through age 24"
+    ],
+    "sourceUrls": [
+      "https://www.usbank.com/bank-accounts/checking-accounts/teen.html",
+      "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/disclosures/consumer-pricing-information.pdf"
+    ],
+    "rateTable": [],
+    "officialUrl": "https://www.usbank.com/bank-accounts/checking-accounts/teen.html",
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
+    "editorial": {
+      "bestFor": "Best for teens who will keep the account into college",
+      "why": "U.S. Bank's teen account is a Bank Smartly Checking account with the $12 monthly fee waived for owners ages 13-24, a $25 opening deposit and the first four non-U.S. Bank ATM fees waived each statement period for youth owners.",
+      "goodFor": "Families who want a full-featured checking account a teen can keep without fees well past 18, with parent spending limits and alerts.",
+      "watchOut": "It is a standard checking account, so a $36 Overdraft Paid Fee can apply (unless forgiven with qualifying deposits), and it takes $25 to open."
+    }
+  },
+  {
+    "id": "huntington-teen-banking-checking",
+    "brand": "Huntington",
+    "institution": "The Huntington National Bank",
+    "product": "Teen Banking Checking",
+    "type": "checking",
+    "rate": {
+      "kind": "APY",
+      "value": "None",
+      "conditions": "Interest Bearing: No (per the Teen Banking Checking account charges form)."
+    },
+    "earlyWithdrawalPenalty": null,
+    "loanAmount": null,
+    "loanTerms": null,
+    "originationFee": null,
+    "fundingTime": null,
+    "category": "teen",
+    "introApr": null,
+    "balanceTransferFee": null,
+    "annualFee": null,
+    "monthlyFee": "$5 per month, waived when an owner also owns a Huntington Perks Checking, Platinum Perks Checking, SmartInvest Checking or Private Client Account",
+    "monthlyFeeWaiver": "An owner on the account also owns a Huntington Perks Checking, Huntington Platinum Perks Checking, SmartInvest Checking or Private Client Account through the same statement period.",
+    "minimumDeposit": "None (no minimum deposit needed to open)",
+    "minimumBalanceForRate": null,
+    "overdraft": "No overdraft fees and no return fees. Transactions beyond the available balance are generally not permitted; if one overdraws the account through network processing (for example, an added tip), no fee is assessed.",
+    "foreignTransactionFee": "3% of the amount of each debit card or ATM transaction processed in a foreign currency or outside the U.S.",
+    "insurance": "The Huntington National Bank is Member FDIC.",
+    "access": "Huntington ATMs free; teen debit card (Mastercard) usable in digital wallets and payment apps; Huntington Mobile Banking app and Online Banking (online access from age 13); Zelle.",
+    "creditRequirement": null,
+    "rewards": null,
+    "welcomeBonus": null,
+    "graduation": "After 18 the account does not close automatically or require moving to a new product; spending settings and no overdraft fees stay active, and some Zelle and digital wallet limits may be lifted.",
+    "reportsToBureaus": null,
+    "eligibility": "Joint account for one minor (any age under 18) and one primary adult co-owner age 18+ who is the parent or legal guardian (or has the parent's or guardian's consent). Must be opened in person at a Huntington branch with both teen and adult present; the adult brings two forms of government-issued ID. Additional adults can be added as co-owners who can only monitor. One teen per account. Huntington operates branches in 21 states.",
+    "perks": [
+      "Parent spending settings through My Circle: more than 50 merchant categories, per-transaction, daily and weekly limits, ATM access controls",
+      "Alerts for low balance, blocked transactions and more",
+      "Monthly maintenance fee waived on a paired Premier or Relationship Savings account",
+      "Exclusive teen debit card design"
+    ],
+    "otherFees": [
+      "Non-Huntington ATM transaction: $3.50 plus any ATM owner fee",
+      "Stop payment: $31.00",
+      "Cashier's check: $6.00",
+      "Expedited debit card delivery: $25.00",
+      "Foreign currency fee: $15.00",
+      "Incoming wire (domestic or international): $15.00; outgoing domestic wire $25.00; outgoing international wire $75.00"
+    ],
+    "restrictions": [
+      "Children under 13 cannot use Online Banking; they can make debit card purchases and ATM check deposits",
+      "Under 18: lower limits for Zelle, Bill Pay and external transfers",
+      "An adult must always remain a co-owner; if the adult removes themself, the account is closed",
+      "The adult co-owner must activate the card and handle PIN resets, lost or stolen cards and card locks"
+    ],
+    "highlights": [
+      "No overdraft fees",
+      "No minimum deposit to open",
+      "Open for children of any age with an adult co-owner",
+      "Detailed parent spending controls"
+    ],
+    "sourceUrls": [
+      "https://www.huntington.com/Personal/checking/teen",
+      "https://www.huntington.com/-/media/pdf/RRTEENCHKRPAC.pdf",
+      "https://www.huntington.com/About-Us"
+    ],
+    "rateTable": [],
+    "officialUrl": "https://www.huntington.com/Personal/checking/teen",
+    "asOf": "2026-12-21 (checked)",
+    "termsChanged": "2026-12-21",
+    "editorial": {
+      "bestFor": "Best for parent spending controls",
+      "why": "Huntington Teen Banking lets the adult co-owner set limits across more than 50 spending categories, charges no overdraft fees, needs no opening deposit and is available for minors of any age.",
+      "goodFor": "Families near a Huntington branch, especially those who already have Huntington Perks, Platinum Perks or SmartInvest Checking.",
+      "watchOut": "It must be opened in a branch with teen and adult present, it does not pay interest, and it costs $5 a month unless an owner has an eligible Huntington checking account."
     }
   },
   {

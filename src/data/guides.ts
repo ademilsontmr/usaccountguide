@@ -1007,7 +1007,7 @@ export const guides: Guide[] = [
     author: "editorial-team",
     reviewer: "editorial-team",
     published: "2026-11-17",
-    updated: "2026-11-19",
+    updated: "2026-12-21",
     keyTakeaways: [
       "DTI = total monthly debt payments ÷ gross monthly income × 100.",
       "36% or less is comfortable; many mortgage programs approve up to 43–50% with strong credit or reserves.",
@@ -1047,6 +1047,7 @@ export const guides: Guide[] = [
               ["Personal loans, child support and alimony", "Retirement contributions"],
             ],
           },
+          "Student loans are the item most often counted at a different amount than you pay: a $0 or deferred payment is usually replaced by 0.5% or 1% of the balance. See [[how student loans affect getting a mortgage|/guides/student-loans-and-mortgage-approval]] for each program's rule.",
         ],
       },
       {
@@ -6268,6 +6269,161 @@ export const guides: Guide[] = [
     ],
     calculators: ["compound-interest-calculator"],
     related: ["international-student-money-checklist", "bank-account-for-immigrants", "send-money-abroad", "taxes-for-immigrants"],
+  },  {
+    slug: "student-loans-and-mortgage-approval",
+    title: "How Student Loans Affect Getting a Mortgage (2026 Rules)",
+    excerpt:
+      "How Fannie Mae, Freddie Mac, VA and USDA count student loan payments in your debt-to-income ratio, including $0 income-driven payments and deferred loans, with a worked example on a $40,000 balance.",
+    category: "Mortgages",
+    keywords: [
+      "student loans and mortgage",
+      "buying a house with student loan debt",
+      "are student loans considered when applying for a mortgage",
+      "student loan debt mortgage qualification",
+      "deferred student loans mortgage",
+      "income driven repayment mortgage dti",
+      "student loan payment dti calculation",
+    ],
+    readTime: "8 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    keyTakeaways: [
+      "Student loans count in your debt-to-income ratio even when the payment is $0 or the loan is deferred, under most loan programs.",
+      "Fannie Mae can use a documented $0 income-driven payment; Freddie Mac and USDA count 0.5% of the balance instead.",
+      "VA can ignore a loan deferred at least 12 months past closing, but otherwise counts at least 5% of the balance divided by 12.",
+      "On a $40,000 balance, the payment a lender counts ranges from $0 to $400 a month depending on the program and the loan's status.",
+      "The SAVE plan ended in March 2026, and the new Repayment Assistance Plan has a $10 minimum payment.",
+    ],
+    sections: [
+      {
+        id: "why-it-matters",
+        heading: "Why student loans matter to a mortgage lender",
+        body: [
+          "Lenders approve a mortgage mainly on your [[debt-to-income ratio|/glossary/debt-to-income]] (DTI): your monthly debt payments, including the new housing payment, divided by your gross monthly income. A student loan payment sits in that total like a car loan or a credit card minimum.",
+          "The catch is that the payment a lender counts is not always the one you pay. If your credit report shows $0, because you are on an income-driven plan or the loan is deferred, most programs make the lender count a calculated payment anyway. That calculated payment can be the difference between approval and denial. Read [[DTI explained|/guides/debt-to-income-ratio-explained]] for the limits lenders use.",
+        ],
+      },
+      {
+        id: "rules-by-program",
+        heading: "The rule each loan program uses",
+        body: [
+          {
+            type: "table",
+            caption: "Student loan payment counted in DTI, by program",
+            columns: ["Program", "Credit report shows $0 (income-driven plan)", "Deferred or in forbearance", "Payment above $0"],
+            rows: [
+              ["Fannie Mae (most conventional loans)", "$0, if servicer documents confirm the actual payment is $0", "1% of the balance, or the fully amortizing payment from the loan terms", "The payment on the credit report or latest statement"],
+              ["Freddie Mac (conventional loans)", "0.5% of the balance; more than $0 is always required", "0.5% of the balance if reported as $0", "The payment on the credit report, or another documented payment above $0"],
+              ["VA", "The greater of 5% of the balance ÷ 12 or the reported payment; lower only with a recent servicer statement", "$0 if deferred at least 12 months past closing", "The reported payment, if above the 5% ÷ 12 figure"],
+              ["USDA", "0.5% of the balance", "0.5% of the balance, regardless of payment status", "The reported or documented payment"],
+            ],
+            note: "Sources: Fannie Mae Selling Guide B3-6-05 (08/05/2026), Freddie Mac Guide 5401.2 (effective 08/05/2026), VA Lender's Handbook VAP 26-7 chapter 4, USDA HB-1-3555 chapter 11. Your lender applies the version in force on your application date.",
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "FHA loans",
+            text: "FHA follows its own student loan rule in HUD Handbook 4000.1. We could not open the current handbook text to confirm it, so ask your lender how it will calculate your payment before you choose an [[FHA loan|/glossary/fha-loan]].",
+          },
+          "You rarely pick between Fannie Mae and Freddie Mac yourself: the lender decides where a [[conventional loan|/glossary/conventional-loan]] goes. If your report shows $0 on an income-driven plan, it is worth asking a lender whether it will underwrite to Fannie Mae's rule.",
+        ],
+      },
+      {
+        id: "worked-example",
+        heading: "Worked example: a $40,000 student loan",
+        body: [
+          {
+            type: "table",
+            caption: "Monthly payment counted on a $40,000 balance",
+            columns: ["Situation", "Fannie Mae", "Freddie Mac", "VA", "USDA"],
+            rows: [
+              ["$0 income-driven payment", "$0 (with documents)", "$200", "$166.67", "$200"],
+              ["Deferred", "$400 (1%) or the amortizing payment", "$200", "$0 if deferred 12+ months past closing", "$200"],
+              ["$250 payment on the credit report", "$250", "$250", "$250", "$250"],
+            ],
+            note: "0.5% of $40,000 is $200; 1% is $400; 5% ÷ 12 is $166.67.",
+          },
+          {
+            type: "example",
+            title: "Same buyer, $6,000 gross monthly income, $1,800 housing payment and $300 of other debt",
+            rows: [
+              { label: "Fannie Mae, $0 documented payment", value: "DTI 35.0%" },
+              { label: "VA, 5% ÷ 12 rule", value: "DTI 37.8%" },
+              { label: "Freddie Mac or USDA, 0.5% rule", value: "DTI 38.3%" },
+              { label: "Fannie Mae, loan deferred (1%)", value: "DTI 41.7%" },
+            ],
+            text: "Nothing about the buyer changed, only the rule applied to one loan. Try your own numbers in the [[debt-to-income calculator|/calculators/debt-to-income-calculator]].",
+          },
+        ],
+      },
+      {
+        id: "exclusions",
+        heading: "When a student loan can be left out",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Someone else pays it (Fannie Mae).** The payment can be excluded if another person has made it for the last 12 months, shown by their canceled checks or bank statements, and that person is not an interested party such as the seller.",
+              "**Forgiveness is close (Freddie Mac).** The payment can be excluded if you are eligible or approved for forgiveness, cancellation or discharge and 10 or fewer payments remain, or the loan is deferred and the full balance will be forgiven when the deferment ends.",
+              "**Long deferment (VA).** No payment is counted if you document a deferment lasting at least 12 months after closing.",
+              "**USDA has no exclusion.** Loans paid by others or in a forgiveness program still count until you are released from liability.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "2026-changes",
+        heading: "What changed for borrowers in 2025 and 2026",
+        body: [
+          "The One Big Beautiful Bill Act, signed on July 4, 2025, rewrote federal repayment plans. According to Federal Student Aid, a court order ended the SAVE plan in March 2026, servicers began sending 90-day notices on July 1, 2026, and borrowers who do not choose are placed in the Standard or Tiered Standard plan. ICR and PAYE end no later than July 1, 2028.",
+          "The new Repayment Assistance Plan (RAP) sets payments at 1% to 10% of adjusted gross income divided by 12, minus $50 per dependent, with a minimum of $10 a month.",
+          {
+            type: "callout",
+            tone: "tip",
+            title: "What a $10 minimum means for your DTI",
+            text: "None of the agency guides mention RAP yet. Read as written, a payment above $0 is used as reported by Fannie Mae, Freddie Mac and USDA, so a small RAP payment can count for less than the 0.5% or 1% figures. VA still uses the greater of the reported payment or 5% ÷ 12 unless your servicer statement shows the lower terms. Confirm with your lender.",
+          },
+          "Estimate your payment under different plans in the [[student loan calculator|/calculators/student-loan-calculator]] and read [[repayment plans and forgiveness|/guides/student-loan-repayment-plans-and-forgiveness]].",
+        ],
+      },
+      {
+        id: "steps",
+        heading: "How to prepare before you apply",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Check what your credit report shows", text: "Look at the monthly payment reported for each student loan. A wrong or missing figure can trigger the 0.5% or 1% calculation." },
+              { title: "Get a current servicer statement", text: "It documents your actual payment and plan. VA requires one dated within 60 days of closing to use a payment below its 5% ÷ 12 figure." },
+              { title: "Recertify early", text: "Freddie Mac uses the higher of your current payment or 0.5% of the balance if a recertification or payment change is due before your first mortgage payment." },
+              { title: "Ask which rule the lender uses", text: "Get pre-approved with more than one lender and ask how each counts your student loans. See [[how much house you can afford|/guides/how-much-house-can-i-afford]]." },
+              { title: "Consider paying off small balances", text: "A loan you can clear before applying removes its payment from DTI entirely, under every program." },
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Are student loans considered when applying for a mortgage?", a: "Yes. Lenders include a monthly student loan payment in your debt-to-income ratio. Under Freddie Mac and USDA rules even a $0 or deferred loan counts at 0.5% of the balance; Fannie Mae uses 1% for deferred loans." },
+      { q: "Can I get a mortgage with a $0 income-driven student loan payment?", a: "Yes. Fannie Mae lets the lender use $0 if your servicer documents confirm the actual payment is $0. Freddie Mac and USDA count 0.5% of the balance, and VA the greater of 5% of the balance divided by 12 or the reported payment." },
+      { q: "Do deferred student loans count toward DTI?", a: "Usually. Fannie Mae counts 1% of the balance or the fully amortizing payment, and Freddie Mac and USDA 0.5%. VA ignores the loan only if it is deferred at least 12 months beyond closing." },
+      { q: "How much house can I afford with student loans?", a: "Subtract the student loan payment your lender will count, not necessarily the one you pay, from what your income allows. Our [[affordability calculator|/calculators/affordability-calculator]] lets you add it as a monthly debt." },
+      { q: "Should I pay off student loans before buying a house?", a: "Paying off a small balance removes its payment from DTI under every program. For large balances, keeping cash for the down payment and reserves often helps more; compare both in the DTI calculator." },
+      { q: "Do private student loans count the same way?", a: "Yes. The agency rules above apply to student loans generally, not only federal ones, so a private loan's reported payment, or the calculated figure if it shows $0, goes into DTI." },
+    ],
+    sources: [
+      "Fannie Mae Selling Guide — B3-6-05, Monthly Debt Obligations (Student Loans), dated 08/05/2026",
+      "Freddie Mac Single-Family Seller/Servicer Guide — Section 5401.2, Monthly debt payment-to-income (DTI) ratio, effective 08/05/2026",
+      "U.S. Department of Veterans Affairs — Lender's Handbook VA Pamphlet 26-7, Chapter 4, Credit Underwriting (Topic 5)",
+      "USDA Rural Development — HB-1-3555, Chapter 11, Ratio Analysis, section 11.2 B (revised 05-05-25)",
+      "Federal Student Aid — Big updates to federal student loans (One Big Beautiful Bill Act)",
+      "Federal Student Aid — SAVE plan court actions and Repayment Assistance Plan",
+    ],
+    calculators: ["debt-to-income-calculator", "affordability-calculator", "student-loan-calculator", "mortgage-calculator"],
+    related: ["debt-to-income-ratio-explained", "how-much-house-can-i-afford", "student-loan-repayment-plans-and-forgiveness", "first-time-buyer-mortgage-guide"],
+    terms: ["debt-to-income", "conventional-loan", "va-loan", "usda-loan", "fha-loan", "deferment", "forbearance", "pre-approval"],
   },
 ];
 

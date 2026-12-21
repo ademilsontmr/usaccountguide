@@ -215,7 +215,7 @@ const entries = [
   })),
   ...[
     "/best-banks",
-    ...["online-banks", "high-yield-savings-accounts", "checking-accounts", "no-monthly-fee-banks", "online-vs-traditional-banks", "cd-rates", "money-market-accounts", "banking-apps", "student-checking-accounts", "international-students"].map((s) => `/best-banks/${s}`),
+    ...["online-banks", "high-yield-savings-accounts", "checking-accounts", "no-monthly-fee-banks", "online-vs-traditional-banks", "cd-rates", "money-market-accounts", "banking-apps", "student-checking-accounts", "teen-checking-accounts", "international-students"].map((s) => `/best-banks/${s}`),
     "/best-credit-cards",
     ...["cash-back", "travel", "no-annual-fee", "secured", "first-credit-card", "balance-transfer", "airline", "hotel", "business", "everyday-spending", "student-credit-cards"].map((s) => `/best-credit-cards/${s}`),
   ].map((path) => ({ path, changefreq: "weekly", priority: path.split("/").length === 2 ? "0.9" : "0.85", lastmod: COMPARISONS_DATE })),

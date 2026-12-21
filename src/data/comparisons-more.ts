@@ -297,10 +297,12 @@ export const moreComparisonPages: ComparisonPage[] = [
     h1: "Best Student and Teen Checking Accounts",
     description:
       "Checking accounts for teens, college students and young adults compared on age rules, monthly fees, overdraft and parental controls, with official links.",
-    keywords: ["best student checking accounts", "teen checking account", "student bank account", "bank account for teenager", "college checking account"],
+    keywords: ["best student checking accounts", "student checking account", "student bank account", "college checking account", "checking account for college students"],
     ...BANK_TEAM,
+    updated: "2026-12-21",
     intro: [
       "Accounts for teens and students trade interest for low cost: the monthly fee is waived by age or student status, overdraft fees are limited or absent, and teen accounts add parental oversight. The detail to watch is what happens when you age out.",
+      "For under-18s specifically, see our comparison of [[teen checking accounts|/best-banks/teen-checking-accounts]], with minimum ages, co-owner rules and what each account does at 18.",
     ],
     keyTakeaways: [
       "Fee waivers are tied to age or enrollment — note the date they end.",
@@ -366,9 +368,146 @@ export const moreComparisonPages: ComparisonPage[] = [
       { q: "What happens to a student account after graduation?", a: "It usually converts to a standard checking account, and the monthly fee starts unless you meet the regular waiver." },
     ],
     related: [
+      { hub: "best-banks", slug: "teen-checking-accounts" },
       { hub: "best-banks", slug: "international-students" },
       { hub: "best-banks", slug: "no-monthly-fee-banks" },
       { hub: "best-credit-cards", slug: "student-credit-cards" },
+    ],
+  },
+  {
+    hub: "best-banks",
+    slug: "teen-checking-accounts",
+    title: "Best Teen Checking Accounts (2026): Ages, Fees, Controls",
+    h1: "Best Checking Accounts for Teens",
+    description:
+      "Teen checking accounts compared on minimum age, who must co-own, monthly fee, overdraft rules, parent controls and what happens at 18, from each bank's own pages.",
+    keywords: [
+      "best teen checking accounts",
+      "teen checking account",
+      "checking account for teens",
+      "bank account for teens",
+      "high school checking account",
+      "bank account for 16 year old",
+      "can a 17 year old open a bank account",
+    ],
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    intro: [
+      "A teen checking account gives a high schooler a debit card and an app while a parent keeps an eye on things. The accounts below charge no monthly fee to teens and most decline purchases instead of charging overdraft fees. Where they differ is the minimum age, whether a parent must co-own the account, whether you can open it online and what happens when the teen turns 18.",
+      "Every term comes from the bank's own account page or fee schedule, checked on December 21, 2026. Open any account to see its full fees and official links.",
+    ],
+    keyTakeaways: [
+      "Capital One MONEY starts at age 6; most other teen accounts start at 13.",
+      "Wells Fargo lets 17-year-olds open Clear Access Banking without a parent, and Bank of America allows sole ownership from 16.",
+      "U.S. Bank can be opened online; Chase, Huntington and under-18 Wells Fargo accounts must be opened in a branch.",
+      "Fee waivers for young owners run to age 24 at U.S. Bank, Wells Fargo and Bank of America.",
+      "A debit card does not build a credit history, whatever the account.",
+    ],
+    picks: picks("teen-checking-accounts"),
+    sections: [
+      {
+        id: "age-and-ownership",
+        heading: "Minimum age and who must co-own the account",
+        body: [
+          "Under 18, a teen usually cannot sign a deposit agreement alone, so most banks require a parent or guardian as joint owner. That adult can see and move the money, and in most cases sets the card limits.",
+          {
+            type: "table",
+            caption: "Age and ownership rules, from each bank's account page",
+            columns: ["Account", "Minimum age", "Adult co-owner", "Where to open"],
+            rows: [
+              ["Capital One MONEY Teen Checking", "6", "Required under 13; one parent or guardian joint owner", "Online"],
+              ["Chase High School Checking", "13 (to 17)", "Parent or guardian with a qualifying Chase checking account", "Branch, with parent and teen present"],
+              ["U.S. Bank teen checking (Bank Smartly)", "13 (to 17)", "Parent or adult co-owner", "Online"],
+              ["Huntington Teen Banking Checking", "Any age under 18", "Parent or guardian (or with their consent)", "Branch, with teen and adult present"],
+              ["Wells Fargo Clear Access Banking", "13", "Ages 13–16 only; 17-year-olds can open alone", "Branch under 18"],
+              ["Bank of America Advantage SafeBalance", "Under 16 with a parent", "Under 16 only; sole owner from 16", "Financial center under 16"],
+            ],
+            note: "Banks generally ask for both Social Security numbers and ID for the adult and the teen. Each product page lists the bank's exact requirements.",
+          },
+        ],
+      },
+      {
+        id: "fees-and-overdraft",
+        heading: "Monthly fees and overdraft rules",
+        body: [
+          {
+            type: "table",
+            caption: "Fees for teen owners",
+            columns: ["Account", "Monthly fee for teens", "Overdraft", "Interest"],
+            rows: [
+              ["Capital One MONEY", "$0", "No overdraft fee listed; withdrawals beyond the balance may be refused", "0.10% APY"],
+              ["Chase High School", "$0", "No overdraft fees", "None"],
+              ["U.S. Bank", "$0 (the $12 fee is waived for owners 13–24)", "$36 Overdraft Paid Fee, forgiven if you bring the balance back by 11 p.m. ET", "Not stated on the teen page"],
+              ["Huntington", "$5, waived if an owner has Perks, Platinum Perks, SmartInvest or Private Client", "No overdraft or return fees", "None"],
+              ["Wells Fargo Clear Access", "$0 (the $5 fee is waived for a primary owner 13–24)", "No overdraft fees; purchases are declined", "None"],
+              ["Bank of America SafeBalance", "$0 (the $4.95 fee is waived while an owner is under 25)", "Declines transactions; no overdraft item fee", "None"],
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "U.S. Bank is a standard checking account",
+            text: "Its teen version waives the monthly fee and some ATM fees, but overdraft fees still apply. Turn on low-balance alerts and parent limits from day one.",
+          },
+        ],
+      },
+      {
+        id: "at-18",
+        heading: "What happens when your teen turns 18",
+        body: [
+          {
+            type: "table",
+            caption: "The account after the teenage years",
+            columns: ["Account", "At 18 and after"],
+            rows: [
+              ["Capital One MONEY", "Stays open with no fees; the teen can move to 360 Checking if they want"],
+              ["Chase High School", "Converts to Chase Total Checking after age 19, where a monthly fee can apply"],
+              ["U.S. Bank", "Continues unchanged, with the fee waived through age 24; the parent can keep or give up access"],
+              ["Huntington", "Does not close or convert; some Zelle and digital wallet limits may be lifted"],
+              ["Wells Fargo Clear Access", "No change at 18; the age waiver ends at 25"],
+              ["Bank of America SafeBalance", "No change at 18; the fee waiver ends when no owner is under 25"],
+            ],
+          },
+          "When the waiver ends, either meet the bank's standard waiver or move to an account with no monthly fee. See [[banks with no monthly fees|/best-banks/no-monthly-fee-banks]], and for college-age options [[student checking accounts|/best-banks/student-checking-accounts]].",
+        ],
+      },
+      {
+        id: "parents",
+        heading: "For parents: what to set up",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Pick by age and branch access", text: "Under 13, only Capital One MONEY and Huntington take the child. If there is no branch nearby, Capital One and U.S. Bank can be opened online." },
+              { title: "Bring documents for both of you", text: "Expect ID and Social Security numbers for the adult and the teen; some banks also accept a birth certificate for the teen." },
+              { title: "Set card limits and alerts", text: "Capital One caps under-18 card use at $500 a day; Huntington lets the adult set limits across more than 50 spending categories; U.S. Bank lets parents set ATM and purchase limits." },
+              { title: "Add savings", text: "Pair the account with savings for money the teen is not spending. Compare rates in [[high-yield savings accounts|/best-banks/high-yield-savings-accounts]]." },
+              { title: "Plan the handover", text: "Agree when the teen takes over the account and whether you stay a joint owner after 18." },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Building credit comes later",
+            text: "Checking accounts do not appear on credit reports. Adding a teen as an authorized user on your credit card, or a [[first credit card|/best-credit-cards/first-credit-card]] at 18 with income, is what starts a credit history. Read [[how to build a credit score|/guides/how-to-build-credit-score]].",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is the best checking account for a teenager?", a: "It depends on age and where you bank. Capital One MONEY works from age 6 and can be opened online with no fees. Chase High School suits families already at Chase. U.S. Bank can be opened online and waives its fee to age 24. Huntington has the most detailed parent controls." },
+      { q: "Can a 17-year-old open a bank account without a parent?", a: "At some banks, yes. Wells Fargo says 17-year-olds can open Clear Access Banking without a parent, in a branch, and Bank of America lets teens 16 and older be the sole owner of Advantage SafeBalance Banking. Most other teen accounts need an adult co-owner until 18." },
+      { q: "Can a 13-year-old have a debit card?", a: "Yes. Capital One, Chase, U.S. Bank, Huntington and Wells Fargo all offer teen accounts with a debit card from 13 or younger, with a parent as co-owner where required." },
+      { q: "Do teen checking accounts have overdraft fees?", a: "Chase High School, Huntington, Wells Fargo Clear Access and Bank of America SafeBalance do not charge overdraft fees. U.S. Bank's teen account is a standard Smartly Checking account, where a $36 Overdraft Paid Fee can apply unless it is forgiven." },
+      { q: "Is a teen checking account FDIC insured?", a: "Yes. All the banks on this page are FDIC members, so deposits are insured up to $250,000 per depositor, per bank, per ownership category. See [[FDIC insurance explained|/guides/fdic-insurance-explained]]." },
+      { q: "Does a teen checking account build credit?", a: "No. Checking accounts are not reported to the credit bureaus. A teen can start a credit history as an authorized user on a parent's card or with their own card from 18." },
+    ],
+    related: [
+      { hub: "best-banks", slug: "student-checking-accounts" },
+      { hub: "best-banks", slug: "no-monthly-fee-banks" },
+      { hub: "best-banks", slug: "high-yield-savings-accounts" },
     ],
   },
   {

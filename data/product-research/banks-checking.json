@@ -217,11 +217,19 @@
     "sourceUrls": [
       "https://www.wellsfargo.com/checking/clear-access-banking/",
       "https://www.wellsfargo.com/checking/clear-access-banking/account-fees-summary/",
-      "https://www.wellsfargo.com/help/checking-savings/open-close-account-faqs/"
+      "https://www.wellsfargo.com/help/checking-savings/open-close-account-faqs/",
+      "https://www.wellsfargo.com/checking/clear-access-banking/clear-access-monthly-service-fee/"
     ],
     "asOf": "2026-12-21 (checked)",
     "confidence": "high",
-    "gaps": "Opening deposit is from Wells Fargo's general FAQ ($25 for any checking/savings), not a product-specific page."
+    "gaps": "Opening deposit is from Wells Fargo's general FAQ ($25 for any checking/savings), not a product-specific page.",
+    "editorial": {
+      "bestFor": "Best for 17-year-olds opening an account on their own",
+      "why": "Wells Fargo Clear Access Banking can be opened from age 13, and 17-year-olds can open it without a parent. The $5 monthly fee is waived while the primary owner is 13 to 24, and there are no overdraft fees: transactions without enough money are declined.",
+      "goodFor": "Teens near a Wells Fargo branch who want a checkless debit account with no overdraft fees that keeps working into college.",
+      "watchOut": "Under 18 must open it in a branch, and teens 13 to 16 need an adult co-owner. It has no checks and pays no interest, and the $5 fee applies from age 25 unless you meet another waiver."
+    },
+    "termsChanged": "2026-12-21"
   },
   {
     "id": "citi-regular-checking",
