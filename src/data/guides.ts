@@ -3831,7 +3831,7 @@ export const guides: Guide[] = [
     author: "editorial-team",
     reviewer: "editorial-team",
     published: "2026-12-15",
-    updated: "2026-12-15",
+    updated: "2026-12-21",
     keyTakeaways: [
       "A personal loan is usually an unsecured, fixed-rate installment loan repaid in equal monthly payments over two to seven years.",
       "Lenders look at your credit, income and debt-to-income ratio; some also accept a co-applicant or collateral.",
@@ -3856,6 +3856,7 @@ export const guides: Guide[] = [
               ["Best for", "A known amount repaid in a few years", "Short-term spending paid in full", "Large or ongoing home costs"],
             ],
           },
+          "If your costs will arrive over time rather than all at once, a [[personal line of credit|/guides/personal-line-of-credit]] lets you draw only what you need and pay interest on that amount.",
         ],
       },
       {
@@ -6815,6 +6816,166 @@ export const guides: Guide[] = [
     calculators: ["mortgage-calculator", "fha-loan-calculator", "va-loan-calculator", "pmi-calculator"],
     related: ["first-time-buyer-mortgage-guide", "how-to-get-rid-of-pmi", "how-much-house-can-i-afford", "student-loans-and-mortgage-approval"],
     terms: ["conventional-loan", "jumbo-loan", "fha-loan", "va-loan", "usda-loan", "pmi", "loan-to-value", "down-payment"],
+  },  {
+    slug: "personal-line-of-credit",
+    title: "Personal Line of Credit: How It Works, Rates and Where to Get One",
+    excerpt:
+      "How a personal line of credit works, what interest and minimum payments really cost on a $10,000 balance, current rates and terms from U.S. Bank, KeyBank, Huntington, Regions and Navy Federal, and when a personal loan or HELOC is the better choice.",
+    category: "Loans",
+    keywords: [
+      "personal line of credit",
+      "how does a line of credit work",
+      "line of credit vs personal loan",
+      "secured line of credit",
+      "unsecured line of credit",
+      "getting a line of credit",
+      "line of credit for bad credit",
+      "overdraft line of credit",
+    ],
+    readTime: "8 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    keyTakeaways: [
+      "A personal line of credit lets you borrow up to a limit, repay and borrow again; you pay interest only on what you have drawn.",
+      "Rates are usually variable and tied to the prime rate; current published ranges run from about 8% to 22% APR for borrowers who qualify.",
+      "Most banks require a checking or savings account with them, and the lowest rates need scores of 760 to 800.",
+      "Low minimum payments stretch the debt: $10,000 at 15% takes 79 months and about $5,790 in interest at $200 a month.",
+      "Savings-secured lines and overdraft lines exist for smaller amounts or thinner credit, and many big banks, including Bank of America, do not offer an unsecured personal line.",
+    ],
+    sections: [
+      {
+        id: "how-it-works",
+        heading: "How a personal line of credit works",
+        body: [
+          "A [[line of credit|/glossary/line-of-credit]] is [[revolving credit|/glossary/revolving-credit]]: the lender approves a limit, you draw what you need, and as you repay, that credit becomes available again. The CFPB describes it as \"a loan that you access from time to time.\" Unlike a [[HELOC|/glossary/heloc]], a personal line is usually unsecured.",
+          {
+            type: "table",
+            caption: "Line of credit, personal loan and credit card compared",
+            columns: ["", "Personal line of credit", "Personal loan", "Credit card"],
+            rows: [
+              ["How you get the money", "Draw any amount up to the limit, when you need it", "One lump sum at the start", "Purchases and cash advances"],
+              ["Interest", "Only on the drawn balance, usually variable", "On the full amount from day one, usually fixed", "On balances not paid in full, variable"],
+              ["Payments", "Minimum based on the balance", "Fixed payment until paid off", "Minimum based on the balance"],
+              ["Best for", "Uneven or uncertain costs over time", "A known one-time expense", "Everyday spending paid in full"],
+            ],
+          },
+          "Banks fund a draw by transfer to your checking account, by access checks, in online banking or, at some banks, with a card. Many lines can also be linked to checking as overdraft protection.",
+        ],
+      },
+      {
+        id: "where-to-get-one",
+        heading: "Where to get a personal line of credit",
+        body: [
+          {
+            type: "table",
+            caption: "Unsecured personal lines of credit, from each lender's own page (checked December 21, 2026)",
+            columns: ["Lender", "APR (variable)", "Line amount", "Annual fee", "Key requirements"],
+            rows: [
+              ["U.S. Bank", "11.25%–21.25% as of December 11, 2026", "Up to $25,000", "$0", "U.S. Bank personal checking account; FICO 680+ for quick funding; lowest rate for scores of 800+"],
+              ["KeyBank Preferred Credit Line", "From 13.00% as of December 21, 2026 (ZIP 44114)", "$500–$25,000", "$0", "Live in one of 15 states; lowest rate needs FICO 780+; minimum payment 1/120 of the balance or $50"],
+              ["Huntington Premier Unsecured Line", "8.00%–18.00% as of September 22, 2026, capped at 18%", "$10,000–$100,000", "$50", "Minimum FICO 760; home ownership verification above $20,000; select states"],
+              ["Regions Preferred Line of Credit", "Prime + 4.00% to Prime + 22.50%", "$500–$50,000", "$50", "Regions deposit account open at least 6 months; minimum payment 3% or $50"],
+            ],
+            note: "Rates and terms change; confirm on the lender's page before applying. We did not find an unsecured consumer personal line of credit on the current pages of Bank of America, Wells Fargo, TD Bank, Truist or Alliant.",
+          },
+          {
+            type: "callout",
+            tone: "info",
+            title: "You usually need to bank there first",
+            text: "U.S. Bank, Regions and Navy Federal tie their lines to an account at the bank or credit union, and the CFPB notes that lenders often require a checking account at the same institution. Check this before you apply elsewhere.",
+          },
+        ],
+      },
+      {
+        id: "cost",
+        heading: "What a line of credit costs: $10,000 at 15%",
+        body: [
+          "Interest accrues daily on the drawn balance. U.S. Bank, for example, says interest \"only accrues on the money you borrow\". On $10,000 at 15% APR, that is about $125 a month in interest. How fast you pay it down decides the total cost.",
+          {
+            type: "table",
+            caption: "Paying off $10,000 at 15% APR",
+            columns: ["Monthly payment", "Months to pay off", "Total interest"],
+            rows: [
+              ["$200", "79", "$5,791"],
+              ["$300", "44", "$3,017"],
+              ["$400", "31", "$2,065"],
+              ["36-month personal loan at the same 15%: $346.65", "36", "$2,480"],
+            ],
+            note: "Fixed rate assumed for comparison; a variable rate moves with the prime rate.",
+          },
+          {
+            type: "formula",
+            expression: "Monthly interest ≈ drawn balance × APR ÷ 12",
+            legend: [
+              { symbol: "Drawn balance", meaning: "Only the amount you have borrowed, not the full limit" },
+              { symbol: "APR", meaning: "The current variable rate, usually the prime rate plus a margin" },
+            ],
+          },
+          "A minimum of 2% or 3% of the balance feels light but keeps the debt alive for years. Try your own numbers in the [[credit card payoff calculator|/calculators/credit-card-payoff-calculator]], which works the same way for any revolving balance, or price a fixed loan in the [[personal loan calculator|/calculators/personal-loan-calculator]].",
+        ],
+      },
+      {
+        id: "secured-and-overdraft",
+        heading: "Secured and overdraft lines of credit",
+        body: [
+          {
+            type: "list",
+            items: [
+              "**Savings-secured line.** Regions' Savings Secured Line of Credit lets you borrow up to 100% of the money in a Regions savings or money market account (up to $100,000) at Prime + 2.00% to Prime + 3.00%, with a minimum payment of 5% or $10. Because your savings back it, it can suit thin or damaged credit.",
+              "**Overdraft line.** Navy Federal's Checking Line of Credit covers checking overdrafts at 13.9% to 17.9% APR, generally with a $500 limit (up to $5,000 for active duty), and a minimum payment of 2% or $20. Citi's Checking Plus is a similar variable-rate line for Regular Checking customers.",
+              "**Small-dollar options.** Some banks offer short installment loans to checking customers instead, such as U.S. Bank's Simple Loan, which is repaid in three monthly payments.",
+            ],
+          },
+          "The CFPB notes that with an overdraft line \"you pay interest on the amount you borrowed\" and may pay a fee each time the line is used. Linking a savings account for overdraft transfers is often cheaper.",
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Fewer card-style protections",
+            text: "Federal rules treat an overdraft line accessed by a debit card or account number differently from a credit card account, and the minimum-payment warning box on statements is required only for credit card accounts. Read the line's agreement for its rate changes, fees and grace period. Citi's Checking Plus, for example, charges interest from the transaction date.",
+          },
+        ],
+      },
+      {
+        id: "how-to-get",
+        heading: "How to get a line of credit",
+        body: [
+          {
+            type: "steps",
+            items: [
+              { title: "Check your credit", text: "Published minimums run from FICO 680 at U.S. Bank to 760 at Huntington, and the best rates need 780 to 800. See [[how to build a credit score|/guides/how-to-build-credit-score]]." },
+              { title: "Start with your own bank or credit union", text: "Most lines require an existing deposit account, sometimes open for months, and some are offered only in certain states." },
+              { title: "Compare more than the rate", text: "The CFPB suggests comparing the APR, how it can change, fees to draw, annual fees and late fees." },
+              { title: "Plan the payoff", text: "Decide on a payment above the minimum before you draw, and keep the balance well below the limit to protect your [[credit utilization|/glossary/credit-utilization]]." },
+            ],
+          },
+          "If you need one fixed amount, a personal loan usually costs less and ends on a set date; compare offers in [[best personal loans|/best-loans/personal-loans]]. Homeowners borrowing larger amounts can compare a [[HELOC|/guides/what-is-a-heloc]], which is secured by the home.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How does a personal line of credit work?", a: "The lender approves a credit limit. You draw money as needed, pay interest only on what you have drawn, and the amount you repay becomes available to borrow again." },
+      { q: "What is the interest rate on a personal line of credit?", a: "Usually variable, based on the prime rate plus a margin. Published ranges on December 21, 2026 included 11.25% to 21.25% at U.S. Bank and 8.00% to 18.00% at Huntington, with the lowest rates reserved for top credit scores." },
+      { q: "Is a line of credit better than a personal loan?", a: "A line suits costs that arrive over time or are uncertain. For a single known amount, a personal loan's fixed payment and end date usually cost less: $10,000 at 15% costs about $2,480 in interest over 36 months, versus about $5,790 paying $200 a month on a line." },
+      { q: "Can I get a line of credit with bad credit?", a: "Unsecured lines generally need good credit; published minimums start around FICO 680. A savings-secured line, such as Regions' Savings Secured Line of Credit, uses your deposits as collateral and can be easier to get." },
+      { q: "Which banks offer personal lines of credit?", a: "Among the banks we checked, U.S. Bank, KeyBank, Huntington and Regions publish unsecured personal lines, and Navy Federal and Citi offer overdraft lines. Bank of America, Wells Fargo, TD Bank and Truist did not list one." },
+      { q: "Does a line of credit hurt your credit score?", a: "Applying usually triggers a hard inquiry, and a high balance relative to the limit raises your credit utilization. Paying on time and keeping the balance low helps your score." },
+    ],
+    sources: [
+      "Consumer Financial Protection Bureau — What is a personal line of credit? and What should I look for when shopping for a personal line of credit?",
+      "Consumer Financial Protection Bureau — Know your overdraft options",
+      "Regulation Z — 12 CFR 1026.2(a)(15) and (a)(20), 1026.7",
+      "U.S. Bank — Personal line of credit, Reserve Line and Simple Loan pages",
+      "KeyBank — Preferred Credit Line (rates as of 12/21/2026)",
+      "Huntington — Premier Unsecured Line of Credit (rates as of September 22, 2026)",
+      "Regions — Preferred Line of Credit and Savings Secured Line of Credit",
+      "Navy Federal Credit Union — Checking protection and Checking Line of Credit agreement",
+      "Citi — Checking Plus (variable rate) agreement",
+    ],
+    calculators: ["personal-loan-calculator", "credit-card-payoff-calculator", "loan-comparison-calculator", "heloc-calculator"],
+    related: ["how-to-get-a-personal-loan", "what-is-a-heloc", "debt-consolidation-loan-guide", "credit-card-interest-explained"],
+    terms: ["line-of-credit", "revolving-credit", "variable-rate", "prime-rate", "apr", "credit-utilization", "personal-loan", "heloc"],
   },
 ];
 
