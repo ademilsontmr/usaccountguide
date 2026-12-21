@@ -864,7 +864,7 @@ export const guides: Guide[] = [
     author: "editorial-team",
     reviewer: "editorial-team",
     published: "2026-11-18",
-    updated: "2026-11-19",
+    updated: "2026-12-21",
     keyTakeaways: [
       "The 28/36 rule caps housing at 28% of gross monthly income and all debt payments at 36%.",
       "On a $90,000 salary with $400 of other debts, the housing budget is $2,100 a month.",
@@ -957,6 +957,7 @@ export const guides: Guide[] = [
               "**Maintenance.** Budget around 1% of the home's value a year for repairs.",
               "**Take-home pay.** The rule uses gross income; if you have high taxes or large retirement contributions, aim lower.",
               "**Rate changes.** A one-point higher rate (7.75% instead of 6.75%) cuts the loan the same $1,650 supports from $254,395 to about $230,314 — roughly 9.5% less.",
+              "**Buying before you sell.** Until your current home is under contract, lenders usually count both housing payments, and any bridge loan, in your DTI. See [[what a bridge loan is and how lenders count it|/guides/what-is-a-bridge-loan]].",
             ],
           },
         ],
@@ -6424,6 +6425,199 @@ export const guides: Guide[] = [
     calculators: ["debt-to-income-calculator", "affordability-calculator", "student-loan-calculator", "mortgage-calculator"],
     related: ["debt-to-income-ratio-explained", "how-much-house-can-i-afford", "student-loan-repayment-plans-and-forgiveness", "first-time-buyer-mortgage-guide"],
     terms: ["debt-to-income", "conventional-loan", "va-loan", "usda-loan", "fha-loan", "deferment", "forbearance", "pre-approval"],
+  },  {
+    slug: "what-is-a-bridge-loan",
+    title: "What Is a Bridge Loan? How It Works, Costs and Alternatives",
+    excerpt:
+      "How a bridge loan lets you buy a new home before selling your current one, what it costs, how lenders count it in your debt-to-income ratio, which companies offer one, and the cheaper alternatives to compare first.",
+    category: "Mortgages",
+    keywords: [
+      "what is a bridge loan",
+      "bridge loan",
+      "how does a bridge loan work",
+      "bridge loan cost",
+      "bridge loan for homes",
+      "rocket mortgage bridge loan",
+      "buy before you sell",
+      "bridge loan vs heloc",
+    ],
+    readTime: "9 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    keyTakeaways: [
+      "A bridge loan borrows against the home you are selling to pay the down payment on the next one, and is repaid when the old home sells.",
+      "Expect interest from day one plus upfront costs; Rocket Mortgage, for example, quotes 2% to 5% in closing costs and interest-only payments until the sale.",
+      "Until you have a signed sales contract, Fannie Mae and Freddie Mac make lenders count both housing payments, and the bridge payment, in your DTI.",
+      "Bridge loans of 12 months or less are exempt from several federal mortgage protections, including the ability-to-repay rule.",
+      "Many big banks, including Chase, do not offer bridge loans; a HELOC opened before you list is often the cheaper alternative.",
+    ],
+    sections: [
+      {
+        id: "how-it-works",
+        heading: "How a bridge loan works",
+        body: [
+          "A [[bridge loan|/glossary/bridge-loan]] is short-term financing secured by the home you already own. You use the money, usually for the down payment and closing costs, to buy the next home before the first one sells. When the sale closes, its proceeds pay off the bridge loan.",
+          {
+            type: "steps",
+            items: [
+              { title: "Check your equity", text: "The loan is sized from your current home's value minus what you owe. Lenders cap it as a share of value or of equity." },
+              { title: "List or contract the current home", text: "Rocket Mortgage, for example, says the home typically must be listed for sale, or you need a listing agreement or guaranteed buyout." },
+              { title: "Close on the new home", text: "The bridge money covers the down payment, and a regular mortgage covers the rest of the price." },
+              { title: "Carry both homes for a while", text: "You pay the old mortgage, the new mortgage and the bridge loan's interest, unless the lender defers payments." },
+              { title: "Sell and repay", text: "The sale proceeds pay off the bridge loan and the old mortgage. If the home does not sell in time, the principal is still due." },
+            ],
+          },
+          "Federal HMDA rules describe exactly this pattern: a bridge or swing loan finances the down payment, and the borrower repays it with funds from selling the existing home.",
+        ],
+      },
+      {
+        id: "cost",
+        heading: "What a bridge loan costs: worked example",
+        body: [
+          "No lender we checked publishes a bridge loan interest rate on its own pages, so the example below uses an illustrative rate. Ask for the rate, the fees and the payment schedule in writing before you commit.",
+          {
+            type: "example",
+            title: "$150,000 bridge loan, interest-only at an illustrative 9%",
+            rows: [
+              { label: "Monthly interest", value: "$1,125" },
+              { label: "Interest if the home sells in 4 months", value: "$4,500" },
+              { label: "Interest if it takes 6 months", value: "$6,750" },
+              { label: "Closing costs at 2% to 5%", value: "$3,000 to $7,500" },
+              { label: "Total for a 6-month bridge", value: "$9,750 to $14,250" },
+            ],
+            text: "Interest-only payment = loan amount × annual rate ÷ 12. Every extra month the old home sits on the market adds another $1,125 here, on top of two mortgage payments.",
+          },
+          {
+            type: "table",
+            caption: "How much you can borrow under a 90% combined loan-to-value cap",
+            columns: ["Current home value", "Owed on mortgage", "90% of value", "Maximum bridge loan"],
+            rows: [
+              ["$400,000", "$200,000", "$360,000", "$160,000"],
+              ["$500,000", "$250,000", "$450,000", "$200,000"],
+              ["$700,000", "$300,000", "$630,000", "$330,000"],
+            ],
+            note: "90% CLTV is the cap HomeLight states for its program; other providers use different limits, and the bridge amount also reduces the equity you have left after the sale.",
+          },
+        ],
+      },
+      {
+        id: "dti",
+        heading: "How lenders count a bridge loan when you apply for the new mortgage",
+        body: [
+          "The mortgage on the new home is usually a conventional loan underwritten to Fannie Mae or Freddie Mac rules, and both treat the bridge loan and your current home's payment as debts until the sale is secured.",
+          {
+            type: "table",
+            caption: "Fannie Mae and Freddie Mac rules for a home pending sale",
+            columns: ["Rule", "Fannie Mae", "Freddie Mac"],
+            rows: [
+              ["Bridge loan as down payment money", "Acceptable if not cross-collateralized against the new home; lender documents you can carry the new home, current home and bridge loan", "Eligible source of funds when secured by your real property"],
+              ["Bridge loan payment in DTI", "Counted, unless there is a fully executed sales contract and financing contingencies are cleared", "Counted when there is a payment; a single-pay bridge loan with no monthly payment adds nothing"],
+              ["Current home's payment in DTI", "Both current and new housing payments count, unless there is an executed sales contract and financing contingencies are cleared", "Can be excluded with an executed sales contract, plus proof the buyer's financing contingency is cleared if there is one"],
+            ],
+            note: "Sources: Fannie Mae Selling Guide B3-4.3-14, B3-6-05 (08/05/2026) and B3-6-06 (09/02/2026); Freddie Mac Guide 5501.3 (11/04/2026), 5401.2 (08/05/2026) and FAQs FA1814 and FA1838. VA's Buyer's Guide says the lender can disregard the current mortgage payment when the purchase depends on selling the current home.",
+          },
+          {
+            type: "example",
+            title: "Buyer with $15,000 gross monthly income and $500 of other debt",
+            rows: [
+              { label: "Before a sales contract: current home $2,400 + new home $3,900 + bridge interest $1,125", value: "DTI 52.8%" },
+              { label: "Same buyer with a single-pay bridge loan (no monthly payment)", value: "DTI 45.3%" },
+              { label: "After an executed sales contract with contingencies cleared", value: "DTI 29.3%" },
+            ],
+            text: "Getting the current home under contract before you apply for the new mortgage can change the approval completely. Run your own figures in the [[debt-to-income calculator|/calculators/debt-to-income-calculator]].",
+          },
+        ],
+      },
+      {
+        id: "who-offers",
+        heading: "Who offers bridge loans and buy-before-you-sell programs",
+        body: [
+          {
+            type: "table",
+            caption: "Programs described on each company's own website, December 21, 2026",
+            columns: ["Company", "Product", "What its page states"],
+            rows: [
+              ["Rocket Mortgage", "Bridge loan", "$45,000 to $500,000; best for 740+ credit scores; interest-only payments until the home sells; 2% to 5% closing costs; only the interest payment counts in DTI"],
+              ["Guaranteed Rate", "Rate Bridge", "Borrow up to 85% of your current home's equity; no payment due for 4 months"],
+              ["HomeLight", "Buy Before You Sell", "Up to 90% CLTV and $2 million, 0% interest and no monthly payments; a program fee paid when the home sells"],
+              ["Knock", "Knock Bridge Loan", "No interest for 6 months; Knock buys the home at an agreed price if unsold after 6 months; 2.25% fee for a purchase offer to remove the sale contingency"],
+              ["Orchard", "Move First", "Interest-free equity advance repaid when the home sells; single-family homes in Orchard's markets"],
+              ["Flyhomes", "Buy Before You Sell", "Bridge loan fees based on the loan amount; a guaranteed backup contract if the home has not sold after 180 days"],
+            ],
+            note: "Terms, states and fees change; read the full disclosures before applying. Chase states that it does not offer bridge loans in any state, and we found no bridge loan product from Bank of America, Wells Fargo, U.S. Bank, Navy Federal or PenFed.",
+          },
+        ],
+      },
+      {
+        id: "protections",
+        heading: "Fewer federal protections on short bridge loans",
+        body: [
+          "Regulation Z, which carries most federal mortgage rules, carves out bridge loans with a term of 12 months or less from several requirements:",
+          {
+            type: "list",
+            items: [
+              "**Ability to repay.** The lender does not have to follow the federal ability-to-repay underwriting rules (12 CFR 1026.43(a)(3)(ii)).",
+              "**Higher-priced loan escrow and appraisal rules.** A short bridge loan is exempt from the mandatory escrow account and the special appraisal requirements (12 CFR 1026.35).",
+              "**Balloon payments on high-cost loans.** The ban on balloon payments does not apply to a short bridge loan (12 CFR 1026.32(d)(1)(ii)(B)).",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Plan for the home not selling",
+            text: "Ask what happens at maturity: whether the loan can be extended, at what cost, and whether the lender can demand the full balance. Rocket Mortgage's own FAQ notes that the principal must be repaid even if the home has not sold.",
+          },
+        ],
+      },
+      {
+        id: "alternatives",
+        heading: "Alternatives to compare first",
+        body: [
+          {
+            type: "table",
+            caption: "Ways to buy before you sell",
+            columns: ["Option", "How it works", "Main trade-off"],
+            rows: [
+              ["HELOC on your current home", "Open a line of credit against the home before you list it and draw the down payment", "Usually lower upfront cost, but it must be in place before you list; variable rate"],
+              ["Home equity loan", "A fixed lump sum secured by the current home", "Fixed payments start right away and count in DTI"],
+              ["Cash-out refinance", "Replace the current mortgage with a larger one", "Closing costs on the whole loan; makes little sense if you are about to sell"],
+              ["Contingent offer", "Your purchase depends on selling your current home", "No extra borrowing, but sellers often prefer offers without contingencies"],
+              ["Sell first, then rent", "Sell, move into a rental, then buy", "Two moves and rent, but no overlap of mortgages"],
+              ["Buy-before-you-sell company", "A company advances equity or backs your sale with a guaranteed offer", "Program fees, often a percentage of the price, and market limits"],
+            ],
+          },
+          "See how a line of credit is priced in [[what is a HELOC|/guides/what-is-a-heloc]] and the [[HELOC calculator|/calculators/heloc-calculator]], and check what the new payment does to your budget in [[how much house you can afford|/guides/how-much-house-can-i-afford]].",
+          {
+            type: "callout",
+            tone: "tip",
+            title: "When a bridge loan makes sense",
+            text: "It fits buyers with plenty of equity, strong income and a home likely to sell quickly, in a market where a contingent offer would lose. If your income cannot carry both payments for six months or more, a contingent offer or selling first is safer.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is a bridge loan on a house?", a: "A short-term loan secured by your current home that pays the down payment and closing costs on your next home. It is repaid from the sale of the current home." },
+      { q: "How much does a bridge loan cost?", a: "You pay interest from day one plus upfront fees. Rocket Mortgage quotes 2% to 5% in closing costs. On $150,000 at an illustrative 9%, interest-only payments are $1,125 a month, so a 6-month bridge costs roughly $9,750 to $14,250 in total." },
+      { q: "How long does a bridge loan last?", a: "Usually months, not years. Fannie Mae sets no term limit, but federal exemptions apply only to bridge loans of 12 months or less, and providers such as Rocket Mortgage and Knock work around a 6-month window." },
+      { q: "Does a bridge loan count in my debt-to-income ratio?", a: "Yes, under Fannie Mae and Freddie Mac rules, together with your current home's payment, until you have an executed sales contract with financing contingencies cleared. A single-pay bridge loan with no monthly payment adds nothing to DTI under Freddie Mac." },
+      { q: "Does Rocket Mortgage offer bridge loans?", a: "Yes. Its page lists bridge loans of $45,000 to $500,000, best suited to credit scores of 740 or higher, with interest-only payments until the home sells and 2% to 5% closing costs." },
+      { q: "Is a HELOC better than a bridge loan?", a: "Often, if you open it before listing the home: upfront costs are usually lower and you pay interest only on what you draw. A bridge loan can be the only option once the home is on the market." },
+    ],
+    sources: [
+      "Fannie Mae Selling Guide — B3-4.3-14, Bridge/Swing Loans",
+      "Fannie Mae Selling Guide — B3-6-05, Monthly Debt Obligations (08/05/2026), and B3-6-06, Qualifying Impact of Other Real Estate Owned (09/02/2026)",
+      "Freddie Mac Single-Family Seller/Servicer Guide — 5401.2 (effective 08/05/2026), 5501.3 (effective 11/04/2026), FAQs FA1814 and FA1838",
+      "U.S. Department of Veterans Affairs — VA Home Loan Guaranty Buyer's Guide (April 2022)",
+      "Consumer Financial Protection Bureau — Regulation Z, 12 CFR 1026.32, 1026.35 and 1026.43, and Regulation C commentary 1003.3(c)(3)",
+      "Rocket Mortgage, Guaranteed Rate, HomeLight, Knock, Orchard and Flyhomes — bridge loan and buy-before-you-sell product pages",
+      "JPMorgan Chase — What is a bridge loan (edited July 21, 2026)",
+    ],
+    calculators: ["heloc-calculator", "debt-to-income-calculator", "affordability-calculator", "mortgage-calculator"],
+    related: ["what-is-a-heloc", "how-much-house-can-i-afford", "first-time-buyer-mortgage-guide", "debt-to-income-ratio-explained"],
+    terms: ["bridge-loan", "heloc", "home-equity-loan", "equity", "loan-to-value", "interest-only-loan", "debt-to-income"],
   },
 ];
 
