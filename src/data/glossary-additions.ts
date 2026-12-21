@@ -2272,4 +2272,128 @@ export const glossaryAdditions = [
     ],
     ["credit-score-and-borrowing-costs"],
   ),
+
+  term(
+    "28-36-rule",
+    "28/36 Rule",
+    "Housing and debt affordability guideline",
+    "A rule of thumb that keeps housing costs at or below 28% of gross monthly income and all debt payments, housing included, at or below 36%.",
+    "Mortgage",
+    ["debt-to-income", "piti", "pre-approval", "down-payment"],
+    ["affordability-calculator", "debt-to-income-calculator", "mortgage-calculator"],
+    "How the 28/36 rule works",
+    [
+      "The first number is the front-end ratio: your full housing payment ([[PITI|/glossary/piti]], meaning principal, interest, property taxes and insurance, plus HOA dues and mortgage insurance) divided by gross monthly income. The second is the back-end ratio, or total [[debt-to-income ratio|/glossary/debt-to-income]]: housing plus car, student loan, credit card minimums and other debts.",
+      "It is a planning guideline, not a law or a single lender rule. Fannie Mae's own limit for manually underwritten loans is 36% total DTI, rising to 45% with strong credit and reserves and 50% through its automated system, and FHA has used 31% and 43% benchmarks. Lenders may approve more than 28/36; the rule tells you what tends to stay comfortable.",
+    ],
+    "Using it to set a budget",
+    [
+      "Multiply gross monthly income by 0.28 for the housing ceiling and by 0.36 for the total-debt ceiling, then subtract your other debts from the second figure. The lower of the two results is the payment the rule supports.",
+      "Taxes, insurance and HOA dues come out of that payment before principal and interest, so in high-tax areas the rule supports a smaller loan. Our [[how much house can I afford|/guides/how-much-house-can-i-afford]] guide converts the payment into a loan amount.",
+    ],
+    "Gross income of $7,500 a month: 28% allows $2,100 for housing and 36% allows $2,700 for all debts. With a $400 car payment, the back-end limit leaves $2,300, so the 28% figure of $2,100 is the binding one.",
+    [
+      "28% caps housing costs; 36% caps all monthly debt payments.",
+      "Both ratios use gross (pre-tax) income.",
+      "Lenders often allow higher ratios, but the rule leaves room for saving and repairs.",
+    ],
+    [
+      { q: "Is the 28/36 rule based on gross or net income?", a: "Gross monthly income, before taxes and deductions. If your take-home pay is unusually low compared with gross, aim below 28/36." },
+      { q: "Can I get a mortgage above 36% DTI?", a: "Often, yes. Fannie Mae allows up to 45% with strong credit and reserves on manually underwritten loans and up to 50% through Desktop Underwriter, and FHA can go higher with compensating factors." },
+    ],
+    ["how-much-house-can-i-afford", "debt-to-income-ratio-explained"],
+  ),
+
+  term(
+    "assumable-mortgage",
+    "Assumable Mortgage",
+    "A home loan a buyer can take over",
+    "A mortgage that a qualified buyer can take over from the seller, keeping the existing interest rate, remaining balance and term.",
+    "Mortgage",
+    ["va-loan", "fha-loan", "conventional-loan", "down-payment"],
+    ["mortgage-calculator", "va-loan-calculator", "fha-loan-calculator"],
+    "Which mortgages can be assumed",
+    [
+      "Government-backed loans are the main assumable loans. VA says \"you don't have to be a Veteran to assume a VA-backed home loan\", but the buyer must meet VA credit and income requirements and pays a 0.5% funding fee. FHA rules require a creditworthiness review of the buyer before a loan is assumed.",
+      "Most [[conventional loans|/glossary/conventional-loan]] are not assumable: they contain a due-on-sale clause, and Fannie Mae's guide states that conventional fixed-rate loans \"are not assumable as of the note date.\" Federal law (the Garn–St Germain Act) still bars lenders from enforcing that clause in certain transfers, such as to a spouse or children, after a death or in a divorce.",
+    ],
+    "Benefits and catches",
+    [
+      "Taking over a loan with a rate well below today's can cut the monthly payment sharply. The catch is the seller's equity: the buyer must pay the difference between the price and the loan balance in cash or with a second loan, often a large sum.",
+      "For VA sellers, approval of the assumption releases them from liability, but VA notes it \"doesn't automatically restore\" their entitlement. That happens only if the buyer is an eligible Veteran who substitutes their own entitlement; otherwise it stays tied to the loan until it is paid off.",
+    ],
+    "A seller owes $300,000 at 3% on a home selling for $400,000. The buyer who assumes it pays $1,264.81 a month in principal and interest on the $300,000 for the remaining 30-year schedule, but needs $100,000 to cover the seller's equity.",
+    [
+      "VA and FHA loans can generally be assumed by a qualified buyer.",
+      "Most conventional loans have a due-on-sale clause and cannot be assumed.",
+      "The buyer must pay the seller's equity, often the biggest hurdle.",
+    ],
+    [
+      { q: "Can a non-veteran assume a VA loan?", a: "Yes. VA says you don't have to be a Veteran to assume a VA-backed loan, but you must meet its credit and income requirements, and the seller's entitlement stays tied to the loan unless an eligible Veteran substitutes theirs." },
+      { q: "Are conventional loans assumable?", a: "Generally no. Fannie Mae says conventional fixed-rate loans are not assumable, though federal law allows transfers to a spouse or children, after a death or in a divorce without triggering the due-on-sale clause." },
+    ],
+    ["types-of-mortgage-loans", "first-time-buyer-mortgage-guide"],
+  ),
+
+  term(
+    "home-equity-investment",
+    "Home Equity Investment",
+    "Cash now for a share of your home's future value",
+    "An agreement, also called a home equity contract or shared-equity agreement, in which a company pays a homeowner cash today in exchange for a lump-sum repayment later tied to the home's value.",
+    "Mortgage",
+    ["equity", "heloc", "home-equity-loan", "balloon-payment"],
+    ["heloc-calculator", "loan-calculator"],
+    "How a home equity investment works",
+    [
+      "The company gives you a lump sum and records a claim against the home. There are no monthly payments. According to the CFPB, \"repayment is due by the end of the term (usually 10 to 30 years)\", or earlier when you sell, and you generally cannot repay in parts.",
+      "What you owe depends on the home's value at the end, multiplied by a percentage set in the contract. Companies often limit how fast that amount can grow with caps, but some also discount the home's starting value, which raises what you owe.",
+    ],
+    "Costs and risks the CFPB highlights",
+    [
+      "In its January 2025 report the CFPB found upfront fees of roughly 3% to 5% and estimated that the repayment can grow about 19.5% to 22% a year in the early years, far more than a typical [[HELOC|/glossary/heloc]] or [[home equity loan|/glossary/home-equity-loan]].",
+      "Because the full amount comes due at once, homeowners who cannot pay or refinance may have to sell, and the CFPB warns of the risk of foreclosure. Compare the total repayment under several home-price scenarios before signing.",
+    ],
+    "A homeowner takes $50,000 under a contract that settles for 15% of the home's value. If the home is worth $600,000 when the contract ends, the payoff is $90,000; at $750,000 it is $112,500.",
+    [
+      "No monthly payments, but one large repayment at sale or the end of the term.",
+      "The payoff rises with the home's value and contract terms such as multipliers.",
+      "The CFPB estimates early-year costs far above typical home equity loans.",
+    ],
+    [
+      { q: "Is a home equity investment a loan?", a: "Companies market it as an investment rather than a loan, but you still owe a lump sum secured by your home. The CFPB has argued in court that these contracts are credit and residential mortgage loans." },
+      { q: "Is a home equity investment better than a HELOC?", a: "It avoids monthly payments, which can help if your income is tight, but the CFPB's estimates put its cost far above a typical HELOC or home equity loan. If you can afford monthly payments, a HELOC usually costs less." },
+    ],
+    ["what-is-a-heloc", "what-is-a-bridge-loan"],
+  ),
+
+  term(
+    "gross-vs-net-pay",
+    "Gross Pay vs. Net Pay",
+    "What you earn versus what you take home",
+    "Gross pay is your total earnings before any deductions; net pay is the amount you actually receive after taxes, benefits and other deductions are taken out.",
+    "Fundamentals",
+    ["debt-to-income", "interest", "principal", "debt"],
+    ["affordability-calculator", "debt-to-income-calculator"],
+    "What comes out of gross pay",
+    [
+      "Federal income tax withholding is set by the Form W-4 you give your employer. Social Security tax takes 6.2% of wages up to the yearly limit, which the IRS puts at $192,300 for 2027, and Medicare takes 1.45% of all wages, plus an Additional Medicare Tax of 0.9% on wages above $200,000.",
+      "State and local income taxes, health insurance premiums, retirement contributions such as a 401(k), and any wage garnishments also come out. What is left is net pay, the amount deposited in your account.",
+    ],
+    "Why the difference matters for borrowing",
+    [
+      "Lenders measure your [[debt-to-income ratio|/glossary/debt-to-income]] against gross income, so a 36% DTI can be a much larger share of your take-home pay. Budget your payments against net pay to see what you can really afford.",
+      "Pre-tax deductions, such as traditional 401(k) contributions, lower your taxable income but not your gross pay for lending purposes. Check both figures on your pay stub before applying for a loan.",
+    ],
+    "A $6,000 monthly gross salary loses $372 to Social Security (6.2%) and $87 to Medicare (1.45%) before income taxes, benefits and retirement contributions. If those take another $1,200, net pay is about $4,341, and a $2,160 payment that is 36% of gross is nearly 50% of take-home pay.",
+    [
+      "Gross pay is total earnings; net pay is what reaches your account.",
+      "Payroll taxes, income tax withholding and benefits make up the gap.",
+      "Lenders use gross pay, so budget with net pay.",
+    ],
+    [
+      { q: "What is the difference between gross pay and net pay?", a: "Gross pay is your total earnings before deductions. Net pay is what you receive after federal and state income tax withholding, Social Security and Medicare taxes, benefits and retirement contributions." },
+      { q: "Do mortgage lenders use gross or net income?", a: "Gross income. Debt-to-income ratios and rules of thumb such as 28/36 are calculated on pre-tax monthly income." },
+    ],
+    ["how-much-house-can-i-afford", "taxes-for-immigrants"],
+  ),
 ];

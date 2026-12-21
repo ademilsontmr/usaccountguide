@@ -2160,13 +2160,14 @@ export const guides: Guide[] = [
       "switching banks checklist",
       "change bank accounts",
       "move direct deposit",
+      "switch your direct deposit checklist",
       "how to close a bank account",
     ],
     readTime: "8 min",
     author: "editorial-team",
     reviewer: "editorial-team",
     published: "2026-11-19",
-    updated: "2026-11-19",
+    updated: "2026-12-21",
     keyTakeaways: [
       "Open and fund the new account before you touch the old one.",
       "Run both accounts in parallel for one to two months while payments migrate.",
@@ -2245,6 +2246,30 @@ export const guides: Guide[] = [
         ],
       },
       {
+        id: "direct-deposit",
+        heading: "Checklist: switch your direct deposit",
+        body: [
+          "Income is the first thing to move, because bills follow the money. Work through each source on this list.",
+          {
+            type: "steps",
+            items: [
+              { title: "Get the new account details", text: "You need the routing number and full account number, and whether it is checking or savings. Many banks offer a pre-filled direct deposit form in the app; a voided check also works." },
+              { title: "Update your employer", text: "Change it in the payroll portal or give HR the new form. Ask when the change takes effect, and whether you can split the deposit, for example a fixed amount to the old account until the switch is done." },
+              { title: "Check your next pay stub", text: "Confirm where the deposit went. Changes can take effect after the next payroll is already processed, so one more paycheck may still go to the old account." },
+              { title: "Move federal benefits", text: "For Social Security, VA or other federal payments, contact the agency that pays you. MyMoney.gov lists the Treasury's Go Direct line, (877) 874-6347, for federal benefit payments." },
+              { title: "Update other income", text: "Pension and annuity payers, gig and freelance platforms, payment apps that cash out to your bank, and the bank details for any state or federal tax refund still pending." },
+              { title: "Leave the old account open for now", text: "The CFPB suggests leaving money in the old account until all deposits and payments have switched, so nothing bounces in the gap." },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "tip",
+            title: "Use the switch to qualify for perks",
+            text: "Many accounts waive monthly fees or pay bonuses once a qualifying direct deposit arrives. Check the minimum amount and timing in the account's terms before you redirect pay. Compare options in [[checking accounts|/best-banks/checking-accounts]].",
+          },
+        ],
+      },
+      {
         id: "inventory",
         heading: "The payment inventory: what people forget",
         body: [
@@ -2307,6 +2332,8 @@ export const guides: Guide[] = [
       },
     ],
     sources: [
+      "Consumer Financial Protection Bureau — Moving your checking account",
+      "MyMoney.gov — Federal benefit payments by direct deposit (Treasury Go Direct)",
       "Consumer Financial Protection Bureau — Checklist for opening and closing a bank account",
       "Federal Deposit Insurance Corporation — BankFind Suite",
       "Consumer Financial Protection Bureau — Overdraft and account fees guidance; Regulation E (12 CFR 1005)",

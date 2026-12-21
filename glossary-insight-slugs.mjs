@@ -39,3 +39,15 @@ export const GLOSSARY_INSIGHT_SLUGS = [
   "personal-loan",
   "debt-consolidation",
 ];
+
+/**
+ * Per-term dates for terms added or rewritten after the base glossary date.
+ * Shared by the glossary data (on-page updated date) and the sitemap (lastmod),
+ * so a term's date moves only when that term changes.
+ */
+export const GLOSSARY_TERM_UPDATED = {
+  "28-36-rule": "2026-12-21",
+  "assumable-mortgage": "2026-12-21",
+  "home-equity-investment": "2026-12-21",
+  "gross-vs-net-pay": "2026-12-21",
+};

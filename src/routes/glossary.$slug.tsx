@@ -67,7 +67,9 @@ async function loadData(params: { slug: string }) {
  * countable glossary terms here.
  */
 const TITLE_ARTICLE: Record<string, "a" | "an" | "the"> = {
+  "28-36-rule": "the",
   "adjustable-rate-mortgage": "an",
+  "assumable-mortgage": "an",
   appraisal: "an",
   "balance-transfer": "a",
   "balloon-payment": "a",
@@ -86,6 +88,7 @@ const TITLE_ARTICLE: Record<string, "a" | "an" | "the"> = {
   "grace-period": "a",
   "hard-inquiry": "a",
   heloc: "a",
+  "home-equity-investment": "a",
   "home-equity-loan": "a",
   "index-rate": "an",
   "installment-loan": "an",

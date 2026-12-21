@@ -1,5 +1,5 @@
 import { readFileSync, writeFileSync } from "node:fs";
-import { GLOSSARY_INSIGHT_SLUGS, GLOSSARY_INSIGHTS_UPDATED } from "../glossary-insight-slugs.mjs";
+import { GLOSSARY_INSIGHT_SLUGS, GLOSSARY_INSIGHTS_UPDATED, GLOSSARY_TERM_UPDATED } from "../glossary-insight-slugs.mjs";
 
 const DOMAIN = "usaccountguide.com";
 const LEGAL_DATE = "2026-11-26";
@@ -34,7 +34,7 @@ const calcUpdated = Object.fromEntries(
 const GLOSSARY_BASE_DATE = readUpdated("src/data/glossary.ts");
 /** Terms with computed tables (glossary-insight-slugs.mjs) were updated later than the rest. */
 const glossaryEnriched = new Set(GLOSSARY_INSIGHT_SLUGS);
-const GLOSSARY_DATE = [GLOSSARY_BASE_DATE, GLOSSARY_INSIGHTS_UPDATED].sort().at(-1);
+const GLOSSARY_DATE = [GLOSSARY_BASE_DATE, GLOSSARY_INSIGHTS_UPDATED, ...Object.values(GLOSSARY_TERM_UPDATED)].sort().at(-1);
 
 /** Per-guide `updated` dates, paired with slugs in file order. */
 const guideUpdated = Object.fromEntries(
@@ -242,7 +242,7 @@ const entries = [
     path: `/glossary/${slug}`,
     changefreq: "monthly",
     priority: "0.6",
-    lastmod: glossaryEnriched.has(slug) ? GLOSSARY_INSIGHTS_UPDATED : GLOSSARY_BASE_DATE,
+    lastmod: [glossaryEnriched.has(slug) ? GLOSSARY_INSIGHTS_UPDATED : GLOSSARY_BASE_DATE, GLOSSARY_TERM_UPDATED[slug] ?? ""].sort().at(-1),
   })),
   ...paymentPaths().map((path) => ({
     path,
