@@ -1,4 +1,5 @@
 import { monthlyPayment } from "@/lib/finance";
+import { houseInsights } from "@/data/payment-insights";
 import {
   HOUSE_PAGES_PUBLISHED,
   HOUSE_PAGES_UPDATED,
@@ -218,6 +219,7 @@ export function buildHousePage(slug: string, price: number): PaymentPageData {
   const k = K.replace("$", "").toLowerCase();
 
   return {
+    insights: houseInsights(price, A.rate),
     slug,
     kind: "mortgage",
     amount: price,

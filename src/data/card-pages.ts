@@ -1,4 +1,5 @@
 import { monthlyPayment } from "@/lib/finance";
+import { cardInsights } from "@/data/payment-insights";
 import {
   CARD_BALANCES,
   CARD_PAGES_PUBLISHED,
@@ -265,6 +266,7 @@ export function buildCardPage(slug: string, balance: number): PaymentPageData {
   const k = balance >= 1000 ? `${balance / 1000}k` : String(balance);
 
   return {
+    insights: cardInsights(balance, C.apr),
     slug,
     kind: "personal",
     amount: balance,

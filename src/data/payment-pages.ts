@@ -1,4 +1,5 @@
 import { monthlyPayment } from "@/lib/finance";
+import { autoInsights, mortgageInsights, personalInsights, type PaymentInsights } from "@/data/payment-insights";
 
 /**
  * Payment-table pages: one page per loan amount, each with the full grid of
@@ -15,7 +16,7 @@ export const PERSONAL_AMOUNTS = [3000, 5000, 10000, 15000, 20000, 25000, 30000, 
 export const HOUSE_PRICES = [150000, 200000, 250000, 300000, 350000, 400000, 450000, 500000, 550000, 600000, 650000, 700000, 750000, 800000, 900000, 1000000];
 
 /** Content date of the house-price pages; read by scripts/generate-sitemap.mjs. */
-export const HOUSE_PAGES_UPDATED = "2026-11-25";
+export const HOUSE_PAGES_UPDATED = "2026-12-21";
 /** First publication of the house-price pages. Fixed: do not move it with updates. */
 export const HOUSE_PAGES_PUBLISHED = "2026-11-25";
 
@@ -27,7 +28,7 @@ export const houseSlug = (price: number) =>
 export const SALARY_INCOMES = [40000, 50000, 60000, 70000, 75000, 80000, 85000, 90000, 95000, 100000, 110000, 120000, 125000, 130000, 140000, 150000, 175000, 200000, 250000, 300000];
 
 /** Content date of the salary pages; read by scripts/generate-sitemap.mjs. */
-export const SALARY_PAGES_UPDATED = "2026-11-26";
+export const SALARY_PAGES_UPDATED = "2026-12-21";
 /** First publication of the salary pages. Fixed: do not move it with updates. */
 export const SALARY_PAGES_PUBLISHED = "2026-11-26";
 
@@ -38,7 +39,7 @@ export const salarySlug = (income: number) => `how-much-house-can-i-afford-on-${
 export const HELOC_AMOUNTS = [10000, 15000, 20000, 25000, 30000, 35000, 40000, 50000, 60000, 75000, 100000, 125000, 150000, 200000, 250000];
 
 /** Content date of the HELOC pages; read by scripts/generate-sitemap.mjs. */
-export const HELOC_PAGES_UPDATED = "2026-11-26";
+export const HELOC_PAGES_UPDATED = "2026-12-21";
 /** First publication of the HELOC pages. Fixed: do not move it with updates. */
 export const HELOC_PAGES_PUBLISHED = "2026-11-26";
 
@@ -49,12 +50,15 @@ export const helocSlug = (amount: number) => `heloc-payment-on-${amount / 1000}k
 export const CARD_BALANCES = [1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000, 12000, 15000, 20000, 25000, 30000, 40000, 50000];
 
 /** Content date of the credit card payoff pages; read by scripts/generate-sitemap.mjs. */
-export const CARD_PAGES_UPDATED = "2026-11-26";
+export const CARD_PAGES_UPDATED = "2026-12-21";
 /** First publication of the credit card payoff pages. Fixed: do not move it with updates. */
 export const CARD_PAGES_PUBLISHED = "2026-11-26";
 
 /** /payments/how-long-to-pay-off-5000-credit-card */
 export const cardSlug = (balance: number) => `how-long-to-pay-off-${balance}-credit-card`;
+
+/** Content date of the mortgage, car loan and personal loan payment tables; read by scripts/generate-sitemap.mjs. */
+export const PAYMENT_PAGES_UPDATED = "2026-12-21";
 
 export type PaymentKind = "mortgage" | "auto" | "personal";
 
@@ -208,6 +212,8 @@ export interface PaymentPageData extends PaymentPage {
   tables: PaymentTable[];
   notes: { heading: string; items: string[] };
   faqs: { q: string; a: string }[];
+  /** Facts specific to this amount (loan limits, tax caps, lenders that lend it). */
+  insights?: PaymentInsights;
   neighbors: { slug: string; label: string }[];
 }
 
@@ -439,6 +445,7 @@ export function buildPaymentPage(page: PaymentPage): PaymentPageData {
     .map((a) => ({ slug: paymentSlug(page.kind, a), label: `${usd(a)} ${noun}` }));
 
   return {
+    insights: page.kind === "mortgage" ? mortgageInsights(amount, refRate) : page.kind === "auto" ? autoInsights(amount, refRate, refTerm) : personalInsights(amount, refRate, refTerm),
     ...page,
     config,
     title,

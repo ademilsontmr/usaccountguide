@@ -10,6 +10,9 @@ const METHODOLOGY_DATE = "2026-11-26";
 const HOUSE_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/HOUSE_PAGES_UPDATED = "([\d-]+)"/)[1];
 const HELOC_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/HELOC_PAGES_UPDATED = "([\d-]+)"/)[1];
 const CARD_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/CARD_PAGES_UPDATED = "([\d-]+)"/)[1];
+const PAYMENT_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/PAYMENT_PAGES_UPDATED = "([\d-]+)"/)[1];
+/** The /payments hub itself did not change with the per-amount insights. */
+const PAYMENTS_HUB_DATE = "2026-11-26";
 const SALARY_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/SALARY_PAGES_UPDATED = "([\d-]+)"/)[1];
 
 /** Read `const UPDATED = "YYYY-MM-DD"` from a data file so sitemap lastmod matches on-page dates. */
@@ -246,7 +249,9 @@ const entries = [
     changefreq: "monthly",
     priority: path === "/payments" ? "0.8" : "0.75",
     lastmod:
-      path === "/payments" || path.endsWith("-credit-card")
+      path === "/payments"
+        ? PAYMENTS_HUB_DATE
+        : path.endsWith("-credit-card")
         ? CARD_PAGES_DATE
         : path.startsWith("/payments/heloc-payment-on-")
         ? HELOC_PAGES_DATE
@@ -254,7 +259,7 @@ const entries = [
           ? SALARY_PAGES_DATE
           : path.endsWith("-house")
           ? HOUSE_PAGES_DATE
-          : COMPARISONS_DATE,
+          : PAYMENT_PAGES_DATE,
   })),
 ];
 

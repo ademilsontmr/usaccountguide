@@ -1,4 +1,5 @@
 import { monthlyPayment } from "@/lib/finance";
+import { salaryInsights } from "@/data/payment-insights";
 import { HOUSE_ASSUMPTIONS } from "./house-pages";
 import {
   HOUSE_PRICES,
@@ -219,6 +220,7 @@ export function buildSalaryPage(slug: string, income: number): PaymentPageData {
   ];
 
   return {
+    insights: salaryInsights(income, p10, rate),
     slug,
     kind: "mortgage",
     amount: income,

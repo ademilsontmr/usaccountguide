@@ -1,4 +1,5 @@
 import { monthlyPayment } from "@/lib/finance";
+import { helocInsights } from "@/data/payment-insights";
 import {
   HELOC_AMOUNTS,
   HELOC_PAGES_PUBLISHED,
@@ -199,6 +200,7 @@ export function buildHelocPage(slug: string, amount: number): PaymentPageData {
   ];
 
   return {
+    insights: helocInsights(amount, H.helocRate),
     slug,
     kind: "mortgage",
     amount,

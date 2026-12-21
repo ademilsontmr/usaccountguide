@@ -12,6 +12,7 @@ import {
   houseSlug,
   KIND_HUB,
   PAYMENT_KINDS,
+  PAYMENT_PAGES_UPDATED,
   paymentPages,
   paymentSlug,
   SALARY_INCOMES,
@@ -39,7 +40,7 @@ import {
 } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
-const UPDATED = "2026-11-19";
+const UPDATED = PAYMENT_PAGES_UPDATED;
 /** First publication of the payment tables. Fixed: do not move it with updates. */
 const PUBLISHED = "2026-11-19";
 
@@ -163,9 +164,29 @@ export function PaymentPageView({ data }: { data: PaymentPageData }) {
 
         <EditorialByline author={authorBySlug(config.author)} reviewer={authorBySlug(config.reviewer)} published={data.published ?? PUBLISHED} updated={data.updated ?? UPDATED} />
 
+        {data.insights ? (
+          <section className="prose-content mt-8" aria-labelledby="specific">
+            <h2 id="specific">{data.insights.heading}</h2>
+            <ul>
+              {data.insights.items.map((item) => (
+                <li key={item.slice(0, 40)}>
+                  <RichText text={item} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
+
         <nav aria-label="On this page" className="mt-6 rounded-xl border border-border p-5">
           <h2 className="text-sm font-semibold">On this page</h2>
           <ul className="mt-2 grid gap-1 text-sm text-muted-foreground sm:grid-cols-2">
+            {data.insights ? (
+              <li>
+                <a href="#specific" className="hover:text-foreground">
+                  {data.insights.heading}
+                </a>
+              </li>
+            ) : null}
             {data.tables.map((t) => (
               <li key={t.id}>
                 <a href={`#${t.id}`} className="hover:text-foreground">
