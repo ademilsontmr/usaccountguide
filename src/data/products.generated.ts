@@ -8464,7 +8464,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.bilt.com/card/blue",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "termsChanged": null,
     "editorial": {
       "bestFor": "Best for earning points on housing payments",
