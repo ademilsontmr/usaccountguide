@@ -77,8 +77,8 @@
     "category": "airline",
     "rate": {
       "kind": "APR",
-      "value": "19.99%–28.49% variable APR",
-      "conditions": "Prime Rate plus 12.99% to 21.49%, maximum 29.99%; rates as of 9/22/2026 per Pricing & Terms."
+      "value": "20.24%–28.74% variable APR",
+      "conditions": "Prime Rate plus 12.99% to 21.49%, maximum 29.99%; rates as of 12/15/2026 per Pricing & Terms."
     },
     "rateTable": [],
     "introApr": null,
@@ -129,7 +129,7 @@
       "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63218.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for regular United flyers",
       "why": "Pairs a free first checked bag for the cardmember and one companion with two United Club passes a year, Group 2 boarding and a $0 intro annual fee in the first year.",
@@ -166,7 +166,7 @@
     "access": null,
     "creditRequirement": null,
     "rewards": "2X points on Southwest purchases; 2X at gas stations and grocery stores on the first $5,000 in combined purchases per anniversary year; 1X on all other purchases.",
-    "welcomeBonus": "80,000 bonus points after you spend $1,000 on purchases in the first 3 months from account opening (limited-time offer, no end date shown).",
+    "welcomeBonus": "50,000 bonus points after you spend $1,000 on purchases in the first 3 months from account opening.",
     "perks": [
       "3,000 anniversary points each year",
       "First checked bag free for the cardmember and up to 8 passengers on the same reservation",
@@ -194,7 +194,7 @@
     "sourceUrls": [
       "https://creditcards.chase.com/travel-credit-cards/southwest/plus"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for lower-fee Southwest perks",
       "why": "For a $99 annual fee it includes a first checked bag free for the cardmember and up to 8 passengers on the same reservation, 3,000 anniversary points and no foreign transaction fee.",
@@ -213,7 +213,7 @@
     "category": "airline",
     "rate": {
       "kind": "APR",
-      "value": "19.74%–29.74% variable APR",
+      "value": "19.99%–29.99% variable APR",
       "conditions": "Based on creditworthiness; applies to purchases and balance transfers. Cash advance APR 29.99%; penalty APR up to 29.99%."
     },
     "rateTable": [],
@@ -262,7 +262,7 @@
       "https://www.citi.com/credit-cards/credit-card-miles/aadvantage-platinum-select-benefits",
       "https://www.citi.com/credit-cards/view-all-credit-cards"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for domestic American Airlines flyers",
       "why": "Gives a first checked bag free on domestic American Airlines itineraries for the cardholder and up to 4 companions, preferred boarding and 2 miles per $1 on American, restaurants and gas, with the $99 fee waived for 12 months.",
@@ -624,7 +624,7 @@
     "access": null,
     "creditRequirement": null,
     "rewards": "4 bonus points per $1 at participating Hyatt hotels and on World of Hyatt Experiences (up to 9 total with World of Hyatt member base points); 2 points per $1 at restaurants, on airline tickets bought directly from airlines, local transit and commuting, and fitness club and gym memberships; 1 point per $1 on all other purchases.",
-    "welcomeBonus": "4 free nights at any Category 1-4 Hyatt hotel after you spend $5,000 on purchases in the first 3 months from account opening (limited-time offer, no end date shown). Free Night Awards are valid for 12 months from issuance.",
+    "welcomeBonus": "30,000 bonus points after you spend $3,000 on purchases in the first 3 months from account opening, plus up to 30,000 more bonus points by earning 2 bonus points total per $1 in the first 6 months on purchases that normally earn 1 point, on up to $15,000 spent.",
     "perks": [
       "One free night at a Category 1-4 Hyatt hotel each year after the cardmember anniversary",
       "An extra Category 1-4 free night after $15,000 in purchases in a calendar year",
@@ -650,12 +650,12 @@
     "sourceUrls": [
       "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for Hyatt loyalists",
       "why": "For $95 a year it gives a Category 1-4 free night each anniversary, Discoverist status and 5 tier-qualifying nights, with a second free night available after $15,000 in calendar-year spending.",
       "goodFor": "Travelers who stay at Hyatt hotels and are working toward higher elite status.",
-      "watchOut": "Free nights are capped at Category 1-4 and exclude Miraval, Hyatt Zilara and Hyatt Ziva. The bonus requires $5,000 in spending in 3 months."
+      "watchOut": "Free nights are capped at Category 1-4 and exclude Miraval, Hyatt Zilara and Hyatt Ziva. The full bonus needs $3,000 in spending in 3 months plus up to $15,000 in everyday purchases in the first 6 months."
     },
     "confidence": "high",
     "gaps": "Balance transfer fee not shown on the product page (Pricing & Terms not opened). APR range read from the product page, where the surrounding formula text rendered garbled; confirm against Chase Pricing & Terms. Issuer legal name not captured from the page."

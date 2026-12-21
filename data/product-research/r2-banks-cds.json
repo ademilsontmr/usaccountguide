@@ -185,13 +185,13 @@
     "category": "online",
     "rate": {
       "kind": "APY",
-      "value": "4.50% APY (12-month)",
+      "value": "4.60% APY (12-month)",
       "conditions": "Fixed for the term; subject to change upon renewal. No minimum deposit to open. APY is based on the opening deposit amount."
     },
     "rateTable": [
       {
         "label": "3-month",
-        "value": "2.90% APY"
+        "value": "3.05% APY"
       },
       {
         "label": "6-month",
@@ -203,11 +203,11 @@
       },
       {
         "label": "12-month",
-        "value": "4.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "18-month",
-        "value": "4.50% APY"
+        "value": "4.75% APY"
       },
       {
         "label": "3-year",
@@ -215,7 +215,7 @@
       },
       {
         "label": "5-year",
-        "value": "4.50% APY"
+        "value": "4.85% APY"
       }
     ],
     "introApr": null,
@@ -258,12 +258,12 @@
       "https://www.ally.com/bank/high-yield-cd/",
       "https://www.ally.com/bank/cd-rates/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for low early-withdrawal penalties",
-      "why": "No minimum deposit and 4.50% APY on the 12-month, 18-month and 5-year terms. The early withdrawal penalty is 60 days of interest on terms of 3 to 24 months and 150 days on terms of 49 months or longer.",
+      "why": "No minimum deposit, 4.60% APY on the 12-month term and up to 4.85% APY on the 5-year term. The early withdrawal penalty is 60 days of interest on terms of 3 to 24 months and 150 days on terms of 49 months or longer.",
       "goodFor": "Savers of any balance who want a fixed rate with a comparatively small penalty for leaving early.",
-      "watchOut": "The 3-month term pays 2.90% APY. Partial withdrawals are not allowed and you cannot add funds until maturity. The CD renews automatically after the 10-day grace period."
+      "watchOut": "The 3-month term pays 3.05% APY. Partial withdrawals are not allowed and you cannot add funds until maturity. The CD renews automatically after the 10-day grace period."
     },
     "confidence": "high",
     "gaps": "Exact mechanics of the Ten Day Best Rate Guarantee were not spelled out on the pages read. Rates were read term by term from the product page selector in the browser; an automated fetch of the cd-rates summary page showed only a single 'High Yield CD 2.9%' figure, which matches the 3-month term."
@@ -277,13 +277,13 @@
     "category": "online",
     "rate": {
       "kind": "APY",
-      "value": "2.90% APY (11-month)",
+      "value": "3.05% APY (11-month)",
       "conditions": "Only an 11-month term is offered. Fixed for the term; subject to change upon renewal. No minimum deposit to open."
     },
     "rateTable": [
       {
         "label": "11-month No Penalty CD",
-        "value": "2.90% APY"
+        "value": "3.05% APY"
       }
     ],
     "introApr": null,
@@ -325,12 +325,12 @@
       "https://www.ally.com/bank/no-penalty-cd/",
       "https://www.ally.com/bank/cd-rates/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best no-penalty CD with no minimum",
       "why": "An 11-month CD with no minimum deposit that lets you withdraw the full balance and interest without penalty any time after the first 6 days following funding.",
       "goodFor": "Savers with small balances who want a fixed rate and an exit without penalty.",
-      "watchOut": "At 2.90% APY it pays less than Ally's 6- to 12-month High Yield CDs (4.00% to 4.50% APY). Only one term is offered and withdrawals are of the full balance."
+      "watchOut": "At 3.05% APY it pays less than Ally's 6- to 12-month High Yield CDs (4.00% to 4.60% APY). Only one term is offered and withdrawals are of the full balance."
     },
     "confidence": "high",
     "gaps": "Grace period for this product not read separately (Ally states a 10-day grace period for its CDs on the High Yield CD page)."

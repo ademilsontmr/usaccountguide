@@ -101,7 +101,7 @@
     "monthlyFee": null,
     "minimumDeposit": "$200 minimum refundable deposit for an initial credit line of at least $200; deposit more before activation to raise the line up to a maximum assigned at approval ($1,000 to $3,000 based on creditworthiness). No interest paid on the deposit.",
     "foreignTransactionFee": "None",
-    "rewards": "Unlimited 1.5% cash back on every purchase",
+    "rewards": "Unlimited 1.5% cash back on every purchase; 5% on hotels, vacation rentals and rental cars booked through Capital One Travel; 5% on Capital One Entertainment purchases",
     "welcomeBonus": null,
     "graduation": "With responsible use, such as on-time payments, you could earn back your deposit and upgrade to an unsecured Quicksilver card; deposit returned and account unsecured. Deposit also refunded on closing with balance paid in full.",
     "creditRequirement": "Fair (Capital One label)",
@@ -125,7 +125,7 @@
       "https://www.capitalone.com/credit-cards/quicksilver-secured/",
       "https://www.capitalone.com/credit-cards/compare/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Late fee, cash advance fee and balance transfer fee amounts not shown on the fetched page. Compare page names it 'Quicksilver Secured Rewards'."
   },
@@ -398,7 +398,7 @@
     "monthlyFee": null,
     "minimumDeposit": null,
     "foreignTransactionFee": "None",
-    "rewards": "Unlimited 3% cash back at grocery stores, on dining, entertainment and popular streaming services; 1% on all other purchases",
+    "rewards": "8% cash back on Capital One Entertainment purchases; 5% on hotels, vacation rentals and rental cars booked through Capital One Travel; unlimited 3% cash back at grocery stores, on dining, entertainment and popular streaming services; 1% on all other purchases",
     "welcomeBonus": "Limited-time: one-time $100 cash bonus after spending $300 on purchases within the first 3 months from account opening",
     "graduation": null,
     "creditRequirement": "Fair Credit (Capital One label); no credit score is required to apply",
@@ -417,7 +417,7 @@
       "https://www.capitalone.com/credit-cards/savor-student/",
       "https://www.capitalone.com/credit-cards/students/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Bureau reporting and fee amounts not on page."
   },
@@ -438,7 +438,7 @@
     "monthlyFee": null,
     "minimumDeposit": null,
     "foreignTransactionFee": "None",
-    "rewards": "Unlimited 1.5% cash back on every purchase; rewards don't expire for life of account",
+    "rewards": "Unlimited 1.5% cash back on every purchase; 5% on hotels, vacation rentals and rental cars booked through Capital One Travel; 5% on Capital One Entertainment purchases; rewards don't expire for life of account",
     "welcomeBonus": "Limited-time: one-time $100 cash bonus after spending $300 on purchases within the first 3 months from account opening",
     "graduation": null,
     "creditRequirement": "Fair Credit (Capital One students page label)",
@@ -459,7 +459,7 @@
       "https://www.capitalone.com/credit-cards/quicksilver-student/",
       "https://www.capitalone.com/credit-cards/students/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Bureau reporting and fee amounts not on page. Both Savor and Quicksilver student versions exist."
   },

@@ -55,8 +55,8 @@
     "category": "cash-back",
     "rate": {
       "kind": "APR",
-      "value": "18.49%–27.99% variable",
-      "conditions": "After intro period, based on creditworthiness and other factors; varies with Prime Rate (7.00% as of 9/22/2026). Cash advance APR 28.74% variable. Penalty APR up to 29.99%, may remain in effect indefinitely."
+      "value": "18.74%–28.24% variable",
+      "conditions": "After intro period, based on creditworthiness and other factors; varies with Prime Rate (7.25% as of 12/15/2026). Cash advance APR 28.99% variable. Penalty APR up to 29.99%, may remain in effect indefinitely."
     },
     "introApr": "0% intro APR for 15 months from account opening on purchases and balance transfers",
     "balanceTransferFee": "Intro fee of either $5 or 3% of each transfer (whichever is greater) on transfers made within 60 days of account opening; after that, either $5 or 5% (whichever is greater).",
@@ -87,7 +87,7 @@
       "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65873.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": null
   },
@@ -99,8 +99,8 @@
     "category": "cash-back",
     "rate": {
       "kind": "APR",
-      "value": "18.49%–27.99% variable",
-      "conditions": "After intro period, based on creditworthiness and other factors; varies with Prime Rate. Cash advance APR 28.74% variable. Penalty APR up to 29.99%, may remain in effect indefinitely."
+      "value": "18.74%–28.24% variable",
+      "conditions": "After intro period, based on creditworthiness and other factors; varies with Prime Rate. Cash advance APR 28.99% variable. Penalty APR up to 29.99%, may remain in effect indefinitely."
     },
     "introApr": "0% intro APR for 15 months from account opening on purchases and balance transfers",
     "balanceTransferFee": "Intro fee of either $5 or 3% of each transfer (whichever is greater) on transfers made within 60 days of account opening; after that, either $5 or 5% (whichever is greater).",
@@ -132,7 +132,7 @@
       "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC60938.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Rotating categories change quarterly; Q4 2026 categories listed. The no-foreign-transaction-fee feature is marked 'NEW' on the Chase page."
   },

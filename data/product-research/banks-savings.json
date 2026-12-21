@@ -6,7 +6,7 @@
     "type": "savings",
     "rate": {
       "kind": "APY",
-      "value": "3.20%",
+      "value": "3.35%",
       "conditions": "Same APY on all balance tiers (under $5,000; $5,000-$24,999.99; $25,000+). Variable; may change after opening. Interest compounded daily."
     },
     "annualFee": null,
@@ -39,7 +39,7 @@
     "sourceUrls": [
       "https://www.ally.com/bank/online-savings-account/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "FDIC certificate number not on page. ATM access for savings not stated. Page read via automated fetch summarizer, not a full raw-text read."
   },

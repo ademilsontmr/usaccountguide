@@ -592,13 +592,13 @@
     "category": "online",
     "rate": {
       "kind": "APY",
-      "value": "3.20% APY",
-      "conditions": "Page lists balance tiers (less than $5,000; $5,000 to $24,999.99; $25,000 or more) and says the APY is based on the tier in which the end-of-day balance falls, but shows a single 3.20% APY. Variable rate; may change after the account is opened. No minimum balance required to earn APY."
+      "value": "3.35% APY",
+      "conditions": "Page lists balance tiers (less than $5,000; $5,000 to $24,999.99; $25,000 or more) and says the APY is based on the tier in which the end-of-day balance falls, but shows a single 3.35% APY. Variable rate; may change after the account is opened. No minimum balance required to earn APY."
     },
     "rateTable": [
       {
         "label": "All balance tiers (single rate shown)",
-        "value": "3.20% APY"
+        "value": "3.35% APY"
       }
     ],
     "introApr": null,
@@ -632,7 +632,7 @@
       "No fee for exceeding the limit, but Ally will close the account if exceeded on more than an occasional basis"
     ],
     "highlights": [
-      "3.20% APY with no minimum balance to earn it",
+      "3.35% APY with no minimum balance to earn it",
       "Debit card and checks included",
       "75,000+ fee-free ATMs plus up to $10 per cycle in other ATM fee reimbursement",
       "No monthly maintenance or overdraft item fees"
@@ -642,15 +642,15 @@
       "https://www.ally.com/bank/money-market-account/",
       "https://www.ally.com/bank/view-rates/"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for money market with debit card",
-      "why": "Ally's Money Market Account pays 3.20% APY with no monthly maintenance fees and includes a debit card and checks, free withdrawals at 75,000+ Allpoint and MoneyPass ATMs, and up to $10 per statement cycle in other ATM fee reimbursement.",
+      "why": "Ally's Money Market Account pays 3.35% APY with no monthly maintenance fees and includes a debit card and checks, free withdrawals at 75,000+ Allpoint and MoneyPass ATMs, and up to $10 per statement cycle in other ATM fee reimbursement.",
       "goodFor": "Savers who want ATM, debit card and check access to an interest-bearing account.",
       "watchOut": "Certain withdrawals and transfers, including checks, are capped at 10 per statement cycle, and Ally may close accounts that exceed it more than occasionally. Outgoing domestic wires cost $20."
     },
     "confidence": "high",
-    "gaps": "Minimum opening deposit not explicitly stated (page says only that there are no minimum balance requirements). Per-tier APYs are not broken out; a single 3.20% APY is shown."
+    "gaps": "Minimum opening deposit not explicitly stated (page says only that there are no minimum balance requirements). Per-tier APYs are not broken out; a single 3.35% APY is shown."
   },
   {
     "id": "cit-bank-money-market",

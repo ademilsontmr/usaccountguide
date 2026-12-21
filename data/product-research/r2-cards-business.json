@@ -8,8 +8,8 @@
     "category": "business",
     "rate": {
       "kind": "APR",
-      "value": "16.99% to 24.99% variable",
-      "conditions": "After 0% intro APR on purchases for the first 12 months. Based on creditworthiness; varies with Prime Rate (7.00% as of 9/22/2026). Cash advance APR 28.74%; default APR up to 29.99%."
+      "value": "17.24% to 25.24% variable",
+      "conditions": "After 0% intro APR on purchases for the first 12 months. Based on creditworthiness; varies with Prime Rate (7.25% as of 12/15/2026). Cash advance APR 28.99%; default APR up to 29.99%."
     },
     "rateTable": [
       {
@@ -18,15 +18,15 @@
       },
       {
         "label": "Purchase APR after intro",
-        "value": "16.99% to 24.99% variable"
+        "value": "17.24% to 25.24% variable"
       },
       {
         "label": "Balance transfer APR",
-        "value": "16.99% to 24.99% variable"
+        "value": "17.24% to 25.24% variable"
       },
       {
         "label": "Cash advance APR",
-        "value": "28.74% variable"
+        "value": "28.99% variable"
       }
     ],
     "introApr": "0% intro APR for 12 months from account opening on purchases (no intro APR on balance transfers)",
@@ -76,12 +76,12 @@
       "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63749.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for flat-rate cash back, no fee",
       "why": "Earns unlimited 1.5% cash back on every purchase with a $0 annual fee, plus a 0% intro APR on purchases for 12 months and a $750 bonus after $6,000 in purchases in 3 months.",
       "goodFor": "Owners who want one simple rate on all business spending without tracking categories.",
-      "watchOut": "A 3% foreign transaction fee applies. After the intro period the APR is 16.99% to 24.99% variable, and the applicant is personally responsible for balances."
+      "watchOut": "A 3% foreign transaction fee applies. After the intro period the APR is 17.24% to 25.24% variable, and the applicant is personally responsible for balances."
     },
     "confidence": "high",
     "gaps": "Credit requirement not stated by Chase. Credit bureau reporting not stated on pages reviewed."
@@ -95,7 +95,7 @@
     "category": "business",
     "rate": {
       "kind": "APR",
-      "value": "16.99% to 24.99% variable",
+      "value": "17.24% to 25.24% variable",
       "conditions": "After 0% intro APR on purchases for the first 12 months. Based on creditworthiness; varies with Prime Rate."
     },
     "rateTable": [
@@ -105,7 +105,7 @@
       },
       {
         "label": "Purchase APR after intro",
-        "value": "16.99% to 24.99% variable"
+        "value": "17.24% to 25.24% variable"
       }
     ],
     "introApr": "0% intro APR for 12 months from account opening on purchases",
@@ -154,12 +154,12 @@
       "https://creditcards.chase.com/business-credit-cards/ink/cash",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63827.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for office supply and telecom spending",
       "why": "Pays 5% cash back at office supply stores and on internet, cable and phone services, and 2% at gas stations and restaurants, each on the first $25,000 per anniversary year, with a $0 annual fee.",
       "goodFor": "Small businesses whose largest bills are office supplies, internet, cable, phone, gas and dining.",
-      "watchOut": "Bonus categories are capped at $25,000 in combined purchases per year, then earn 1%. A 3% foreign transaction fee applies, and the APR after the intro period is 16.99% to 24.99% variable."
+      "watchOut": "Bonus categories are capped at $25,000 in combined purchases per year, then earn 1%. A 3% foreign transaction fee applies, and the APR after the intro period is 17.24% to 25.24% variable."
     },
     "confidence": "high",
     "gaps": "Credit requirement not stated by Chase. Credit bureau reporting not stated on pages reviewed."
@@ -173,13 +173,13 @@
     "category": "business",
     "rate": {
       "kind": "APR",
-      "value": "17.99% to 28.74% variable",
+      "value": "18.24% to 28.99% variable",
       "conditions": "Based on creditworthiness; varies with Prime Rate. No intro APR."
     },
     "rateTable": [
       {
         "label": "Purchase APR",
-        "value": "17.99% to 28.74% variable"
+        "value": "18.24% to 28.99% variable"
       }
     ],
     "introApr": null,
@@ -230,12 +230,12 @@
       "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65943.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for travel and advertising points",
       "why": "Earns 3X points on the first $150,000 per year in shipping, online advertising, internet, cable, phone and travel purchases, with no foreign transaction fees and a 100,000-point bonus after $8,000 in purchases in 3 months.",
       "goodFor": "Businesses that spend heavily on advertising, shipping or travel and want transferable points.",
-      "watchOut": "The annual fee is $95 and there is no intro APR; the APR is 17.99% to 28.74% variable. 3X earning stops at $150,000 in combined category purchases per year."
+      "watchOut": "The annual fee is $95 and there is no intro APR; the APR is 18.24% to 28.99% variable. 3X earning stops at $150,000 in combined category purchases per year."
     },
     "confidence": "high",
     "gaps": "Exact benefit limits (trip insurance, cell phone deductible) taken from marketing page summary only; credit requirement not stated."

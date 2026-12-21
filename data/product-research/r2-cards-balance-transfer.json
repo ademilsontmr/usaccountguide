@@ -437,7 +437,7 @@
     "category": "balance-transfer",
     "rate": {
       "kind": "APR",
-      "value": "18.49% to 28.49% variable APR",
+      "value": "18.74% to 28.74% variable APR",
       "conditions": "Based on creditworthiness; applies after the 21-month intro period. Capped at 29.99%."
     },
     "rateTable": [
@@ -451,11 +451,11 @@
       },
       {
         "label": "Regular purchase and balance transfer APR",
-        "value": "18.49% to 28.49% variable"
+        "value": "18.74% to 28.74% variable"
       },
       {
         "label": "Cash advance APR",
-        "value": "28.74% variable"
+        "value": "28.99% variable"
       },
       {
         "label": "Penalty APR",
@@ -508,7 +508,7 @@
       "https://creditcards.chase.com/no-annual-fee-credit-cards",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63300.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for Chase customers wanting 21 months",
       "why": "Chase's current Slate card offers 0% intro APR for 21 months on purchases and balance transfers with a $0 annual fee and regular credit line increase reviews.",

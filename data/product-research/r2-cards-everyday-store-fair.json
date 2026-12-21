@@ -440,17 +440,17 @@
     "category": "store",
     "rate": {
       "kind": "APR",
-      "value": "18.99%–27.74% variable APR",
-      "conditions": "Based on creditworthiness and other factors; Prime Rate 7.00% as of 9/22/2026"
+      "value": "19.24%–27.99% variable APR",
+      "conditions": "Based on creditworthiness and other factors; Prime Rate 7.25% as of 12/15/2026"
     },
     "rateTable": [
       {
         "label": "Balance transfer APR",
-        "value": "18.99% to 27.74%"
+        "value": "19.24% to 27.99%"
       },
       {
         "label": "Cash advance APR",
-        "value": "28.74%"
+        "value": "28.99%"
       },
       {
         "label": "Penalty APR",
@@ -496,7 +496,7 @@
       "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC59341.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for Amazon Prime members",
       "why": "It earns unlimited 5% back at Amazon.com, Audible.com, Whole Foods Market and Chase Travel with an eligible Prime membership, and charges no annual fee or foreign transaction fees.",

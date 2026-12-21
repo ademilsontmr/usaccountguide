@@ -448,7 +448,7 @@ export const products: FinancialProduct[] = [
     "insurance": "FDIC member (U.S. Bank National Association)",
     "access": "U.S. Bank branches and 4,000+ no-fee U.S. Bank ATMs; MoneyPass participation (U.S. Bank transaction fee may still apply); Smart Rewards Silver+ tiers get non-U.S. Bank ATM fee waivers and surcharge reimbursements.",
     "creditRequirement": null,
-    "rewards": "Up to $450 new-checking bonus: open by June 1, 2027 with $25+ opening deposit within 60 days, then within 90 days of opening receive at least two direct deposits totaling $2,000-$4,999.99 ($250), $5,000-$7,999.99 ($350) or $8,000+ ($450); paid within 30 days. Not available to existing U.S. Bank consumer checking customers or those who had one in the last 12 months; not combinable; may not be available outside the U.S. Bank footprint.",
+    "rewards": "Up to $450 new-checking bonus: open between November 12 and December 30, 2026 with $25+ opening deposit within 60 days, enroll in the U.S. Bank Mobile App or online banking within 90 days, and within 90 days of opening receive at least two direct deposits totaling $2,000-$4,999.99 ($250), $5,000-$7,999.99 ($350) or $8,000+ ($450); paid within 30 days. Not available to existing U.S. Bank consumer checking customers or those who had one in the last 12 months; not combinable; may not be available outside the U.S. Bank footprint.",
     "welcomeBonus": null,
     "graduation": null,
     "reportsToBureaus": null,
@@ -461,7 +461,7 @@ export const products: FinancialProduct[] = [
     ],
     "restrictions": [
       "Account closes automatically after four consecutive months with zero balance and no activity",
-      "Bonus terms not verified"
+      "Bonus offer ends December 30, 2026"
     ],
     "highlights": [
       "$50 overdraft cushion plus same-day fee forgiveness",
@@ -470,11 +470,12 @@ export const products: FinancialProduct[] = [
     ],
     "sourceUrls": [
       "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
-      "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/disclosures/consumer-pricing-information.pdf"
+      "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/disclosures/consumer-pricing-information.pdf",
+      "https://www.usbank.com/splash/checking/2026-all-market-checking-offer.html"
     ],
     "rateTable": [],
     "officialUrl": "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -776,7 +777,7 @@ export const products: FinancialProduct[] = [
     "type": "savings",
     "rate": {
       "kind": "APY",
-      "value": "3.20%",
+      "value": "3.35%",
       "conditions": "Same APY on all balance tiers (under $5,000; $5,000-$24,999.99; $25,000+). Variable; may change after opening. Interest compounded daily."
     },
     "earlyWithdrawalPenalty": null,
@@ -825,7 +826,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.ally.com/bank/online-savings-account/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1359,8 +1360,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.49%–27.99% variable",
-      "conditions": "After intro period, based on creditworthiness and other factors; varies with Prime Rate (7.00% as of 9/22/2026). Cash advance APR 28.74% variable. Penalty APR up to 29.99%, may remain in effect indefinitely."
+      "value": "18.74%–28.24% variable",
+      "conditions": "After intro period, based on creditworthiness and other factors; varies with Prime Rate (7.25% as of 12/15/2026). Cash advance APR 28.99% variable. Penalty APR up to 29.99%, may remain in effect indefinitely."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -1406,7 +1407,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1417,8 +1418,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.49%–27.99% variable",
-      "conditions": "After intro period, based on creditworthiness and other factors; varies with Prime Rate. Cash advance APR 28.74% variable. Penalty APR up to 29.99%, may remain in effect indefinitely."
+      "value": "18.74%–28.24% variable",
+      "conditions": "After intro period, based on creditworthiness and other factors; varies with Prime Rate. Cash advance APR 28.99% variable. Penalty APR up to 29.99%, may remain in effect indefinitely."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -1465,7 +1466,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -1958,7 +1959,7 @@ export const products: FinancialProduct[] = [
     "insurance": null,
     "access": null,
     "creditRequirement": "Fair (Capital One label)",
-    "rewards": "Unlimited 1.5% cash back on every purchase",
+    "rewards": "Unlimited 1.5% cash back on every purchase; 5% on hotels, vacation rentals and rental cars booked through Capital One Travel; 5% on Capital One Entertainment purchases",
     "welcomeBonus": null,
     "graduation": "With responsible use, such as on-time payments, you could earn back your deposit and upgrade to an unsecured Quicksilver card; deposit returned and account unsecured. Deposit also refunded on closing with balance paid in full.",
     "reportsToBureaus": "Card status regularly reported to the three major credit bureaus",
@@ -1983,7 +1984,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/quicksilver-secured/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2294,7 +2295,7 @@ export const products: FinancialProduct[] = [
     "insurance": null,
     "access": null,
     "creditRequirement": "Fair Credit (Capital One label); no credit score is required to apply",
-    "rewards": "Unlimited 3% cash back at grocery stores, on dining, entertainment and popular streaming services; 1% on all other purchases",
+    "rewards": "8% cash back on Capital One Entertainment purchases; 5% on hotels, vacation rentals and rental cars booked through Capital One Travel; unlimited 3% cash back at grocery stores, on dining, entertainment and popular streaming services; 1% on all other purchases",
     "welcomeBonus": "Limited-time: one-time $100 cash bonus after spending $300 on purchases within the first 3 months from account opening",
     "graduation": null,
     "reportsToBureaus": null,
@@ -2314,7 +2315,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/savor-student/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2346,7 +2347,7 @@ export const products: FinancialProduct[] = [
     "insurance": null,
     "access": null,
     "creditRequirement": "Fair Credit (Capital One students page label)",
-    "rewards": "Unlimited 1.5% cash back on every purchase; rewards don't expire for life of account",
+    "rewards": "Unlimited 1.5% cash back on every purchase; 5% on hotels, vacation rentals and rental cars booked through Capital One Travel; 5% on Capital One Entertainment purchases; rewards don't expire for life of account",
     "welcomeBonus": "Limited-time: one-time $100 cash bonus after spending $300 on purchases within the first 3 months from account opening",
     "graduation": null,
     "reportsToBureaus": null,
@@ -2368,7 +2369,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/quicksilver-student/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2493,8 +2494,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "19.49%–27.74% variable",
-      "conditions": "Purchase and balance transfer APR, based on creditworthiness; cash advance APR 28.74%; penalty APR up to 29.99%. Prime rate 7.00% as of 9/22/2026."
+      "value": "19.74%–27.99% variable",
+      "conditions": "Purchase and balance transfer APR, based on creditworthiness; cash advance APR 28.99%; penalty APR up to 29.99%. Prime rate 7.25% as of 12/15/2026."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -2546,7 +2547,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2557,8 +2558,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "19.74%–28.24% variable",
-      "conditions": "Purchase and balance transfer APR, based on creditworthiness; cash advance APR 28.74%; penalty APR up to 29.99%."
+      "value": "19.99%–28.49% variable",
+      "conditions": "Purchase and balance transfer APR, based on creditworthiness; cash advance APR 28.99%; penalty APR up to 29.99%."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -2613,7 +2614,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -2938,7 +2939,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "19.74%–27.74% variable",
+      "value": "20.24%–28.24% variable",
       "conditions": "Purchases and balance transfers, based on creditworthiness; cash advance APR 29.99%; penalty APR up to 29.99%; minimum interest charge $0.50."
     },
     "earlyWithdrawalPenalty": null,
@@ -2990,7 +2991,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": null
   },
   {
@@ -3304,7 +3305,7 @@ export const products: FinancialProduct[] = [
     "type": "cd",
     "rate": {
       "kind": "APY",
-      "value": "4.50% APY (12-month)",
+      "value": "4.60% APY (12-month)",
       "conditions": "Fixed for the term; subject to change upon renewal. No minimum deposit to open. APY is based on the opening deposit amount."
     },
     "earlyWithdrawalPenalty": "Days' loss of interest by term: less than 3 months: 30 days; 3-24 months: 60 days; 25-36 months: 90 days; 37-48 months: 120 days; 49 months or longer: 150 days. Partial withdrawals aren't allowed.",
@@ -3354,7 +3355,7 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "3-month",
-        "value": "2.90% APY"
+        "value": "3.05% APY"
       },
       {
         "label": "6-month",
@@ -3366,11 +3367,11 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "12-month",
-        "value": "4.50% APY"
+        "value": "4.60% APY"
       },
       {
         "label": "18-month",
-        "value": "4.50% APY"
+        "value": "4.75% APY"
       },
       {
         "label": "3-year",
@@ -3378,16 +3379,16 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "5-year",
-        "value": "4.50% APY"
+        "value": "4.85% APY"
       }
     ],
     "officialUrl": "https://www.ally.com/bank/high-yield-cd/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for low early-withdrawal penalties",
-      "why": "No minimum deposit and 4.50% APY on the 12-month, 18-month and 5-year terms. The early withdrawal penalty is 60 days of interest on terms of 3 to 24 months and 150 days on terms of 49 months or longer.",
+      "why": "No minimum deposit, 4.60% APY on the 12-month term and up to 4.85% APY on the 5-year term. The early withdrawal penalty is 60 days of interest on terms of 3 to 24 months and 150 days on terms of 49 months or longer.",
       "goodFor": "Savers of any balance who want a fixed rate with a comparatively small penalty for leaving early.",
-      "watchOut": "The 3-month term pays 2.90% APY. Partial withdrawals are not allowed and you cannot add funds until maturity. The CD renews automatically after the 10-day grace period."
+      "watchOut": "The 3-month term pays 3.05% APY. Partial withdrawals are not allowed and you cannot add funds until maturity. The CD renews automatically after the 10-day grace period."
     }
   },
   {
@@ -3398,7 +3399,7 @@ export const products: FinancialProduct[] = [
     "type": "cd",
     "rate": {
       "kind": "APY",
-      "value": "2.90% APY (11-month)",
+      "value": "3.05% APY (11-month)",
       "conditions": "Only an 11-month term is offered. Fixed for the term; subject to change upon renewal. No minimum deposit to open."
     },
     "earlyWithdrawalPenalty": "None. Full balance and interest can be withdrawn any time after the first 6 days following the date the account was funded.",
@@ -3447,16 +3448,16 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "11-month No Penalty CD",
-        "value": "2.90% APY"
+        "value": "3.05% APY"
       }
     ],
     "officialUrl": "https://www.ally.com/bank/no-penalty-cd/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best no-penalty CD with no minimum",
       "why": "An 11-month CD with no minimum deposit that lets you withdraw the full balance and interest without penalty any time after the first 6 days following funding.",
       "goodFor": "Savers with small balances who want a fixed rate and an exit without penalty.",
-      "watchOut": "At 2.90% APY it pays less than Ally's 6- to 12-month High Yield CDs (4.00% to 4.50% APY). Only one term is offered and withdrawals are of the full balance."
+      "watchOut": "At 3.05% APY it pays less than Ally's 6- to 12-month High Yield CDs (4.00% to 4.60% APY). Only one term is offered and withdrawals are of the full balance."
     }
   },
   {
@@ -5434,8 +5435,8 @@ export const products: FinancialProduct[] = [
     "type": "money-market",
     "rate": {
       "kind": "APY",
-      "value": "3.20% APY",
-      "conditions": "Page lists balance tiers (less than $5,000; $5,000 to $24,999.99; $25,000 or more) and says the APY is based on the tier in which the end-of-day balance falls, but shows a single 3.20% APY. Variable rate; may change after the account is opened. No minimum balance required to earn APY."
+      "value": "3.35% APY",
+      "conditions": "Page lists balance tiers (less than $5,000; $5,000 to $24,999.99; $25,000 or more) and says the APY is based on the tier in which the end-of-day balance falls, but shows a single 3.35% APY. Variable rate; may change after the account is opened. No minimum balance required to earn APY."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -5473,7 +5474,7 @@ export const products: FinancialProduct[] = [
       "No fee for exceeding the limit, but Ally will close the account if exceeded on more than an occasional basis"
     ],
     "highlights": [
-      "3.20% APY with no minimum balance to earn it",
+      "3.35% APY with no minimum balance to earn it",
       "Debit card and checks included",
       "75,000+ fee-free ATMs plus up to $10 per cycle in other ATM fee reimbursement",
       "No monthly maintenance or overdraft item fees"
@@ -5485,14 +5486,14 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "All balance tiers (single rate shown)",
-        "value": "3.20% APY"
+        "value": "3.35% APY"
       }
     ],
     "officialUrl": "https://www.ally.com/bank/money-market-account/",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for money market with debit card",
-      "why": "Ally's Money Market Account pays 3.20% APY with no monthly maintenance fees and includes a debit card and checks, free withdrawals at 75,000+ Allpoint and MoneyPass ATMs, and up to $10 per statement cycle in other ATM fee reimbursement.",
+      "why": "Ally's Money Market Account pays 3.35% APY with no monthly maintenance fees and includes a debit card and checks, free withdrawals at 75,000+ Allpoint and MoneyPass ATMs, and up to $10 per statement cycle in other ATM fee reimbursement.",
       "goodFor": "Savers who want ATM, debit card and check access to an interest-bearing account.",
       "watchOut": "Certain withdrawals and transfers, including checks, are capped at 10 per statement cycle, and Ally may close accounts that exceed it more than occasionally. Outgoing domestic wires cost $20."
     }
@@ -5641,8 +5642,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "19.99%–28.49% variable APR",
-      "conditions": "Prime Rate plus 12.99% to 21.49%, maximum 29.99%; rates as of 9/22/2026 per Pricing & Terms."
+      "value": "20.24%–28.74% variable APR",
+      "conditions": "Prime Rate plus 12.99% to 21.49%, maximum 29.99%; rates as of 12/15/2026 per Pricing & Terms."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -5698,7 +5699,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for regular United flyers",
       "why": "Pairs a free first checked bag for the cardmember and one companion with two United Club passes a year, Group 2 boarding and a $0 intro annual fee in the first year.",
@@ -5736,7 +5737,7 @@ export const products: FinancialProduct[] = [
     "access": null,
     "creditRequirement": null,
     "rewards": "2X points on Southwest purchases; 2X at gas stations and grocery stores on the first $5,000 in combined purchases per anniversary year; 1X on all other purchases.",
-    "welcomeBonus": "80,000 bonus points after you spend $1,000 on purchases in the first 3 months from account opening (limited-time offer, no end date shown).",
+    "welcomeBonus": "50,000 bonus points after you spend $1,000 on purchases in the first 3 months from account opening.",
     "graduation": null,
     "reportsToBureaus": null,
     "eligibility": "Bonus not available to current Southwest Rapid Rewards Credit Cardmembers or former cardmembers who received a new cardmember bonus within the past 24 months (does not apply to Southwest Business or Employee cards).",
@@ -5765,7 +5766,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for lower-fee Southwest perks",
       "why": "For a $99 annual fee it includes a first checked bag free for the cardmember and up to 8 passengers on the same reservation, 3,000 anniversary points and no foreign transaction fee.",
@@ -5781,7 +5782,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "19.74%–29.74% variable APR",
+      "value": "19.99%–29.99% variable APR",
       "conditions": "Based on creditworthiness; applies to purchases and balance transfers. Cash advance APR 29.99%; penalty APR up to 29.99%."
     },
     "earlyWithdrawalPenalty": null,
@@ -5835,7 +5836,7 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for domestic American Airlines flyers",
       "why": "Gives a first checked bag free on domestic American Airlines itineraries for the cardholder and up to 4 companions, preferred boarding and 2 miles per $1 on American, restaurants and gas, with the $99 fee waived for 12 months.",
@@ -6208,7 +6209,7 @@ export const products: FinancialProduct[] = [
     "access": null,
     "creditRequirement": null,
     "rewards": "4 bonus points per $1 at participating Hyatt hotels and on World of Hyatt Experiences (up to 9 total with World of Hyatt member base points); 2 points per $1 at restaurants, on airline tickets bought directly from airlines, local transit and commuting, and fitness club and gym memberships; 1 point per $1 on all other purchases.",
-    "welcomeBonus": "4 free nights at any Category 1-4 Hyatt hotel after you spend $5,000 on purchases in the first 3 months from account opening (limited-time offer, no end date shown). Free Night Awards are valid for 12 months from issuance.",
+    "welcomeBonus": "30,000 bonus points after you spend $3,000 on purchases in the first 3 months from account opening, plus up to 30,000 more bonus points by earning 2 bonus points total per $1 in the first 6 months on purchases that normally earn 1 point, on up to $15,000 spent.",
     "graduation": null,
     "reportsToBureaus": null,
     "eligibility": "Bonus not available to current cardmembers of this card or former cardmembers who received this card's new cardmember bonus in the past 24 months.",
@@ -6235,12 +6236,12 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for Hyatt loyalists",
       "why": "For $95 a year it gives a Category 1-4 free night each anniversary, Discoverist status and 5 tier-qualifying nights, with a second free night available after $15,000 in calendar-year spending.",
       "goodFor": "Travelers who stay at Hyatt hotels and are working toward higher elite status.",
-      "watchOut": "Free nights are capped at Category 1-4 and exclude Miraval, Hyatt Zilara and Hyatt Ziva. The bonus requires $5,000 in spending in 3 months."
+      "watchOut": "Free nights are capped at Category 1-4 and exclude Miraval, Hyatt Zilara and Hyatt Ziva. The full bonus needs $3,000 in spending in 3 months plus up to $15,000 in everyday purchases in the first 6 months."
     }
   },
   {
@@ -6761,7 +6762,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.49% to 28.49% variable APR",
+      "value": "18.74% to 28.74% variable APR",
       "conditions": "Based on creditworthiness; applies after the 21-month intro period. Capped at 29.99%."
     },
     "earlyWithdrawalPenalty": null,
@@ -6825,11 +6826,11 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "Regular purchase and balance transfer APR",
-        "value": "18.49% to 28.49% variable"
+        "value": "18.74% to 28.74% variable"
       },
       {
         "label": "Cash advance APR",
-        "value": "28.74% variable"
+        "value": "28.99% variable"
       },
       {
         "label": "Penalty APR",
@@ -6837,7 +6838,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://creditcards.chase.com/balance-transfer-credit-cards/slate",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for Chase customers wanting 21 months",
       "why": "Chase's current Slate card offers 0% intro APR for 21 months on purchases and balance transfers with a $0 annual fee and regular credit line increase reviews.",
@@ -7030,8 +7031,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "16.99% to 24.99% variable",
-      "conditions": "After 0% intro APR on purchases for the first 12 months. Based on creditworthiness; varies with Prime Rate (7.00% as of 9/22/2026). Cash advance APR 28.74%; default APR up to 29.99%."
+      "value": "17.24% to 25.24% variable",
+      "conditions": "After 0% intro APR on purchases for the first 12 months. Based on creditworthiness; varies with Prime Rate (7.25% as of 12/15/2026). Cash advance APR 28.99%; default APR up to 29.99%."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -7091,24 +7092,24 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "Purchase APR after intro",
-        "value": "16.99% to 24.99% variable"
+        "value": "17.24% to 25.24% variable"
       },
       {
         "label": "Balance transfer APR",
-        "value": "16.99% to 24.99% variable"
+        "value": "17.24% to 25.24% variable"
       },
       {
         "label": "Cash advance APR",
-        "value": "28.74% variable"
+        "value": "28.99% variable"
       }
     ],
     "officialUrl": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for flat-rate cash back, no fee",
       "why": "Earns unlimited 1.5% cash back on every purchase with a $0 annual fee, plus a 0% intro APR on purchases for 12 months and a $750 bonus after $6,000 in purchases in 3 months.",
       "goodFor": "Owners who want one simple rate on all business spending without tracking categories.",
-      "watchOut": "A 3% foreign transaction fee applies. After the intro period the APR is 16.99% to 24.99% variable, and the applicant is personally responsible for balances."
+      "watchOut": "A 3% foreign transaction fee applies. After the intro period the APR is 17.24% to 25.24% variable, and the applicant is personally responsible for balances."
     }
   },
   {
@@ -7119,7 +7120,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "16.99% to 24.99% variable",
+      "value": "17.24% to 25.24% variable",
       "conditions": "After 0% intro APR on purchases for the first 12 months. Based on creditworthiness; varies with Prime Rate."
     },
     "earlyWithdrawalPenalty": null,
@@ -7179,16 +7180,16 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "Purchase APR after intro",
-        "value": "16.99% to 24.99% variable"
+        "value": "17.24% to 25.24% variable"
       }
     ],
     "officialUrl": "https://creditcards.chase.com/business-credit-cards/ink/cash",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for office supply and telecom spending",
       "why": "Pays 5% cash back at office supply stores and on internet, cable and phone services, and 2% at gas stations and restaurants, each on the first $25,000 per anniversary year, with a $0 annual fee.",
       "goodFor": "Small businesses whose largest bills are office supplies, internet, cable, phone, gas and dining.",
-      "watchOut": "Bonus categories are capped at $25,000 in combined purchases per year, then earn 1%. A 3% foreign transaction fee applies, and the APR after the intro period is 16.99% to 24.99% variable."
+      "watchOut": "Bonus categories are capped at $25,000 in combined purchases per year, then earn 1%. A 3% foreign transaction fee applies, and the APR after the intro period is 17.24% to 25.24% variable."
     }
   },
   {
@@ -7199,7 +7200,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "17.99% to 28.74% variable",
+      "value": "18.24% to 28.99% variable",
       "conditions": "Based on creditworthiness; varies with Prime Rate. No intro APR."
     },
     "earlyWithdrawalPenalty": null,
@@ -7257,16 +7258,16 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "Purchase APR",
-        "value": "17.99% to 28.74% variable"
+        "value": "18.24% to 28.99% variable"
       }
     ],
     "officialUrl": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for travel and advertising points",
       "why": "Earns 3X points on the first $150,000 per year in shipping, online advertising, internet, cable, phone and travel purchases, with no foreign transaction fees and a 100,000-point bonus after $8,000 in purchases in 3 months.",
       "goodFor": "Businesses that spend heavily on advertising, shipping or travel and want transferable points.",
-      "watchOut": "The annual fee is $95 and there is no intro APR; the APR is 17.99% to 28.74% variable. 3X earning stops at $150,000 in combined category purchases per year."
+      "watchOut": "The annual fee is $95 and there is no intro APR; the APR is 18.24% to 28.99% variable. 3X earning stops at $150,000 in combined category purchases per year."
     }
   },
   {
@@ -8356,8 +8357,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.99%–27.74% variable APR",
-      "conditions": "Based on creditworthiness and other factors; Prime Rate 7.00% as of 9/22/2026"
+      "value": "19.24%–27.99% variable APR",
+      "conditions": "Based on creditworthiness and other factors; Prime Rate 7.25% as of 12/15/2026"
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -8405,11 +8406,11 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "Balance transfer APR",
-        "value": "18.99% to 27.74%"
+        "value": "19.24% to 27.99%"
       },
       {
         "label": "Cash advance APR",
-        "value": "28.74%"
+        "value": "28.99%"
       },
       {
         "label": "Penalty APR",
@@ -8417,7 +8418,7 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "editorial": {
       "bestFor": "Best for Amazon Prime members",
       "why": "It earns unlimited 5% back at Amazon.com, Audible.com, Whole Foods Market and Chase Travel with an eligible Prime membership, and charges no annual fee or foreign transaction fees.",

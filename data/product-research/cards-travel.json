@@ -7,8 +7,8 @@
     "category": "travel",
     "rate": {
       "kind": "APR",
-      "value": "19.49%–27.74% variable",
-      "conditions": "Purchase and balance transfer APR, based on creditworthiness; cash advance APR 28.74%; penalty APR up to 29.99%. Prime rate 7.00% as of 9/22/2026."
+      "value": "19.74%–27.99% variable",
+      "conditions": "Purchase and balance transfer APR, based on creditworthiness; cash advance APR 28.99%; penalty APR up to 29.99%. Prime rate 7.25% as of 12/15/2026."
     },
     "introApr": null,
     "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
@@ -46,7 +46,7 @@
       "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65222.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Transfer partners: card page names 10 airline and 4 hotel partners (14 total); no total count stated by Chase. Authorized user fee not listed on pricing page (none shown)."
   },
@@ -58,8 +58,8 @@
     "category": "travel",
     "rate": {
       "kind": "APR",
-      "value": "19.74%–28.24% variable",
-      "conditions": "Purchase and balance transfer APR, based on creditworthiness; cash advance APR 28.74%; penalty APR up to 29.99%."
+      "value": "19.99%–28.49% variable",
+      "conditions": "Purchase and balance transfer APR, based on creditworthiness; cash advance APR 28.99%; penalty APR up to 29.99%."
     },
     "introApr": null,
     "balanceTransferFee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
@@ -100,7 +100,7 @@
       "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
       "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC64842.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "high",
     "gaps": "Reserve page does not name transfer partners or give a count (only 'leading airline and hotel loyalty programs'); credit dollar values are as marketed on the page and many are capped per period."
   },
@@ -361,7 +361,7 @@
     "category": "travel",
     "rate": {
       "kind": "APR",
-      "value": "19.74%–27.74% variable",
+      "value": "20.24%–28.24% variable",
       "conditions": "Purchases and balance transfers, based on creditworthiness; cash advance APR 29.99%; penalty APR up to 29.99%; minimum interest charge $0.50."
     },
     "introApr": null,
@@ -399,7 +399,7 @@
       "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
       "https://www.citi.com/credit-cards/citi-strata-premier-credit-card/additional-information"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "medium",
     "gaps": "Welcome bonus read as visible text on Citi's card page on 2026-12-15. Late fee not stated on page. Transfer partner total count not stated ('and others')."
   },

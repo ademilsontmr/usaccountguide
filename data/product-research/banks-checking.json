@@ -336,10 +336,10 @@
     "access": "U.S. Bank branches and 4,000+ no-fee U.S. Bank ATMs; MoneyPass participation (U.S. Bank transaction fee may still apply); Smart Rewards Silver+ tiers get non-U.S. Bank ATM fee waivers and surcharge reimbursements.",
     "eligibility": "Individual or joint; teen (13-17) and young adult (18-24) versions offered. Government ID required in branch.",
     "creditRequirement": null,
-    "rewards": "Up to $450 new-checking bonus: open by June 1, 2027 with $25+ opening deposit within 60 days, then within 90 days of opening receive at least two direct deposits totaling $2,000-$4,999.99 ($250), $5,000-$7,999.99 ($350) or $8,000+ ($450); paid within 30 days. Not available to existing U.S. Bank consumer checking customers or those who had one in the last 12 months; not combinable; may not be available outside the U.S. Bank footprint.",
+    "rewards": "Up to $450 new-checking bonus: open between November 12 and December 30, 2026 with $25+ opening deposit within 60 days, enroll in the U.S. Bank Mobile App or online banking within 90 days, and within 90 days of opening receive at least two direct deposits totaling $2,000-$4,999.99 ($250), $5,000-$7,999.99 ($350) or $8,000+ ($450); paid within 30 days. Not available to existing U.S. Bank consumer checking customers or those who had one in the last 12 months; not combinable; may not be available outside the U.S. Bank footprint.",
     "restrictions": [
       "Account closes automatically after four consecutive months with zero balance and no activity",
-      "Bonus terms not verified"
+      "Bonus offer ends December 30, 2026"
     ],
     "highlights": [
       "$50 overdraft cushion plus same-day fee forgiveness",
@@ -349,9 +349,10 @@
     "officialUrl": "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
     "sourceUrls": [
       "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
-      "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/disclosures/consumer-pricing-information.pdf"
+      "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/disclosures/consumer-pricing-information.pdf",
+      "https://www.usbank.com/splash/checking/2026-all-market-checking-offer.html"
     ],
-    "asOf": "2026-12-15 (checked)",
+    "asOf": "2026-12-21 (checked)",
     "confidence": "medium",
     "gaps": "APY on product page is dated 11/24/2025 (possibly stale); pricing PDF lists interest tiers but no rates. $450 bonus requirements not opened. Age/military waivers come from the product page, not the pricing PDF's waiver list."
   },
