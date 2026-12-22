@@ -468,6 +468,59 @@ export const SOURCES = {
     label: "FTC — Student loan scammers won't offer relief",
     href: "https://consumer.ftc.gov/consumer-alerts/2025/06/student-loan-scammers-wont-offer-relief",
   },
+  irsTrumpFaq: {
+    label: "IRS — Trump Accounts frequently asked questions",
+    href: "https://www.irs.gov/faqs/trump-accounts-frequently-asked-questions",
+  },
+  irsTrumpAccounts: {
+    label: "IRS — Trump Accounts",
+    href: "https://www.irs.gov/trumpaccounts",
+  },
+  irsForm4547: {
+    label: "IRS — Instructions for Form 4547",
+    href: "https://www.irs.gov/instructions/i4547",
+  },
+  usc530A: {
+    label: "26 U.S. Code § 530A — Trump accounts",
+    href: "https://www.law.cornell.edu/uscode/text/26/530A",
+  },
+  frTrumpAccounts: {
+    label: "Federal Register — Trump Accounts temporary regulations",
+    href: "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm",
+  },
+  treasuryTrumpLineup: {
+    label: "Treasury — Investment lineup for Trump Accounts",
+    href: "https://home.treasury.gov/news/press-releases/sb0551",
+  },
+  trumpAccountsGov: {
+    label: "TrumpAccounts.gov",
+    href: "https://trumpaccounts.gov/",
+  },
+  trumpAccountsSpacex: {
+    label: "TrumpAccounts.gov — SpaceX shares",
+    href: "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk",
+  },
+  trumpAccountsTenMillion: {
+    label: "TrumpAccounts.gov — Over 10 million accounts claimed",
+    href: "https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/",
+  },
+  trumpAccountsShotwell: {
+    label: "TrumpAccounts.gov — First SpaceX shares",
+    href: "https://trumpaccounts.gov/news/trump-accounts-receive-first-spacex-shares/",
+  },
+  // investamerica.org blocks automated requests; URL and title confirmed from the search index.
+  investAmericaDell: {
+    label: "Invest America — Dell $250 eligibility",
+    href: "https://investamerica.org/check-dell-250-eligibility/",
+  },
+  nprSpacexShares: {
+    label: "NPR — 2 SpaceX shares arrive in millions of Trump Accounts",
+    href: "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+  },
+  nbcTrumpAccounts: {
+    label: "NBC News — Trump boosts child investment accounts",
+    href: "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796",
+  },
 } satisfies Record<string, Source>;
 
 const S = SOURCES;
@@ -682,6 +735,19 @@ const CITATION_RULES: [RegExp, string][] = [
   [/I-864P, HHS poverty guidelines/i, S.uscisI864p.href],
   [/8 CFR 213a\.2\b/, S.ecfr213a2.href],
   [/I-134, Declaration of Financial Support/i, S.uscisI134.href],
+  [/^IRS — Trump Accounts frequently asked/i, S.irsTrumpFaq.href],
+  [/^IRS — Trump Accounts \(/i, S.irsTrumpAccounts.href],
+  [/Form 4547/i, S.irsForm4547.href],
+  [/26 U\.S\. Code § 530A/, S.usc530A.href],
+  [/Trump Accounts temporary regulations/i, S.frTrumpAccounts.href],
+  [/Investment lineup for Trump Accounts/i, S.treasuryTrumpLineup.href],
+  [/^TrumpAccounts\.gov — Program information/i, S.trumpAccountsGov.href],
+  [/^TrumpAccounts\.gov — SpaceX shares/i, S.trumpAccountsSpacex.href],
+  [/^TrumpAccounts\.gov — Over 10 million/i, S.trumpAccountsTenMillion.href],
+  [/^TrumpAccounts\.gov — First SpaceX shares/i, S.trumpAccountsShotwell.href],
+  [/^Invest America — Dell/i, S.investAmericaDell.href],
+  [/via NPR — 2 SpaceX shares/i, S.nprSpacexShares.href],
+  [/^NBC News — Trump boosts child/i, S.nbcTrumpAccounts.href],
 ];
 
 export function citationHref(text: string): string | undefined {

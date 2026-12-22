@@ -7004,6 +7004,221 @@ export const guides: Guide[] = [
     related: ["how-to-get-a-personal-loan", "what-is-a-heloc", "debt-consolidation-loan-guide", "credit-card-interest-explained"],
     terms: ["line-of-credit", "revolving-credit", "variable-rate", "prime-rate", "apr", "credit-utilization", "personal-loan", "heloc"],
   },
+  {
+    slug: "trump-accounts",
+    title: "Trump Accounts: How to Claim, $1,000 and SpaceX Shares",
+    excerpt:
+      "What Trump Accounts are, which children qualify, how to claim the account, who gets the $1,000, the Dell $250 and the SpaceX shares, and how the money is taxed and withdrawn at 18.",
+    category: "Fundamentals",
+    keywords: [
+      "trump accounts",
+      "trump account",
+      "how to claim trump account",
+      "trump accounts spacex shares",
+      "trump account $1,000",
+      "form 4547",
+      "530A account",
+      "trump account vs 529",
+      "trump account withdrawal rules",
+    ],
+    readTime: "9 min",
+    author: "editorial-team",
+    reviewer: "editorial-team",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    keyTakeaways: [
+      "A Trump Account is a type of traditional IRA for a child under 18 with a valid Social Security number. Treasury has opened more than 70 million, but a parent or guardian must claim each one.",
+      "Claiming is done in the official Trump Accounts app or at TrumpAccounts.gov. As of December 22, 2026, more than 10 million accounts had been claimed.",
+      "The $1,000 from the government is only for U.S. citizens born from January 1, 2025 through December 31, 2028, and you have to request it.",
+      "Two donated SpaceX shares reached claimed accounts on December 21, 2026. Children born by December 31, 2026 can still get them if the account is claimed by December 2028.",
+      "The money is generally locked until January 1 of the year the child turns 18. After that, traditional IRA tax rules apply.",
+    ],
+    sections: [
+      {
+        id: "what-happened",
+        heading: "What happened this week",
+        body: [
+          "On December 21, 2026, two shares of SpaceX stock, one given by the company and one by Elon Musk, were deposited into [[more than 9 million claimed Trump Accounts|https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk]]. The stock traded at just over $150 that day, so the pair was worth a little over $300, according to the [[Associated Press report published by NPR|https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children]].",
+          "A day later the program said [[more than 10 million accounts had been claimed|https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/]], including one million in a single day. That still leaves most of the 70 million accounts unclaimed. The White House said over 30 million accounts already hold money, [[NBC News reported|https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796]].",
+        ],
+      },
+      {
+        id: "what-is-it",
+        heading: "What is a Trump Account?",
+        body: [
+          "It is an individual retirement account (IRA) owned by a child, created by the 2025 tax law and found in [[section 530A of the tax code|https://www.law.cornell.edu/uscode/text/26/530A]]. Special rules apply during the \"growth period\", which ends on December 31 of the year before the child turns 18: who can contribute, what the money can be invested in, and when it can come out.",
+          {
+            type: "table",
+            caption: "Trump Accounts at a glance",
+            columns: ["Rule", "How it works"],
+            rows: [
+              ["Who can have one", "A child with a valid Social Security number who will not turn 18 by the end of the year the account is set up"],
+              ["Who opens it", "Treasury has enrolled eligible children automatically since October 1, 2026; a parent or guardian must then claim it"],
+              ["Yearly contribution limit", "$5,000 per child from family, friends and employers combined, adjusted for inflation after 2027"],
+              ["Not counted in the limit", "The $1,000 from the government and gifts from charities, states and tribal governments"],
+              ["Investments", "Low-cost funds that track a broad U.S. stock index, plus donated stock under special rules"],
+              ["Earliest withdrawal", "January 1 of the year the child turns 18, with few exceptions"],
+            ],
+            note: "Sources: IRS Trump Accounts page and Form 4547 instructions; 26 U.S. Code § 530A.",
+          },
+        ],
+      },
+      {
+        id: "how-to-claim",
+        heading: "How to claim a Trump Account",
+        body: [
+          "If Treasury already opened the account, you do not need to file a form to open it. You do need to claim it before you can manage it or let anyone add money.",
+          {
+            type: "steps",
+            items: [
+              { title: "Gather the details", text: "You need your own identifying information and your child's legal name, Social Security number and date of birth. They must match Social Security Administration records." },
+              { title: "Use the official app or website", text: "Download the Trump Accounts app from the Apple App Store or Google Play using the links on the [[IRS Trump Accounts page|https://www.irs.gov/trumpaccounts]], or start at [[TrumpAccounts.gov|https://trumpaccounts.gov/]]." },
+              { title: "Verify and activate", text: "Confirm your identity and your authority to manage the child's account, review the child's details and accept the account terms." },
+              { title: "Request the $1,000 if your child qualifies", text: "It is a separate election on Form 4547, even when the account was opened automatically. You can submit it in the app, on the website or through your IRS online account." },
+            ],
+          },
+          "For help, the official phone number is 866-USA-4547. If you receive IRS Notice CP318, follow its instructions to complete or fix the election; the IRS says its phone representatives cannot correct it for you.",
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Watch for fake messages",
+            text: "Treasury says its first activation emails come only from no-reply@TrumpAccounts.Treasury.gov, and that it will never ask for passwords or one-time codes by email, text or phone. Type the website address yourself instead of following a link in a message.",
+          },
+        ],
+      },
+      {
+        id: "free-money",
+        heading: "Who gets the $1,000, the $250 and the SpaceX shares",
+        body: [
+          "The gifts have different rules, and one child can qualify for more than one of them.",
+          {
+            type: "table",
+            caption: "Main government and donor contributions (checked December 22, 2026)",
+            columns: ["Contribution", "Who qualifies", "What to do"],
+            rows: [
+              ["$1,000 from the U.S. government", "U.S. citizens born January 1, 2025 through December 31, 2028, with a valid Social Security number", "Claim the account and request it on Form 4547"],
+              ["Two SpaceX shares (SpaceX and Elon Musk)", "Children born by December 31, 2026", "Claim by December 2028; the shares must be deposited before the year the child turns 18"],
+              ["$250 from Michael and Susan Dell", "Children born 2016 through 2024 in qualifying ZIP codes", "[[Check the ZIP code with Invest America|https://investamerica.org/check-dell-250-eligibility/]], then claim the account to see the balance"],
+              ["One SpaceX share (Gwynne and Robert Shotwell)", "About two million children ages 11 to 17 in areas with lower household incomes", "First deposits were made December 14, 2026; claim the account to see them"],
+            ],
+            note: "For the Dell gift, Invest America lists a final cutoff of $117,300 in median family income for the ZIP code. Some news reports still show the original $150,000.",
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Is your child 17? Check the calendar",
+            text: "The SpaceX shares must be deposited before the year the child turns 18. For a child born in 2009, who turns 18 in 2027, that means by December 31, 2026. We found no published processing time, so a last-minute claim may not make it.",
+          },
+        ],
+      },
+      {
+        id: "contributions-and-investments",
+        heading: "Adding money and how it is invested",
+        body: [
+          "Once the account is claimed, parents, relatives, friends and employers can add up to $5,000 a year in total. Three points are easy to miss:",
+          {
+            type: "list",
+            items: [
+              "**No deduction for families.** Money you add yourself is after-tax. You cannot deduct it.",
+              "**Employer money has its own cap.** An employer can contribute up to $2,500 a year per employee that is left out of the employee's taxable income. It counts toward the child's $5,000.",
+              "**The limit follows the calendar year.** Unlike a regular IRA, there is no extra time until the April tax deadline. The official site says bank (ACH) transfers take several days to appear.",
+            ],
+          },
+          "Cash goes into the [[State Street SPDR Portfolio S&P 500 ETF (SPYM)|https://home.treasury.gov/news/press-releases/sb0551]] by default. Treasury has named four more index funds that parents will be able to choose. By law, these funds cannot use borrowed money or charge more than 0.1% a year.",
+          "Donated shares work differently. Under [[temporary regulations issued September 30, 2026|https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm]], they generally cannot be sold for five years or until the growth period ends, whichever comes first. The same rules acknowledge that holding a single company's stock adds risk. The shares can lose value, and you cannot sell early to limit a loss.",
+        ],
+      },
+      {
+        id: "growth",
+        heading: "How much could it grow by age 18?",
+        body: [
+          {
+            type: "table",
+            caption: "Value after 18 years, starting with the $1,000 government contribution",
+            columns: ["You add", "Total put in", "At 4% a year", "At 7% a year"],
+            rows: [
+              ["Nothing", "$1,000", "$2,052", "$3,513"],
+              ["$25 a month", "$6,400", "$9,942", "$14,281"],
+              ["$100 a month", "$22,600", "$33,611", "$46,585"],
+            ],
+            note: "Our calculation, with monthly compounding and a constant return, before taxes and inflation. Stock returns are not constant or guaranteed.",
+          },
+          "Test other amounts in the [[compound interest calculator|/calculators/compound-interest-calculator]].",
+        ],
+      },
+      {
+        id: "withdrawals-and-taxes",
+        heading: "Withdrawals and taxes at 18",
+        body: [
+          "Before the year the child turns 18, money can leave only in narrow cases: a transfer of the whole balance to another Trump Account, a transfer of the whole balance to an ABLE account in the year the child turns 17, the return of excess contributions, or the child's death. There is no hardship withdrawal among those exceptions.",
+          "From January 1 of the year the child turns 18, most traditional IRA rules apply:",
+          {
+            type: "list",
+            items: [
+              "**What is taxed.** Growth, the $1,000, charity gifts and tax-free employer money are taxed as ordinary income when withdrawn. Money the family added after tax is not taxed again.",
+              "**How it comes out.** Under IRA rules, each withdrawal is normally part taxable and part tax-free. You cannot choose to take only the after-tax money first.",
+              "**The 10% additional tax.** It can apply to withdrawals before age 59½. Exceptions include higher education costs and a first home purchase, but regular income tax is still due on the taxable part.",
+            ],
+          },
+          "The account belongs to the child, who takes control at 18. Parents cannot take the money back or decide how it is spent after that.",
+        ],
+      },
+      {
+        id: "compare",
+        heading: "Trump Account vs. 529 plan vs. custodial Roth IRA",
+        body: [
+          {
+            type: "table",
+            caption: "Three ways to save for a child",
+            columns: ["", "Trump Account", "529 plan", "Custodial Roth IRA"],
+            rows: [
+              ["Child needs earned income", "No", "No", "Yes"],
+              ["Government or donor gifts", "Yes, if eligible", "Not these gifts", "Not these gifts"],
+              ["Best tax result", "Growth is tax-deferred, then taxed as income", "Tax-free for qualified education costs", "Tax-free in retirement if the rules are met"],
+              ["Access before 18", "Generally none", "Any time; earnings are taxed and penalized if not used for qualified costs", "Contributions any time"],
+            ],
+          },
+          "Claiming the account costs nothing and does not require you to add your own money, so the decision to claim is separate from the decision to save there. For college savings, a 529 plan's tax-free withdrawals are hard to match. For financial aid, we did not find Department of Education guidance that names Trump Accounts, so treat any confident claim about the FAFSA with caution.",
+        ],
+      },
+      {
+        id: "immigrant-families",
+        heading: "What immigrant families should know",
+        body: [
+          "The IRS lists two requirements for the account itself: the child's age and a valid Social Security number. The Form 4547 instructions say the number must be valid for employment. A card marked \"Valid for Work Only with DHS Authorization\" counts only while that authorization is valid. An ITIN is not enough for the child.",
+          "The $1,000 is stricter: the child must be a U.S. citizen. The parent's situation is treated separately. The instructions say a parent who is a resident or nonresident alien and cannot get a Social Security number can enter an ITIN on Form 4547.",
+          "Some official pages describe the accounts as being for U.S. citizens. If your child has a Social Security number but is not a citizen, confirm with the official help line before relying on the account. For related tax rules, see [[taxes for immigrants|/guides/taxes-for-immigrants]].",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How do I claim my child's Trump Account?", a: "Use the official Trump Accounts app or TrumpAccounts.gov. You verify your identity and your authority over the child's account, review the child's details and accept the terms. If Treasury opened the account automatically, you do not need Form 4547 to open it." },
+      { q: "Who gets the $1,000 in a Trump Account?", a: "U.S. citizens born from January 1, 2025 through December 31, 2028 who have a valid Social Security number. A parent or guardian must request it on Form 4547, which can be submitted in the app, on the website or through an IRS online account." },
+      { q: "Can my child still get the free SpaceX shares?", a: "Yes, if the child was born by December 31, 2026 and the account is claimed by December 2028. The shares must be deposited before the year the child turns 18, which leaves until December 31, 2026 for children born in 2009." },
+      { q: "Can I sell the SpaceX shares in a Trump Account?", a: "Generally not right away. Donated stock must be held for five years or until the end of the year before the child turns 18, whichever comes first. There are limited exceptions, such as a buyout of the company." },
+      { q: "When can money be withdrawn from a Trump Account?", a: "Generally from January 1 of the year the child turns 18. Traditional IRA rules then apply, including income tax on the taxable part and a possible 10% additional tax before age 59½." },
+      { q: "Are contributions to a Trump Account tax-deductible?", a: "Not for families. Parents, relatives and friends contribute after-tax money. Employers can contribute up to $2,500 a year per employee without adding it to the employee's taxable income." },
+      { q: "Do I have to add my own money?", a: "No. You can claim the account and leave it with only the government or donor contributions." },
+    ],
+    sources: [
+      "IRS — Trump Accounts (reviewed October 21, 2026)",
+      "IRS — Trump Accounts frequently asked questions",
+      "IRS — Instructions for Form 4547, Trump Account Election(s)",
+      "26 U.S. Code § 530A — Trump accounts",
+      "Federal Register — Trump Accounts temporary regulations (September 30, 2026)",
+      "U.S. Department of the Treasury — Investment lineup for Trump Accounts (July 1, 2026)",
+      "TrumpAccounts.gov — Program information and answers for parents",
+      "TrumpAccounts.gov — SpaceX shares donated by Elon Musk and SpaceX (December 21, 2026)",
+      "TrumpAccounts.gov — Over 10 million accounts claimed (December 22, 2026)",
+      "TrumpAccounts.gov — First SpaceX shares from Gwynne and Robert Shotwell (December 14, 2026)",
+      "Invest America — Dell $250 eligibility",
+      "Associated Press via NPR — 2 SpaceX shares arrive in millions of Trump Accounts for children (December 22, 2026)",
+      "NBC News — Trump boosts child investment accounts as parental sign-ups lag (December 21, 2026)",
+    ],
+    calculators: ["compound-interest-calculator", "interest-calculator"],
+    related: ["taxes-for-immigrants", "fdic-insurance-explained", "cd-ladder-guide", "student-loan-repayment-plans-and-forgiveness"],
+    terms: ["compound-interest", "interest"],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);
