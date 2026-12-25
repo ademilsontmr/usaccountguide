@@ -1,20 +1,20 @@
 {
- "ran": "2026-12-25T14:17:53+00:00",
+ "ran": "2026-12-25T14:41:36+00:00",
  "scope": "all",
  "checked": {
-  "cards": 49,
-  "savings": 28,
+  "cards": 58,
+  "savings": 29,
   "loans": 15,
   "mortgage": 5
  },
  "changed": [],
  "review": [
   {
-   "id": "amex-blue-cash-everyday",
-   "name": "Blue Cash Everyday Card from American Express",
-   "group": "cards",
-   "why": "a página mudou de formato; não achei a taxa com segurança",
-   "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/"
+   "id": "better-mortgage",
+   "name": "Better Mortgage home loans",
+   "group": "mortgage",
+   "why": "não achei o CEP do exemplo na página",
+   "url": "https://better.com/mortgage-rates"
   }
  ],
  "manual": [
@@ -57,7 +57,7 @@
    "id": "synchrony-high-yield-savings",
    "name": "Synchrony Bank High Yield Savings",
    "group": "savings",
-   "why": "a página não abriu no navegador automático",
+   "why": "o site recusou a leitura automática",
    "url": "https://www.synchrony.com/banking/products/high-yield-savings"
   },
   {
@@ -71,63 +71,28 @@
    "id": "bofa-customized-cash-rewards",
    "name": "Bank of America Customized Cash Rewards",
    "group": "cards",
-   "why": "a página não abriu no navegador automático",
+   "why": "o site recusou a leitura automática",
    "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/"
   },
   {
    "id": "bank-of-america-customized-cash-rewards-secured",
    "name": "Bank of America Customized Cash Rewards Secured Credit Card",
    "group": "cards",
-   "why": "a página não abriu no navegador automático",
+   "why": "o site recusou a leitura automática",
    "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/"
   },
   {
    "id": "bank-of-america-customized-cash-rewards-students",
    "name": "Bank of America Customized Cash Rewards Credit Card for Students",
    "group": "cards",
-   "why": "a página não abriu no navegador automático",
+   "why": "o site recusou a leitura automática",
    "url": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/"
-  },
-  {
-   "id": "chase-sapphire-preferred",
-   "name": "Chase Sapphire Preferred Card",
-   "group": "cards",
-   "why": "a taxa não aparece de forma clara na página",
-   "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred"
-  },
-  {
-   "id": "chase-sapphire-reserve",
-   "name": "Chase Sapphire Reserve",
-   "group": "cards",
-   "why": "a taxa não aparece de forma clara na página",
-   "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve"
-  },
-  {
-   "id": "capital-one-venture",
-   "name": "Capital One Venture Rewards",
-   "group": "cards",
-   "why": "a taxa não aparece de forma clara na página",
-   "url": "https://www.capitalone.com/credit-cards/venture/"
-  },
-  {
-   "id": "capital-one-venture-x",
-   "name": "Capital One Venture X Rewards",
-   "group": "cards",
-   "why": "a taxa não aparece de forma clara na página",
-   "url": "https://www.capitalone.com/credit-cards/venture-x/"
-  },
-  {
-   "id": "capital-one-ventureone",
-   "name": "Capital One VentureOne Rewards",
-   "group": "cards",
-   "why": "a taxa não aparece de forma clara na página",
-   "url": "https://www.capitalone.com/credit-cards/ventureone/"
   },
   {
    "id": "bofa-travel-rewards",
    "name": "Bank of America Travel Rewards credit card",
    "group": "cards",
-   "why": "a página não abriu no navegador automático",
+   "why": "o site recusou a leitura automática",
    "url": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/"
   },
   {
@@ -162,7 +127,7 @@
    "id": "synchrony-cd",
    "name": "Synchrony Bank Certificate of Deposit (CD)",
    "group": "savings",
-   "why": "a página não abriu no navegador automático",
+   "why": "o site recusou a leitura automática",
    "url": "https://www.synchrony.com/banking/products/cd"
   },
   {
@@ -197,7 +162,7 @@
    "id": "atmos-rewards-ascent-visa-signature",
    "name": "Bank of America Atmos Rewards Ascent Visa Signature Card",
    "group": "cards",
-   "why": "a página não abriu no navegador automático",
+   "why": "o site recusou a leitura automática",
    "url": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/"
   },
   {
@@ -211,29 +176,8 @@
    "id": "bankamericard-credit-card",
    "name": "Bank of America BankAmericard credit card",
    "group": "cards",
-   "why": "a página não abriu no navegador automático",
+   "why": "o site recusou a leitura automática",
    "url": "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/"
-  },
-  {
-   "id": "amex-blue-business-plus",
-   "name": "The Blue Business Plus Credit Card from American Express",
-   "group": "cards",
-   "why": "a página não abriu no navegador automático",
-   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/"
-  },
-  {
-   "id": "amex-blue-business-cash",
-   "name": "The American Express Blue Business Cash Card",
-   "group": "cards",
-   "why": "a página não abriu no navegador automático",
-   "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/"
-  },
-  {
-   "id": "amex-business-gold",
-   "name": "American Express Business Gold Card",
-   "group": "cards",
-   "why": "a página não abriu no navegador automático",
-   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/"
   },
   {
    "id": "capital-one-spark-cash-plus",
@@ -246,7 +190,7 @@
    "id": "bofa-business-advantage-unlimited-cash-rewards",
    "name": "Bank of America Business Advantage Unlimited Cash Rewards",
    "group": "cards",
-   "why": "a página não abriu no navegador automático",
+   "why": "o site recusou a leitura automática",
    "url": "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards"
   },
   {
@@ -260,7 +204,7 @@
    "id": "bank-of-america-auto-loan",
    "name": "Bank of America Auto Loan",
    "group": "loans",
-   "why": "a página não abriu no navegador automático",
+   "why": "o site recusou a leitura automática",
    "url": "https://www.bankofamerica.com/auto-loans/"
   },
   {
@@ -281,7 +225,7 @@
    "id": "bank-of-america-mortgage",
    "name": "Bank of America home loans",
    "group": "mortgage",
-   "why": "a página não abriu no navegador automático",
+   "why": "o site recusou a leitura automática",
    "url": "https://www.bankofamerica.com/mortgage/home-mortgage/"
   },
   {
@@ -290,32 +234,24 @@
    "group": "mortgage",
    "why": "o site recusou a leitura automática",
    "url": "https://www.penfed.org/mortgage"
-  },
-  {
-   "id": "better-mortgage",
-   "name": "Better Mortgage home loans",
-   "group": "mortgage",
-   "why": "a página não abriu no navegador automático",
-   "url": "https://better.com/mortgage-rates"
   }
  ],
- "closed": [
-  {
-   "id": "connexus-simply-savings",
-   "name": "Connexus Simply Savings Account",
-   "group": "savings",
-   "why": "a página não abriu no navegador automático",
-   "url": "https://www.connexuscu.org/accounts/savings"
-  }
- ],
+ "closed": [],
  "year": null,
- "misses": {
-  "connexus-simply-savings": 1
- },
+ "misses": {},
  "outcome": "teste",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51798135303",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51800883831",
  "changes": [],
  "runs": [
+  {
+   "t": "2026-12-25T14:41:36+00:00",
+   "scope": "all",
+   "checked": 107,
+   "changed": 0,
+   "review": 1,
+   "outcome": "teste",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51800883831"
+  },
   {
    "t": "2026-12-25T14:17:53+00:00",
    "scope": "all",
