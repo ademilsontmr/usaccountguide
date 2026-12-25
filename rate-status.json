@@ -1,7 +1,10 @@
 {
- "ran": "2026-12-25T14:43:56+00:00",
- "scope": "mortgage",
+ "ran": "2026-12-25T21:27:19+00:00",
+ "scope": "all",
  "checked": {
+  "cards": 58,
+  "savings": 29,
+  "loans": 15,
   "mortgage": 6
  },
  "changed": [],
@@ -228,10 +231,19 @@
  "closed": [],
  "year": null,
  "misses": {},
- "outcome": "teste",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51801548829",
+ "outcome": "nada novo",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51849990367",
  "changes": [],
  "runs": [
+  {
+   "t": "2026-12-25T21:27:19+00:00",
+   "scope": "all",
+   "checked": 108,
+   "changed": 0,
+   "review": 0,
+   "outcome": "nada novo",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51849990367"
+  },
   {
    "t": "2026-12-25T14:43:56+00:00",
    "scope": "mortgage",
