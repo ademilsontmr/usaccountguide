@@ -6,7 +6,7 @@ GitHub Actions (daily, 16:20 UTC) -> reads official pages -> unambiguous change?
                                     rate-status branch -> Control Center (Cloudflare Worker, read-only)
 ```
 
-No database, paid API, AI or secrets. If any part stops, the site stays online with its last numbers.
+No database, paid API or AI. The only secret is the panel password. If any part stops, the site stays online with its last numbers.
 
 ## What is checked
 
@@ -31,6 +31,11 @@ Sites that refuse automated reading, or whose robots.txt forbids it, are never w
 
 GitHub Actions is free for this public repository. There is at most one site build per scheduled run, about 31 a month, out of the 500
 that Cloudflare Pages allows per account. Status commits start with `[CF-Pages-Skip]`, so they build nothing.
+
+## Panel password
+
+Cloudflare > Workers & Pages > usaccountguide-monitor > Settings > Variables and Secrets > Add: type Secret, name
+`ADMIN_PASSWORD`, 12 characters or more. Any user name works with it. Without the secret the panel is open.
 
 ## Stop or undo
 

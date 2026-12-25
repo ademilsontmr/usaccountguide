@@ -4,6 +4,7 @@
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "observability": { "enabled": true },
-  // Read-only page: no secrets, no database. The checks run in GitHub Actions.
+  // Read-only page, no database. The checks run in GitHub Actions.
+  // Optional secret, never written here: ADMIN_PASSWORD (12 characters or more).
   "vars": { "REPO": "ademilsontmr/usaccountguide", "SITE": "https://usaccountguide.com" }
 }
