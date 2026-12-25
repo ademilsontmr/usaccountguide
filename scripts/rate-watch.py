@@ -556,7 +556,7 @@ BETTER_ROWS = {"30-year fixed": "30-yr fixed", "30-year fixed FHA": "30-yr fixed
 
 
 def better(p, text):
-    need(r"30-year fixed mortgage rate in (37501) is", text, "o CEP do exemplo")
+    place = need(r"30-year fixed mortgage rate in (\d{5}) is", text, "o CEP do exemplo")  # follows where the page is opened from
     when = need(r"estimated rates current as of: .{5,30}? on ([A-Z][a-z]{2} \d+)", text, "a data das taxas")
     table, first = [], None
     for label, name in BETTER_ROWS.items():
@@ -564,6 +564,7 @@ def better(p, text):
         table.append({"label": f"{label} ({points} points, {cost})", "value": row(rate, apr, points)})
         first = first or (points, cost)
     conditions = re.sub(r"current as of .*? with [\d.]+ points \(\$[\d,]+\)", f"current as of {when}, {TODAY[:4]} with {first[0]} points ({first[1]})", p["rate"]["conditions"])
+    conditions = re.sub(r"shown for (?:the site's default )?ZIP code \d{5}", f"shown for ZIP code {place}", conditions)
     return "30-year fixed: " + table[0]["value"], conditions, table
 
 
