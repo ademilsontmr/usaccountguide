@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
-import { EditorialByline } from "@/components/editorial-byline";
+import { CompactByline } from "@/components/editorial-byline";
 import { GuideContentBlocks } from "@/components/guide-blocks";
 import { RichParagraph, RichText } from "@/components/rich-text";
 import {
@@ -123,7 +123,10 @@ export function comparisonHead(page: ComparisonPage) {
   const author = authorBySlug(page.author);
   const reviewer = authorBySlug(page.reviewer);
   const picks = resolvePicks(page.picks);
-  const updated = comparisonUpdated(page, picks.map(({ product }) => product));
+  const updated = comparisonUpdated(
+    page,
+    picks.map(({ product }) => product),
+  );
   const title = fitTitle(`${page.title} | USAccountGuide`, page.title);
   return {
     ...pageSeo({
@@ -201,7 +204,10 @@ export function comparisonHead(page: ComparisonPage) {
 
 export function ComparisonPageView({ page }: { page: ComparisonPage }) {
   const picks = resolvePicks(page.picks);
-  const updated = comparisonUpdated(page, picks.map(({ product }) => product));
+  const updated = comparisonUpdated(
+    page,
+    picks.map(({ product }) => product),
+  );
   const siblings = comparisonsInHub(page.hub).filter((p) => p.slug !== page.slug);
   const related = page.related
     .map((r) => pageBy(r.hub, r.slug))
@@ -237,20 +243,17 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
 
         <h1 className="mt-4 text-4xl">{page.h1}</h1>
         <p className="subtitle mt-3 text-lg text-muted-foreground">{page.description}</p>
+        <CompactByline
+          author={authorBySlug(page.author)}
+          published={page.published}
+          updated={updated}
+        />
 
         {picks.length ? (
           <section id="picks" className="scroll-mt-24">
             <ComparisonTable picks={page.picks} />
           </section>
         ) : null}
-
-        <EditorialByline
-          author={authorBySlug(page.author)}
-          reviewer={authorBySlug(page.reviewer)}
-          published={page.published}
-          updated={updated}
-        />
-        <EditorialDisclosure />
 
         {page.keyTakeaways.length ? (
           <section
@@ -396,9 +399,14 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
           </p>
         </div>
 
+        <EditorialDisclosure />
+
         {page.slug ? (
           <p className="mt-8 text-sm">
-            <a href={directory.path} className="font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2">
+            <a
+              href={directory.path}
+              className="font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
+            >
               {directory.label} →
             </a>
           </p>

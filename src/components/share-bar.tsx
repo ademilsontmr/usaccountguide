@@ -129,7 +129,7 @@ export function ShareBar({ variant = "footer" }: ShareBarProps) {
       data-share={variant}
       className={
         variant === "inline"
-          ? "mt-6"
+          ? "mt-6 [[data-compact-byline]_&]:mt-0"
           : "mx-auto max-w-7xl px-4 pb-8 pt-4 [main:has([data-share=inline])_&]:hidden"
       }
     >

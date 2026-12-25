@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Check, ExternalLink, Minus } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
-import { EditorialByline } from "@/components/editorial-byline";
+import { CompactByline } from "@/components/editorial-byline";
 import { ComparisonLink } from "@/components/comparison-page";
 import { EditorialDisclosure, ProductCard } from "@/components/product-comparison";
 import { RichText } from "@/components/rich-text";
@@ -329,6 +329,8 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
           </p>
         ) : null}
 
+        <CompactByline author={authorBySlug(team.author)} updated={productPageUpdated(product)} />
+
         <dl className="mt-6 grid gap-3 sm:grid-cols-3">
           {[
             [product.rate.kind, product.rate.value],
@@ -356,13 +358,6 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
           </p>
         ) : null}
 
-        <EditorialByline
-          author={authorBySlug(team.author)}
-          reviewer={authorBySlug(team.reviewer)}
-          updated={productPageUpdated(product)}
-        />
-        <EditorialDisclosure />
-
         {primary ? (
           <div className="mt-8">
             <ProductCard pick={primary} product={product} variant="page" />
@@ -383,7 +378,7 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
                   {pros.map((x) => (
                     <li key={x} className="flex gap-2">
                       <Check className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
-                      <span>{x}</span>
+                      <span className="min-w-0 wrap-anywhere">{x}</span>
                     </li>
                   ))}
                 </ul>
@@ -399,7 +394,7 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
                         className="mt-0.5 size-4 shrink-0 text-muted-foreground"
                         aria-hidden="true"
                       />
-                      <span>{x}</span>
+                      <span className="min-w-0 wrap-anywhere">{x}</span>
                     </li>
                   ))}
                 </ul>
@@ -479,29 +474,36 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
             Official {product.brand} sources
           </h2>
           <p className="mt-2 text-sm text-muted-foreground">
-            Every rate, fee and condition on this page was copied from these {product.brand}{" "}
-            pages{checked ? <> and last checked on {asOfLabel(product.asOf)}</> : <> in {PRODUCTS_CHECKED}</>}. Approval and terms are at the institution&apos;s discretion
-            and can change, so confirm them there before you apply.
+            Every rate, fee and condition on this page was copied from these {product.brand} pages
+            {checked ? (
+              <> and last checked on {asOfLabel(product.asOf)}</>
+            ) : (
+              <> in {PRODUCTS_CHECKED}</>
+            )}
+            . Approval and terms are at the institution&apos;s discretion and can change, so confirm
+            them there before you apply.
           </p>
           <ul className="mt-3 grid gap-2 text-sm">
             {[...new Set([product.officialUrl, ...product.sourceUrls])]
               .filter((url) => /^https?:\/\//.test(url))
               .map((url) => (
-              <li key={url}>
-                <a
-                  href={url}
-                  target="_blank"
-                  rel="nofollow noopener noreferrer"
-                  className="inline-flex items-start gap-1.5 text-accent-foreground underline underline-offset-2 hover:decoration-2"
-                >
-                  {sourceLabel(product, url)}
-                  <ExternalLink className="mt-0.5 size-3.5 shrink-0" aria-hidden="true" />
-                  <span className="sr-only">(opens in a new tab)</span>
-                </a>
-              </li>
-            ))}
+                <li key={url}>
+                  <a
+                    href={url}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
+                    className="inline-flex items-start gap-1.5 text-accent-foreground underline underline-offset-2 hover:decoration-2"
+                  >
+                    <span className="min-w-0 wrap-anywhere">{sourceLabel(product, url)}</span>
+                    <ExternalLink className="mt-0.5 size-3.5 shrink-0" aria-hidden="true" />
+                    <span className="sr-only">(opens in a new tab)</span>
+                  </a>
+                </li>
+              ))}
           </ul>
         </section>
+
+        <EditorialDisclosure />
 
         {similar.length ? (
           <section className="mt-10" aria-labelledby="similar">

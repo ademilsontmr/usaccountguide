@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { ShieldCheck } from "lucide-react";
 import { ShareBar } from "@/components/share-bar";
 import type { Author } from "@/data/site";
 
@@ -120,5 +121,56 @@ export function EditorialByline({
         ) : null}
       </div>
     </>
+  );
+}
+
+/**
+ * Short byline for comparison pages, placed right under the title so the
+ * comparison itself stays near the top. The full independence statement
+ * (EditorialDisclosure) closes the page.
+ */
+export function CompactByline({
+  author,
+  published,
+  updated,
+}: {
+  author: Author | undefined;
+  published?: string | undefined;
+  updated: string;
+}) {
+  if (!author) return null;
+  return (
+    <div
+      data-compact-byline=""
+      className="mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-1 border-y border-border py-3"
+    >
+      <div className="min-w-0 text-sm text-muted-foreground">
+        <p>
+          By the <AuthorLink person={author} />
+          {published ? (
+            <span className="max-sm:hidden">
+              {" · "}Published <time dateTime={published}>{formatDate(published)}</time>
+            </span>
+          ) : null}
+          {" · "}
+          <span className="whitespace-nowrap">
+            Updated <time dateTime={updated}>{formatDate(updated)}</time>
+          </span>
+        </p>
+        <p className="mt-1 flex gap-1.5">
+          <ShieldCheck className="mt-0.5 size-4 shrink-0 text-foreground" aria-hidden="true" />
+          <span>
+            Independent: no one pays for placement.{" "}
+            <Link
+              to="/how-we-compare/"
+              className="text-accent-foreground underline underline-offset-2 hover:decoration-2"
+            >
+              How we compare
+            </Link>
+          </span>
+        </p>
+      </div>
+      <ShareBar variant="inline" />
+    </div>
   );
 }

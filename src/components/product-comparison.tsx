@@ -147,7 +147,7 @@ export function ComparisonTable({ picks }: { picks: ProductPick[] }) {
     <figure className="mt-6">
       <h2 className="font-display text-2xl">Our picks at a glance</h2>
       <p className="mt-1 text-sm text-muted-foreground">
-        {rows.length} compared · Terms checked {PRODUCTS_CHECKED} · No paid placement
+        {rows.length} compared · Terms checked {PRODUCTS_CHECKED}
       </p>
       {sorts.length ? (
         <div role="group" aria-label="Sort picks" className="chip-row mt-3 flex gap-2 sm:flex-wrap">
@@ -293,7 +293,7 @@ function Fact({ label, value }: { label: string; value: string | null | undefine
       <dt className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
         {label}
       </dt>
-      <dd className="mt-0.5 text-sm text-foreground sm:mt-0">{show(value)}</dd>
+      <dd className="mt-0.5 text-sm text-foreground wrap-anywhere sm:mt-0">{show(value)}</dd>
     </div>
   );
 }

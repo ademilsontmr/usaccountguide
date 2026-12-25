@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { ArrowLeftRight, Check, ExternalLink, Minus, Trophy } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
-import { EditorialByline } from "@/components/editorial-byline";
+import { CompactByline } from "@/components/editorial-byline";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 import { EditorialDisclosure } from "@/components/product-comparison";
 import { RichText } from "@/components/rich-text";
@@ -495,6 +495,8 @@ export function VersusPageView({ v }: { v: VersusPage }) {
             : "Rates, fees, minimum deposit and overdraft costs, side by side, with the stronger term marked on each row."}
         </p>
 
+        <CompactByline author={team} updated={latestProductUpdated([v.a, v.b])} />
+
         <FaceOff v={v} h={h} />
 
         <VerdictPanel a={v.a} b={v.b} h={h} />
@@ -517,9 +519,6 @@ export function VersusPageView({ v }: { v: VersusPage }) {
             </ul>
           </details>
         </section>
-
-        <EditorialByline author={team} reviewer={team} updated={latestProductUpdated([v.a, v.b])} />
-        <EditorialDisclosure />
 
         <section className="mt-10" aria-labelledby="pros-cons">
           <h2 id="pros-cons" className="font-display text-2xl">
@@ -557,6 +556,7 @@ export function VersusPageView({ v }: { v: VersusPage }) {
             Compare any two {KIND[v.kind].plural} →
           </a>
         </p>
+        <EditorialDisclosure />
       </article>
     </SiteShell>
   );
@@ -864,19 +864,18 @@ export function VersusIndexView({ kind }: { kind: VersusKind }) {
         />
         <h1 className="mt-4 text-4xl">{copy.h1}</h1>
         <p className="subtitle mt-3 text-lg text-muted-foreground">{copy.intro}</p>
-        <VersusPicker kind={kind} />
-        <EditorialByline
+        <CompactByline
           author={team}
-          reviewer={team}
           updated={latestProductUpdated(pages.flatMap((pg) => [pg.a, pg.b]))}
         />
-        <EditorialDisclosure />
+        <VersusPicker kind={kind} />
         <section className="mt-10" aria-labelledby="popular-matchups">
           <h2 id="popular-matchups" className="font-display text-2xl">
             Popular matchups
           </h2>
           <VersusList pages={pages} />
         </section>
+        <EditorialDisclosure />
       </article>
     </SiteShell>
   );

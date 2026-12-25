@@ -1,15 +1,6 @@
 import { HOME_VERSUS, NAV } from "@/data/nav-menu";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  ArrowRight,
-  BookOpen,
-  Calculator,
-  CreditCard,
-  HandCoins,
-  House,
-  Landmark,
-  ShieldCheck,
-} from "lucide-react";
+import { ArrowRight, BookOpen, Calculator, HandCoins, House, ShieldCheck } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -98,10 +89,11 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-/** Hero shortcut cards. Every href must be a prerendered page. */
+/**
+ * Hero shortcut cards. Every href must be a prerendered page. Banks and cards
+ * are left out: the two buttons above already lead to those pages.
+ */
 const HERO_SHORTCUTS = [
-  { href: "/best-banks/", label: "Banking", icon: Landmark },
-  { href: "/best-credit-cards/", label: "Credit Cards", icon: CreditCard },
   { href: "/best-loans/", label: "Loans", icon: HandCoins },
   { href: "/calculators/mortgage/", label: "Mortgages", icon: House },
   { href: "/calculators/", label: "Calculators", icon: Calculator },
@@ -146,14 +138,14 @@ function Index() {
     <SiteShell>
       <section className="relative overflow-hidden border-b border-border bg-[linear-gradient(180deg,#E2EDFD_0%,#F3F8FE_38%,#FAFCFE_100%)]">
         {/* Photo: right half on wide screens, faded into the background on its left and bottom edges.
-            Fixed height (the section's height once fonts load) so it never resizes with the text. */}
+            Fixed height, so it never resizes with the text; it fades out behind the shortcuts. */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute right-0 top-0 hidden aspect-[1476/1066] h-[38.5rem] xl:block 2xl:h-[40rem] [mask-composite:intersect] [mask-image:linear-gradient(to_right,transparent_2%,rgb(0_0_0/0.12)_12%,rgb(0_0_0/0.5)_26%,#000_44%),linear-gradient(to_bottom,#000_80%,transparent_100%)]"
         >
           <HeroPicture className="size-full object-cover object-right-top" />
         </div>
-        <div className="relative mx-auto max-w-7xl px-4 pb-7 pt-6 sm:pb-10 sm:pt-12 xl:pt-16">
+        <div className="relative mx-auto max-w-7xl px-4 pb-7 pt-6 sm:pb-10 sm:pt-12">
           <div className="max-w-2xl xl:max-w-[38rem] 2xl:max-w-[42rem]">
             <p className="hidden max-w-full items-center gap-1.5 whitespace-nowrap rounded-full border border-[#D5E0EE] bg-white/70 px-2.5 py-2 text-[clamp(10px,3.05vw,14px)] font-medium text-[#334155] sm:inline-flex sm:gap-2.5 sm:px-4 sm:text-[15px]">
               <ShieldCheck
@@ -194,16 +186,16 @@ function Index() {
               Compare banking, credit cards, loans and mortgages, use free financial calculators,
               and get clear, independent guides to reach your financial goals with confidence.
             </p>
-            <div className="mt-5 grid grid-cols-2 gap-2.5 sm:hidden">
+            <div className="mt-5 grid grid-cols-2 gap-2.5 sm:mt-7 sm:flex sm:gap-4">
               <a
                 href="/best-banks/"
-                className="btn flex min-h-[3.25rem] items-center justify-center rounded-[10px] bg-cta px-2 text-center text-[15px] leading-tight text-cta-foreground"
+                className="btn flex min-h-[3.25rem] items-center justify-center rounded-[10px] transition-colors sm:min-h-14 sm:min-w-52 sm:px-6 sm:text-lg bg-cta px-2 text-center text-[15px] hover:bg-cta/90 leading-tight text-cta-foreground"
               >
                 Compare banks
               </a>
               <a
                 href="/best-credit-cards/"
-                className="btn flex min-h-[3.25rem] items-center justify-center rounded-[10px] bg-[#1E63C6] px-2 text-center text-[15px] leading-tight text-white"
+                className="btn flex min-h-[3.25rem] items-center justify-center rounded-[10px] transition-colors sm:min-h-14 sm:min-w-52 sm:px-6 sm:text-lg bg-[#1E63C6] px-2 text-center text-[15px] hover:bg-[#1A56AD] leading-tight text-white"
               >
                 Compare cards
               </a>
@@ -211,13 +203,13 @@ function Index() {
           </div>
           {/* Phones and tablets: the photo sits between the buttons and the shortcuts */}
           <HeroPicture className="mt-5 h-48 w-full sm:mt-8 rounded-2xl object-cover object-[70%_20%] sm:h-72 lg:h-80 xl:hidden" />
-          <nav aria-label="Browse by topic" className="mt-4 sm:mt-6 xl:mt-10">
-            <ul className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-4 xl:flex">
+          <nav aria-label="Browse by topic" className="mt-4 sm:mt-6 xl:mt-8">
+            <ul className="grid grid-cols-2 gap-2.5 sm:gap-4 lg:grid-cols-4 xl:flex">
               {HERO_SHORTCUTS.map(({ href, label, icon: Icon }) => (
-                <li key={href} className="xl:flex-auto">
+                <li key={href}>
                   <a
                     href={href}
-                    className="flex h-14 items-center justify-start gap-2.5 sm:h-[4.5rem] sm:justify-center sm:gap-3 whitespace-nowrap rounded-2xl border border-[#E3EAF4] bg-white/95 px-3 font-display text-[15px] font-semibold text-[#0B2D5B] shadow-[0_8px_24px_-14px_rgba(11,45,91,0.35)] transition-shadow hover:shadow-[0_12px_28px_-12px_rgba(11,45,91,0.45)] sm:text-lg xl:h-[5.5rem] xl:px-6 xl:text-xl"
+                    className="flex h-14 items-center justify-start gap-2.5 sm:h-[4.5rem] sm:justify-center sm:gap-3 whitespace-nowrap rounded-2xl border border-[#E3EAF4] bg-white/95 px-3 font-display text-[15px] font-semibold text-[#0B2D5B] shadow-[0_8px_24px_-14px_rgba(11,45,91,0.35)] transition-shadow hover:shadow-[0_12px_28px_-12px_rgba(11,45,91,0.45)] sm:text-lg xl:h-[5.5rem] xl:px-5 xl:text-xl"
                   >
                     <Icon
                       className="size-6 shrink-0 sm:size-8 text-[#1E63C6] xl:size-10"
