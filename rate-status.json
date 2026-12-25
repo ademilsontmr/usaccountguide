@@ -1,22 +1,11 @@
 {
- "ran": "2026-12-25T14:41:36+00:00",
- "scope": "all",
+ "ran": "2026-12-25T14:43:56+00:00",
+ "scope": "mortgage",
  "checked": {
-  "cards": 58,
-  "savings": 29,
-  "loans": 15,
-  "mortgage": 5
+  "mortgage": 6
  },
  "changed": [],
- "review": [
-  {
-   "id": "better-mortgage",
-   "name": "Better Mortgage home loans",
-   "group": "mortgage",
-   "why": "não achei o CEP do exemplo na página",
-   "url": "https://better.com/mortgage-rates"
-  }
- ],
+ "review": [],
  "manual": [
   {
    "id": "ally-spending-account",
@@ -240,9 +229,18 @@
  "year": null,
  "misses": {},
  "outcome": "teste",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51800883831",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51801548829",
  "changes": [],
  "runs": [
+  {
+   "t": "2026-12-25T14:43:56+00:00",
+   "scope": "mortgage",
+   "checked": 6,
+   "changed": 0,
+   "review": 0,
+   "outcome": "teste",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51801548829"
+  },
   {
    "t": "2026-12-25T14:41:36+00:00",
    "scope": "all",
