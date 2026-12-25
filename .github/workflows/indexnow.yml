@@ -1,0 +1,68 @@
+# Tells Bing and the other IndexNow engines which pages changed, once they are live.
+# Runs after a push to main and after "Check rates" (whose own pushes do not start workflows).
+name: Announce changed pages
+on:
+  push:
+    branches: [main]
+    paths: ["src/**", "public/**", "data/**", "scripts/**"]
+  workflow_run:
+    workflows: [Check rates]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+  checks: read
+concurrency: indexnow
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Wait for Cloudflare Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha=$(git rev-parse HEAD)
+          for i in $(seq 1 80); do
+            state=$(gh api "repos/$GITHUB_REPOSITORY/commits/$sha/check-runs" --jq '[.check_runs[]|select(.name=="Cloudflare Pages")]|last|.conclusion // "waiting"')
+            [ "$state" = success ] && exit 0
+            [ "$state" = failure ] && { echo "The site build failed"; exit 1; }
+            sleep 15
+          done
+          echo "The site build did not finish in time"; exit 1
+      - name: Announce
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth 1 origin rate-status
+          git worktree add -B rate-status "$RUNNER_TEMP/status" FETCH_HEAD
+          state="$RUNNER_TEMP/status/indexnow-submitted.json"
+          [ -f "$state" ] || cp indexnow-submitted.json "$state"
+          curl -sf "https://usaccountguide.com/sitemap.xml?t=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/sitemap.xml"
+          export INDEXNOW_STATE="$state" INDEXNOW_SITEMAP="$RUNNER_TEMP/sitemap.xml"
+          # A new year changes titles but not page dates, so those pages are listed by hand.
+          year=$(sed -nE 's/^export const SITE_YEAR = ([0-9]+);/\1/p' src/data/year.ts)
+          seen=$(cat "$RUNNER_TEMP/status/title-year.txt" 2>/dev/null || echo "$year")
+          result=ok; sent=0
+          if [ "$year" != "$seen" ]; then
+            grep -oE 'https://usaccountguide.com/best-(banks|credit-cards|loans)/([a-z0-9-]+/)?<' "$RUNNER_TEMP/sitemap.xml" | tr -d '<' > "$RUNNER_TEMP/year.txt"
+            node scripts/indexnow.mjs --dry-run | grep -oE '^https://\S+' >> "$RUNNER_TEMP/year.txt" || true
+            sort -u -o "$RUNNER_TEMP/year.txt" "$RUNNER_TEMP/year.txt"
+            sent=$(wc -l < "$RUNNER_TEMP/year.txt"); node scripts/indexnow.mjs --urls "$RUNNER_TEMP/year.txt" || result=erro
+          else
+            sent=$(node scripts/indexnow.mjs --dry-run | sed -nE 's/^([0-9]+) URLs.*/\1/p'); sent=${sent:-0}
+            node scripts/indexnow.mjs || result=erro
+          fi
+          [ "$result" = ok ] && echo "$year" > "$RUNNER_TEMP/status/title-year.txt"
+          # The report may have moved while the site was being built.
+          cp "$RUNNER_TEMP/status/rate-status.json" rate-status.json
+          python3 scripts/rate-watch.py announced "$sent" "$result"
+          cp rate-status.json "$RUNNER_TEMP/status/rate-status.json"
+          cd "$RUNNER_TEMP/status"
+          git add -A
+          git diff --cached --quiet || git commit -qm "[CF-Pages-Skip] IndexNow: $sent pages, $result"
+          for i in 1 2 3; do git push origin rate-status && break; git fetch origin rate-status && git rebase origin/rate-status; done
+          [ "$result" = ok ]

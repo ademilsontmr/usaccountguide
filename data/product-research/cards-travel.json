@@ -114,8 +114,8 @@
     "category": "travel",
     "rate": {
       "kind": "APR",
-      "value": "19.74%, 24.74% or 28.74% variable",
-      "conditions": "Purchase and transfer APR based on creditworthiness (Prime + 12.74%, 17.74% or 21.74%); cash advance APR 28.74%."
+      "value": "19.99%–28.99% variable",
+      "conditions": "Purchase and transfer APR based on creditworthiness (Prime + 12.74%, 17.74% or 21.74%); cash advance APR 28.99%."
     },
     "introApr": null,
     "balanceTransferFee": "None for balances transferred at the Transfer APR; 4% of each transferred balance posting at a promotional APR Capital One may offer",
@@ -149,9 +149,10 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/venture/"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "confidence": "high",
-    "gaps": "Application terms disclosure has no 'as of' date. Authorized user fee not stated. Rates and fees read from the Capital One Application Terms disclosure modal on the official product page."
+    "gaps": "Application terms disclosure has no 'as of' date. Authorized user fee not stated. Rates and fees read from the Capital One Application Terms disclosure modal on the official product page.",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "capital-one-venture-x",
@@ -161,8 +162,8 @@
     "category": "travel",
     "rate": {
       "kind": "APR",
-      "value": "19.74%, 24.74% or 28.74% variable",
-      "conditions": "Purchase and transfer APR based on creditworthiness; cash advance APR 28.74%."
+      "value": "19.99%–28.99% variable",
+      "conditions": "Purchase and transfer APR based on creditworthiness; cash advance APR 28.99%."
     },
     "introApr": null,
     "balanceTransferFee": "None for balances transferred at the Transfer APR; 4% of each transferred balance posting at a promotional APR Capital One may offer",
@@ -199,9 +200,10 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/venture-x/"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "confidence": "high",
-    "gaps": "No 'as of' date on disclosures. Authorized user fee not stated as a dollar amount (page says some benefits may require additional fees). Rates and fees read from the Capital One Application Terms disclosure modal on the official product page."
+    "gaps": "No 'as of' date on disclosures. Authorized user fee not stated as a dollar amount (page says some benefits may require additional fees). Rates and fees read from the Capital One Application Terms disclosure modal on the official product page.",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "capital-one-ventureone",
@@ -211,8 +213,8 @@
     "category": "travel",
     "rate": {
       "kind": "APR",
-      "value": "18.74%, 24.74% or 28.74% variable",
-      "conditions": "After intro period; based on creditworthiness; cash advance APR 28.74%."
+      "value": "18.99%–28.99% variable",
+      "conditions": "After intro period; based on creditworthiness; cash advance APR 28.99%."
     },
     "introApr": "0% intro APR for the first 15 months on purchases and balance transfers",
     "balanceTransferFee": "Intro fee of 3% on balances transferred during the first 15 months; after that, 4% on balances posting at a promotional APR; none at the Purchase APR after the first 15 months",
@@ -246,9 +248,10 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/ventureone/"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "confidence": "high",
-    "gaps": "Card page does not mention transfer partners; not confirmed for this card. No 'as of' date on disclosures. Rates and fees read from the Capital One Application Terms disclosure modal on the official product page."
+    "gaps": "Card page does not mention transfer partners; not confirmed for this card. No 'as of' date on disclosures. Rates and fees read from the Capital One Application Terms disclosure modal on the official product page.",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "amex-gold",

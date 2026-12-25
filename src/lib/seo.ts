@@ -133,6 +133,7 @@ const DATE_ONLY = /^\d{4}-\d{2}-\d{2}$/;
  * which stays on the same calendar day in every US time zone.
  */
 function withTimeZone(key: string, value: unknown) {
+  if (key === "lastReviewed" && typeof value === "string") return value.slice(0, 10);
   return DATETIME_KEYS.has(key) && typeof value === "string" && DATE_ONLY.test(value)
     ? `${value}T12:00:00-05:00`
     : value;

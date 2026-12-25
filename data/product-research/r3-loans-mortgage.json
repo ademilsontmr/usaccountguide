@@ -265,25 +265,25 @@
     "category": "bank",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed: 7.125% rate / 7.288% APR",
-      "conditions": "Purchase sample based on a home in Austin, TX with a purchase price of $400,000 and a down payment of $80,000; points $2,800. Rates, terms and fees as of 12/21/2026 10:15 AM Eastern Standard Time. Credit score assumption not shown on the summary page."
+      "value": "30-year fixed: 7.250% rate / 7.401% APR",
+      "conditions": "Purchase sample based on a home in Austin, TX with a purchase price of $400,000 and a down payment of $80,000; points $2,400. Rates, terms and fees as of 12/24/2026 10:15 AM Eastern Standard Time. Credit score assumption not shown on the summary page."
     },
     "rateTable": [
       {
-        "label": "30-year fixed rate (points $2,800)",
-        "value": "7.125% rate / 7.288% APR"
+        "label": "30-year fixed rate (points $2,400)",
+        "value": "7.250% rate / 7.401% APR"
       },
       {
-        "label": "15-year fixed rate (points $2,800)",
-        "value": "6.375% rate / 6.631% APR"
+        "label": "15-year fixed rate (points $2,400)",
+        "value": "6.500% rate / 6.737% APR"
       },
       {
-        "label": "30-year fixed-rate VA (points $3,240)",
-        "value": "6.500% rate / 6.745% APR"
+        "label": "30-year fixed-rate VA (points $2,430)",
+        "value": "6.625% rate / 6.846% APR"
       },
       {
-        "label": "7/6-month ARM (points $3,200)",
-        "value": "6.750% rate / 6.921% APR"
+        "label": "7/6-month ARM (points $2,400)",
+        "value": "6.875% rate / 6.963% APR"
       }
     ],
     "introApr": null,
@@ -328,8 +328,8 @@
       "https://www.wellsfargo.com/mortgage/loan-programs/",
       "https://www.wellsfargo.com/mortgage/buying-a-house/affordable-options/"
     ],
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T09:05:00-05:00",
     "editorial": {
       "bestFor": "Best for down payment grants",
       "why": "Wells Fargo offers a Homebuyer Access down payment grant starting at $5,000 and a Dream. Plan. Home. closing cost credit of up to $5,000 in certain areas, along with a 3% down fixed-rate mortgage.",
@@ -472,65 +472,65 @@
     "category": "bank",
     "rate": {
       "kind": "APR",
-      "value": "30-year conventional fixed: 7.125% rate / 7.297% APR",
-      "conditions": "Current as of 12/21/2026 with 0.842 points, a $405,000 loan and a down payment of at least 25%. Assumes a FICO Score of 740+ (680+ for FHA loans), a single-family primary residence, a 45-day lock and purchase of up to one discount point."
+      "value": "30-year conventional fixed: 7.125% rate / 7.308% APR",
+      "conditions": "Current as of 12/24/2026 with 0.941 points, a $405,000 loan and a down payment of at least 25%. Assumes a FICO Score of 740+ (680+ for FHA loans), a single-family primary residence, a 45-day lock and purchase of up to one discount point."
     },
     "rateTable": [
       {
-        "label": "Conventional fixed 30-year (0.842 points)",
-        "value": "7.125% rate / 7.297% APR"
+        "label": "Conventional fixed 30-year (0.941 points)",
+        "value": "7.125% rate / 7.308% APR"
       },
       {
-        "label": "Conventional fixed 20-year (0.580 points)",
-        "value": "6.990% rate / 7.178% APR"
+        "label": "Conventional fixed 20-year (0.698 points)",
+        "value": "6.990% rate / 7.194% APR"
       },
       {
-        "label": "Conventional fixed 15-year (0.911 points)",
+        "label": "Conventional fixed 15-year (0.915 points)",
         "value": "6.490% rate / 6.775% APR"
       },
       {
-        "label": "Conventional fixed 10-year (0.999 points)",
-        "value": "6.490% rate / 6.911% APR"
+        "label": "Conventional fixed 10-year (0.991 points)",
+        "value": "6.625% rate / 7.045% APR"
       },
       {
-        "label": "Conforming ARM 10/6 mo (0.983 points)",
-        "value": "7.000% rate / 7.104% APR"
+        "label": "Conforming ARM 10/6 mo (0.886 points)",
+        "value": "7.000% rate / 7.094% APR"
       },
       {
-        "label": "Conforming ARM 7/6 mo (0.803 points)",
-        "value": "6.750% rate / 6.915% APR"
+        "label": "Conforming ARM 7/6 mo (0.733 points)",
+        "value": "6.750% rate / 6.908% APR"
       },
       {
-        "label": "FHA 30-year ($270,019 loan, 3.5% down, 0.892 points)",
+        "label": "FHA 30-year ($270,019 loan, 3.5% down, 0.891 points)",
         "value": "7.125% rate / 8.038% APR"
       },
       {
-        "label": "VA 30-year ($383,625 loan, no down payment, 0.875 points)",
-        "value": "6.990% rate / 7.382% APR"
+        "label": "VA 30-year ($383,625 loan, no down payment, 0.878 points)",
+        "value": "6.990% rate / 7.383% APR"
       },
       {
-        "label": "Jumbo fixed 30-year ($940,000 loan, 25% down, 0.825 points)",
-        "value": "7.500% rate / 7.675% APR"
+        "label": "Jumbo fixed 30-year ($940,000 loan, 25% down, 0.885 points)",
+        "value": "7.500% rate / 7.681% APR"
       },
       {
-        "label": "Jumbo fixed 20-year (0.630 points)",
-        "value": "7.500% rate / 7.699% APR"
+        "label": "Jumbo fixed 20-year (0.690 points)",
+        "value": "7.500% rate / 7.707% APR"
       },
       {
-        "label": "Jumbo fixed 15-year (0.740 points)",
-        "value": "7.250% rate / 7.513% APR"
+        "label": "Jumbo fixed 15-year (0.800 points)",
+        "value": "7.250% rate / 7.522% APR"
       },
       {
-        "label": "Jumbo ARM 10/1 yr (0.785 points)",
-        "value": "7.125% rate / 7.413% APR"
+        "label": "Jumbo ARM 10/1 yr (0.835 points)",
+        "value": "7.125% rate / 7.418% APR"
       },
       {
-        "label": "Jumbo ARM 7/1 yr (0.720 points)",
-        "value": "6.875% rate / 7.327% APR"
+        "label": "Jumbo ARM 7/1 yr (0.780 points)",
+        "value": "6.875% rate / 7.333% APR"
       },
       {
-        "label": "Jumbo ARM 5/1 yr (0.995 points)",
-        "value": "6.625% rate / 7.328% APR"
+        "label": "Jumbo ARM 5/1 yr (0.680 points)",
+        "value": "6.750% rate / 7.347% APR"
       }
     ],
     "introApr": null,
@@ -574,8 +574,8 @@
       "https://www.usbank.com/home-loans/mortgage/access-home-loan.html",
       "https://www.usbank.com/home-loans/mortgage/first-time-home-buyers.html"
     ],
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:58:00-05:00",
     "editorial": {
       "bestFor": "Best for transparent rates across loan types",
       "why": "U.S. Bank posts daily rates, APRs and points for conventional, FHA, VA and jumbo loans, and its Access Home Loan pairs 3% down with up to $12,500 in assistance and a lender credit of up to $5,000.",

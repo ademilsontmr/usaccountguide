@@ -1,5 +1,296 @@
 {
  "watch": {
+  "capital-one-quicksilver": {
+   "url": "https://www.capitalone.com/credit-cards/quicksilver/",
+   "anchors": {
+    "18.99%": [
+     "APR for \u0000 months on purchases and balance transfers; ",
+     " - \u0000% variable APR after"
+    ],
+    "28.99%": [
+     "for \u0000 months on purchases and balance transfers; \u0000% - ",
+     " variable APR after that. \u0000"
+    ]
+   },
+   "also": []
+  },
+  "discover-it-cash-back": {
+   "url": "https://www.discover.com/credit-cards/cash-back/it-card/",
+   "anchors": {
+    "18.99%": [
+     "APR for \u0000 months on purchases and balance transfers; ",
+     " to \u0000% variable APR after"
+    ],
+    "28.99%": [
+     "\u0000 months on purchases and balance transfers; \u0000% to ",
+     " variable APR after that;"
+    ]
+   },
+   "also": []
+  },
+  "capital-one-platinum-secured": {
+   "url": "https://www.capitalone.com/credit-cards/platinum-secured/",
+   "anchors": {
+    "29.49%": [
+     "One and monitor your credit for free. \u0000 PURCHASE RATE ",
+     " variable APR NO CREDIT SCORE"
+    ]
+   },
+   "also": []
+  },
+  "capital-one-quicksilver-secured": {
+   "url": "https://www.capitalone.com/credit-cards/quicksilver-secured/",
+   "anchors": {
+    "29.49%": [
+     "a higher credit limit on your secured card. PURCHASE RATE ",
+     " variable APR NO CREDIT SCORE"
+    ]
+   },
+   "also": []
+  },
+  "capital-one-platinum": {
+   "url": "https://www.capitalone.com/credit-cards/platinum/",
+   "anchors": {
+    "29.49%": [
+     "No credit score is required to apply. \u0000 PURCHASE RATE ",
+     " variable APR FREE CREDIT"
+    ]
+   },
+   "also": []
+  },
+  "capital-one-savor-student": {
+   "url": "https://www.capitalone.com/credit-cards/savor-student/",
+   "anchors": {
+    "18.99%": [
+     "No credit score is required to apply. \u0000 Purchase rate ",
+     " - \u0000% variable APR."
+    ],
+    "28.99%": [
+     "score is required to apply. \u0000 Purchase rate \u0000% - ",
+     " variable APR. Balance"
+    ]
+   },
+   "also": []
+  },
+  "capital-one-quicksilver-student": {
+   "url": "https://www.capitalone.com/credit-cards/quicksilver-student/",
+   "anchors": {
+    "18.99%": [
+     "No credit score is required to apply. \u0000 Purchase rate ",
+     " - \u0000% variable APR."
+    ],
+    "28.99%": [
+     "score is required to apply. \u0000 Purchase rate \u0000% - ",
+     " variable APR. Balance"
+    ]
+   },
+   "also": []
+  },
+  "discover-it-student-cash-back": {
+   "url": "https://www.discover.com/credit-cards/student-credit-card/",
+   "anchors": {
+    "16.99%": [
+     "See rates, rewards, fees, and other cost information ",
+     " to \u0000% variable APR after"
+    ],
+    "25.99%": [
+     "rates, rewards, fees, and other cost information \u0000% to ",
+     " variable APR after that"
+    ]
+   },
+   "also": []
+  },
+  "discover-it-balance-transfer": {
+   "url": "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
+   "anchors": {
+    "17.99%": [
+     "\u0000 months on balance transfers and \u0000 months on purchases; ",
+     " to \u0000% variable APR after"
+    ],
+    "26.99%": [
+     "on balance transfers and \u0000 months on purchases; \u0000% to ",
+     " variable APR after that;"
+    ]
+   },
+   "also": []
+  },
+  "capital-one-spark-cash-select": {
+   "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+   "anchors": {
+    "17.24%": [
+     "with ease. Purchase rate \u0000% intro APR for \u0000 months; ",
+     " - \u0000% variable APR after"
+    ],
+    "27.24%": [
+     "ease. Purchase rate \u0000% intro APR for \u0000 months; \u0000% - ",
+     " variable APR after that"
+    ]
+   },
+   "also": []
+  },
+  "capital-one-savor-cash-rewards": {
+   "url": "https://www.capitalone.com/credit-cards/savor/",
+   "anchors": {
+    "18.99%": [
+     "APR for \u0000 months on purchases and balance transfers; ",
+     " - \u0000% variable APR after"
+    ],
+    "28.99%": [
+     "for \u0000 months on purchases and balance transfers; \u0000% - ",
+     " variable APR after that. \u0000"
+    ]
+   },
+   "also": []
+  },
+  "capital-one-quicksilverone": {
+   "url": "https://www.capitalone.com/credit-cards/quicksilverone/",
+   "anchors": {
+    "29.49%": [
+     "be responsible for unauthorized charges. \u0000 PURCHASE RATE ",
+     " variable APR FREE CREDIT"
+    ]
+   },
+   "also": []
+  },
+  "amex-blue-cash-preferred": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+   "anchors": {
+    "19.99%": [
+     "variable APR, ",
+     " to \u0000%"
+    ],
+    "28.99%": [
+     "variable APR, \u0000% to ",
+     ". "
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "amex-blue-cash-everyday": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+   "anchors": {
+    "19.99%": [
+     "from the date of account opening. Then a variable APR, ",
+     " to \u0000%. Your intro APR"
+    ],
+    "28.99%": [
+     "date of account opening. Then a variable APR, \u0000% to ",
+     ". Your intro APR offer"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "amex-gold": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+   "anchors": {
+    "19.99%": [
+     "tab. Annual Fee: $\u0000 ¤† APR For Pay Over Time Feature: ",
+     " to \u0000% variable APR on"
+    ],
+    "28.99%": [
+     "Fee: $\u0000 ¤† APR For Pay Over Time Feature: \u0000% to ",
+     " variable APR on eligible"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "amex-platinum": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+   "anchors": {
+    "19.99%": [
+     "mirror. Annual Fee: $\u0000 ¤† APR for Pay Over Time Feature: ",
+     " to \u0000% variable APR on"
+    ],
+    "28.99%": [
+     "Fee: $\u0000 ¤† APR for Pay Over Time Feature: \u0000% to ",
+     " variable APR on eligible"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "delta-skymiles-gold-amex": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+   "anchors": {
+    "19.99%": [
+     "annual fee for the first year, then $\u0000 ¤ † APR: ",
+     " to \u0000% variable APR on"
+    ],
+    "28.99%": [
+     "fee for the first year, then $\u0000 ¤ † APR: \u0000% to ",
+     " variable APR on purchases. ¤"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "amex-hilton-honors": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+   "anchors": {
+    "19.99%": [
+     "and Fees Link will open in a new tab. No Annual Fee ¤ APR: ",
+     " to \u0000% variable APR on"
+    ],
+    "28.99%": [
+     "will open in a new tab. No Annual Fee ¤ APR: \u0000% to ",
+     " variable APR on purchases. ¤"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "amex-hilton-honors-surpass": {
+   "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+   "anchors": {
+    "19.99%": [
+     "Link will open in a new tab. Annual Fee: $\u0000 † ¤ APR: ",
+     " to \u0000% variable APR on"
+    ],
+    "28.99%": [
+     "open in a new tab. Annual Fee: $\u0000 † ¤ APR: \u0000% to ",
+     " variable APR on purchases. ¤"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "citi-simplicity-card": {
+   "url": "https://www.citi.com/credit-cards/citi-simplicity-credit-card",
+   "anchors": {
+    "17.99%": [
+     "of account opening; after that, the variable APR will be ",
+     "- \u0000 % based on your"
+    ],
+    "28.74%": [
+     "opening; after that, the variable APR will be \u0000 %- ",
+     " based on your"
+    ],
+    "29.99%": [
+     "and other factors. The variable APR for cash advances is ",
+     ". Minimum interest charge — $"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "us-bank-triple-cash-rewards-business": {
+   "url": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
+   "anchors": {
+    "17.49%": [
+     ", it adjusts to a variable APR, currently ranging from ",
+     " - \u0000% . *Excludes"
+    ],
+    "26.49%": [
+     "adjusts to a variable APR, currently ranging from \u0000% - ",
+     " . *Excludes discount"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
   "us-bank-smartly-checking": {
    "url": "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
    "anchors": {
@@ -35,6 +326,42 @@
    "also": [
     "1.00%"
    ]
+  },
+  "chase-freedom-unlimited": {
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+   "anchors": {
+    "18.74%": [
+     "transfers. † After the intro period, a variable APR of ",
+     "–\u0000%. † Balance transfer"
+    ],
+    "28.24%": [
+     "† After the intro period, a variable APR of \u0000%–",
+     ". † Balance transfer fee"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "18.74%": "18.49%",
+    "28.24%": "27.99%"
+   }
+  },
+  "chase-freedom-flex": {
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+   "anchors": {
+    "18.74%": [
+     "transfers. † After the intro period, a variable APR of ",
+     "– \u0000%. † Balance transfer"
+    ],
+    "28.24%": [
+     "† After the intro period, a variable APR of \u0000%– ",
+     ". † Balance transfer fee"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "18.74%": "18.49%",
+    "28.24%": "27.99%"
+   }
   },
   "wells-fargo-active-cash": {
    "url": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
@@ -204,6 +531,42 @@
    },
    "also": []
   },
+  "chase-united-explorer": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+   "anchors": {
+    "20.24%": [
+     "boarding * and over $\u0000 in annual partner credits. APR ",
+     "–\u0000% variable APR. †"
+    ],
+    "28.74%": [
+     "* and over $\u0000 in annual partner credits. APR \u0000%–",
+     " variable APR. † ANNUAL FEE"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "20.24%": "19.99%",
+    "28.74%": "28.49%"
+   }
+  },
+  "chase-southwest-rapid-rewards-plus": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+   "anchors": {
+    "19.74%": [
+     "earn \u0000X points on Southwest Airlines ® purchases. * APR ",
+     "– \u0000% variable APR. †"
+    ],
+    "28.24%": [
+     "\u0000X points on Southwest Airlines ® purchases. * APR \u0000%– ",
+     " variable APR. † Opens"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "19.74%": "19.49%",
+    "28.24%": "27.99%"
+   }
+  },
   "citi-aadvantage-platinum-select": {
    "url": "https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/",
    "anchors": {
@@ -217,6 +580,60 @@
     ]
    },
    "also": []
+  },
+  "chase-marriott-bonvoy-boundless": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+   "anchors": {
+    "19.74%": [
+     "the next level of Marriott Bonvoy ® Elite Status. * APR ",
+     "–\u0000% variable APR. †"
+    ],
+    "28.24%": [
+     "next level of Marriott Bonvoy ® Elite Status. * APR \u0000%–",
+     " variable APR. † ANNUAL FEE"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "19.74%": "19.49%",
+    "28.24%": "27.99%"
+   }
+  },
+  "chase-world-of-hyatt": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+   "anchors": {
+    "19.74%": [
+     "toward status each year just for being a cardmember. * APR ",
+     "–\u0000% variable APR. †"
+    ],
+    "28.24%": [
+     "status each year just for being a cardmember. * APR \u0000%–",
+     " variable APR. † ANNUAL FEE"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "19.74%": "19.49%",
+    "28.24%": "27.99%"
+   }
+  },
+  "chase-ihg-one-rewards-premier": {
+   "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+   "anchors": {
+    "19.74%": [
+     "over $\u0000 in value your first year Opens overlay . APR ",
+     "– \u0000% variable APR. †"
+    ],
+    "28.24%": [
+     "$\u0000 in value your first year Opens overlay . APR \u0000%– ",
+     " variable APR. † Opens"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "19.74%": "19.49%",
+    "28.24%": "27.99%"
+   }
   },
   "wells-fargo-reflect-card": {
    "url": "https://creditcards.wellsfargo.com/reflect-visa-credit-card/",
@@ -236,6 +653,24 @@
    },
    "also": []
   },
+  "chase-slate-card": {
+   "url": "https://creditcards.chase.com/balance-transfer-credit-cards/slate",
+   "anchors": {
+    "18.74%": [
+     "on purchases and balance transfers, then a variable APR of ",
+     " to \u0000% thereafter. †"
+    ],
+    "28.74%": [
+     "and balance transfers, then a variable APR of \u0000% to ",
+     " thereafter. † Balance"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "18.74%": "18.49%",
+    "28.74%": "28.49%"
+   }
+  },
   "navy-federal-platinum-card": {
    "url": "https://www.navyfederal.org/loans-cards/credit-cards/platinum.html",
    "anchors": {
@@ -253,6 +688,60 @@
     ]
    },
    "also": []
+  },
+  "chase-ink-business-unlimited": {
+   "url": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+   "anchors": {
+    "17.24%": [
+     "† Opens pricing and terms in new window After that, ",
+     "– \u0000% variable APR. †"
+    ],
+    "25.24%": [
+     "Opens pricing and terms in new window After that, \u0000%– ",
+     " variable APR. † Opens"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "17.24%": "16.99%",
+    "25.24%": "24.99%"
+   }
+  },
+  "chase-ink-business-cash": {
+   "url": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+   "anchors": {
+    "17.24%": [
+     "\u0000 months from account opening on purchases. † After that, ",
+     "–\u0000% variable APR. †"
+    ],
+    "25.24%": [
+     "from account opening on purchases. † After that, \u0000%–",
+     " variable APR. † Annual Fee"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "17.24%": "16.99%",
+    "25.24%": "24.99%"
+   }
+  },
+  "chase-ink-business-preferred": {
+   "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+   "anchors": {
+    "18.24%": [
+     "and Business categories on $\u0000K combined spend. APR ",
+     "–\u0000% variable APR. †"
+    ],
+    "28.99%": [
+     "Business categories on $\u0000K combined spend. APR \u0000%–",
+     " variable APR. † ANNUAL FEE"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "18.24%": "17.99%",
+    "28.99%": "28.74%"
+   }
   },
   "wells-fargo-signify-business-cash": {
    "url": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card/",
@@ -291,6 +780,24 @@
    "also": [
     "35.99%"
    ]
+  },
+  "prime-visa": {
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+   "anchors": {
+    "19.24%": [
+     "and unlimited \u0000% back on all other purchases. * APR ",
+     "– \u0000% variable APR †"
+    ],
+    "27.99%": [
+     "unlimited \u0000% back on all other purchases. * APR \u0000%– ",
+     " variable APR † ANNUAL FEE $\u0000"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "19.24%": "18.99%",
+    "27.99%": "27.74%"
+   }
   },
   "apple-card": {
    "url": "https://www.apple.com/apple-card/",
@@ -656,6 +1163,249 @@
    "also": [
     "8.89%"
    ]
+  },
+  "amex-high-yield-savings": {
+   "url": "https://www.americanexpress.com/en-us/banking/online-savings/account/",
+   "anchors": {
+    "3.35%": [
+     "window (opens new window) --> High Yield Savings (HYSA) ",
+     " APY * \u0000% APY * Earn more"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "capital-one-360-performance-savings": {
+   "url": "https://www.capitalone.com/bank/savings-accounts/online-performance-savings-account/",
+   "anchors": {
+    "3.35%": [
+     "\u0000 Open account Rate Benefits FAQs Resources Open account ",
+     " APY Grow your personal"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "barclays-online-savings": {
+   "url": "https://banking.us.barclays/online-savings.html",
+   "anchors": {
+    "3.20%": [
+     "Conditions ONLINE SAVINGS A straightforward way to earn ",
+     " APY on your savings* Open"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "cit-platinum-savings": {
+   "url": "https://www.cit.com/cit-bank/platinum-savings",
+   "anchors": {
+    "3.75%": [
+     "of dialog content Save more. Earn more. Platinum Savings ",
+     " APY Scroll to disclosure: \u0000"
+    ]
+   },
+   "also": [
+    "0.25%"
+   ],
+   "scripted": true
+  },
+  "citi-double-cash": {
+   "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+   "anchors": {
+    "18.74%": [
+     "of account opening; after that, the variable APR will be ",
+     " - \u0000 %, based on your"
+    ],
+    "28.99%": [
+     "opening; after that, the variable APR will be \u0000 % - ",
+     ", based on your"
+    ]
+   },
+   "also": [
+    "29.99%"
+   ],
+   "scripted": true
+  },
+  "cit-bank-no-penalty-cd": {
+   "url": "https://www.cit.com/cit-bank/bank/cds/no-penalty-cd",
+   "anchors": {
+    "3.90%": [
+     "Sign In Online Banking End of dialog content No-Penalty CD ",
+     " APY Scroll to disclosure: \u0000"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "capital-one-money-teen-checking": {
+   "url": "https://www.capitalone.com/bank/checking-accounts/teen-checking-account/",
+   "anchors": {
+    "0.10%": [
+     "they’ll earn an annual percentage yield (APY) of ",
+     " on any balance. Interest on"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "cit-bank-money-market": {
+   "url": "https://www.cit.com/cit-bank/bank/money-market-account",
+   "anchors": {
+    "1.55%": [
+     "Online Banking End of dialog content Money Market Account ",
+     " APY Scroll to disclosure: \u0000"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "citi-diamond-preferred-card": {
+   "url": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card",
+   "anchors": {
+    "16.99%": [
+     "of account opening; after that, the variable APR will be ",
+     "- \u0000 % based on your"
+    ],
+    "27.74%": [
+     "opening; after that, the variable APR will be \u0000 %- ",
+     " based on your"
+    ],
+    "29.99%": [
+     "and other factors. The variable cash advance APR — ",
+     ". Variable Penalty APR up to"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "us-bank-shield-visa-card": {
+   "url": "https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
+   "anchors": {
+    "17.49%": [
+     "billing cycles. After that the APR is variable, currently ",
+     " - \u0000% . $\u0000 Annual fee"
+    ],
+    "28.49%": [
+     "cycles. After that the APR is variable, currently \u0000% - ",
+     " . $\u0000 Annual fee Enjoy great"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "us-bank-cash-plus-visa-signature": {
+   "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+   "anchors": {
+    "18.24%": [
+     "purchases each quarter in two categories you choose. \u0000 , \u0000 ",
+     " - \u0000% \u0000% Cash back Choose"
+    ],
+    "28.49%": [
+     "each quarter in two categories you choose. \u0000 , \u0000 \u0000% - ",
+     " \u0000% Cash back Choose One"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "us-bank-altitude-connect-visa-signature": {
+   "url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+   "anchors": {
+    "17.99%": [
+     "cycles . After that, a variable APR applies, currently ",
+     " - \u0000% . \u0000 globe No"
+    ],
+    "27.99%": [
+     ". After that, a variable APR applies, currently \u0000% - ",
+     " . \u0000 globe No foreign"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "citi-strata-card": {
+   "url": "https://www.citi.com/credit-cards/citi-strata-credit-card",
+   "anchors": {
+    "18.99%": [
+     "balance transfers; after that, the variable APR will be ",
+     " - \u0000 % based on your"
+    ],
+    "28.99%": [
+     "transfers; after that, the variable APR will be \u0000 % - ",
+     " based on your credit"
+    ],
+    "29.99%": [
+     "and other factors. The variable APR for cash advances is ",
+     ". The variable penalty APR is"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "costco-anywhere-visa-by-citi": {
+   "url": "https://www.citi.com/credit-cards/costco-anywhere-visa-card",
+   "anchors": {
+    "19.24%": [
+     "Costco membership. No Authorized User fee \u0000 Variable APR \u0000 ",
+     " - \u0000 % for purchases and"
+    ],
+    "27.74%": [
+     "No Authorized User fee \u0000 Variable APR \u0000 \u0000 % - ",
+     " for purchases and balance"
+    ],
+    "29.99%": [
+     "cash advances is \u0000 %. Variable penalty APR is up to ",
+     " and applies if you pay late"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "target-circle-card-credit": {
+   "url": "https://www.target.com/circlecard/credit-rates-and-fees",
+   "anchors": {
+    "28.45%": [
+     "Percentage Rate (APR) for Purchases Target Mastercard: ",
+     " This APR will vary with the"
+    ],
+    "29.65%": [
+     "for Cash Advances APR for Cash Advances Target Mastercard: ",
+     " This APR will vary with the"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "connexus-simply-savings": {
+   "url": "https://www.connexuscu.org/accounts/savings",
+   "anchors": {
+    "0.01%": [
+     "every account Earns dividends Your account balance earns ",
+     " APY.‍ \u0000 No maximum limit"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "us-bank-auto-loan": {
+   "url": "https://www.usbank.com/vehicle-loans/auto-loans.html",
+   "anchors": {
+    "6.91%": [
+     "have your pre-approval ready when you arrive. As low as ",
+     " APR \u0000 , \u0000 up to \u0000 months"
+    ],
+    "7.13%": [
+     "A lease buyout loan could help you keep it. \u0000 As low as ",
+     " APR \u0000 , \u0000 up to \u0000 months"
+    ],
+    "6.51%": [
+     "could help. Not available in all states. \u0000 , \u0000 As low as ",
+     " APR \u0000 , \u0000 up to \u0000 months"
+    ]
+   },
+   "also": [],
+   "scripted": true
   }
  },
  "manual": {
@@ -664,96 +1414,40 @@
   "sofi-checking": "o site recusou a leitura automática",
   "ally-online-savings": "o site recusou a leitura automática",
   "marcus-online-savings": "o site recusou a leitura automática",
-  "amex-high-yield-savings": "a taxa não aparece de forma clara na página",
-  "capital-one-360-performance-savings": "a taxa não aparece de forma clara na página",
-  "synchrony-high-yield-savings": "a taxa não aparece de forma clara na página",
+  "synchrony-high-yield-savings": "a página não abriu no navegador automático",
   "sofi-checking-and-savings": "o site recusou a leitura automática",
-  "barclays-online-savings": "a taxa não aparece de forma clara na página",
-  "cit-platinum-savings": "a taxa não aparece de forma clara na página",
-  "citi-double-cash": "a taxa não aparece de forma clara na página",
-  "chase-freedom-unlimited": "a taxa não aparece de forma clara na página",
-  "chase-freedom-flex": "a taxa não aparece de forma clara na página",
-  "capital-one-quicksilver": "a taxa não aparece de forma clara na página",
-  "discover-it-cash-back": "a taxa não aparece de forma clara na página",
-  "amex-blue-cash-preferred": "a taxa não aparece de forma clara na página",
-  "amex-blue-cash-everyday": "a taxa não aparece de forma clara na página",
-  "bofa-customized-cash-rewards": "a taxa não aparece de forma clara na página",
-  "capital-one-platinum-secured": "a taxa não aparece de forma clara na página",
-  "capital-one-quicksilver-secured": "a taxa não aparece de forma clara na página",
-  "bank-of-america-customized-cash-rewards-secured": "a taxa não aparece de forma clara na página",
-  "capital-one-platinum": "a taxa não aparece de forma clara na página",
-  "capital-one-savor-student": "a taxa não aparece de forma clara na página",
-  "capital-one-quicksilver-student": "a taxa não aparece de forma clara na página",
-  "discover-it-student-cash-back": "a taxa não aparece de forma clara na página",
-  "bank-of-america-customized-cash-rewards-students": "a taxa não aparece de forma clara na página",
+  "bofa-customized-cash-rewards": "a página não abriu no navegador automático",
+  "bank-of-america-customized-cash-rewards-secured": "a página não abriu no navegador automático",
+  "bank-of-america-customized-cash-rewards-students": "a página não abriu no navegador automático",
   "chase-sapphire-preferred": "a taxa não aparece de forma clara na página",
   "chase-sapphire-reserve": "a taxa não aparece de forma clara na página",
   "capital-one-venture": "a taxa não aparece de forma clara na página",
   "capital-one-venture-x": "a taxa não aparece de forma clara na página",
   "capital-one-ventureone": "a taxa não aparece de forma clara na página",
-  "amex-gold": "a taxa não aparece de forma clara na página",
-  "amex-platinum": "a taxa não aparece de forma clara na página",
-  "bofa-travel-rewards": "a taxa não aparece de forma clara na página",
+  "bofa-travel-rewards": "a página não abriu no navegador automático",
   "marcus-high-yield-cd": "o site recusou a leitura automática",
   "marcus-no-penalty-cd": "o site recusou a leitura automática",
   "ally-high-yield-cd": "o site recusou a leitura automática",
   "ally-no-penalty-cd": "o site recusou a leitura automática",
-  "capital-one-360-cd": "a taxa não aparece de forma clara na página",
-  "synchrony-cd": "a taxa não aparece de forma clara na página",
-  "barclays-online-cd": "a taxa não aparece de forma clara na página",
-  "cit-bank-term-cd": "a taxa não aparece de forma clara na página",
-  "cit-bank-no-penalty-cd": "a taxa não aparece de forma clara na página",
-  "american-express-cd": "a taxa não aparece de forma clara na página",
+  "synchrony-cd": "a página não abriu no navegador automático",
   "navy-federal-standard-certificate": "a tabela não identifica os prazos com segurança",
   "alliant-certificate": "o site recusou a leitura automática",
-  "capital-one-money-teen-checking": "a taxa não aparece de forma clara na página",
   "citizens-access-savings": "o site recusou a leitura automática",
   "ally-money-market": "o site recusou a leitura automática",
-  "cit-bank-money-market": "a taxa não aparece de forma clara na página",
-  "delta-skymiles-gold-amex": "a taxa não aparece de forma clara na página",
-  "chase-united-explorer": "a taxa não aparece de forma clara na página",
-  "chase-southwest-rapid-rewards-plus": "a taxa não aparece de forma clara na página",
-  "atmos-rewards-ascent-visa-signature": "a taxa não aparece de forma clara na página",
+  "atmos-rewards-ascent-visa-signature": "a página não abriu no navegador automático",
   "barclays-jetblue-plus": "o site recusou a leitura automática",
-  "chase-marriott-bonvoy-boundless": "a taxa não aparece de forma clara na página",
-  "amex-hilton-honors": "a taxa não aparece de forma clara na página",
-  "amex-hilton-honors-surpass": "a taxa não aparece de forma clara na página",
-  "chase-world-of-hyatt": "a taxa não aparece de forma clara na página",
-  "chase-ihg-one-rewards-premier": "a taxa não aparece de forma clara na página",
-  "citi-simplicity-card": "a taxa não aparece de forma clara na página",
-  "citi-diamond-preferred-card": "a taxa não aparece de forma clara na página",
-  "bankamericard-credit-card": "a taxa não aparece de forma clara na página",
-  "us-bank-shield-visa-card": "a taxa não aparece de forma clara na página",
-  "chase-slate-card": "a taxa não aparece de forma clara na página",
-  "discover-it-balance-transfer": "a taxa não aparece de forma clara na página",
-  "chase-ink-business-unlimited": "a taxa não aparece de forma clara na página",
-  "chase-ink-business-cash": "a taxa não aparece de forma clara na página",
-  "chase-ink-business-preferred": "a taxa não aparece de forma clara na página",
-  "amex-blue-business-plus": "a taxa não aparece de forma clara na página",
-  "amex-blue-business-cash": "a taxa não aparece de forma clara na página",
-  "amex-business-gold": "a taxa não aparece de forma clara na página",
+  "bankamericard-credit-card": "a página não abriu no navegador automático",
+  "amex-blue-business-plus": "a página não abriu no navegador automático",
+  "amex-blue-business-cash": "a página não abriu no navegador automático",
+  "amex-business-gold": "a página não abriu no navegador automático",
   "capital-one-spark-cash-plus": "a taxa não aparece de forma clara na página",
-  "capital-one-spark-cash-select": "a taxa não aparece de forma clara na página",
-  "us-bank-triple-cash-rewards-business": "a taxa não aparece de forma clara na página",
-  "bofa-business-advantage-unlimited-cash-rewards": "a taxa não aparece de forma clara na página",
-  "capital-one-savor-cash-rewards": "a taxa não aparece de forma clara na página",
-  "us-bank-cash-plus-visa-signature": "a taxa não aparece de forma clara na página",
-  "us-bank-altitude-connect-visa-signature": "a taxa não aparece de forma clara na página",
-  "citi-strata-card": "a taxa não aparece de forma clara na página",
+  "bofa-business-advantage-unlimited-cash-rewards": "a página não abriu no navegador automático",
   "bilt-blue-card": "a taxa não aparece de forma clara na página",
-  "prime-visa": "a taxa não aparece de forma clara na página",
-  "costco-anywhere-visa-by-citi": "a taxa não aparece de forma clara na página",
-  "target-circle-card-credit": "a taxa não aparece de forma clara na página",
-  "capital-one-quicksilverone": "a taxa não aparece de forma clara na página",
-  "connexus-simply-savings": "a taxa não aparece de forma clara na página",
-  "bank-of-america-auto-loan": "a taxa não aparece de forma clara na página",
-  "us-bank-auto-loan": "a taxa não aparece de forma clara na página",
+  "bank-of-america-auto-loan": "a página não abriu no navegador automático",
   "penfed-auto-loan": "o site recusou a leitura automática",
   "rocket-mortgage": "o site recusou a leitura automática",
-  "bank-of-america-mortgage": "a taxa não aparece de forma clara na página",
-  "wells-fargo-home-mortgage": "a taxa não aparece de forma clara na página",
-  "us-bank-mortgage": "a taxa não aparece de forma clara na página",
+  "bank-of-america-mortgage": "a página não abriu no navegador automático",
   "penfed-mortgage": "o site recusou a leitura automática",
-  "better-mortgage": "a taxa não aparece de forma clara na página"
+  "better-mortgage": "a página não abriu no navegador automático"
  }
 }

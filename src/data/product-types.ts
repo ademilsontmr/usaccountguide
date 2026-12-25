@@ -48,7 +48,7 @@ export interface FinancialProduct {
   sourceUrls: string[];
   asOf: string;
   /** Date (YYYY-MM-DD) the published terms last actually changed; null if unchanged since the pages were built. */
-  termsChanged: string | null;
+  termsChanged: string | null; // date, or date and New York time when the daily check found the change
   /** Default editorial summary, used where a comparison page has no custom pick text. */
   editorial: Omit<ProductPick, "productId"> | null;
 }

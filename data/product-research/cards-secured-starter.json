@@ -49,7 +49,7 @@
     "category": "secured",
     "rate": {
       "kind": "APR",
-      "value": "29.24% variable",
+      "value": "29.49% variable",
       "conditions": "Purchase APR as shown on product page"
     },
     "introApr": null,
@@ -80,9 +80,10 @@
       "https://www.capitalone.com/credit-cards/platinum-secured/",
       "https://www.capitalone.com/credit-cards/compare/"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "confidence": "high",
-    "gaps": "Late fee, cash advance fee and balance transfer fee amounts not shown on the fetched product page (Rate and fee section rendered empty)."
+    "gaps": "Late fee, cash advance fee and balance transfer fee amounts not shown on the fetched product page (Rate and fee section rendered empty).",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "capital-one-quicksilver-secured",
@@ -92,7 +93,7 @@
     "category": "secured",
     "rate": {
       "kind": "APR",
-      "value": "29.24% variable",
+      "value": "29.49% variable",
       "conditions": "Purchase APR as shown on product page"
     },
     "introApr": null,
@@ -125,8 +126,8 @@
       "https://www.capitalone.com/credit-cards/quicksilver-secured/",
       "https://www.capitalone.com/credit-cards/compare/"
     ],
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "confidence": "high",
     "gaps": "Late fee, cash advance fee and balance transfer fee amounts not shown on the fetched page. Compare page names it 'Quicksilver Secured Rewards'."
   },
@@ -350,7 +351,7 @@
     "category": "starter",
     "rate": {
       "kind": "APR",
-      "value": "29.24% variable",
+      "value": "29.49% variable",
       "conditions": "Purchase APR as shown on product page"
     },
     "introApr": null,
@@ -378,9 +379,10 @@
       "https://www.capitalone.com/credit-cards/platinum/",
       "https://www.capitalone.com/credit-cards/compare/"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "confidence": "high",
-    "gaps": "Bureau reporting statement, late/cash advance/balance transfer fee amounts not shown on fetched page."
+    "gaps": "Bureau reporting statement, late/cash advance/balance transfer fee amounts not shown on fetched page.",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "capital-one-savor-student",
@@ -390,7 +392,7 @@
     "category": "student",
     "rate": {
       "kind": "APR",
-      "value": "18.74% - 28.74% variable",
+      "value": "18.99% - 28.99% variable",
       "conditions": "Based on creditworthiness"
     },
     "introApr": null,
@@ -418,8 +420,8 @@
       "https://www.capitalone.com/credit-cards/savor-student/",
       "https://www.capitalone.com/credit-cards/students/"
     ],
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "confidence": "high",
     "gaps": "Bureau reporting and fee amounts not on page."
   },
@@ -431,7 +433,7 @@
     "category": "student",
     "rate": {
       "kind": "APR",
-      "value": "18.74% - 28.74% variable",
+      "value": "18.99% - 28.99% variable",
       "conditions": "Based on creditworthiness"
     },
     "introApr": null,
@@ -461,8 +463,8 @@
       "https://www.capitalone.com/credit-cards/quicksilver-student/",
       "https://www.capitalone.com/credit-cards/students/"
     ],
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "confidence": "high",
     "gaps": "Bureau reporting and fee amounts not on page. Both Savor and Quicksilver student versions exist."
   },
@@ -474,11 +476,11 @@
     "category": "student",
     "rate": {
       "kind": "APR",
-      "value": "16.74% - 25.74% variable",
+      "value": "16.99% - 25.99% variable",
       "conditions": "After intro period"
     },
     "introApr": "0% intro APR for 6 months on purchases",
-    "balanceTransferFee": "No fee at the standard transfer APR (16.74% - 25.74% variable); 5% fee for transfers at a promotional APR Discover may offer",
+    "balanceTransferFee": "No fee at the standard transfer APR (16.99% - 25.99% variable); 5% fee for transfers at a promotional APR Discover may offer",
     "annualFee": "$0",
     "monthlyFee": null,
     "minimumDeposit": null,
@@ -490,7 +492,7 @@
     "eligibility": "At least 18 and meet income requirements; applicants typically need proof of enrollment",
     "reportsToBureaus": "Discover reports your credit card account activity to the three major credit bureaus",
     "otherFees": [
-      "Cash advance APR 28.74% variable",
+      "Cash advance APR 28.99% variable",
       "Cash advance fee: $10 or 5% of each advance, whichever is greater"
     ],
     "restrictions": [
@@ -506,9 +508,10 @@
     "sourceUrls": [
       "https://www.discover.com/credit-cards/student-credit-card/"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "confidence": "high",
-    "gaps": "Still offered; page now marked as a Capital One webpage. Foreign transaction fee and late fee not stated on fetched page."
+    "gaps": "Still offered; page now marked as a Capital One webpage. Foreign transaction fee and late fee not stated on fetched page.",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "bank-of-america-customized-cash-rewards-students",

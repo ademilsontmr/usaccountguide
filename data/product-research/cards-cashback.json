@@ -192,8 +192,8 @@
     "category": "cash-back",
     "rate": {
       "kind": "APR",
-      "value": "18.74%–28.74% variable",
-      "conditions": "After intro period, terms show tiers of 18.74%, 24.74% or 28.74% based on creditworthiness; varies with Prime Rate. Cash advance APR 28.74% variable."
+      "value": "18.99%–28.99% variable",
+      "conditions": "After intro period, based on creditworthiness; varies with Prime Rate. Cash advance APR 28.99% variable."
     },
     "introApr": "0% intro APR for 15 months on purchases and balance transfers",
     "balanceTransferFee": "Intro fee of 3% of each transferred balance posting in the first 15 months; 4% for transfers at a promotional APR offered later; none for transfers at the purchase APR after the first 15 months.",
@@ -222,9 +222,10 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/quicksilver/"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "confidence": "high",
-    "gaps": "Rate & fee table read from the in-page 'Important disclosures' modal (screenshot), not a standalone URL. No returned payment fee listed. Capital One also sells 'Quicksilver for Good Credit' and QuicksilverOne versions with different terms; this entry is the Excellent-credit Quicksilver."
+    "gaps": "Rate & fee table read from the in-page 'Important disclosures' modal (screenshot), not a standalone URL. No returned payment fee listed. Capital One also sells 'Quicksilver for Good Credit' and QuicksilverOne versions with different terms; this entry is the Excellent-credit Quicksilver.",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "discover-it-cash-back",
@@ -234,8 +235,8 @@
     "category": "cash-back",
     "rate": {
       "kind": "APR",
-      "value": "18.74%–28.74% variable",
-      "conditions": "After intro period, terms show tiers of 18.74%, 23.74%, 26.74% or 28.74% based on creditworthiness (Prime + 11.74% to 21.74%). Cash advance APR 28.74% variable."
+      "value": "18.99%–28.99% variable",
+      "conditions": "After intro period, based on creditworthiness (Prime + 11.74% to 21.74%). Cash advance APR 28.99% variable."
     },
     "introApr": "0% intro APR for 15 months on purchases and balance transfers",
     "balanceTransferFee": "Intro fee of 3% of each transferred balance posting in the first 15 months; 5% for transfers at a promotional APR offered later; none for transfers at the purchase APR after the first 15 months.",
@@ -268,9 +269,10 @@
       "https://www.discover.com/credit-cards/cash-back/it-card/",
       "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "confidence": "high",
-    "gaps": "Still offered after the Capital One acquisition, now presented as 'Discover by Capital One' (page footer © 2026 Capital One). Rate & fee table read from the in-page modal, not a standalone URL. Foreign transaction fee is not explicitly stated; it is inferred as none because the fee table lists no such fee."
+    "gaps": "Still offered after the Capital One acquisition, now presented as 'Discover by Capital One' (page footer © 2026 Capital One). Rate & fee table read from the in-page modal, not a standalone URL. Foreign transaction fee is not explicitly stated; it is inferred as none because the fee table lists no such fee.",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "amex-blue-cash-preferred",

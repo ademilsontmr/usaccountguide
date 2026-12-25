@@ -19,8 +19,11 @@
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 
 const HOST = "usaccountguide.com";
-const ENDPOINT = "https://api.indexnow.org/indexnow";
-const STATE_FILE = "indexnow-submitted.json";
+/** The engines share what they receive, so the first one that accepts is enough. */
+const ENDPOINTS = ["https://api.indexnow.org/indexnow", "https://www.bing.com/indexnow", "https://yandex.com/indexnow"];
+/** GitHub Actions keeps its own copy of the state, and reads the sitemap that is live. */
+const STATE_FILE = process.env.INDEXNOW_STATE ?? "indexnow-submitted.json";
+const SITEMAP_FILE = process.env.INDEXNOW_SITEMAP ?? "public/sitemap.xml";
 /** Above this, refuse unless --all: a deploy rarely changes this many pages. */
 const MAX_WITHOUT_ALL = 150;
 
@@ -34,7 +37,7 @@ const dryRun = args.includes("--dry-run");
 const all = args.includes("--all");
 const markOnly = args.includes("--mark-submitted");
 
-const sitemap = readFileSync("public/sitemap.xml", "utf8");
+const sitemap = readFileSync(SITEMAP_FILE, "utf8");
 const entries = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>(?:\s*<lastmod>([^<]+)<\/lastmod>)?/g)].map(
   ([, loc, lastmod]) => ({ loc, lastmod: lastmod ?? "" }),
 );
@@ -94,12 +97,21 @@ if (!live.ok || (await live.text()).trim() !== key) {
   throw new Error(`Key file is not live at https://${HOST}/${keyFile} — deploy first.`);
 }
 
-const res = await fetch(ENDPOINT, {
-  method: "POST",
-  headers: { "Content-Type": "application/json; charset=utf-8" },
-  body: JSON.stringify({ host: HOST, key, keyLocation: `https://${HOST}/${keyFile}`, urlList: urls }),
-});
-console.log(`IndexNow responded ${res.status} ${res.statusText}`);
-if (![200, 202].includes(res.status)) process.exit(1);
+let accepted = false;
+for (const endpoint of ENDPOINTS) {
+  try {
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json; charset=utf-8" },
+      body: JSON.stringify({ host: HOST, key, keyLocation: `https://${HOST}/${keyFile}`, urlList: urls }),
+    });
+    console.log(`${new URL(endpoint).host} responded ${res.status} ${res.statusText}`);
+    accepted = [200, 202].includes(res.status);
+  } catch (e) {
+    console.log(`${new URL(endpoint).host}: ${e.message}`);
+  }
+  if (accepted) break;
+}
+if (!accepted) process.exit(1);
 saveState();
 console.log(`Updated ${STATE_FILE}.`);

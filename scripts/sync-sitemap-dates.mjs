@@ -25,7 +25,10 @@ const sitemap = readFileSync(SITEMAPS[0], "utf8").replace(
     if (!COMPARISON.test(path) && !CALC_HUB.test(path)) return whole;
     const file = `.output/public${path}index.html`;
     if (!existsSync(file)) throw new Error(`Prerendered page missing: ${file}`);
-    const date = /"dateModified":"(\d{4}-\d{2}-\d{2})/.exec(readFileSync(file, "utf8"))?.[1];
+    const date = /"dateModified":"(\d{4}-\d{2}-\d{2}[^"]*)"/
+      .exec(readFileSync(file, "utf8"))?.[1]
+      // Dates without a known time are pinned to noon in the page (src/lib/seo.ts).
+      .replace(/T12:00:00-0[45]:00$/, "");
     if (!date) throw new Error(`No dateModified in ${file}`);
     checked++;
     if (date === lastmod) return whole;

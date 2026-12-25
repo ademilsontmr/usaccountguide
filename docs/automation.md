@@ -1,7 +1,7 @@
 # Automatic rate updates
 
 ```
-GitHub Actions (daily, 16:20 UTC) -> reads official pages -> unambiguous change? -> full build -> commit to main -> Cloudflare Pages
+GitHub Actions (daily, 16:20 and 22:20 UTC) -> reads official pages -> unambiguous change? -> full build -> commit to main -> Cloudflare Pages
                                              |
                                     rate-status branch -> Control Center (Cloudflare Worker, read-only)
 ```
@@ -13,8 +13,12 @@ No database, paid API or AI. The only secret is the panel password. If any part 
 - `data/rate-watch.json` holds, per product, the page and the words around each rate. Rebuild it with
   `python3 scripts/rate-watch.py learn` after adding products, then read the passages before committing:
   a matching number can belong to another account (see `BY_HAND` in the script).
-- Mortgage tables (Chase, Navy Federal, Veterans United) have their own readers, because rate, APR, points and date
-  must change together.
+- Entries with `"scripted": true` are read with headless Chrome, because the page draws its rates with JavaScript.
+- Mortgage tables (Chase, Navy Federal, Veterans United, Wells Fargo, U.S. Bank) and four CD tables have their
+  own readers, because the whole table must change together.
+- `"lag"` marks a marketing page that still shows an older number than the bank's own terms (Chase after the Prime Rate
+  rise of December 10, 2026). Before changing a card by 0.25 point by hand, check the Prime Rate in the Fed's H.15 release:
+  the page may be the one that is behind.
 - Only rates are checked. Fees, bonuses and eligibility still need a person.
 
 ## When a change is not published
@@ -24,13 +28,27 @@ the page, the move is too large, the rate covers several terms, a table row coul
 which account has the highest rate, or our articles quote the old number. To resolve one, edit
 `data/product-research/*.json` (and any text), run `scripts/generate-products.py` and then `learn`.
 
+A page that does not open is tried twice and then left for the next run. It goes to "Para revisar" only after six runs in a
+row (3 days).
+
 Sites that refuse automated reading, or whose robots.txt forbids it, are never worked around. They are listed under
 "Conferência manual".
 
 ## Limits
 
-GitHub Actions is free for this public repository. There is at most one site build per scheduled run, about 31 a month, out of the 500
-that Cloudflare Pages allows per account. Status commits start with `[CF-Pages-Skip]`, so they build nothing.
+GitHub Actions is free for this public repository. The check runs twice a day and publishes only when a rate changed, so
+at most about 62 builds a month. The robot stops at 80 builds in a month (`MONTH_CAP`), out of the 500 that Cloudflare
+Pages allows for the whole account. Status commits start with `[CF-Pages-Skip]`, so they build nothing.
+
+## Year in titles
+
+`src/data/year.ts` holds the year shown in comparison titles. The first check after January 1 (New York time) moves it.
+URLs never contain it, and it does not change "Updated". Years that belong to a fact (tax limits, laws) are not touched.
+
+## IndexNow
+
+`.github/workflows/indexnow.yml` runs after every publication, waits for Cloudflare, reads the live sitemap and sends only
+the pages whose date changed. What was already sent is kept on the `rate-status` branch.
 
 ## Panel password
 

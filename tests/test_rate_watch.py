@@ -1,5 +1,7 @@
 """python3 -m unittest discover tests"""
 import importlib.util
+import json
+import tempfile
 import unittest
 
 spec = importlib.util.spec_from_file_location("rate_watch", "scripts/rate-watch.py")
@@ -69,7 +71,7 @@ class Robots(unittest.TestCase):
 class Mortgages(unittest.TestCase):
     page = ("7.000% Interest rate 7.204% APR These example purchase results are based on a $350,000 loan using a 30-year fixed rate conventional loan "
             "for ZIP code 60629 with 2.029 discount points. Rates as of 9:31 AM ET, December 24th, 2026 .")
-    old = {"id": "chase-home-lending", "rate": {"value": "30-year fixed conventional: 6.990% rate / 7.181% APR", "conditions": ""},
+    old = {"id": "chase-home-lending", "type": "mortgage", "rate": {"value": "30-year fixed conventional: 6.990% rate / 7.181% APR", "conditions": ""},
            "rateTable": [{"label": "30-year fixed conventional, $350,000 loan, ZIP 60629, 1.9 points", "value": "6.990% rate / 7.181% APR"}]}
 
     def test_rate_points_and_date_move_together(self):
@@ -82,6 +84,83 @@ class Mortgages(unittest.TestCase):
         for a, b in (("7.204", "6.204"), ("7.000", "9.000"), ("2.029", "9.000")):
             with self.subTest(b), self.assertRaises(rw.Review):
                 rw.check_mortgage(self.old, self.page.replace(a, b))
+
+    def test_us_bank_finds_each_term_in_its_own_table(self):
+        block = lambda head, loan, rows: f"{head} Term The term is the time. {rows} The rates and monthly payments shown are based on a loan amount of {loan} and more. "
+        line = lambda term, r, a, p: f"{term} {r}% {a}% $2,000 {p} Learn more Prequalify "
+        page = "monthly payments and points are current as of 12/24/2026 " + "".join(
+            block(h, loan, line("10/6 mo" if "ARM" in h else "30-year", f"7.{n}00", f"7.{n}50", "0.5")) for n, (h, loan, _) in enumerate(rw.USB, 1))
+        old = {"id": "us-bank-mortgage", "type": "mortgage", "rate": {"value": "x", "conditions": "Current as of 12/1/2026 with 0.9 points, a loan"},
+               "rateTable": [{"label": "Conventional fixed 30-year (0.941 points)", "value": "7.125% rate / 7.308% APR"},
+                             {"label": "FHA 30-year ($270,019 loan, 0.891 points)", "value": "7.250% rate / 7.300% APR"}]}
+        new = rw.check_mortgage(old, page + page)
+        self.assertEqual([r["value"] for r in new["rateTable"]], ["7.100% rate / 7.150% APR", "7.300% rate / 7.350% APR"])
+        self.assertEqual(new["rate"]["conditions"], "Current as of 12/24/2026 with 0.5 points, a loan")
+        self.assertIn("$270,019 loan, 0.5 points", new["rateTable"][1]["label"])
+        with self.assertRaises(rw.Review):
+            rw.check_mortgage(old, page.replace("Federal Housing", "Other"))
+
+    def test_wells_fargo_points_are_dollars(self):
+        page = ("These rates are based on a home in Austin, TX with a purchase price of $400,000 and a down payment of $80,000 "
+                + " ".join(f"Loan {n} Interest 6.500% APR 6.737% Points $2,400" for n in rw.WELLS.values())
+                + " Rates, terms, and fees as of 12/24/2026 10:15 AM Eastern Standard Time")
+        old = {"id": "wells-fargo-home-mortgage", "type": "mortgage", "rate": {"value": "x", "conditions": ""},
+               "rateTable": [{"label": f"{k} (points $1)", "value": "6.600% rate / 6.700% APR"} for k in rw.WELLS]}
+        self.assertEqual(rw.check_mortgage(old, page)["rateTable"][0], {"label": "30-year fixed rate (points $2,400)", "value": "6.500% rate / 6.737% APR"})
+        with self.assertRaises(rw.Review):
+            rw.check_mortgage(old, page.replace("Austin", "Dallas"))
+
+
+class Cards(unittest.TestCase):
+    def test_small_differences_in_the_same_page(self):
+        a = rw.page_text("in value your first year Opens overlay . APR 19.49%–27.99% variable APR. † Opens pricing and terms in new window")
+        b = rw.page_text("in value your first year . APR 19.24% - 27.74 % variable APR. ANNUAL FEE $95")
+        spec = {"anchors": {r: rw.learn_anchor(a, r) for r in ("19.49%", "27.99%")}, "also": []}
+        self.assertEqual(rw.compare(product(rate={"value": "19.49%–27.99%"}), spec, b, "cards"), {"19.49%": "19.24%", "27.99%": "27.74%"})
+
+    def test_min_of_notation(self):
+        self.assertEqual(rw.page_text("<b>17.99 Min. of (7.00+10.99) and 29.99 %– 28.74 Min. of (7.00+21.74) and 29.99 %</b>").strip(), "17.99% – 28.74%")
+
+    def test_purchase_and_transfer_share_a_range(self):
+        page = "After the intro period enjoy a variable purchase APR of 18.49% to all approved customers today"
+        rows = [{"label": "Purchase", "value": "18.49%"}, {"label": "Transfer", "value": "18.49%"}, {"label": "Penalty", "value": "Up to 29.99%"}]
+        spec = {"anchors": {"18.49%": rw.learn_anchor(page, "18.49%")}, "also": []}
+        card = product(type="credit-card", rate={"value": "18.49%"}, rateTable=rows)
+        self.assertEqual(rw.compare(card, spec, page.replace("18.49", "18.24"), "cards"), {"18.49%": "18.24%"})
+
+
+    def test_unconfirmed_cash_advance_rate_is_dropped(self):
+        card = {"rate": {"conditions": "Varies with Prime Rate (7.25% as of 12/15/2026). Cash advance APR 28.99% variable. Penalty APR up to 29.99%."},
+                "fees": ["Cash advance APR: 28.99% variable", "Late fee up to $40"]}
+        rw.forget(card, {"18.49%": "18.49%"}, "APR 18.49%")
+        self.assertEqual(card["rate"]["conditions"], "Varies with Prime Rate. Penalty APR up to 29.99%.")
+        self.assertEqual(card["fees"], ["Late fee up to $40"])
+
+
+class Limits(unittest.TestCase):
+    def run_in(self, today, year):
+        with tempfile.TemporaryDirectory() as d:
+            rw.TODAY, rw.YEAR_FILE = today, d + "/year.ts"
+            open(rw.YEAR_FILE, "w").write(f"export const SITE_YEAR = {year};")
+            return rw.turn_year(), open(rw.YEAR_FILE).read()
+
+    def test_year_turns_once_and_never_back(self):
+        saved = rw.TODAY, rw.YEAR_FILE
+        try:
+            self.assertEqual(self.run_in("2026-12-31", 2026)[0], None)
+            self.assertEqual(self.run_in("2027-01-01", 2026), (2027, "export const SITE_YEAR = 2027;"))
+            self.assertEqual(self.run_in("2027-01-02", 2027)[0], None)
+        finally:
+            rw.TODAY, rw.YEAR_FILE = saved
+
+    def test_month_cap(self):
+        with tempfile.TemporaryDirectory() as d:
+            for n, stops in ((rw.MONTH_CAP - 1, False), (rw.MONTH_CAP, True)):
+                json.dump({"runs": [{"outcome": "publicado", "t": rw.TODAY}] * n + [{"outcome": "publicado", "t": "2020-01-01"}] * 90}, open(d + "/s.json", "w"))
+                if stops:
+                    self.assertRaises(SystemExit, rw.cap, d + "/s.json")
+                else:
+                    rw.cap(d + "/s.json")
 
 
 if __name__ == "__main__":

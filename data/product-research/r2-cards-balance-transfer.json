@@ -531,7 +531,7 @@
     "category": "balance-transfer",
     "rate": {
       "kind": "APR",
-      "value": "17.74% to 26.74% variable APR",
+      "value": "17.99% to 26.99% variable APR",
       "conditions": "Applies after the intro periods."
     },
     "rateTable": [
@@ -545,11 +545,11 @@
       },
       {
         "label": "Regular APR",
-        "value": "17.74% - 26.74% variable"
+        "value": "17.99% - 26.99% variable"
       },
       {
         "label": "Cash advance APR",
-        "value": "28.74% variable"
+        "value": "28.99% variable"
       }
     ],
     "introApr": "0% intro APR for 18 months on balance transfers and 6 months on purchases.",
@@ -593,7 +593,7 @@
       "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
       "https://www.capitalone.com/apply/credit-cards/discover/?marketableOfferId=43100"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "editorial": {
       "bestFor": "Best for earning rewards while paying down",
       "why": "It adds 5% rotating-category cash back and a first-year Cashback Match to a 0% intro APR for 18 months on balance transfers, with a 3% transfer fee and no annual fee.",
@@ -601,7 +601,8 @@
       "watchOut": "Purchases get 0% for only 6 months, so new spending can accrue interest while a transferred balance is being paid. The 5% rate needs quarterly activation and has a cap."
     },
     "confidence": "medium",
-    "gaps": "Still offered after the Capital One acquisition: the Discover product page now carries a Capital One copyright and applications run on capitalone.com. Not verified: foreign transaction fee, late fee and penalty APR policy, dollar amount of the quarterly 5% maximum, the deadline to complete transfers, and the legal issuer name (the full rates-and-disclosures panel on the application page could not be read)."
+    "gaps": "Still offered after the Capital One acquisition: the Discover product page now carries a Capital One copyright and applications run on capitalone.com. Not verified: foreign transaction fee, late fee and penalty APR policy, dollar amount of the quarterly 5% maximum, the deadline to complete transfers, and the legal issuer name (the full rates-and-disclosures panel on the application page could not be read).",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "navy-federal-platinum-card",

@@ -560,7 +560,7 @@
     "category": "business",
     "rate": {
       "kind": "APR",
-      "value": "16.99% - 26.99% variable",
+      "value": "17.24% - 27.24% variable",
       "conditions": "After 0% intro APR on purchases for 9 months; based on creditworthiness."
     },
     "rateTable": [
@@ -570,7 +570,7 @@
       },
       {
         "label": "Purchase APR after intro",
-        "value": "16.99% - 26.99% variable"
+        "value": "17.24% - 27.24% variable"
       }
     ],
     "introApr": "0% intro APR on purchases for 9 months",
@@ -615,15 +615,16 @@
     "sourceUrls": [
       "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "editorial": {
       "bestFor": "Best for no-fee cash back abroad",
       "why": "Combines a $0 annual fee and unlimited 1.5% cash back with no foreign transaction fees, a 0% intro APR on purchases for 9 months and a $750 cash bonus after $6,000 in purchases in 3 months.",
       "goodFor": "Owners with excellent credit who want simple flat-rate cash back and make some international purchases.",
-      "watchOut": "Capital One labels this card for excellent credit. The intro APR lasts 9 months, then 16.99% - 26.99% variable. The bonus may not apply to existing or previous Capital One Business cardholders."
+      "watchOut": "Capital One labels this card for excellent credit. The intro APR lasts 9 months, then 17.24% - 27.24% variable. The bonus may not apply to existing or previous Capital One Business cardholders."
     },
     "confidence": "medium",
-    "gaps": "Read from the product page only (via fetch); full rates-and-fees disclosure (late fee, cash advance fee, balance transfer terms) not opened. Personal guarantee/bureau reporting not captured."
+    "gaps": "Read from the product page only (via fetch); full rates-and-fees disclosure (late fee, cash advance fee, balance transfer terms) not opened. Personal guarantee/bureau reporting not captured.",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "us-bank-triple-cash-rewards-business",

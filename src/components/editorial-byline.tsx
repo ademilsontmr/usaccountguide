@@ -30,7 +30,18 @@ const dateFormat = new Intl.DateTimeFormat("en-US", {
 });
 
 export function formatDate(iso: string) {
-  return dateFormat.format(new Date(`${iso}T00:00:00Z`));
+  return dateFormat.format(new Date(`${iso.slice(0, 10)}T00:00:00Z`));
+}
+
+/**
+ * "December 25, 2026, 11:20 AM ET" when the time of the change is known
+ * ("2026-12-25T11:20:00-05:00", written by scripts/rate-watch.py), else the date.
+ */
+export function formatUpdated(iso: string) {
+  const time = /T(\d{2}):(\d{2})/.exec(iso);
+  if (!time) return formatDate(iso);
+  const hour = Number(time[1]);
+  return `${formatDate(iso)}, ${hour % 12 || 12}:${time[2]} ${hour < 12 ? "AM" : "PM"} ET`;
 }
 
 function AuthorLink({ person }: { person: Author }) {
@@ -90,7 +101,7 @@ export function EditorialByline({
                     {" · "}
                   </>
                 ) : null}
-                Updated <time dateTime={updated}>{formatDate(updated)}</time>
+                Updated <time dateTime={updated}>{formatUpdated(updated)}</time>
               </p>
             </div>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{primary.bio}</p>
@@ -154,7 +165,7 @@ export function CompactByline({
           ) : null}
           {" · "}
           <span className="whitespace-nowrap">
-            Updated <time dateTime={updated}>{formatDate(updated)}</time>
+            Updated <time dateTime={updated}>{formatUpdated(updated)}</time>
           </span>
         </p>
         <p className="mt-1 flex gap-1.5">

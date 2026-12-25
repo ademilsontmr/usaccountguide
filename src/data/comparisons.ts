@@ -1,3 +1,4 @@
+import { SITE_YEAR } from "@/data/year";
 import type { ComparisonHub, ComparisonPage, ProductPick } from "@/data/product-types";
 import { COMPARISON_PICKS } from "@/data/comparison-picks";
 import { moreComparisonPages } from "@/data/comparisons-more";
@@ -16,11 +17,11 @@ const basePages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "",
-    title: "Best Banks in the USA (2026): Accounts Compared",
-    h1: "Best Banks in the USA (2026)",
+    title: `Best Banks in the USA (${SITE_YEAR}): Accounts Compared`,
+    h1: `Best Banks in the USA (${SITE_YEAR})`,
     description:
       "We compare savings and checking accounts from major US banks and online banks on APY, fees, minimums, access and conditions — with official links.",
-    keywords: ["best banks in the USA", "best banks 2026", "best bank accounts", "best US banks", "top banks in America"],
+    keywords: ["best banks in the USA", `best banks ${SITE_YEAR}`, "best bank accounts", "best US banks", "top banks in America"],
     ...BANK_TEAM,
     published: PUBLISHED,
     updated: UPDATED,
@@ -110,11 +111,11 @@ const basePages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "online-banks",
-    title: "Best Online Banks in America (2026)",
+    title: `Best Online Banks in America (${SITE_YEAR})`,
     h1: "Best Online Banks in America",
     description:
       "Online banks compared on savings APY, checking features, fees, ATM access and cash deposits — with each bank's conditions and official link.",
-    keywords: ["best online banks", "online banks", "best online bank 2026", "digital banks USA", "online bank accounts"],
+    keywords: ["best online banks", "online banks", `best online bank ${SITE_YEAR}`, "digital banks USA", "online bank accounts"],
     ...BANK_TEAM,
     published: PUBLISHED,
     updated: UPDATED,
@@ -163,7 +164,7 @@ const basePages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "high-yield-savings-accounts",
-    title: "Best High-Yield Savings Accounts (2026): APYs Compared",
+    title: `Best High-Yield Savings Accounts (${SITE_YEAR}): APYs Compared`,
     h1: "Best High-Yield Savings Accounts",
     description:
       "High-yield savings accounts compared on APY, minimums, fees and conditions, with what each rate requires and a link to the bank's official page.",
@@ -233,11 +234,11 @@ const basePages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "checking-accounts",
-    title: "Best Checking Accounts (2026): Fees and Features",
+    title: `Best Checking Accounts (${SITE_YEAR}): Fees and Features`,
     h1: "Best Checking Accounts",
     description:
       "Checking accounts from national and online banks compared on monthly fees and waivers, overdraft policy, ATM access and minimum deposits.",
-    keywords: ["best checking accounts", "checking account", "best checking account 2026", "free checking account", "checking account comparison"],
+    keywords: ["best checking accounts", "checking account", `best checking account ${SITE_YEAR}`, "free checking account", "checking account comparison"],
     ...BANK_TEAM,
     published: PUBLISHED,
     updated: UPDATED,
@@ -290,7 +291,7 @@ const basePages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "no-monthly-fee-banks",
-    title: "Best Banks with No Monthly Fees (2026)",
+    title: `Best Banks with No Monthly Fees (${SITE_YEAR})`,
     h1: "Best Banks with No Monthly Fees",
     description:
       "Banks and accounts with no monthly maintenance fee compared, including other fees that still apply, minimum deposits and access.",
@@ -405,11 +406,11 @@ const basePages: ComparisonPage[] = [
   {
     hub: "best-credit-cards",
     slug: "",
-    title: "Best Credit Cards in America (2026): Compared",
-    h1: "Best Credit Cards in America (2026)",
+    title: `Best Credit Cards in America (${SITE_YEAR}): Compared`,
+    h1: `Best Credit Cards in America (${SITE_YEAR})`,
     description:
       "We compare US credit cards on APR, annual fee, rewards, welcome offers, credit needed and eligibility — with each issuer's official link.",
-    keywords: ["best credit cards", "best credit cards 2026", "best credit cards in America", "credit card comparison", "top credit cards"],
+    keywords: ["best credit cards", `best credit cards ${SITE_YEAR}`, "best credit cards in America", "credit card comparison", "top credit cards"],
     ...CARD_TEAM,
     published: PUBLISHED,
     updated: UPDATED,
@@ -483,11 +484,11 @@ const basePages: ComparisonPage[] = [
   {
     hub: "best-credit-cards",
     slug: "cash-back",
-    title: "Best Cash Back Credit Cards (2026)",
+    title: `Best Cash Back Credit Cards (${SITE_YEAR})`,
     h1: "Best Cash Back Credit Cards",
     description:
       "Cash back credit cards compared on earn rates, caps, annual fees, APR, welcome offers and credit needed — flat-rate and category cards.",
-    keywords: ["best cash back credit cards", "cash back credit card", "2% cash back card", "best cash back card 2026", "flat rate cash back"],
+    keywords: ["best cash back credit cards", "cash back credit card", "2% cash back card", `best cash back card ${SITE_YEAR}`, "flat rate cash back"],
     ...CARD_TEAM,
     published: PUBLISHED,
     updated: UPDATED,
@@ -535,11 +536,11 @@ const basePages: ComparisonPage[] = [
   {
     hub: "best-credit-cards",
     slug: "travel",
-    title: "Best Travel Rewards Credit Cards (2026)",
+    title: `Best Travel Rewards Credit Cards (${SITE_YEAR})`,
     h1: "Best Travel Rewards Credit Cards",
     description:
       "Travel credit cards compared on earn rates, annual fees and credits, welcome bonuses, transfer partners, foreign transaction fees and APR.",
-    keywords: ["best travel credit cards", "travel rewards credit card", "best travel card 2026", "airline miles credit card", "no foreign transaction fee card"],
+    keywords: ["best travel credit cards", "travel rewards credit card", `best travel card ${SITE_YEAR}`, "airline miles credit card", "no foreign transaction fee card"],
     ...CARD_TEAM,
     published: PUBLISHED,
     updated: UPDATED,
@@ -587,7 +588,7 @@ const basePages: ComparisonPage[] = [
   {
     hub: "best-credit-cards",
     slug: "no-annual-fee",
-    title: "Best Credit Cards with No Annual Fee (2026)",
+    title: `Best Credit Cards with No Annual Fee (${SITE_YEAR})`,
     h1: "Best Credit Cards with No Annual Fee",
     description:
       "No-annual-fee credit cards compared on rewards, intro APR offers, regular APR, foreign transaction fees and credit needed.",
@@ -627,7 +628,7 @@ const basePages: ComparisonPage[] = [
   {
     hub: "best-credit-cards",
     slug: "secured",
-    title: "Best Secured Credit Cards (2026): Build Credit",
+    title: `Best Secured Credit Cards (${SITE_YEAR}): Build Credit`,
     h1: "Best Secured Credit Cards",
     description:
       "Secured credit cards compared on security deposit, annual fee, APR, credit bureau reporting, upgrade path to an unsecured card and eligibility.",

@@ -1,3 +1,4 @@
+import { SITE_YEAR } from "@/data/year";
 import type { ComparisonPage, ProductPick } from "@/data/product-types";
 import { COMPARISON_PICKS } from "@/data/comparison-picks";
 
@@ -14,7 +15,7 @@ export const moreComparisonPages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "cd-rates",
-    title: "Best CD Rates (2026): Terms, APYs & Penalties",
+    title: `Best CD Rates (${SITE_YEAR}): Terms, APYs & Penalties`,
     h1: "Best CD Rates",
     description:
       "Certificates of deposit from online banks and credit unions compared by term, APY, minimum deposit and early withdrawal penalty, with official links.",
@@ -125,7 +126,7 @@ export const moreComparisonPages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "money-market-accounts",
-    title: "Best Money Market Accounts (2026): APYs & Access",
+    title: `Best Money Market Accounts (${SITE_YEAR}): APYs & Access`,
     h1: "Best Money Market Accounts",
     description:
       "Money market accounts compared on APY, minimum balance, fees and check or debit card access, with each bank's conditions and official link.",
@@ -209,7 +210,7 @@ export const moreComparisonPages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "banking-apps",
-    title: "Best Banking Apps & Neobanks (2026) Compared",
+    title: `Best Banking Apps & Neobanks (${SITE_YEAR}) Compared`,
     h1: "Best Banking Apps and Neobanks",
     description:
       "Chime, Current, Varo, Wealthfront and other mobile-first accounts compared on fees, overdraft, ATM access, cash deposits and how FDIC insurance applies.",
@@ -293,7 +294,7 @@ export const moreComparisonPages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "student-checking-accounts",
-    title: "Best Student & Teen Checking Accounts (2026)",
+    title: `Best Student & Teen Checking Accounts (${SITE_YEAR})`,
     h1: "Best Student and Teen Checking Accounts",
     description:
       "Checking accounts for teens, college students and young adults compared on age rules, monthly fees, overdraft and parental controls, with official links.",
@@ -377,7 +378,7 @@ export const moreComparisonPages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "teen-checking-accounts",
-    title: "Best Teen Checking Accounts (2026): Ages, Fees, Controls",
+    title: `Best Teen Checking Accounts (${SITE_YEAR}): Ages, Fees, Controls`,
     h1: "Best Checking Accounts for Teens",
     description:
       "Teen checking accounts compared on minimum age, who must co-own, monthly fee, overdraft rules, parent controls and what happens at 18, from each bank's own pages.",
@@ -513,7 +514,7 @@ export const moreComparisonPages: ComparisonPage[] = [
   {
     hub: "best-credit-cards",
     slug: "balance-transfer",
-    title: "Best Balance Transfer Credit Cards (2026): 0% APR",
+    title: `Best Balance Transfer Credit Cards (${SITE_YEAR}): 0% APR`,
     h1: "Best Balance Transfer and 0% APR Credit Cards",
     description:
       "Balance transfer cards compared on 0% intro APR length, transfer fee, transfer deadline and regular APR, with each issuer's terms and official link.",
@@ -608,7 +609,7 @@ export const moreComparisonPages: ComparisonPage[] = [
   {
     hub: "best-credit-cards",
     slug: "airline",
-    title: "Best Airline Credit Cards (2026) Compared",
+    title: `Best Airline Credit Cards (${SITE_YEAR}) Compared`,
     h1: "Best Airline Credit Cards",
     description:
       "Delta, United, American, Southwest, Alaska and JetBlue credit cards compared on annual fee, miles, free checked bags, companion perks and conditions.",
@@ -701,7 +702,7 @@ export const moreComparisonPages: ComparisonPage[] = [
   {
     hub: "best-credit-cards",
     slug: "hotel",
-    title: "Best Hotel Credit Cards (2026) Compared",
+    title: `Best Hotel Credit Cards (${SITE_YEAR}) Compared`,
     h1: "Best Hotel Credit Cards",
     description:
       "Marriott, Hilton, Hyatt and IHG credit cards compared on annual fee, points, free night awards, elite status and the conditions behind each perk.",
@@ -785,7 +786,7 @@ export const moreComparisonPages: ComparisonPage[] = [
   {
     hub: "best-credit-cards",
     slug: "business",
-    title: "Best Business Credit Cards (2026) Compared",
+    title: `Best Business Credit Cards (${SITE_YEAR}) Compared`,
     h1: "Best Business Credit Cards",
     description:
       "Small business credit cards from Chase, American Express, Capital One, Bank of America, U.S. Bank and Wells Fargo compared on fees, rewards and terms.",
@@ -962,7 +963,7 @@ export const moreComparisonPages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "international-students",
-    title: "Banking for International Students in the USA (2026)",
+    title: `Banking for International Students in the USA (${SITE_YEAR})`,
     h1: "Bank Accounts and Credit Cards for International Students in the USA",
     description:
       "A step-by-step guide for F-1 and J-1 students: opening a US bank account without an SSN, documents banks accept, getting an ITIN and a first credit card.",
@@ -1161,7 +1162,7 @@ export const moreComparisonPages: ComparisonPage[] = [
   {
     hub: "best-credit-cards",
     slug: "student-credit-cards",
-    title: "Best Student Credit Cards (2026): No Annual Fee",
+    title: `Best Student Credit Cards (${SITE_YEAR}): No Annual Fee`,
     h1: "Best Student Credit Cards",
     description:
       "Student credit cards compared on rewards, APR, bonus, foreign transaction fee and who can apply — including what issuers say about applying with an ITIN.",

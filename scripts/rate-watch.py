@@ -12,11 +12,16 @@ import datetime
 import glob
 import html
 import json
+import os
 import re
+import shutil
+import signal
 import subprocess
 import sys
+import tempfile
 import threading
 from concurrent.futures import ThreadPoolExecutor
+from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
 
 AGENT = "Mozilla/5.0 (compatible; rate-check/1.0)"
@@ -28,7 +33,12 @@ MAX_MOVE = {"mortgage": 0.75, "savings": 0.75, "loans": 1.5, "cards": 1.0}
 BY_HAND = {"schwab-bank-investor-checking": "a página cita a mesma taxa para outra conta",
            "navy-federal-standard-certificate": "a tabela não identifica os prazos com segurança"}
 PCT = re.compile(r"(?<![\d.])\d{1,2}\.\d{1,3} ?%")
-TODAY = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=5)).date().isoformat()
+YEAR_FILE = "src/data/year.ts"
+MONTH_CAP = 80  # site builds this robot may ask for in a month; Cloudflare Pages allows 500 per account
+WHOLE = 6000  # a page read with Chrome that is shorter than this is only the menu, not the content
+CLOSED = "a página não abriu no navegador automático"
+NOW = datetime.datetime.now(ZoneInfo("America/New_York")).replace(second=0, microsecond=0).isoformat()  # 2026-12-25T11:20:00-05:00
+TODAY = NOW[:10]
 
 
 # ---------------------------------------------------------------- reading
@@ -40,9 +50,50 @@ def curl(url):
     return code, kind, body
 
 
+def chrome():
+    mac = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+    return shutil.which("google-chrome") or shutil.which("chromium") or (mac if os.path.exists(mac) else None)
+
+
+def render(url):
+    """The page as a plain headless Chrome shows it, for tables that are filled in by script."""
+    if not chrome():
+        return ""
+    home = tempfile.mkdtemp()
+    page = os.path.join(home, "page.html")
+    try:
+        # Output goes to a file and Chrome runs in its own group: a helper that survives a timeout can not hold us.
+        with open(page, "wb") as out:
+            p = subprocess.Popen([chrome(), "--headless=new", "--disable-gpu", "--no-first-run", "--user-data-dir=" + home,
+                                  "--virtual-time-budget=15000", "--dump-dom", url],
+                                 stdin=subprocess.DEVNULL, stdout=out, stderr=subprocess.DEVNULL, start_new_session=True)
+            try:
+                p.wait(timeout=40)
+            except subprocess.TimeoutExpired:
+                pass
+            try:
+                os.killpg(p.pid, signal.SIGKILL)
+            except (ProcessLookupError, PermissionError):
+                pass
+            p.wait()
+        return open(page, encoding="utf8", errors="ignore").read()
+    finally:
+        shutil.rmtree(home, ignore_errors=True)
+
+
+def tidy(text):
+    """The same page is served with small differences: footnote marks, link notes, spaces around dashes."""
+    text = re.sub(r"[†‡\u200b\ufeff]|\bOpens (?:in |pricing |and |terms |new |a |an )*(?:window|overlay|tab)\b|\bOpens ?$", " ", text)
+    text = re.sub(r"(?<=[\d\0]) ?% ?[–-] ?(?=[\d\0])", "% – ", text)
+    text = re.sub(r"(?<=[\d\0]) %", "%", text)
+    return re.sub(r"\s+", " ", text)
+
+
 def page_text(body):
     body = re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", body)
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", body)))
+    text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", body)))
+    # Chase writes "17.99 Min. of (7.00+10.99) and 29.99 %" for a plain 17.99%.
+    return tidy(re.sub(r"(\d+\.\d+) Min\. of \([\d.]+ ?\+ ?[\d.]+\) and [\d.]+ ?%", r"\1%", text))
 
 
 def robots_allows(robots, path):
@@ -65,11 +116,12 @@ def robots_allows(robots, path):
     return best[1]
 
 
-def fetch_all(urls):
-    """url -> (text, problem)"""
+def fetch_all(urls, scripted=(), patience=2):
+    """url -> (text, problem). Pages in `scripted` are read with Chrome."""
     hosts = sorted({"{0.scheme}://{0.netloc}".format(urlsplit(u)) for u in urls})
     locks = {h: threading.Lock() for h in hosts}  # one request at a time per site
-    with ThreadPoolExecutor(12) as pool:
+    browsers, stuck = threading.Semaphore(4), dict.fromkeys(hosts, 0)  # a site that fails twice in a row is left for tomorrow
+    with ThreadPoolExecutor(16) as pool:
         robots = dict(zip(hosts, pool.map(lambda h: curl(h + "/robots.txt"), hosts)))
 
         def one(u):
@@ -78,12 +130,24 @@ def fetch_all(urls):
             if code == "200" and "html" not in kind and not robots_allows(body, s.path + ("?" + s.query if s.query else "")):
                 return "", "o site pede que robôs não leiam esta página"
             with locks["{0.scheme}://{0.netloc}".format(s)]:
+                if u in scripted:
+                    host = "{0.scheme}://{0.netloc}".format(s)
+                    text = ""
+                    if stuck[host] < patience:
+                        with browsers:
+                            text = page_text(render(u))
+                        stuck[host] = 0 if len(text) > WHOLE else stuck[host] + 1
+                    return (text, None) if len(text) > WHOLE else ("", CLOSED)
                 code, kind, body = curl(u)
             if code != "200":
                 return "", "o site recusou a leitura automática" if code in ("401", "403", "429") else f"não abriu (HTTP {code})"
             return (page_text(body), None) if "html" in kind else ("", "não é uma página comum (PDF)")
 
-        return dict(zip(urls, pool.map(one, urls)))
+        pages = dict(zip(urls, pool.map(one, urls)))
+        again = [u for u in urls if pages[u][1] in (CLOSED, "não abriu (HTTP 000)")]
+        stuck = dict.fromkeys(hosts, 0)
+        pages.update(zip(again, pool.map(one, again)))
+        return pages
 
 
 # ---------------------------------------------------------------- data
@@ -125,7 +189,8 @@ def masked(words):
 
 def pattern(before, after):
     part = lambda s: re.escape(s).replace("\0", r"\d[\d.,]*").replace("\\\0", r"\d[\d.,]*")
-    return part(before) + r"(?<![\d.])(\d{1,2}\.\d{1,3}) ?%" + part(after)
+    before, after = re.sub(r" ?% ?[–-]$", "% –", tidy(before).rstrip()), re.sub(r"^ ?[–-] ?", "– ", tidy(after).lstrip())
+    return part(before) + r" ?(?<![\d.])(\d{1,2}\.\d{1,3}) ?% ?" + part(after)
 
 
 def learn_anchor(text, rate):
@@ -140,9 +205,28 @@ def learn_anchor(text, rate):
     return None
 
 
-def learn(products):
-    pages = fetch_all(sorted({u for p in products.values() for u in urls_of(p)}))
+def learn(products, only=()):
     watch, manual = {}, {}
+    saved = json.load(open(WATCH, encoding="utf8")) if os.path.exists(WATCH) else {"watch": {}, "manual": {}}
+    if only:
+        products = {i: products[i] for i in only}
+    learn_from(products, False, watch, manual)
+    refused = {i: w for i, w in manual.items() if "robôs" in w or "recusou" in w or i in BY_HAND}
+    rest = {i: products[i] for i in manual if i not in refused}
+    learn_from(rest, True, watch, manual)
+    watch.update({i: s for i, s in saved["watch"].items() if i not in watch and (s.get("lag") or only)})
+    if only:
+        manual = {**saved["manual"], **manual}
+    for id_ in watch:
+        manual.pop(id_, None)
+    json.dump({"watch": watch, "manual": manual}, open(WATCH, "w", encoding="utf8"), indent=1, ensure_ascii=False)
+    open(WATCH, "a").write("\n")
+    print(f"{len(watch)} watched ({sum(bool(w.get('scripted')) for w in watch.values())} with Chrome), {len(manual)} manual, {len(MORTGAGES)} mortgage tables")
+
+
+def learn_from(products, scripted, watch, manual):
+    urls = sorted({u for p in products.values() for u in urls_of(p) if not u.lower().endswith(".pdf")})
+    pages = fetch_all(urls, urls if scripted else (), patience=6)
     for id_, p in products.items():
         if id_ in MORTGAGES:
             continue
@@ -152,19 +236,17 @@ def learn(products):
         if id_ in BY_HAND:
             manual[id_] = BY_HAND[id_]
             continue
-        problems = [pages[u][1] for u in urls_of(p) if pages[u][1]]
-        for u in urls_of(p):
+        mine = [u for u in urls_of(p) if u in pages]
+        problems = [pages[u][1] for u in mine if pages[u][1]]
+        for u in mine:
             text = pages[u][0]
             anchors = {r: learn_anchor(text, r) for r in dict.fromkeys(rates + table_rates(p))} if text else {}
             if text and all(anchors[r] for r in rates):
                 also = [r for r in pct((p.get("rate") or {}).get("conditions")) if r not in anchors and r in pct(text)]
-                watch[id_] = {"url": u, "anchors": {k: v for k, v in anchors.items() if v}, "also": also}
+                watch[id_] = {"url": u, "anchors": {k: v for k, v in anchors.items() if v}, "also": also, **({"scripted": True} if scripted else {})}
                 break
         else:
-            manual[id_] = problems[0] if len(problems) == len(urls_of(p)) else "a taxa não aparece de forma clara na página"
-    json.dump({"watch": watch, "manual": manual}, open(WATCH, "w", encoding="utf8"), indent=1, ensure_ascii=False)
-    open(WATCH, "a").write("\n")
-    print(f"{len(watch)} watched, {len(manual)} manual, {len(MORTGAGES)} mortgage tables")
+            manual[id_] = problems[0] if problems and len(problems) == len(mine) else "a taxa não aparece de forma clara na página"
 
 
 class Review(Exception):
@@ -177,7 +259,9 @@ def compare(p, spec, text, group):
         found = set(re.findall(pattern(before, after), text))
         if len(found) != 1:
             raise Review("a página mudou de formato; não achei a taxa com segurança")
-        moves[old] = found.pop() + "%"
+        now = found.pop() + "%"
+        # Some banks update the terms before the marketing page: "lag" is the older number we know it still shows.
+        moves[old] = old if spec.get("lag", {}).get(old) == now else now
     missing = [r for r in spec["also"] if r not in pct(text)]
     if missing:
         raise Review(f"a taxa secundária {', '.join(missing)} sumiu da página")
@@ -189,9 +273,10 @@ def compare(p, spec, text, group):
             raise Review(f"mudança grande demais para publicar sozinho: {a} para {b}")
         if a in pct(text) and a not in moves.values():
             raise Review(f"a página mostra {b}, mas ainda cita {a}")
-    if any(sum(a in pct(r.get("value")) for r in p.get("rateTable") or []) > 1 for a in changed):
+    # A card's purchase and transfer APRs are one range; 29.99% is the legal cap printed by the banks.
+    if group != "cards" and any(sum(a in pct(r.get("value")) for r in p.get("rateTable") or []) > 1 for a in changed):
         raise Review("a taxa mudou, mas vale para mais de um prazo na nossa tabela; confira cada linha")
-    if set(table_rates(p)) - set(moves):
+    if set(table_rates(p)) - set(moves) - ({"29.99%"} if group == "cards" else set()):
         raise Review("a taxa mudou, mas não consegui conferir a tabela inteira")
     return changed
 
@@ -204,6 +289,20 @@ def swap(value, moves):
     if isinstance(value, dict):
         return {k: v if k in ("sourceUrls", "officialUrl", "id") else swap(v, moves) for k, v in value.items()}
     return value
+
+
+def forget(p, moves, text):
+    """After a card's APR moved, drop cash advance APRs and Prime Rate notes that the page does not confirm."""
+    stale = lambda s: any(r != "29.99%" and r not in moves and r not in pct(text) for r in pct(s))
+    note = re.compile(r"[;,.]? ?[Cc]ash advance APR:? \d\d\.\d+%(?: variable)?")
+    rate = p["rate"]
+    if rate.get("conditions"):
+        words = re.sub(r" \([\d.]+% as of [\d/]+\)", "", rate["conditions"])
+        words = note.sub(lambda m: "" if stale(m.group()) else m.group(), words).strip(" ;,")
+        rate["conditions"] = (words[:1].upper() + words[1:]).rstrip(".") + "." if words else None
+    for key, value in p.items():
+        if isinstance(value, list) and all(isinstance(v, str) for v in value):
+            p[key] = [v for v in value if not (v.lower().startswith("cash advance apr") and stale(v))]
 
 
 def swap_picks(source, id_, moves):
@@ -298,7 +397,88 @@ def veterans(p, text):
     return "30-year fixed VA purchase: " + first[2], conditions, table
 
 
-MORTGAGES = {
+WELLS = {"30-year fixed rate": "30-Year Fixed Rate", "15-year fixed rate": "15-Year Fixed Rate",
+         "30-year fixed-rate VA": "30-Year Fixed-Rate VA", "7/6-month ARM": "7/6-Month ARM"}
+
+
+def wells(p, text):
+    need(r"These rates are based on a home in (Austin, TX) with a purchase price of \$400,000 and a down payment of \$80,000", text, "o exemplo de Austin")
+    when = need(r"Rates, terms, and fees as of (\d+/\d+/20\d\d \d+:\d+ [AP]M Eastern (?:Standard|Daylight) Time)", text, "a data das taxas")
+    table, first = [], None
+    for label, name in WELLS.items():
+        rate, apr, points = need(r"Loan " + re.escape(name) + r" Interest ([\d.]+)% APR ([\d.]+)% Points (\$[\d,]+)", text, name)
+        # Points are in dollars here; the loan is $320,000.
+        table.append({"label": f"{label} (points {points})", "value": row(rate, apr, int(points[1:].replace(",", "")) / 3200)})
+        first = first or points
+    conditions = re.sub(r"points \$[\d,]+\. Rates, terms and fees as of .*? Time", f"points {first}. Rates, terms and fees as of {when}", p["rate"]["conditions"])
+    return "30-year fixed: " + table[0]["value"], conditions, table
+
+
+USB = [("Conventional fixed-rate loans", "$405,000", "Conventional fixed "), ("Conforming adjustable-rate mortgage (ARM) loans", "$405,000", "Conforming ARM "),
+       ("Federal Housing Administration (FHA) loans", "$270,019", "FHA "), ("Veterans Affairs (VA) loans", "$383,625", "VA "),
+       ("Jumbo loans", "$940,000", "Jumbo fixed "), ("Jumbo adjustable-rate mortgage (ARM) loans", "$940,000", "Jumbo ARM ")]
+
+
+def usbank(p, text):
+    when = need(r"monthly payments and points are current as of (\d+/\d+/20\d\d)", text, "a data das taxas")
+    seen = {}
+    for heading, loan, label in USB:
+        start = text.find(heading + " Term ")
+        end = text.find("The rates and monthly payments shown are based on a loan amount of ", start)
+        if start < 0 or end < 0 or not text[end:].startswith("The rates and monthly payments shown are based on a loan amount of " + loan):
+            raise Review(f"a tabela \"{heading}\" mudou")
+        for term, rate, apr, points in re.findall(r"(\d+-year|\d+/\d+ (?:mo|yr)) ([\d.]+)% ([\d.]+)% \$[\d,]+ ([\d.]+) Learn more", text[start:end]):
+            if seen.setdefault(label + term, (rate, apr, points)) != (rate, apr, points):
+                raise Review(f"a linha {label}{term} aparece com duas taxas")
+    table = []
+    for r in p["rateTable"]:
+        key = r["label"].split(" (")[0]
+        if key not in seen:
+            raise Review(f"a linha \"{key}\" sumiu da tabela")
+        rate, apr, points = seen[key]
+        table.append({"label": re.sub(r"[\d.]+ points", f"{points} points", r["label"]), "value": row(rate, apr, points)})
+    points = seen["Conventional fixed 30-year"][2]
+    conditions = re.sub(r"^Current as of \S+ with [\d.]+ points", f"Current as of {when} with {points} points", p["rate"]["conditions"])
+    return "30-year conventional fixed: " + table[0]["value"], conditions, table
+
+
+CDS = {  # table text -> (term, unit, APY) or (APY, term, unit)
+    "american-express-cd": r"(?P<apy>[\d.]+)% APY (?P<n>\d+)-(?P<unit>month) term",
+    "capital-one-360-cd": r"(?P<n>\d+) (?P<unit>Month)s (?P<apy>[\d.]+)% \$[\d,]+",
+    "barclays-online-cd": r"(?<!-)\b(?P<n>\d+) (?P<unit>Month)s (?P<apy>[\d.]+)%",
+    "cit-bank-term-cd": r"CD Term Rates 2 - (?P<n>\d+)-(?P<unit>Year|Month) APY 1 (?P<apy>[\d.]+) ?%",
+}
+
+
+def cd_table(p, text):
+    seen = {}
+    for m in re.finditer(CDS[p["id"]], text):
+        term = f"{m['n']}-{m['unit'].lower()}"
+        if seen.setdefault(term, m["apy"]) != m["apy"]:
+            raise Review(f"o prazo {term} aparece com duas taxas")
+    if set(seen) != {r["label"] for r in p["rateTable"]}:
+        raise Review("os prazos da tabela mudaram")
+    if any(not 0 < float(a) < 9 for a in seen.values()):
+        raise Review("há uma taxa fora do esperado na tabela")
+    best = max(seen.values(), key=float)
+    top = [t.split("-")[0] for t in seen if seen[t] == best]
+    names = " and ".join(filter(None, [", ".join(f"{t}-" for t in top[:-1]), top[-1] + "-month"]))
+    conditions = re.sub(r"Highest advertised APY is .*", f"Highest advertised APY is {best}% on the {names} term{'s' if len(top) > 1 else ''}.", p["rate"]["conditions"])
+    main = re.search(r"\((\d+-\w+)\)", p["rate"]["value"]).group(1)
+    return f"{seen[main]}% APY ({main})", conditions, [{"label": r["label"], "value": f"{seen[r['label']]}% APY"} for r in p["rateTable"]]
+
+
+CD_PAGES = {
+    "american-express-cd": "https://www.americanexpress.com/en-us/banking/online-savings/cd-account/",
+    "capital-one-360-cd": "https://www.capitalone.com/bank/cds/online-cds/",
+    "barclays-online-cd": "https://banking.us.barclays/online-cds.html",
+    "cit-bank-term-cd": "https://www.cit.com/cit-bank/bank/cds/term-cds",
+}
+SCRIPTED = {*CD_PAGES.values(), "https://www.wellsfargo.com/mortgage/rates/", "https://www.usbank.com/home-loans/mortgage/mortgage-rates.html"}
+MORTGAGES = {  # products whose whole table is read row by row
+    **{i: (u, cd_table) for i, u in CD_PAGES.items()},
+    "wells-fargo-home-mortgage": ("https://www.wellsfargo.com/mortgage/rates/", wells),
+    "us-bank-mortgage": ("https://www.usbank.com/home-loans/mortgage/mortgage-rates.html", usbank),
     "chase-home-lending": ("https://www.chase.com/personal/mortgage/mortgage-rates", chase),
     "navy-federal-mortgage": ("https://www.navyfederal.org/loans-cards/mortgage/mortgage-rates.html", navy),
     "veterans-united-home-loans": ("https://www.veteransunited.com/va-loans/va-mortgage-rates/", veterans),
@@ -312,7 +492,7 @@ def check_mortgage(p, text):
         raise Review("a tabela tem linhas diferentes das nossas")
     for key in before:
         for a, b in zip(pct(before[key]), pct(after[key])):
-            if abs(float(a[:-1]) - float(b[:-1])) > MAX_MOVE["mortgage"]:
+            if abs(float(a[:-1]) - float(b[:-1])) > MAX_MOVE[GROUPS[p["type"]]]:
                 raise Review(f"mudança grande demais para publicar sozinho: {key}, {a} para {b}")
     if table == p["rateTable"] and value == p["rate"]["value"]:
         return None
@@ -326,15 +506,18 @@ def check(group, dry):
     in_group = lambda p: group in ("all", GROUPS[p["type"]])
     specs = {i: s["url"] for i, s in known["watch"].items() if i in products and in_group(products[i])}
     specs.update({i: u for i, (u, _) in MORTGAGES.items() if in_group(products[i])})
-    pages = fetch_all(sorted(set(specs.values())))
+    pages = fetch_all(sorted(set(specs.values())), SCRIPTED | {s["url"] for s in known["watch"].values() if s.get("scripted")})
     picks = open(PICKS, encoding="utf8").read()
-    checked, changed, review = {}, [], []
+    checked, changed, review, closed = {}, [], [], []
     leaders = {k: order(products, k) for k in ("savings", "money-market", "cd")}
     note = lambda p, why: review.append({"id": p["id"], "name": name_of(p), "group": GROUPS[p["type"]], "why": why, "url": specs[p["id"]]})
 
     for id_, url in specs.items():
         p, g = products[id_], GROUPS[products[id_]["type"]]
         text, problem = pages[url]
+        if problem and ("não abriu" in problem):
+            closed.append({"id": id_, "name": name_of(p), "group": g, "why": problem, "url": url})
+            continue
         if problem:
             note(p, problem)
             continue
@@ -348,7 +531,12 @@ def check(group, dry):
                 stale = {r: r for r in pct(old) if r not in pct(new["rate"]["value"])}
                 if stale and other_mentions(p, stale):
                     raise Review(f"mudou, mas a taxa antiga também está em textos de {', '.join(other_mentions(p, stale))}")
+                backup = json.loads(json.dumps(p))
                 p.update(new, asOf=f"{TODAY} (checked)")
+                if p["type"] in leaders and order(products, p["type"]) != leaders[p["type"]]:
+                    p.clear()
+                    p.update(backup)
+                    raise Review("a tabela mudou e altera quem tem a maior taxa; os textos precisam de revisão")
             else:
                 moves = compare(p, known["watch"][id_], text, g)
                 checked[g] = checked.get(g, 0) + 1
@@ -359,13 +547,15 @@ def check(group, dry):
                     raise Review(f"mudou para {', '.join(moves.values())}, mas a taxa antiga também está em textos de {', '.join(elsewhere)}")
                 backup = json.loads(json.dumps(p))
                 p.update(swap(p, moves))
+                if g == "cards":
+                    forget(p, {**moves, **{b: b for b in moves.values()}}, text)
                 if p["type"] in leaders and order(products, p["type"]) != leaders[p["type"]]:
                     p.update(backup)
                     raise Review(f"mudou para {', '.join(moves.values())} e altera quem tem a maior taxa; os textos precisam de revisão")
                 picks = swap_picks(picks, id_, moves)
                 spec = known["watch"][id_]
                 spec["anchors"] = {moves.get(k, k): v for k, v in spec["anchors"].items()}
-            p["termsChanged"] = TODAY
+            p["termsChanged"] = NOW  # the time shows next to "Updated"
             changed.append({"id": id_, "name": name_of(p), "group": g, "from": old, "to": p["rate"]["value"], "url": url})
         except Review as why:
             note(p, str(why))
@@ -382,14 +572,47 @@ def check(group, dry):
               for i, why in known["manual"].items() if i in products]
     manual += [{"id": i, "name": name_of(p), "group": "mortgage", "why": "a taxa não aparece de forma clara na página", "url": p["officialUrl"]}
                for i, p in products.items() if p["type"] == "mortgage" and i not in MORTGAGES and main_rates(p) and i not in known["manual"]]
+    year = None if dry else turn_year()
     status = {"ran": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "scope": group, "checked": checked,
-              "changed": changed, "review": review, "manual": manual}
+              "changed": changed, "review": review, "manual": manual, "closed": closed, "year": year}
     json.dump(status, open(STATUS, "w", encoding="utf8"), indent=1, ensure_ascii=False)
-    print(f"checked {sum(checked.values())}, changed {len(changed)}, review {len(review)}, manual {len(manual)}")
+    print(f"checked {sum(checked.values())}, changed {len(changed)}, review {len(review)}, did not open {len(closed)}, manual {len(manual)}")
     for c in changed:
         print("  changed", c["id"], "|", c["from"], "->", c["to"])
-    for r in review:
-        print("  review ", r["id"], "|", r["why"])
+    for r in review + closed:
+        print("  review " if r in review else "  closed ", r["id"], "|", r["why"])
+
+
+def turn_year():
+    """From January 1, New York time, titles that say (2026) say (2027). Returns the new year when it changed."""
+    source = open(YEAR_FILE, encoding="utf8").read()
+    shown = int(re.search(r"SITE_YEAR = (\d{4})", source).group(1))
+    now = int(TODAY[:4])
+    if now <= shown:
+        return None
+    open(YEAR_FILE, "w", encoding="utf8").write(source.replace(f"SITE_YEAR = {shown}", f"SITE_YEAR = {now}"))
+    return now
+
+
+def cap(previous):
+    """Exit with an error when this month's builds reached the limit."""
+    try:
+        runs = json.load(open(previous, encoding="utf8")).get("runs", [])
+    except (OSError, ValueError):
+        runs = []
+    used = sum(r["outcome"] == "publicado" and r["t"][:7] == TODAY[:7] for r in runs)
+    print(f"{used} of {MONTH_CAP} builds used this month")
+    if used >= MONTH_CAP:
+        sys.exit(1)
+
+
+def announced(count, result):
+    """Note the IndexNow result in the report."""
+    status = json.load(open(STATUS, encoding="utf8"))
+    old = status.get("notice") or {}
+    now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    status["notice"] = {"t": now, "count": int(count), "result": result} if int(count) or result != "ok" else {**old, "checked": now}
+    json.dump(status, open(STATUS, "w", encoding="utf8"), indent=1, ensure_ascii=False)
 
 
 def record(previous, outcome, run_url):
@@ -399,12 +622,18 @@ def record(previous, outcome, run_url):
         old = json.load(open(previous, encoding="utf8"))
     except (OSError, ValueError):
         old = {}
+    # A page that fails now and then is normal; one that stays closed for 3 days (6 runs) needs a person.
+    before = old.get("misses", {})
+    status["misses"] = {**({} if status["scope"] == "all" else before), **{c["id"]: before.get(c["id"], 0) + 1 for c in status.get("closed", [])}}
+    status["review"] += [{**c, "why": "a página não abre há 3 dias"} for c in status.get("closed", []) if status["misses"][c["id"]] >= 6]
     status.update(outcome=outcome, run=run_url)
     changes = [{**c, "t": status["ran"]} for c in status["changed"]] if outcome == "publicado" else []
     status["changes"] = (changes + old.get("changes", []))[:60]
     line = {"t": status["ran"], "scope": status["scope"], "checked": sum(status["checked"].values()), "changed": len(status["changed"]),
             "review": len(status["review"]), "outcome": outcome, "run": run_url}
-    status["runs"] = ([line] + old.get("runs", []))[:60]
+    status["runs"] = ([line] + old.get("runs", []))[:120]
+    status["notice"] = old.get("notice")
+    status["cap"] = MONTH_CAP
     json.dump(status, open(STATUS, "w", encoding="utf8"), indent=1, ensure_ascii=False)
 
 
@@ -417,9 +646,13 @@ for _path in glob.glob("data/product-research/*.json"):
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if args[:1] == ["learn"]:
-        learn(load()[1])
+        learn(load()[1], args[1:])
     elif args[:1] == ["check"] and (args[1:] or ["all"])[0] in ("all", "mortgage", "savings", "loans", "cards"):
         check((args[1:] or ["all"])[0], "--dry-run" in sys.argv)
+    elif args[:1] == ["cap"] and len(args) == 2:
+        cap(args[1])
+    elif args[:1] == ["announced"] and len(args) == 3:
+        announced(*args[1:])
     elif args[:1] == ["record"] and len(args) == 4:
         record(*args[1:])
     else:

@@ -1568,8 +1568,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.74%–28.74% variable",
-      "conditions": "After intro period, terms show tiers of 18.74%, 24.74% or 28.74% based on creditworthiness; varies with Prime Rate. Cash advance APR 28.74% variable."
+      "value": "18.99%–28.99% variable",
+      "conditions": "After intro period, based on creditworthiness; varies with Prime Rate. Cash advance APR 28.99% variable."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -1613,8 +1613,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/quicksilver/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": null
   },
   {
@@ -1625,8 +1625,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.74%–28.74% variable",
-      "conditions": "After intro period, terms show tiers of 18.74%, 23.74%, 26.74% or 28.74% based on creditworthiness (Prime + 11.74% to 21.74%). Cash advance APR 28.74% variable."
+      "value": "18.99%–28.99% variable",
+      "conditions": "After intro period, based on creditworthiness (Prime + 11.74% to 21.74%). Cash advance APR 28.99% variable."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -1674,8 +1674,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.discover.com/credit-cards/cash-back/it-card/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": null
   },
   {
@@ -1921,7 +1921,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "29.24% variable",
+      "value": "29.49% variable",
       "conditions": null
     },
     "earlyWithdrawalPenalty": null,
@@ -1965,8 +1965,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/platinum-secured/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": null
   },
   {
@@ -1977,7 +1977,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "29.24% variable",
+      "value": "29.49% variable",
       "conditions": null
     },
     "earlyWithdrawalPenalty": null,
@@ -2023,8 +2023,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/quicksilver-secured/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": null
   },
   {
@@ -2266,7 +2266,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "29.24% variable",
+      "value": "29.49% variable",
       "conditions": null
     },
     "earlyWithdrawalPenalty": null,
@@ -2307,8 +2307,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/platinum/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": null
   },
   {
@@ -2319,7 +2319,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.74% - 28.74% variable",
+      "value": "18.99% - 28.99% variable",
       "conditions": "Based on creditworthiness"
     },
     "earlyWithdrawalPenalty": null,
@@ -2360,8 +2360,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/savor-student/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": null
   },
   {
@@ -2372,7 +2372,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.74% - 28.74% variable",
+      "value": "18.99% - 28.99% variable",
       "conditions": "Based on creditworthiness"
     },
     "earlyWithdrawalPenalty": null,
@@ -2415,8 +2415,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/quicksilver-student/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": null
   },
   {
@@ -2427,7 +2427,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "16.74% - 25.74% variable",
+      "value": "16.99% - 25.99% variable",
       "conditions": "After intro period"
     },
     "earlyWithdrawalPenalty": null,
@@ -2437,7 +2437,7 @@ export const products: FinancialProduct[] = [
     "fundingTime": null,
     "category": "student",
     "introApr": "0% intro APR for 6 months on purchases",
-    "balanceTransferFee": "No fee at the standard transfer APR (16.74% - 25.74% variable); 5% fee for transfers at a promotional APR Discover may offer",
+    "balanceTransferFee": "No fee at the standard transfer APR (16.99% - 25.99% variable); 5% fee for transfers at a promotional APR Discover may offer",
     "annualFee": "$0",
     "monthlyFee": null,
     "monthlyFeeWaiver": null,
@@ -2455,7 +2455,7 @@ export const products: FinancialProduct[] = [
     "eligibility": "At least 18 and meet income requirements; applicants typically need proof of enrollment",
     "perks": [],
     "otherFees": [
-      "Cash advance APR 28.74% variable",
+      "Cash advance APR 28.99% variable",
       "Cash advance fee: $10 or 5% of each advance, whichever is greater"
     ],
     "restrictions": [
@@ -2472,8 +2472,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.discover.com/credit-cards/student-credit-card/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": null
   },
   {
@@ -2676,8 +2676,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "19.74%, 24.74% or 28.74% variable",
-      "conditions": "Purchase and transfer APR based on creditworthiness (Prime + 12.74%, 17.74% or 21.74%); cash advance APR 28.74%."
+      "value": "19.99%–28.99% variable",
+      "conditions": "Purchase and transfer APR based on creditworthiness (Prime + 12.74%, 17.74% or 21.74%); cash advance APR 28.99%."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -2725,8 +2725,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/venture/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": null
   },
   {
@@ -2737,8 +2737,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "19.74%, 24.74% or 28.74% variable",
-      "conditions": "Purchase and transfer APR based on creditworthiness; cash advance APR 28.74%."
+      "value": "19.99%–28.99% variable",
+      "conditions": "Purchase and transfer APR based on creditworthiness; cash advance APR 28.99%."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -2789,8 +2789,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/venture-x/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": null
   },
   {
@@ -2801,8 +2801,8 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.74%, 24.74% or 28.74% variable",
-      "conditions": "After intro period; based on creditworthiness; cash advance APR 28.74%."
+      "value": "18.99%–28.99% variable",
+      "conditions": "After intro period; based on creditworthiness; cash advance APR 28.99%."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -2850,8 +2850,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/ventureone/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": null
   },
   {
@@ -4028,8 +4028,8 @@ export const products: FinancialProduct[] = [
     "type": "cd",
     "rate": {
       "kind": "APY",
-      "value": "3.85% APY (12-month)",
-      "conditions": "Fixed rate: the higher of the rate at application submission or the rate offered when the CD is funded. No minimum balance. Highest advertised APY is 4.60% on the 10- and 22-month terms."
+      "value": "3.95% APY (12-month)",
+      "conditions": "Fixed rate: the higher of the rate at application submission or the rate offered when the CD is funded. No minimum balance. Highest advertised APY is 4.70% on the 10- and 22-month terms."
     },
     "earlyWithdrawalPenalty": "Term under 12 months: 90 days' interest. 12 months to under 48 months: 270 days' interest. 48 months to under 60 months: 365 days' interest. 60 months or more: 540 days' interest. Partial withdrawals are not allowed; if the penalty exceeds interest earned, the difference is taken from principal.",
     "loanAmount": null,
@@ -4077,31 +4077,31 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "10-month",
-        "value": "4.60% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "11-month",
-        "value": "3.85% APY"
+        "value": "3.95% APY"
       },
       {
         "label": "12-month",
-        "value": "3.85% APY"
+        "value": "3.95% APY"
       },
       {
         "label": "14-month",
-        "value": "3.85% APY"
+        "value": "3.95% APY"
       },
       {
         "label": "18-month",
-        "value": "3.85% APY"
+        "value": "3.95% APY"
       },
       {
         "label": "22-month",
-        "value": "4.60% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "24-month",
-        "value": "3.85% APY"
+        "value": "3.95% APY"
       },
       {
         "label": "36-month",
@@ -4117,8 +4117,8 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.americanexpress.com/en-us/banking/online-savings/cd-account/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": {
       "bestFor": "Best for a rate lock before funding",
       "why": "No minimum balance, and the fixed rate is the higher of the rate at application or at funding. The 10- and 22-month terms pay 4.60% APY and the 60-month term pays 4.50%; the 11-, 12-, 14-, 18- and 24-month terms pay 3.85% and the 36- and 48-month terms pay 3.75%.",
@@ -7113,7 +7113,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "17.74% to 26.74% variable APR",
+      "value": "17.99% to 26.99% variable APR",
       "conditions": "Applies after the intro periods."
     },
     "earlyWithdrawalPenalty": null,
@@ -7172,16 +7172,16 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "Regular APR",
-        "value": "17.74% - 26.74% variable"
+        "value": "17.99% - 26.99% variable"
       },
       {
         "label": "Cash advance APR",
-        "value": "28.74% variable"
+        "value": "28.99% variable"
       }
     ],
     "officialUrl": "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": {
       "bestFor": "Best for earning rewards while paying down",
       "why": "It adds 5% rotating-category cash back and a first-year Cashback Match to a 0% intro APR for 18 months on balance transfers, with a 3% transfer fee and no annual fee.",
@@ -7862,7 +7862,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "16.99% - 26.99% variable",
+      "value": "17.24% - 27.24% variable",
       "conditions": "After 0% intro APR on purchases for 9 months; based on creditworthiness."
     },
     "earlyWithdrawalPenalty": null,
@@ -7918,17 +7918,17 @@ export const products: FinancialProduct[] = [
       },
       {
         "label": "Purchase APR after intro",
-        "value": "16.99% - 26.99% variable"
+        "value": "17.24% - 27.24% variable"
       }
     ],
     "officialUrl": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": {
       "bestFor": "Best for no-fee cash back abroad",
       "why": "Combines a $0 annual fee and unlimited 1.5% cash back with no foreign transaction fees, a 0% intro APR on purchases for 9 months and a $750 cash bonus after $6,000 in purchases in 3 months.",
       "goodFor": "Owners with excellent credit who want simple flat-rate cash back and make some international purchases.",
-      "watchOut": "Capital One labels this card for excellent credit. The intro APR lasts 9 months, then 16.99% - 26.99% variable. The bonus may not apply to existing or previous Capital One Business cardholders."
+      "watchOut": "Capital One labels this card for excellent credit. The intro APR lasts 9 months, then 17.24% - 27.24% variable. The bonus may not apply to existing or previous Capital One Business cardholders."
     }
   },
   {
@@ -8185,7 +8185,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "18.74% - 28.74% variable APR",
+      "value": "18.99% - 28.99% variable APR",
       "conditions": "Applies after the 12-month 0% intro APR period"
     },
     "earlyWithdrawalPenalty": null,
@@ -8213,7 +8213,7 @@ export const products: FinancialProduct[] = [
     "eligibility": null,
     "perks": [],
     "otherFees": [
-      "Cash advance APR: 28.74% variable",
+      "Cash advance APR: 28.99% variable",
       "Cash advance fee: either $5 or 5% of each cash advance, whichever is greater",
       "Late payment fee: up to $40",
       "No penalty APR or other penalty fees"
@@ -8233,13 +8233,13 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/savor/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": {
       "bestFor": "Best for dining, grocery and entertainment spending",
       "why": "It earns unlimited 3% cash back at grocery stores and on dining, entertainment and popular streaming services with a $0 annual fee and no foreign transaction fees.",
       "goodFor": "People who spend heavily on food and entertainment and want a no-annual-fee cash back card.",
-      "watchOut": "Superstores such as Walmart and Target do not count as grocery stores. After the 12-month intro period the APR is 18.74% - 28.74% variable, and a balance transfer fee applies."
+      "watchOut": "Superstores such as Walmart and Target do not count as grocery stores. After the 12-month intro period the APR is 18.99% - 28.99% variable, and a balance transfer fee applies."
     }
   },
   {
@@ -8936,7 +8936,7 @@ export const products: FinancialProduct[] = [
     "type": "credit-card",
     "rate": {
       "kind": "APR",
-      "value": "29.24% variable APR",
+      "value": "29.49% variable APR",
       "conditions": null
     },
     "earlyWithdrawalPenalty": null,
@@ -8976,13 +8976,13 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [],
     "officialUrl": "https://www.capitalone.com/credit-cards/quicksilverone/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": null,
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:54:00-05:00",
     "editorial": {
       "bestFor": "Best for flat cash back with fair credit",
       "why": "It earns unlimited 1.5% cash back on every purchase and is labeled by the issuer for fair credit, with automatic credit line reviews in as little as 6 months.",
       "goodFor": "People with fair credit who want simple cash back rewards while building their credit line.",
-      "watchOut": "It has a $39 annual fee and a 29.24% variable APR. No welcome bonus or introductory APR is shown."
+      "watchOut": "It has a $39 annual fee and a 29.49% variable APR. No welcome bonus or introductory APR is shown."
     }
   },
   {
@@ -11532,8 +11532,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed: 7.125% rate / 7.288% APR",
-      "conditions": "Purchase sample based on a home in Austin, TX with a purchase price of $400,000 and a down payment of $80,000; points $2,800. Rates, terms and fees as of 12/21/2026 10:15 AM Eastern Standard Time. Credit score assumption not shown on the summary page."
+      "value": "30-year fixed: 7.250% rate / 7.401% APR",
+      "conditions": "Purchase sample based on a home in Austin, TX with a purchase price of $400,000 and a down payment of $80,000; points $2,400. Rates, terms and fees as of 12/24/2026 10:15 AM Eastern Standard Time. Credit score assumption not shown on the summary page."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -11583,25 +11583,25 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "30-year fixed rate (points $2,800)",
-        "value": "7.125% rate / 7.288% APR"
+        "label": "30-year fixed rate (points $2,400)",
+        "value": "7.250% rate / 7.401% APR"
       },
       {
-        "label": "15-year fixed rate (points $2,800)",
-        "value": "6.375% rate / 6.631% APR"
+        "label": "15-year fixed rate (points $2,400)",
+        "value": "6.500% rate / 6.737% APR"
       },
       {
-        "label": "30-year fixed-rate VA (points $3,240)",
-        "value": "6.500% rate / 6.745% APR"
+        "label": "30-year fixed-rate VA (points $2,430)",
+        "value": "6.625% rate / 6.846% APR"
       },
       {
-        "label": "7/6-month ARM (points $3,200)",
-        "value": "6.750% rate / 6.921% APR"
+        "label": "7/6-month ARM (points $2,400)",
+        "value": "6.875% rate / 6.963% APR"
       }
     ],
     "officialUrl": "https://www.wellsfargo.com/mortgage/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T09:05:00-05:00",
     "editorial": {
       "bestFor": "Best for down payment grants",
       "why": "Wells Fargo offers a Homebuyer Access down payment grant starting at $5,000 and a Dream. Plan. Home. closing cost credit of up to $5,000 in certain areas, along with a 3% down fixed-rate mortgage.",
@@ -11735,8 +11735,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year conventional fixed: 7.125% rate / 7.297% APR",
-      "conditions": "Current as of 12/21/2026 with 0.842 points, a $405,000 loan and a down payment of at least 25%. Assumes a FICO Score of 740+ (680+ for FHA loans), a single-family primary residence, a 45-day lock and purchase of up to one discount point."
+      "value": "30-year conventional fixed: 7.125% rate / 7.308% APR",
+      "conditions": "Current as of 12/24/2026 with 0.941 points, a $405,000 loan and a down payment of at least 25%. Assumes a FICO Score of 740+ (680+ for FHA loans), a single-family primary residence, a 45-day lock and purchase of up to one discount point."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -11785,65 +11785,65 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "Conventional fixed 30-year (0.842 points)",
-        "value": "7.125% rate / 7.297% APR"
+        "label": "Conventional fixed 30-year (0.941 points)",
+        "value": "7.125% rate / 7.308% APR"
       },
       {
-        "label": "Conventional fixed 20-year (0.580 points)",
-        "value": "6.990% rate / 7.178% APR"
+        "label": "Conventional fixed 20-year (0.698 points)",
+        "value": "6.990% rate / 7.194% APR"
       },
       {
-        "label": "Conventional fixed 15-year (0.911 points)",
+        "label": "Conventional fixed 15-year (0.915 points)",
         "value": "6.490% rate / 6.775% APR"
       },
       {
-        "label": "Conventional fixed 10-year (0.999 points)",
-        "value": "6.490% rate / 6.911% APR"
+        "label": "Conventional fixed 10-year (0.991 points)",
+        "value": "6.625% rate / 7.045% APR"
       },
       {
-        "label": "Conforming ARM 10/6 mo (0.983 points)",
-        "value": "7.000% rate / 7.104% APR"
+        "label": "Conforming ARM 10/6 mo (0.886 points)",
+        "value": "7.000% rate / 7.094% APR"
       },
       {
-        "label": "Conforming ARM 7/6 mo (0.803 points)",
-        "value": "6.750% rate / 6.915% APR"
+        "label": "Conforming ARM 7/6 mo (0.733 points)",
+        "value": "6.750% rate / 6.908% APR"
       },
       {
-        "label": "FHA 30-year ($270,019 loan, 3.5% down, 0.892 points)",
+        "label": "FHA 30-year ($270,019 loan, 3.5% down, 0.891 points)",
         "value": "7.125% rate / 8.038% APR"
       },
       {
-        "label": "VA 30-year ($383,625 loan, no down payment, 0.875 points)",
-        "value": "6.990% rate / 7.382% APR"
+        "label": "VA 30-year ($383,625 loan, no down payment, 0.878 points)",
+        "value": "6.990% rate / 7.383% APR"
       },
       {
-        "label": "Jumbo fixed 30-year ($940,000 loan, 25% down, 0.825 points)",
-        "value": "7.500% rate / 7.675% APR"
+        "label": "Jumbo fixed 30-year ($940,000 loan, 25% down, 0.885 points)",
+        "value": "7.500% rate / 7.681% APR"
       },
       {
-        "label": "Jumbo fixed 20-year (0.630 points)",
-        "value": "7.500% rate / 7.699% APR"
+        "label": "Jumbo fixed 20-year (0.690 points)",
+        "value": "7.500% rate / 7.707% APR"
       },
       {
-        "label": "Jumbo fixed 15-year (0.740 points)",
-        "value": "7.250% rate / 7.513% APR"
+        "label": "Jumbo fixed 15-year (0.800 points)",
+        "value": "7.250% rate / 7.522% APR"
       },
       {
-        "label": "Jumbo ARM 10/1 yr (0.785 points)",
-        "value": "7.125% rate / 7.413% APR"
+        "label": "Jumbo ARM 10/1 yr (0.835 points)",
+        "value": "7.125% rate / 7.418% APR"
       },
       {
-        "label": "Jumbo ARM 7/1 yr (0.720 points)",
-        "value": "6.875% rate / 7.327% APR"
+        "label": "Jumbo ARM 7/1 yr (0.780 points)",
+        "value": "6.875% rate / 7.333% APR"
       },
       {
-        "label": "Jumbo ARM 5/1 yr (0.995 points)",
-        "value": "6.625% rate / 7.328% APR"
+        "label": "Jumbo ARM 5/1 yr (0.680 points)",
+        "value": "6.750% rate / 7.347% APR"
       }
     ],
     "officialUrl": "https://www.usbank.com/home-loans/mortgage.html",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25T08:58:00-05:00",
     "editorial": {
       "bestFor": "Best for transparent rates across loan types",
       "why": "U.S. Bank posts daily rates, APRs and points for conventional, FHA, VA and jumbo loans, and its Access Home Loan pairs 3% down with up to $12,500 in assistance and a lender credit of up to $5,000.",

@@ -1,3 +1,4 @@
+import { SITE_YEAR } from "@/data/year";
 import type { ComparisonPage, ProductPick } from "@/data/product-types";
 import { COMPARISON_PICKS } from "@/data/comparison-picks";
 
@@ -19,8 +20,8 @@ export const loanComparisonPages: ComparisonPage[] = [
   {
     hub: "best-loans",
     slug: "",
-    title: "Best Loans in the USA (2026): Lenders Compared",
-    h1: "Best Loans in the USA (2026)",
+    title: `Best Loans in the USA (${SITE_YEAR}): Lenders Compared`,
+    h1: `Best Loans in the USA (${SITE_YEAR})`,
     description:
       "Personal loans, auto loans and mortgage lenders compared on APR, loan amounts, terms, fees and requirements, using each lender's published terms.",
     keywords: ["best loans", "best lenders", "compare loans", "loan rates", "best loan companies USA"],
@@ -105,7 +106,7 @@ export const loanComparisonPages: ComparisonPage[] = [
   {
     hub: "best-loans",
     slug: "personal-loans",
-    title: "Best Personal Loans in the USA (2026) Compared",
+    title: `Best Personal Loans in the USA (${SITE_YEAR}) Compared`,
     h1: "Best Personal Loans in the USA",
     description:
       "Personal loan lenders compared on APR range, loan amounts, terms, origination fees, funding time and stated credit requirements, with official links.",
@@ -214,7 +215,7 @@ export const loanComparisonPages: ComparisonPage[] = [
   {
     hub: "best-loans",
     slug: "auto-loans",
-    title: "Best Auto Loan Rates (2026): Lenders Compared",
+    title: `Best Auto Loan Rates (${SITE_YEAR}): Lenders Compared`,
     h1: "Best Auto Loan Rates",
     description:
       "Auto loans from banks, credit unions and online lenders compared on published APRs for new, used and refinance loans, terms, limits and requirements.",
@@ -307,7 +308,7 @@ export const loanComparisonPages: ComparisonPage[] = [
   {
     hub: "best-loans",
     slug: "used-car-loans",
-    title: "Best Used Car Loans (2026): Rates & Limits",
+    title: `Best Used Car Loans (${SITE_YEAR}): Rates & Limits`,
     h1: "Best Used Car Loans",
     description:
       "Used car loans compared on published APRs, vehicle age and mileage limits, terms and private-party options, with each lender's rules and official link.",
@@ -393,7 +394,7 @@ export const loanComparisonPages: ComparisonPage[] = [
   {
     hub: "best-loans",
     slug: "auto-loan-refinance",
-    title: "Best Auto Loan Refinance Rates (2026)",
+    title: `Best Auto Loan Refinance Rates (${SITE_YEAR})`,
     h1: "Best Auto Loan Refinance Lenders",
     description:
       "Auto refinance lenders compared on published refinance APRs, minimum balances, vehicle limits and fees, with what each requires and official links.",
@@ -464,7 +465,7 @@ export const loanComparisonPages: ComparisonPage[] = [
   {
     hub: "best-loans",
     slug: "mortgage-lenders",
-    title: "Best Mortgage Lenders in America (2026)",
+    title: `Best Mortgage Lenders in America (${SITE_YEAR})`,
     h1: "Best Mortgage Lenders in America",
     description:
       "Mortgage lenders compared on loan types, minimum down payment, stated credit requirements, assistance programs and how each publishes its rates.",
@@ -563,7 +564,7 @@ export const loanComparisonPages: ComparisonPage[] = [
   {
     hub: "best-loans",
     slug: "personal-loans-for-bad-credit",
-    title: "Personal Loans for Bad or Fair Credit (2026) Compared",
+    title: `Personal Loans for Bad or Fair Credit (${SITE_YEAR}) Compared`,
     h1: "Personal Loans for Bad and Fair Credit",
     description:
       "Lenders that publish their credit cutoffs, accept co-applicants or offer secured personal loans, compared on APR, fees and amounts — plus options to avoid.",
@@ -682,7 +683,7 @@ export const loanComparisonPages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "credit-unions",
-    title: "Best Credit Unions in the USA (2026) Compared",
+    title: `Best Credit Unions in the USA (${SITE_YEAR}) Compared`,
     h1: "Best Credit Unions",
     description:
       "Credit unions anyone can join compared on membership rules, checking and savings rates, fees, shared branches and ATM networks, with official links.",
@@ -764,7 +765,7 @@ export const loanComparisonPages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "small-business-banks",
-    title: "Best Banks for Small Businesses (2026)",
+    title: `Best Banks for Small Businesses (${SITE_YEAR})`,
     h1: "Best Banks for Small Businesses",
     description:
       "Small business checking accounts compared on monthly fee, waiver, free transactions, cash deposit limits and tools, with each bank's published terms.",
@@ -849,7 +850,7 @@ export const loanComparisonPages: ComparisonPage[] = [
   {
     hub: "best-banks",
     slug: "banks-for-foreigners",
-    title: "Best Banks for Foreigners in the USA (2026)",
+    title: `Best Banks for Foreigners in the USA (${SITE_YEAR})`,
     h1: "Best Banks for Foreigners and Newcomers in the USA",
     description:
       "How non-citizens, international students and new arrivals can open a US bank account: accepted IDs, ITIN and passport rules at major banks, and fees.",

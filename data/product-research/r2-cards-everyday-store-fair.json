@@ -8,7 +8,7 @@
     "category": "cash-back",
     "rate": {
       "kind": "APR",
-      "value": "18.74% - 28.74% variable APR",
+      "value": "18.99% - 28.99% variable APR",
       "conditions": "Applies after the 12-month 0% intro APR period"
     },
     "rateTable": [],
@@ -32,7 +32,7 @@
     "reportsToBureaus": null,
     "eligibility": null,
     "otherFees": [
-      "Cash advance APR: 28.74% variable",
+      "Cash advance APR: 28.99% variable",
       "Cash advance fee: either $5 or 5% of each cash advance, whichever is greater",
       "Late payment fee: up to $40",
       "No penalty APR or other penalty fees"
@@ -51,15 +51,16 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/savor/"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "editorial": {
       "bestFor": "Best for dining, grocery and entertainment spending",
       "why": "It earns unlimited 3% cash back at grocery stores and on dining, entertainment and popular streaming services with a $0 annual fee and no foreign transaction fees.",
       "goodFor": "People who spend heavily on food and entertainment and want a no-annual-fee cash back card.",
-      "watchOut": "Superstores such as Walmart and Target do not count as grocery stores. After the 12-month intro period the APR is 18.74% - 28.74% variable, and a balance transfer fee applies."
+      "watchOut": "Superstores such as Walmart and Target do not count as grocery stores. After the 12-month intro period the APR is 18.99% - 28.99% variable, and a balance transfer fee applies."
     },
     "confidence": "medium",
-    "gaps": "Rates and fees read from the issuer's on-page Application Terms (no 'accurate as of' date shown). Issuer legal name not shown in captured text."
+    "gaps": "Rates and fees read from the issuer's on-page Application Terms (no 'accurate as of' date shown). Issuer legal name not shown in captured text.",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "us-bank-cash-plus-visa-signature",
@@ -733,7 +734,7 @@
     "category": "fair-credit",
     "rate": {
       "kind": "APR",
-      "value": "29.24% variable APR",
+      "value": "29.49% variable APR",
       "conditions": null
     },
     "rateTable": [],
@@ -768,15 +769,16 @@
     "sourceUrls": [
       "https://www.capitalone.com/credit-cards/quicksilverone/"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "editorial": {
       "bestFor": "Best for flat cash back with fair credit",
       "why": "It earns unlimited 1.5% cash back on every purchase and is labeled by the issuer for fair credit, with automatic credit line reviews in as little as 6 months.",
       "goodFor": "People with fair credit who want simple cash back rewards while building their credit line.",
-      "watchOut": "It has a $39 annual fee and a 29.24% variable APR. No welcome bonus or introductory APR is shown."
+      "watchOut": "It has a $39 annual fee and a 29.49% variable APR. No welcome bonus or introductory APR is shown."
     },
     "confidence": "medium",
-    "gaps": "Balance transfer fee amount, cash advance and late fees not verified (disclosure opens in a script modal; template placeholders not rendered). No welcome bonus or intro APR shown. Issuer legal name not shown in captured text."
+    "gaps": "Balance transfer fee amount, cash advance and late fees not verified (disclosure opens in a script modal; template placeholders not rendered). No welcome bonus or intro APR shown. Issuer legal name not shown in captured text.",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "mission-lane-green-line-visa",

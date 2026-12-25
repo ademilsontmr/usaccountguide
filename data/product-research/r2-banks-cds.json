@@ -872,37 +872,37 @@
     "category": "online",
     "rate": {
       "kind": "APY",
-      "value": "3.85% APY (12-month)",
-      "conditions": "Fixed rate: the higher of the rate at application submission or the rate offered when the CD is funded. No minimum balance. Highest advertised APY is 4.60% on the 10- and 22-month terms."
+      "value": "3.95% APY (12-month)",
+      "conditions": "Fixed rate: the higher of the rate at application submission or the rate offered when the CD is funded. No minimum balance. Highest advertised APY is 4.70% on the 10- and 22-month terms."
     },
     "rateTable": [
       {
         "label": "10-month",
-        "value": "4.60% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "11-month",
-        "value": "3.85% APY"
+        "value": "3.95% APY"
       },
       {
         "label": "12-month",
-        "value": "3.85% APY"
+        "value": "3.95% APY"
       },
       {
         "label": "14-month",
-        "value": "3.85% APY"
+        "value": "3.95% APY"
       },
       {
         "label": "18-month",
-        "value": "3.85% APY"
+        "value": "3.95% APY"
       },
       {
         "label": "22-month",
-        "value": "4.60% APY"
+        "value": "4.70% APY"
       },
       {
         "label": "24-month",
-        "value": "3.85% APY"
+        "value": "3.95% APY"
       },
       {
         "label": "36-month",
@@ -956,7 +956,7 @@
     "sourceUrls": [
       "https://www.americanexpress.com/en-us/banking/online-savings/cd-account/"
     ],
-    "asOf": "2026-12-21 (checked)",
+    "asOf": "2026-12-25 (checked)",
     "editorial": {
       "bestFor": "Best for a rate lock before funding",
       "why": "No minimum balance, and the fixed rate is the higher of the rate at application or at funding. The 10- and 22-month terms pay 4.60% APY and the 60-month term pays 4.50%; the 11-, 12-, 14-, 18- and 24-month terms pay 3.85% and the 36- and 48-month terms pay 3.75%.",
@@ -964,7 +964,8 @@
       "watchOut": "Penalties are steep: 270 days' interest on terms of 12 to under 48 months and 540 days on 60 months, and they can reduce principal. The 12-month term pays 3.85% APY."
     },
     "confidence": "high",
-    "gaps": "Penalty schedule and renewal rules were read from the product page via automated fetch; the Consumer Deposit Account Agreement and Savings Schedules were not opened separately. Product page URL redirects from /cd/ to /cd-account/."
+    "gaps": "Penalty schedule and renewal rules were read from the product page via automated fetch; the Consumer Deposit Account Agreement and Savings Schedules were not opened separately. Product page URL redirects from /cd/ to /cd-account/.",
+    "termsChanged": "2026-12-25T08:54:00-05:00"
   },
   {
     "id": "discover-cd",

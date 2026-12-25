@@ -310,14 +310,14 @@ const platinumSecured = p(
   "Lowest secured deposit",
   "Capital One Platinum Secured can start with a $49, $99 or $200 refundable deposit for at least a $200 line, has no annual fee, reports to all three bureaus and can upgrade to an unsecured card.",
   "People rebuilding credit who can't tie up a large deposit.",
-  "29.24% variable APR — pay in full each month. Deposit must be paid electronically within 35 days of approval.",
+  "29.49% variable APR — pay in full each month. Deposit must be paid electronically within 35 days of approval.",
 );
 const quicksilverSecured = p(
   "capital-one-quicksilver-secured",
   "Secured card that earns cash back",
   "Quicksilver Secured earns an unlimited 1.5% cash back on a $200+ refundable deposit, with no annual fee and reporting to all three bureaus.",
   "People with fair credit who want rewards while building history.",
-  "29.24% variable APR, and it requires at least $200 down.",
+  "29.49% variable APR, and it requires at least $200 down.",
 );
 const chime = p(
   "chime-card-secured",
@@ -331,21 +331,21 @@ const c1Platinum = p(
   "Unsecured starter card, no deposit",
   "Capital One Platinum needs no deposit and no annual fee, and Capital One automatically reviews you for a higher line in as little as six months.",
   "People with fair or limited credit who want a basic card without a deposit.",
-  "No rewards and a 29.24% variable APR — treat it as a credit-building tool and pay in full.",
+  "No rewards and a 29.49% variable APR — treat it as a credit-building tool and pay in full.",
 );
 const savorStudent = p(
   "capital-one-savor-student",
   "Best student card for food and fun",
   "Savor Student earns an unlimited 3% at grocery stores, on dining, entertainment and popular streaming, with no annual fee and no foreign transaction fee.",
   "Students who spend on groceries, food and entertainment.",
-  "Must be enrolled (or admitted and enrolling within three months); APR is 18.74%–28.74% variable.",
+  "Must be enrolled (or admitted and enrolling within three months); APR is 18.99%–28.99% variable.",
 );
 const quicksilverStudent = p(
   "capital-one-quicksilver-student",
   "Simplest student card",
   "Quicksilver Student earns an unlimited 1.5% on every purchase with no annual fee or foreign transaction fee.",
   "Students who want one flat rate on everything.",
-  "Student enrollment required; APR is 18.74%–28.74% variable.",
+  "Student enrollment required; APR is 18.99%–28.99% variable.",
 );
 const bofaStudent = p(
   "bank-of-america-customized-cash-rewards-students",
