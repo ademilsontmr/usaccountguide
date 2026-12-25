@@ -10,7 +10,10 @@ export function PageBreadcrumb({ items }: { items: { name: string; path: string 
           const last = i === items.length - 1;
           const href = item.path === "/" ? "/" : `${item.path.replace(/\/+$/, "")}/`;
           return (
-            <li key={item.path} className="flex items-center">
+            <li
+              key={item.path}
+              className={`flex items-center ${last && items.length > 2 ? "max-sm:sr-only" : ""}`}
+            >
               {i > 0 ? (
                 <span className="px-2" aria-hidden="true">
                   /

@@ -35,10 +35,10 @@ export function BrandMark({ className }: { className?: string }) {
 /** Full logo: mark, two-tone name and optional tagline. */
 export function BrandLogo({ tagline = true }: { tagline?: boolean }) {
   return (
-    <span className="flex items-center gap-2.5">
-      <BrandMark className="h-12 w-auto shrink-0 sm:h-14" />
+    <span className="flex items-center gap-2.5 max-[359px]:gap-1.5">
+      <BrandMark className="h-10 w-auto shrink-0 max-[359px]:h-8 sm:h-12 xl:h-14" />
       <span className="flex flex-col leading-none">
-        <span className="whitespace-nowrap font-display text-xl font-extrabold tracking-tight sm:text-2xl">
+        <span className="whitespace-nowrap font-display text-xl font-extrabold tracking-tight max-[359px]:text-[1.0625rem] sm:text-2xl">
           <span style={{ color: BRAND.navy }}>US Account </span>
           <span style={{ color: BRAND.royal }}>Guide</span>
         </span>

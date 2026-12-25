@@ -124,8 +124,8 @@ export function GlossaryIndexView({ initialQuery = "" }: GlossaryIndexViewProps)
 
   return (
     <>
-      <div className="sticky top-16 z-40 -mx-4 border-b border-border bg-background/95 px-4 py-4 backdrop-blur supports-[backdrop-filter]:bg-background/80">
-        <div className="mx-auto flex max-w-7xl flex-col gap-4">
+      <div className="sticky top-[69px] z-30 -mx-4 border-b border-border bg-background/95 px-4 py-3 sm:py-4 xl:top-20 backdrop-blur supports-[backdrop-filter]:bg-background/80">
+        <div className="mx-auto flex max-w-7xl flex-col gap-2.5 sm:gap-4">
           <div className="relative">
             <Search
               className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground"
@@ -151,7 +151,7 @@ export function GlossaryIndexView({ initialQuery = "" }: GlossaryIndexViewProps)
             ) : null}
           </div>
 
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by category">
+          <div className="chip-row flex gap-2 sm:flex-wrap" role="group" aria-label="Filter by category">
             <FilterChip active={!category} onClick={() => setCategory(null)}>
               All ({glossary.length})
             </FilterChip>
@@ -167,7 +167,7 @@ export function GlossaryIndexView({ initialQuery = "" }: GlossaryIndexViewProps)
 
           {!normalizedQuery ? (
             <div
-              className="flex flex-wrap gap-1"
+              className="chip-row flex gap-1 sm:flex-wrap"
               role="group"
               aria-label="Jump to letter"
             >

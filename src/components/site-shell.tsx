@@ -5,13 +5,12 @@ import {
   BadgeCheck,
   Calculator,
   ChevronDown,
-  Menu,
   ShieldCheck,
 } from "lucide-react";
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import { ShareBar } from "@/components/share-bar";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { MobileMenu, MobileTabBar } from "@/components/mobile-nav";
 import {
   CALCULATOR_CATEGORY_LINKS,
   FOOTER_COLUMNS,
@@ -32,8 +31,12 @@ export function SiteShell({ children, share = true }: { children: ReactNode; sha
       >
         Skip to content
       </a>
-      <header className="sticky top-0 z-50 bg-white/95 shadow-[0_6px_20px_-8px_rgba(11,45,91,0.18)] backdrop-blur">
-        <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-4">
+      <header className="sticky top-0 z-50 bg-white max-xl:border-b max-xl:border-border xl:bg-white/95 xl:shadow-[0_6px_20px_-8px_rgba(11,45,91,0.18)] xl:backdrop-blur">
+        <div
+          aria-hidden="true"
+          className="h-1 bg-[linear-gradient(90deg,#0B2D5B_33.3%,#E31837_33.3%_66.6%,#1E63C6_66.6%)] xl:hidden"
+        />
+        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 xl:h-20">
           <Link to="/" className="flex items-center" aria-label={`${site.name} home`}>
             <BrandLogo />
           </Link>
@@ -77,63 +80,7 @@ export function SiteShell({ children, share = true }: { children: ReactNode; sha
               <Calculator className="size-5" aria-hidden="true" />
               Calculate Now
             </Link>
-            <Sheet>
-              <SheetTrigger asChild>
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="min-h-11 min-w-11 text-[#0B2D5B] xl:hidden"
-                  aria-label="Open menu"
-                >
-                  <Menu className="size-5" />
-                </Button>
-              </SheetTrigger>
-              <SheetContent side="right" className="w-72 overflow-y-auto">
-                <nav aria-label="Mobile" className="mt-10 grid gap-1">
-                  {nav.map((n) =>
-                    n.menu ? (
-                      <details key={n.to} className="group/m">
-                        <summary className="flex cursor-pointer list-none items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent">
-                          {n.label}
-                          <ChevronDown
-                            className="size-4 transition-transform group-open/m:rotate-180"
-                            aria-hidden="true"
-                          />
-                        </summary>
-                        <ul className="mb-2 ml-3 grid border-l border-border pl-2">
-                          {n.menu.map((m) => (
-                            <li key={m.href}>
-                              <a
-                                href={m.href}
-                                className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-accent"
-                              >
-                                {m.label}
-                              </a>
-                            </li>
-                          ))}
-                        </ul>
-                      </details>
-                    ) : (
-                      <Link
-                        key={n.to}
-                        to={n.to}
-                        className="rounded-md px-3 py-3 text-base font-medium hover:bg-accent"
-                      >
-                        {n.label}
-                      </Link>
-                    ),
-                  )}
-                </nav>
-                <Link
-                  to="/calculators/$slug/"
-                  params={{ slug: "loan-calculator" }}
-                  className="btn mt-6 flex min-h-12 items-center justify-center gap-2 rounded-full bg-cta px-6 text-base text-cta-foreground transition-colors hover:bg-cta/90"
-                >
-                  <Calculator className="size-5" aria-hidden="true" />
-                  Calculate Now
-                </Link>
-              </SheetContent>
-            </Sheet>
+            <MobileMenu />
           </div>
         </div>
       </header>
@@ -142,6 +89,7 @@ export function SiteShell({ children, share = true }: { children: ReactNode; sha
         {share && <ShareBar />}
       </main>
       <SiteFooter />
+      <MobileTabBar />
     </div>
   );
 }
@@ -178,7 +126,7 @@ function SiteFooter() {
               ))}
             </ul>
           </div>
-          <div className="flex flex-wrap gap-3 lg:justify-end">
+          <div className="grid grid-cols-2 gap-2.5 max-sm:[&>a]:px-2 max-sm:[&>a]:text-[15px] sm:flex sm:flex-wrap sm:gap-3 lg:justify-end">
             <Button asChild>
               <a href="/calculators/loan-calculator/">
                 Calculate now

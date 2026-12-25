@@ -237,6 +237,13 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
 
         <h1 className="mt-4 text-4xl">{page.h1}</h1>
         <p className="subtitle mt-3 text-lg text-muted-foreground">{page.description}</p>
+
+        {picks.length ? (
+          <section id="picks" className="scroll-mt-24">
+            <ComparisonTable picks={page.picks} />
+          </section>
+        ) : null}
+
         <EditorialByline
           author={authorBySlug(page.author)}
           reviewer={authorBySlug(page.reviewer)}
@@ -360,12 +367,6 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
               ))}
             </ul>
           </nav>
-        ) : null}
-
-        {picks.length ? (
-          <section id="picks" className="scroll-mt-24">
-            <ComparisonTable picks={page.picks} />
-          </section>
         ) : null}
 
         <div className="prose-content mt-12">

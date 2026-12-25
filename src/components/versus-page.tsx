@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Check, ExternalLink, Minus, Trophy } from "lucide-react";
+import { ArrowLeftRight, Check, ExternalLink, Minus, Trophy } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
 import { EditorialByline } from "@/components/editorial-byline";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
@@ -146,17 +146,26 @@ export function versusHead(v: VersusPage) {
 function WinnerMark({ side, winner }: { side: "a" | "b"; winner: Side }) {
   if (winner === side)
     return (
-      <span className="ml-1 inline-flex items-center gap-1 rounded-full bg-primary-soft px-2 py-0.5 text-xs font-semibold text-accent-foreground">
+      <span className="mt-1.5 flex w-fit items-center gap-1 rounded-full bg-primary px-2 py-0.5 text-xs font-semibold text-primary-foreground">
         <Check className="size-3" aria-hidden="true" />
         Better
       </span>
     );
   if (winner === "tie")
-    return <span className="ml-1 text-xs font-medium text-muted-foreground">Tie</span>;
+    return (
+      <span className="mt-1.5 block w-fit rounded-full bg-muted px-2 py-0.5 text-xs font-medium text-muted-foreground">
+        Tie
+      </span>
+    );
   return null;
 }
 
-/** Side-by-side table of every compared term, with the winner of each row. */
+/**
+ * Side-by-side table of every compared term, with the winner of each row. On
+ * phones the term name sits above the two values, so both products stay in
+ * view without sideways scrolling; the product names stick below the header.
+ * Roles are explicit because changing `display` drops table semantics.
+ */
 export function HeadToHeadTable({
   a,
   b,
@@ -166,43 +175,76 @@ export function HeadToHeadTable({
   b: FinancialProduct;
   h: HeadToHead;
 }) {
+  const [onlyDifferent, setOnlyDifferent] = useState(false);
+  const different = h.rows.filter((r) => r.winner !== "tie" && r.a !== r.b);
+  const canFilter = different.length > 0 && different.length < h.rows.length;
+  const rows = canFilter && onlyDifferent ? different : h.rows;
   return (
-    <figure className="mt-6">
-      <div className="overflow-x-auto rounded-xl border border-border">
-        <table className="w-full min-w-[640px] table-fixed text-left text-sm">
+    <figure className="mt-4">
+      {canFilter ? (
+        <label className="mb-2 inline-flex min-h-11 cursor-pointer items-center gap-2.5 text-sm font-medium">
+          <input
+            type="checkbox"
+            checked={onlyDifferent}
+            onChange={(e) => setOnlyDifferent(e.target.checked)}
+            className="size-5 accent-[#1E63C6]"
+          />
+          Show only the differences
+        </label>
+      ) : null}
+      <div className="overflow-clip rounded-xl border border-border">
+        <table role="table" className="w-full text-left text-sm max-sm:block sm:table-fixed">
           <caption className="sr-only">
             {displayName(a)} vs {displayName(b)}, term by term
           </caption>
-          <colgroup>
-            <col className="w-40" />
+          <colgroup className="max-sm:hidden">
+            <col className="w-44" />
             <col />
             <col />
           </colgroup>
-          <thead className="bg-muted">
-            <tr>
-              <th scope="col" className="px-4 py-3 font-medium">
+          <thead
+            role="rowgroup"
+            className="sticky top-[69px] z-10 bg-[#0B2D5B] text-white max-sm:block xl:top-20"
+          >
+            <tr role="row" className="max-sm:grid max-sm:grid-cols-2">
+              <th role="columnheader" scope="col" className="px-4 py-3 font-medium max-sm:sr-only">
                 Term
               </th>
-              <th scope="col" className="px-4 py-3 font-medium">
-                {displayName(a)}
-              </th>
-              <th scope="col" className="px-4 py-3 font-medium">
-                {displayName(b)}
-              </th>
+              {[a, b].map((p) => (
+                <th
+                  key={p.id}
+                  role="columnheader"
+                  scope="col"
+                  className="px-3 py-2.5 font-semibold leading-snug sm:px-4 sm:py-3"
+                >
+                  {displayName(p)}
+                </th>
+              ))}
             </tr>
           </thead>
-          <tbody>
-            {h.rows.map((r) => (
-              <tr key={r.id} className="border-t border-border align-top">
-                <th scope="row" className="px-4 py-3 font-medium text-foreground">
+          <tbody role="rowgroup" className="max-sm:block">
+            {rows.map((r) => (
+              <tr
+                key={r.id}
+                role="row"
+                className="border-t border-border align-top max-sm:grid max-sm:grid-cols-2"
+              >
+                <th
+                  role="rowheader"
+                  scope="row"
+                  className="px-3 font-semibold text-foreground max-sm:col-span-2 max-sm:bg-muted max-sm:py-2 sm:px-4 sm:py-3"
+                >
                   {r.label}
                 </th>
                 {(["a", "b"] as const).map((side) => (
                   <td
                     key={side}
-                    className={`px-4 py-3 ${r.winner === side ? "bg-primary-soft/40" : ""}`}
+                    role="cell"
+                    className={`min-w-0 break-words px-3 py-3 sm:px-4 ${side === "b" ? "max-sm:border-l max-sm:border-border" : ""} ${
+                      r.winner === side ? "bg-primary-soft/60 font-medium" : ""
+                    }`}
                   >
-                    <span>{r[side]}</span>
+                    <span className="block first-letter:uppercase">{r[side]}</span>
                     <WinnerMark side={side} winner={r.winner} />
                   </td>
                 ))}
@@ -234,14 +276,14 @@ export function VerdictPanel({
   return (
     <section
       aria-labelledby="verdict"
-      className="mt-8 rounded-2xl border border-primary/30 bg-primary-soft p-6"
+      className="mt-5 rounded-2xl border border-primary/30 bg-primary-soft p-4 sm:mt-8 sm:p-6"
     >
       <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-accent-foreground">
         <Trophy className="size-4" aria-hidden="true" />
         Our verdict
       </p>
       <h2 id="verdict" className="mt-2 font-display text-2xl">
-        {winner ? `${displayName(winner)} comes out ahead` : "It's a close call"}
+        {winner ? `${displayName(winner)} comes out ahead` : "No clear winner"}
       </h2>
       <p className="mt-2 text-foreground">{h.verdict}</p>
       <div className="mt-5 grid gap-4 md:grid-cols-2">
@@ -285,47 +327,92 @@ export function VerdictPanel({
   );
 }
 
-/** Two summary cards at the top of the page. */
-function ProductSummary({ p, winner }: { p: FinancialProduct; winner: boolean }) {
+/** One side of the face-off. Subgrid keeps the rows of both sides aligned. */
+function FaceOffSide({ p, winner }: { p: FinancialProduct; winner: boolean }) {
   const card = p.type === "credit-card";
+  const fee = (card ? p.annualFee : p.monthlyFee)?.split(/[;(]/)[0]?.trim() || "Not stated";
   return (
     <div
-      className={`relative rounded-2xl border p-5 shadow-card ${winner ? "border-primary" : "border-border"}`}
+      className={`row-span-5 grid min-w-0 grid-rows-subgrid gap-y-0 p-4 sm:p-6 ${winner ? "bg-primary-soft/60" : ""}`}
     >
-      {winner ? (
-        <span className="absolute -top-3 left-5 inline-flex items-center gap-1 rounded-full bg-primary px-2.5 py-0.5 text-xs font-semibold text-primary-foreground">
-          <Trophy className="size-3" aria-hidden="true" />
-          Comes out ahead
+      <p className="min-h-9 pb-2">
+        {winner ? (
+          <span className="inline-flex items-center gap-1 rounded-full bg-primary px-2.5 py-1 text-xs font-semibold text-primary-foreground">
+            <Trophy className="size-3" aria-hidden="true" />
+            Ahead
+          </span>
+        ) : null}
+      </p>
+      <div>
+        <h2 className="font-display text-lg leading-snug sm:text-2xl">
+          <a href={`${productPath(p)}/`} className="hover:underline">
+            {displayName(p)}
+          </a>
+        </h2>
+        <p className="mt-1 text-xs text-muted-foreground sm:text-sm">{p.institution}</p>
+      </div>
+      <p className="mt-4 text-sm">
+        <span className="block text-xs text-muted-foreground">{p.rate.kind}</span>
+        <span className="block font-semibold first-letter:uppercase sm:text-lg">
+          {p.rate.value}
         </span>
-      ) : null}
-      <p className="text-sm text-muted-foreground">{p.institution}</p>
-      <h2 className="mt-1 font-display text-xl">
-        <a href={`${productPath(p)}/`} className="hover:underline">
-          {displayName(p)}
-        </a>
-      </h2>
-      <dl className="mt-4 grid grid-cols-2 gap-3 text-sm">
-        <div>
-          <dt className="text-xs text-muted-foreground">{p.rate.kind}</dt>
-          <dd className="mt-0.5 font-medium">{p.rate.value}</dd>
-        </div>
-        <div>
-          <dt className="text-xs text-muted-foreground">{card ? "Annual fee" : "Monthly fee"}</dt>
-          <dd className="mt-0.5 font-medium">
-            {(card ? p.annualFee : p.monthlyFee)?.split(/[;(]/)[0]?.trim() ?? "Not stated"}
-          </dd>
-        </div>
-      </dl>
+      </p>
+      <p className="mt-3 text-sm">
+        <span className="block text-xs text-muted-foreground">
+          {card ? "Annual fee" : "Monthly fee"}
+        </span>
+        <span className="block font-semibold first-letter:uppercase sm:text-lg">{fee}</span>
+      </p>
       <a
         href={p.officialUrl}
         target="_blank"
         rel="nofollow noopener noreferrer"
-        className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
+        className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
       >
-        Official {p.brand} page
-        <ExternalLink className="size-3.5" aria-hidden="true" />
-        <span className="sr-only">(opens in a new tab)</span>
+        Official page
+        <span className="sr-only"> for {displayName(p)} (opens in a new tab)</span>
+        <ExternalLink className="size-3.5 shrink-0" aria-hidden="true" />
       </a>
+    </div>
+  );
+}
+
+/** Both products next to each other, with how many terms each one wins. */
+function FaceOff({ v, h }: { v: VersusPage; h: HeadToHead }) {
+  const ties = h.rows.filter((r) => r.winner === "tie").length;
+  const total = h.winsA + h.winsB + ties;
+  return (
+    <div className="mt-5 overflow-hidden rounded-2xl border border-border bg-background shadow-card sm:mt-8">
+      <div className="relative grid grid-cols-2 divide-x divide-border">
+        <FaceOffSide p={v.a} winner={h.overall === "a"} />
+        <FaceOffSide p={v.b} winner={h.overall === "b"} />
+        <span
+          aria-hidden="true"
+          className="absolute left-1/2 top-3 grid size-8 -translate-x-1/2 place-items-center rounded-full bg-cta font-display text-xs font-bold text-cta-foreground sm:top-5 sm:size-10 sm:text-sm"
+        >
+          VS
+        </span>
+      </div>
+      {total ? (
+        <div className="border-t border-border px-4 py-3 sm:px-6">
+          <div className="flex h-2 gap-0.5 overflow-hidden rounded-full" aria-hidden="true">
+            <span className="bg-[#0B2D5B]" style={{ flexGrow: h.winsA }} />
+            <span className="bg-[#CBD5E1]" style={{ flexGrow: ties }} />
+            <span className="bg-[#1E63C6]" style={{ flexGrow: h.winsB }} />
+          </div>
+          <p className="mt-2 flex justify-between gap-3 text-xs font-medium sm:text-sm">
+            <span>
+              <span className="sr-only">{displayName(v.a)}: </span>
+              {h.winsA} better
+            </span>
+            <span className="text-muted-foreground">{ties} tied</span>
+            <span>
+              <span className="sr-only">{displayName(v.b)}: </span>
+              {h.winsB} better
+            </span>
+          </p>
+        </div>
+      ) : null}
     </div>
   );
 }
@@ -334,10 +421,15 @@ function ProsCons({ p }: { p: FinancialProduct }) {
   const pros = p.highlights.slice(0, 4);
   const cons = p.restrictions.slice(0, 4);
   return (
-    <div className="rounded-xl border border-border p-5">
+    <div className="rounded-xl border border-border p-5 wrap-anywhere">
       <h3 className="font-medium">{displayName(p)}</h3>
       {pros.length ? (
-        <ul className="mt-3 grid gap-1.5 text-sm">
+        <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-accent-foreground">
+          Pros
+        </p>
+      ) : null}
+      {pros.length ? (
+        <ul className="mt-2 grid gap-1.5 text-sm">
           {pros.map((x) => (
             <li key={x} className="flex gap-2">
               <Check className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
@@ -347,7 +439,12 @@ function ProsCons({ p }: { p: FinancialProduct }) {
         </ul>
       ) : null}
       {cons.length ? (
-        <ul className="mt-3 grid gap-1.5 text-sm">
+        <p className="mt-4 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+          Cons and limits
+        </p>
+      ) : null}
+      {cons.length ? (
+        <ul className="mt-2 grid gap-1.5 text-sm">
           {cons.map((x) => (
             <li key={x} className="flex gap-2">
               <Minus className="mt-0.5 size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
@@ -398,13 +495,7 @@ export function VersusPageView({ v }: { v: VersusPage }) {
             : "Rates, fees, minimum deposit and overdraft costs, side by side, with the stronger term marked on each row."}
         </p>
 
-        <div className="mt-8 grid gap-5 md:grid-cols-2">
-          <ProductSummary p={v.a} winner={h.overall === "a"} />
-          <ProductSummary p={v.b} winner={h.overall === "b"} />
-        </div>
-
-        <EditorialByline author={team} reviewer={team} updated={latestProductUpdated([v.a, v.b])} />
-        <EditorialDisclosure />
+        <FaceOff v={v} h={h} />
 
         <VerdictPanel a={v.a} b={v.b} h={h} />
 
@@ -426,6 +517,9 @@ export function VersusPageView({ v }: { v: VersusPage }) {
             </ul>
           </details>
         </section>
+
+        <EditorialByline author={team} reviewer={team} updated={latestProductUpdated([v.a, v.b])} />
+        <EditorialDisclosure />
 
         <section className="mt-10" aria-labelledby="pros-cons">
           <h2 id="pros-cons" className="font-display text-2xl">
@@ -623,7 +717,7 @@ function ProductSelect({
         id={id}
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="mt-1 block w-full rounded-lg border border-border bg-background px-3 py-2.5 text-sm"
+        className="mt-1 block min-h-12 w-full rounded-lg border border-border bg-background px-3 py-2.5 text-base sm:text-sm"
       >
         {popular.length ? (
           <optgroup label="Most popular">
@@ -677,12 +771,12 @@ function VersusPicker({ kind }: { kind: VersusKind }) {
   return (
     <section
       aria-labelledby="picker"
-      className="mt-8 rounded-2xl border border-border p-6 shadow-card"
+      className="mt-6 rounded-2xl border border-border bg-background p-4 shadow-card sm:p-6"
     >
       <h2 id="picker" className="font-display text-2xl">
         Pick two {KIND[kind].plural}
       </h2>
-      <div className="mt-4 grid items-end gap-4 sm:grid-cols-[1fr_auto_1fr]">
+      <div className="mt-4 grid items-end gap-2 sm:grid-cols-[1fr_auto_1fr] sm:gap-4">
         <ProductSelect
           id="pick-a"
           label={`First ${KIND[kind].noun}`}
@@ -691,9 +785,18 @@ function VersusPicker({ kind }: { kind: VersusKind }) {
           popular={byPopularity(kind, all)}
           onChange={setA}
         />
-        <span className="hidden pb-2.5 text-sm font-semibold text-muted-foreground sm:block">
-          vs
-        </span>
+        <button
+          type="button"
+          onClick={() => {
+            if (!b) return;
+            setA(b.id);
+            setB(ida);
+          }}
+          className="mx-auto grid size-11 place-items-center rounded-full border border-border text-accent-foreground hover:bg-accent"
+          aria-label="Swap the two choices"
+        >
+          <ArrowLeftRight className="size-4 max-sm:rotate-90" aria-hidden="true" />
+        </button>
         <ProductSelect
           id="pick-b"
           label={`Second ${KIND[kind].noun}`}
@@ -761,13 +864,13 @@ export function VersusIndexView({ kind }: { kind: VersusKind }) {
         />
         <h1 className="mt-4 text-4xl">{copy.h1}</h1>
         <p className="subtitle mt-3 text-lg text-muted-foreground">{copy.intro}</p>
+        <VersusPicker kind={kind} />
         <EditorialByline
           author={team}
           reviewer={team}
           updated={latestProductUpdated(pages.flatMap((pg) => [pg.a, pg.b]))}
         />
         <EditorialDisclosure />
-        <VersusPicker kind={kind} />
         <section className="mt-10" aria-labelledby="popular-matchups">
           <h2 id="popular-matchups" className="font-display text-2xl">
             Popular matchups

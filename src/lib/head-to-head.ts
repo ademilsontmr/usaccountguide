@@ -42,7 +42,7 @@ function dollars(text: string): number | undefined {
 }
 
 /** First percentage in a string ("4.20% APY" → 4.2). */
-function percent(text: string): number | undefined {
+export function percent(text: string): number | undefined {
   const m = text.match(/(\d+(?:\.\d+)?)\s*%/);
   return m ? Number(m[1]) : undefined;
 }
@@ -50,7 +50,7 @@ function percent(text: string): number | undefined {
 const ZERO_WORDS = /^(none|no |\$0(?!\.\d*[1-9])|0%|free|n\/a)/i;
 
 /** A published fee as dollars: "$0", "None", "No monthly fees" → 0; "$95" → 95. */
-function feeDollars(text: string | null): number | undefined {
+export function feeDollars(text: string | null): number | undefined {
   if (!text) return undefined;
   const t = text.trim();
   // "$0 intro annual fee for the first year, then $95" → the ongoing fee.
@@ -318,8 +318,10 @@ export function headToHead(a: FinancialProduct, b: FinancialProduct): HeadToHead
   const na = displayName(a);
   const nb = displayName(b);
   const verdict =
-    overall === "tie"
-      ? `It's a tie: ${na} and ${nb} each come out ahead on ${winsA} of the ${decided} terms we can compare directly, so the better choice depends on which of those terms matters most to you.`
+    overall === "tie" && winsA === 0
+      ? `${na} and ${nb} have no clear winner: ${decided ? "every term we can compare directly is tied" : "their published terms can't be compared on one scale"}, so choose by the rewards, access and conditions that suit you.`
+      : overall === "tie"
+        ? `It's a tie: ${na} and ${nb} each come out ahead on ${winsA} of the ${decided} terms we can compare directly, so the better choice depends on which of those terms matters most to you.`
       : `${overall === "a" ? na : nb} comes out ahead on ${Math.max(winsA, winsB)} of the ${decided} terms we can compare directly, against ${Math.min(winsA, winsB)} for ${overall === "a" ? nb : na}.`;
   const reasons = (side: "a" | "b") =>
     rows.filter((r) => r.winner === side && REASON[r.id]).map((r) => REASON[r.id]!);

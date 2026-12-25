@@ -1,9 +1,11 @@
+import { useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { ExternalLink, ShieldCheck } from "lucide-react";
+import { ArrowRight, ChevronDown, ExternalLink, ShieldCheck } from "lucide-react";
 import { RichText } from "@/components/rich-text";
 import type { FinancialProduct, ProductPick } from "@/data/product-types";
 import { PRODUCTS_CHECKED, productById } from "@/data/products.generated";
 import { asOfLabel, displayName, productKind, productPath } from "@/data/product-pages";
+import { feeDollars, percent } from "@/lib/head-to-head";
 
 const NOT_STATED = "Not stated by issuer";
 const show = (v: string | null | undefined) => v ?? NOT_STATED;
@@ -38,8 +40,93 @@ export function EditorialDisclosure() {
   );
 }
 
-/** Compact overview table at the top of a comparison page. */
+/**
+ * Split a published value into its headline and its conditions, so
+ * "$0 (Standard); Plus $30/month" reads as "$0" with the rest underneath.
+ */
+function splitTerm(text: string): { main: string; note: string } {
+  const i = text.search(/\s*[;(]/);
+  if (i <= 0) return { main: text, note: "" };
+  const rest = text
+    .slice(i)
+    .replace(/^[\s;]+/, "")
+    .trim();
+  const wrapped = /^\(([^()]*)\)$/.exec(rest);
+  return { main: text.slice(0, i), note: wrapped ? wrapped[1]! : rest };
+}
+
+type PickRow = ReturnType<typeof resolvePicks>[number];
+interface SortOption {
+  id: string;
+  label: string;
+  /** Lower sorts first; undefined (not published as a number) goes last. */
+  key: (p: FinancialProduct) => number | undefined;
+}
+
+/** Loans have no sort: their headline APRs are for different terms and loan types. */
+const SORTS: Record<"card" | "bank", SortOption[]> = {
+  card: [
+    { id: "fee", label: "Lowest annual fee", key: (p) => feeDollars(p.annualFee) },
+    { id: "rate", label: "Lowest starting APR", key: (p) => percent(p.rate.value) },
+  ],
+  bank: [
+    {
+      id: "rate",
+      label: "Highest listed APY",
+      key: (p) => {
+        const apy = percent(p.rate.value);
+        return apy === undefined ? undefined : -apy;
+      },
+    },
+    { id: "fee", label: "Lowest monthly fee", key: (p) => feeDollars(p.monthlyFee) },
+  ],
+};
+
+function sortRows(rows: PickRow[], sort: SortOption | undefined) {
+  if (!sort) return rows;
+  const key = (r: PickRow) => sort.key(r.product) ?? Infinity;
+  return [...rows].sort((x, y) => (key(x) === key(y) ? 0 : key(x) - key(y)));
+}
+
+function TermCell({
+  label,
+  value,
+  strong = false,
+  clamp = false,
+}: {
+  label: string;
+  value: string | null | undefined;
+  strong?: boolean;
+  clamp?: boolean;
+}) {
+  const { main, note } = clamp ? { main: show(value), note: "" } : splitTerm(show(value));
+  return (
+    <td
+      role="cell"
+      className="max-sm:grid max-sm:grid-cols-[6.5rem_1fr] max-sm:gap-3 max-sm:border-t max-sm:border-border max-sm:py-2.5 sm:px-3 sm:pt-4"
+    >
+      <span className="text-muted-foreground sm:hidden" aria-hidden="true">
+        {label}
+      </span>
+      <span className="min-w-0">
+        <span
+          className={`tabular-nums first-letter:uppercase ${strong ? "text-base font-semibold text-foreground" : "text-foreground"} ${clamp ? "line-clamp-3" : "block"}`}
+        >
+          {main}
+        </span>
+        {note ? <span className="mt-0.5 block text-xs text-muted-foreground">{note}</span> : null}
+      </span>
+    </td>
+  );
+}
+
+/**
+ * Overview of a comparison page's picks. One table for every screen: on phones
+ * each product becomes a card, so rates and fees are never scrolled out of
+ * view. Roles are explicit because changing `display` drops table semantics.
+ */
 export function ComparisonTable({ picks }: { picks: ProductPick[] }) {
+  const [sortId, setSortId] = useState("");
   const rows = resolvePicks(picks);
   if (!rows.length) return null;
   const cards = isCard(rows[0]!.product);
@@ -49,69 +136,152 @@ export function ComparisonTable({ picks }: { picks: ProductPick[] }) {
     : cards
       ? ["Card", "APR", "Annual fee", "Rewards"]
       : ["Account", "APY", "Monthly fee", "Min. deposit"];
+  const sorts =
+    loans || rows.length < 3
+      ? []
+      : SORTS[cards ? "card" : "bank"].filter(
+          (s) => new Set(rows.map((r) => s.key(r.product))).size > 1,
+        );
+  const sort = sorts.find((s) => s.id === sortId);
   return (
-    <figure className="mt-8">
-      <div className="overflow-x-auto rounded-xl border border-border">
-        <table className="w-full min-w-[640px] text-left text-sm">
-          <caption className="border-b border-border bg-surface px-4 py-3 text-left font-semibold text-foreground">
-            Our picks at a glance
-          </caption>
-          <thead className="bg-muted">
-            <tr>
-              <th scope="col" className="px-4 py-3 font-medium">
-                {head[0]}
-              </th>
-              <th scope="col" className="px-4 py-3 font-medium">
-                Best for
-              </th>
-              <th scope="col" className="px-4 py-3 font-medium">
-                {head[1]}
-              </th>
-              <th scope="col" className="px-4 py-3 font-medium">
-                {head[2]}
-              </th>
-              <th scope="col" className="px-4 py-3 font-medium">
-                {head[3]}
-              </th>
+    <figure className="mt-6">
+      <h2 className="font-display text-2xl">Our picks at a glance</h2>
+      <p className="mt-1 text-sm text-muted-foreground">
+        {rows.length} compared · Terms checked {PRODUCTS_CHECKED} · No paid placement
+      </p>
+      {sorts.length ? (
+        <div role="group" aria-label="Sort picks" className="chip-row mt-3 flex gap-2 sm:flex-wrap">
+          {[{ id: "", label: "Our order" }, ...sorts].map((s) => (
+            <button
+              key={s.id}
+              type="button"
+              aria-pressed={sortId === s.id}
+              onClick={() => setSortId(s.id)}
+              className={`min-h-11 whitespace-nowrap rounded-full border px-4 text-sm transition-colors sm:min-h-9 ${
+                sortId === s.id
+                  ? "border-primary bg-primary text-primary-foreground"
+                  : "border-border bg-background text-foreground hover:bg-accent"
+              }`}
+            >
+              {s.label}
+            </button>
+          ))}
+        </div>
+      ) : null}
+      <div className="mt-4 sm:overflow-clip sm:rounded-xl sm:border sm:border-border">
+        <table role="table" className="w-full text-left text-sm max-sm:block sm:table-fixed">
+          <caption className="sr-only">Our picks at a glance</caption>
+          <colgroup className="max-sm:hidden">
+            <col className="w-[32%]" />
+            <col className="w-[22%]" />
+            <col className="w-[20%]" />
+            <col />
+          </colgroup>
+          <thead role="rowgroup" className="bg-muted max-sm:sr-only">
+            <tr role="row">
+              {head.map((label) => (
+                <th
+                  key={label}
+                  role="columnheader"
+                  scope="col"
+                  className="px-3 py-3 font-medium first:pl-4"
+                >
+                  {label}
+                </th>
+              ))}
             </tr>
           </thead>
-          <tbody>
-            {rows.map(({ pick, product }) => (
-              <tr key={product.id} className="border-t border-border align-top">
-                <th scope="row" className="px-4 py-3 font-medium text-foreground">
-                  <a href={`${productPath(product)}/`} className="hover:underline">
-                    {displayName(product)}
-                  </a>
-                  <span className="block text-xs font-normal text-muted-foreground">
-                    {product.institution}
-                  </span>
-                </th>
-                <td className="px-4 py-3 text-muted-foreground">{pick.bestFor}</td>
-                <td className="px-4 py-3 tabular-nums text-muted-foreground">
-                  {product.rate.value}
-                </td>
-                <td className="px-4 py-3 tabular-nums text-muted-foreground">
-                  {show(
-                    loans ? product.loanAmount : cards ? product.annualFee : product.monthlyFee,
-                  )}
-                </td>
-                <td className="px-4 py-3 text-muted-foreground">
-                  {loans ? (
-                    <span className="line-clamp-3">{show(product.loanTerms)}</span>
-                  ) : cards ? (
-                    <span className="line-clamp-3">{show(product.rewards)}</span>
-                  ) : (
-                    show(product.minimumDeposit)
-                  )}
-                </td>
-              </tr>
-            ))}
-          </tbody>
+          {sortRows(rows, sort).map(({ pick, product }) => {
+            const name = displayName(product);
+            return (
+              <tbody
+                key={product.id}
+                role="rowgroup"
+                className="align-top max-sm:mb-3 max-sm:block max-sm:rounded-2xl max-sm:border max-sm:border-border max-sm:bg-background max-sm:p-4 sm:border-t sm:border-border"
+              >
+                <tr role="row" className="max-sm:block">
+                  <th
+                    role="rowheader"
+                    scope="row"
+                    className="font-normal max-sm:block max-sm:pb-3 sm:py-4 sm:pl-4 sm:pr-3 sm:pb-2"
+                  >
+                    <span className="inline-block rounded-md bg-primary-soft px-2 py-1 text-xs font-semibold leading-snug text-accent-foreground">
+                      {pick.bestFor}
+                    </span>
+                    <a
+                      href={`${productPath(product)}/`}
+                      className="mt-2 block font-display text-lg font-semibold leading-snug text-foreground hover:underline sm:text-base"
+                    >
+                      {name}
+                    </a>
+                    <span className="mt-0.5 block text-xs text-muted-foreground">
+                      {product.institution}
+                    </span>
+                  </th>
+                  <TermCell label={head[1]!} value={product.rate.value} strong />
+                  <TermCell
+                    label={head[2]!}
+                    value={
+                      loans ? product.loanAmount : cards ? product.annualFee : product.monthlyFee
+                    }
+                    strong={!loans}
+                  />
+                  <TermCell
+                    label={head[3]!}
+                    value={
+                      loans ? product.loanTerms : cards ? product.rewards : product.minimumDeposit
+                    }
+                    clamp={loans || cards}
+                  />
+                </tr>
+                <tr role="row" className="max-sm:block">
+                  <td role="cell" colSpan={4} className="max-sm:block sm:px-4 sm:pb-3">
+                    <div className="flex flex-wrap items-start justify-between gap-x-4 max-sm:border-t max-sm:border-border max-sm:pt-1">
+                      <details className="group/why open:basis-full sm:open:order-last">
+                        <summary className="flex min-h-11 cursor-pointer list-none items-center gap-1.5 font-medium text-foreground sm:min-h-9 [&::-webkit-details-marker]:hidden">
+                          Why we picked it
+                          <span className="sr-only">: {name}</span>
+                          <ChevronDown
+                            className="size-4 transition-transform group-open/why:rotate-180"
+                            aria-hidden="true"
+                          />
+                        </summary>
+                        <div className="grid gap-3 pb-3 leading-relaxed text-muted-foreground">
+                          <p>
+                            <RichText text={pick.why} />
+                          </p>
+                          <p>
+                            <strong className="text-foreground">Good for: </strong>
+                            <RichText text={pick.goodFor} />
+                          </p>
+                          <p className="rounded-lg border border-amber-600/40 bg-amber-50 p-3 text-foreground dark:bg-amber-950/30">
+                            <strong>Watch out for: </strong>
+                            <RichText text={pick.watchOut} />
+                          </p>
+                        </div>
+                      </details>
+                      <a
+                        href={`${productPath(product)}/`}
+                        className="ml-auto inline-flex min-h-11 items-center gap-1 font-semibold text-accent-foreground hover:underline sm:min-h-9"
+                      >
+                        Full details
+                        <span className="sr-only">: {name}</span>
+                        <ArrowRight className="size-4" aria-hidden="true" />
+                      </a>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            );
+          })}
         </table>
       </div>
       <figcaption className="mt-2 text-xs text-muted-foreground">
-        Terms as published by each institution in {PRODUCTS_CHECKED}. Select a name for full
-        details, conditions and fees.
+        {sort
+          ? "Sorted by the headline figure each institution publishes. Some require conditions, such as direct deposit, a minimum balance or a credit tier. "
+          : ""}
+        Terms as published by each institution in {PRODUCTS_CHECKED}. Open the full details for
+        conditions and fees.
       </figcaption>
     </figure>
   );
@@ -363,7 +533,10 @@ export function ProductCard({
         </a>
         <div className="flex flex-wrap items-center gap-4">
           {variant === "list" ? (
-            <a href={href} className="text-sm font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2">
+            <a
+              href={href}
+              className="text-sm font-medium text-accent-foreground underline underline-offset-2 hover:decoration-2"
+            >
               Full details →
             </a>
           ) : null}

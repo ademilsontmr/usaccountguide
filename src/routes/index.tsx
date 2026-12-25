@@ -153,9 +153,9 @@ function Index() {
         >
           <HeroPicture className="size-full object-cover object-right-top" />
         </div>
-        <div className="relative mx-auto max-w-7xl px-4 pb-10 pt-12 xl:pt-16">
+        <div className="relative mx-auto max-w-7xl px-4 pb-7 pt-6 sm:pb-10 sm:pt-12 xl:pt-16">
           <div className="max-w-2xl xl:max-w-[38rem] 2xl:max-w-[42rem]">
-            <p className="inline-flex max-w-full items-center gap-1.5 whitespace-nowrap rounded-full border border-[#D5E0EE] bg-white/70 px-2.5 py-2 text-[clamp(10px,3.05vw,14px)] font-medium text-[#334155] sm:gap-2.5 sm:px-4 sm:text-[15px]">
+            <p className="hidden max-w-full items-center gap-1.5 whitespace-nowrap rounded-full border border-[#D5E0EE] bg-white/70 px-2.5 py-2 text-[clamp(10px,3.05vw,14px)] font-medium text-[#334155] sm:inline-flex sm:gap-2.5 sm:px-4 sm:text-[15px]">
               <ShieldCheck
                 className="size-4 shrink-0 text-[#1E63C6] sm:size-5"
                 aria-hidden="true"
@@ -165,7 +165,7 @@ function Index() {
                 <span className="mx-0.5 text-[#94A3B8] sm:mx-1">·</span> No Lender Payments
               </span>
             </p>
-            <h1 className="mt-6 text-[2.5rem] font-semibold leading-[1.08] tracking-tight text-[#0B2D5B] sm:text-6xl 2xl:text-[4.25rem]">
+            <h1 className="text-[2.125rem] font-semibold leading-[1.08] tracking-tight text-[#0B2D5B] sm:mt-6 sm:text-6xl 2xl:text-[4.25rem]">
               Make Smarter <br className="hidden sm:block" />
               Financial Decisions <br className="hidden sm:block" />
               in the{" "}
@@ -190,23 +190,37 @@ function Index() {
                 </span>
               </span>
             </h1>
-            <p className="subtitle mt-7 text-lg leading-relaxed text-[#4B5563] sm:text-xl">
+            <p className="subtitle mt-4 text-lg leading-relaxed text-[#4B5563] sm:mt-7 sm:text-xl">
               Compare banking, credit cards, loans and mortgages, use free financial calculators,
               and get clear, independent guides to reach your financial goals with confidence.
             </p>
+            <div className="mt-5 grid grid-cols-2 gap-2.5 sm:hidden">
+              <a
+                href="/best-banks/"
+                className="btn flex min-h-[3.25rem] items-center justify-center rounded-[10px] bg-cta px-2 text-center text-[15px] leading-tight text-cta-foreground"
+              >
+                Compare banks
+              </a>
+              <a
+                href="/best-credit-cards/"
+                className="btn flex min-h-[3.25rem] items-center justify-center rounded-[10px] bg-[#1E63C6] px-2 text-center text-[15px] leading-tight text-white"
+              >
+                Compare cards
+              </a>
+            </div>
           </div>
           {/* Phones and tablets: the photo sits between the buttons and the shortcuts */}
-          <HeroPicture className="mt-8 h-52 w-full rounded-2xl object-cover object-[70%_20%] sm:h-72 lg:h-80 xl:hidden" />
-          <nav aria-label="Browse by topic" className="mt-6 xl:mt-10">
-            <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 xl:flex">
+          <HeroPicture className="mt-5 h-48 w-full sm:mt-8 rounded-2xl object-cover object-[70%_20%] sm:h-72 lg:h-80 xl:hidden" />
+          <nav aria-label="Browse by topic" className="mt-4 sm:mt-6 xl:mt-10">
+            <ul className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-4 xl:flex">
               {HERO_SHORTCUTS.map(({ href, label, icon: Icon }) => (
                 <li key={href} className="xl:flex-auto">
                   <a
                     href={href}
-                    className="flex h-[4.5rem] items-center justify-center gap-3 whitespace-nowrap rounded-2xl border border-[#E3EAF4] bg-white/95 px-3 font-display text-base font-semibold text-[#0B2D5B] shadow-[0_8px_24px_-14px_rgba(11,45,91,0.35)] transition-shadow hover:shadow-[0_12px_28px_-12px_rgba(11,45,91,0.45)] sm:text-lg xl:h-[5.5rem] xl:px-6 xl:text-xl"
+                    className="flex h-14 items-center justify-start gap-2.5 sm:h-[4.5rem] sm:justify-center sm:gap-3 whitespace-nowrap rounded-2xl border border-[#E3EAF4] bg-white/95 px-3 font-display text-[15px] font-semibold text-[#0B2D5B] shadow-[0_8px_24px_-14px_rgba(11,45,91,0.35)] transition-shadow hover:shadow-[0_12px_28px_-12px_rgba(11,45,91,0.45)] sm:text-lg xl:h-[5.5rem] xl:px-6 xl:text-xl"
                   >
                     <Icon
-                      className="size-8 shrink-0 text-[#1E63C6] xl:size-10"
+                      className="size-6 shrink-0 sm:size-8 text-[#1E63C6] xl:size-10"
                       strokeWidth={1.6}
                       aria-hidden="true"
                     />
@@ -219,22 +233,26 @@ function Index() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 py-16">
+      <section className="mx-auto max-w-7xl px-4 py-8 sm:py-16">
         <h2 className="font-display text-3xl">Featured calculators</h2>
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-4 grid gap-2.5 sm:mt-6 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
           {featured.map((c) => (
             <Link key={c.slug} to="/calculators/$slug/" params={{ slug: c.slug }}>
-              <Card className="h-full p-6 shadow-card transition-shadow hover:shadow-lift">
-                <h3 className="font-display text-xl">{c.name}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{c.tagline}</p>
-                <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-accent-foreground">
+              <Card className="relative h-full p-4 pr-11 shadow-card transition-shadow hover:shadow-lift max-sm:bg-background max-sm:shadow-none sm:p-6">
+                <h3 className="font-display text-base sm:text-xl">{c.name}</h3>
+                <p className="mt-0.5 text-sm text-muted-foreground sm:mt-2">{c.tagline}</p>
+                <ArrowRight
+                  className="absolute right-4 top-1/2 size-5 -translate-y-1/2 text-accent-foreground sm:hidden"
+                  aria-hidden="true"
+                />
+                <span className="mt-4 hidden items-center gap-1 text-sm font-medium text-accent-foreground sm:inline-flex">
                   Open <ArrowRight className="size-4" aria-hidden="true" />
                 </span>
               </Card>
             </Link>
           ))}
         </div>
-        <div className="mt-8 flex flex-wrap gap-3">
+        <div className="mt-4 grid gap-2.5 sm:mt-8 sm:flex sm:flex-wrap sm:gap-3">
           <Button asChild variant="outline">
             <Link to="/calculators/">Browse all {calculatorCount} calculators</Link>
           </Button>
@@ -244,7 +262,24 @@ function Index() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 pb-16" aria-labelledby="compare-products">
+      <section className="px-4 pb-8 sm:hidden" aria-labelledby="home-afford">
+        <div className="rounded-2xl bg-[#0B2D5B] p-6 text-white">
+          <h2 id="home-afford" className="text-2xl leading-tight">
+            How much house can you afford?
+          </h2>
+          <p className="mt-2 text-[#D5DFF0]">
+            Enter your income, debts and down payment to see a price range that fits your budget.
+          </p>
+          <a
+            href="/calculators/affordability-calculator/"
+            className="btn mt-4 flex min-h-12 items-center justify-center rounded-[10px] bg-cta px-4 text-cta-foreground"
+          >
+            Check what you can afford
+          </a>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-4 pb-8 sm:pb-16" aria-labelledby="compare-products">
         <h2 id="compare-products" className="font-display text-3xl">
           Compare banks, credit cards and loans
         </h2>
@@ -252,23 +287,26 @@ function Index() {
           Side-by-side comparisons built from each institution&apos;s published terms — rates, fees,
           requirements and who each product suits.
         </p>
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
+        <div className="mt-4 grid gap-2.5 sm:mt-6 sm:gap-4 md:grid-cols-3">
           {[
             ...NAV.filter((n) => n.menu).map((n) => ({ ...n, links: n.menu!.slice(1, 8) })),
             ...HOME_VERSUS,
           ].map((n) => (
-            <Card key={n.to} className="p-6 shadow-card">
+            <Card
+              key={n.to}
+              className="p-4 shadow-card max-sm:bg-background max-sm:shadow-none sm:p-6"
+            >
               <h3 className="font-display text-xl">
                 <a href={`${n.to}/`} className="hover:underline">
                   {n.label}
                 </a>
               </h3>
-              <ul className="mt-3 grid gap-2 text-sm">
+              <ul className="mt-1 grid text-sm max-sm:grid-cols-2 max-sm:gap-x-3 max-sm:leading-snug sm:mt-3 sm:gap-2">
                 {n.links.map((m) => (
                   <li key={m.href}>
                     <a
                       href={m.href}
-                      className="text-muted-foreground hover:text-foreground hover:underline"
+                      className="text-muted-foreground hover:text-foreground hover:underline max-sm:flex max-sm:min-h-11 max-sm:items-center"
                     >
                       {m.label}
                     </a>
@@ -277,7 +315,7 @@ function Index() {
               </ul>
               <a
                 href={`${n.to}/`}
-                className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-accent-foreground"
+                className="mt-1 inline-flex items-center gap-1 text-sm font-medium text-accent-foreground max-sm:min-h-11 sm:mt-4"
               >
                 See all <ArrowRight className="size-4" aria-hidden="true" />
               </a>
@@ -287,7 +325,7 @@ function Index() {
       </section>
 
       <section className="border-y border-border bg-surface">
-        <div className="mx-auto grid max-w-7xl gap-6 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-x-4 gap-y-5 px-4 py-7 sm:gap-6 sm:py-12 lg:grid-cols-4">
           {trustSignals.map((t) => (
             <div key={t.label}>
               <p className="font-medium">{t.label}</p>
@@ -297,16 +335,16 @@ function Index() {
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-7xl gap-10 px-4 py-16 lg:grid-cols-2">
+      <section className="mx-auto grid max-w-7xl gap-8 px-4 py-8 sm:gap-10 sm:py-16 lg:grid-cols-2">
         <div>
           <h2 className="font-display text-3xl">Latest guides</h2>
-          <ul className="mt-6 grid gap-4">
+          <ul className="mt-4 grid gap-2.5 sm:mt-6 sm:gap-4">
             {guides.map((g) => (
               <li key={g.slug}>
                 <Link
                   to="/guides/$slug/"
                   params={{ slug: g.slug }}
-                  className="block rounded-xl border border-border p-5 hover:bg-accent"
+                  className="block rounded-xl border border-border p-4 hover:bg-accent sm:p-5"
                 >
                   <p className="text-xs uppercase tracking-wide text-muted-foreground">
                     {g.category} · {g.readTime}
@@ -320,7 +358,7 @@ function Index() {
         </div>
         <div>
           <h2 className="font-display text-3xl">Trending now</h2>
-          <ul className="mt-6 grid gap-3">
+          <ul className="mt-4 grid gap-2.5 sm:mt-6 sm:gap-3">
             {trending.map((c) => (
               <li key={c.slug}>
                 <Link
@@ -334,14 +372,14 @@ function Index() {
               </li>
             ))}
           </ul>
-          <h2 className="mt-10 font-display text-3xl">Glossary</h2>
+          <h2 className="mt-8 font-display text-3xl sm:mt-10">Glossary</h2>
           <div className="mt-4 flex flex-wrap gap-2">
             {terms.map((g) => (
               <Link
                 key={g.slug}
                 to="/glossary/$slug/"
                 params={{ slug: g.slug }}
-                className="rounded-full border border-border px-3 py-1.5 text-sm hover:bg-accent"
+                className="rounded-full border border-border px-3 py-1.5 text-sm hover:bg-accent max-sm:inline-flex max-sm:min-h-11 max-sm:items-center max-sm:px-4"
               >
                 {g.term}
               </Link>
