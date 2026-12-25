@@ -1,0 +1,700 @@
+{
+ "ran": "2026-12-25T13:26:16+00:00",
+ "scope": "all",
+ "checked": {
+  "savings": 17,
+  "cards": 9,
+  "loans": 14,
+  "mortgage": 3
+ },
+ "changed": [],
+ "review": [],
+ "manual": [
+  {
+   "id": "ally-spending-account",
+   "name": "Ally Bank Spending Account",
+   "group": "savings",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.ally.com/bank/interest-checking-account/"
+  },
+  {
+   "id": "schwab-bank-investor-checking",
+   "name": "Charles Schwab Bank Schwab Bank Investor Checking",
+   "group": "savings",
+   "why": "a página cita a mesma taxa para outra conta",
+   "url": "https://www.schwab.com/checking"
+  },
+  {
+   "id": "sofi-checking",
+   "name": "SoFi Bank SoFi Checking (SoFi Checking and Savings)",
+   "group": "savings",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.sofi.com/banking/checking-account/"
+  },
+  {
+   "id": "ally-online-savings",
+   "name": "Ally Bank Online Savings Account",
+   "group": "savings",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.ally.com/bank/online-savings-account/"
+  },
+  {
+   "id": "marcus-online-savings",
+   "name": "Goldman Sachs Bank USA (Marcus by Goldman Sachs) Online Savings Account (High-Yield Savings)",
+   "group": "savings",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.marcus.com/us/en/savings/high-yield-savings"
+  },
+  {
+   "id": "amex-high-yield-savings",
+   "name": "American Express National Bank High Yield Savings Account",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/en-us/banking/online-savings/account/"
+  },
+  {
+   "id": "capital-one-360-performance-savings",
+   "name": "Capital One, N.A. 360 Performance Savings",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/bank/savings-accounts/online-performance-savings-account/"
+  },
+  {
+   "id": "synchrony-high-yield-savings",
+   "name": "Synchrony Bank High Yield Savings",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.synchrony.com/banking/products/high-yield-savings"
+  },
+  {
+   "id": "sofi-checking-and-savings",
+   "name": "SoFi Bank, N.A. SoFi Checking and Savings (Savings)",
+   "group": "savings",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.sofi.com/banking/"
+  },
+  {
+   "id": "barclays-online-savings",
+   "name": "Barclays Bank Delaware Online Savings",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://banking.us.barclays/online-savings.html"
+  },
+  {
+   "id": "cit-platinum-savings",
+   "name": "CIT Bank (a division of First Citizens Bank) Platinum Savings",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.cit.com/cit-bank/platinum-savings"
+  },
+  {
+   "id": "citi-double-cash",
+   "name": "Citi Double Cash Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card"
+  },
+  {
+   "id": "chase-freedom-unlimited",
+   "name": "Chase Freedom Unlimited",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited"
+  },
+  {
+   "id": "chase-freedom-flex",
+   "name": "Chase Freedom Flex",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex"
+  },
+  {
+   "id": "capital-one-quicksilver",
+   "name": "Capital One Quicksilver Cash Rewards",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/credit-cards/quicksilver/"
+  },
+  {
+   "id": "discover-it-cash-back",
+   "name": "Discover (Capital One) Discover it Cash Back",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.discover.com/credit-cards/cash-back/it-card/"
+  },
+  {
+   "id": "amex-blue-cash-preferred",
+   "name": "Blue Cash Preferred Card from American Express",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/"
+  },
+  {
+   "id": "amex-blue-cash-everyday",
+   "name": "Blue Cash Everyday Card from American Express",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/"
+  },
+  {
+   "id": "bofa-customized-cash-rewards",
+   "name": "Bank of America Customized Cash Rewards",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/"
+  },
+  {
+   "id": "capital-one-platinum-secured",
+   "name": "Capital One Platinum Secured Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/credit-cards/platinum-secured/"
+  },
+  {
+   "id": "capital-one-quicksilver-secured",
+   "name": "Capital One Quicksilver Secured Cash Rewards Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/credit-cards/quicksilver-secured/"
+  },
+  {
+   "id": "bank-of-america-customized-cash-rewards-secured",
+   "name": "Bank of America Customized Cash Rewards Secured Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/"
+  },
+  {
+   "id": "capital-one-platinum",
+   "name": "Capital One Platinum Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/credit-cards/platinum/"
+  },
+  {
+   "id": "capital-one-savor-student",
+   "name": "Capital One Savor Student Cash Rewards (Savor Rewards for Students)",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/credit-cards/savor-student/"
+  },
+  {
+   "id": "capital-one-quicksilver-student",
+   "name": "Capital One Quicksilver Student Cash Rewards (Quicksilver Rewards for Students)",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/credit-cards/quicksilver-student/"
+  },
+  {
+   "id": "discover-it-student-cash-back",
+   "name": "Discover (a Capital One company) Discover it Student Cash Back",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.discover.com/credit-cards/student-credit-card/"
+  },
+  {
+   "id": "bank-of-america-customized-cash-rewards-students",
+   "name": "Bank of America Customized Cash Rewards Credit Card for Students",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/"
+  },
+  {
+   "id": "chase-sapphire-preferred",
+   "name": "Chase Sapphire Preferred Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred"
+  },
+  {
+   "id": "chase-sapphire-reserve",
+   "name": "Chase Sapphire Reserve",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve"
+  },
+  {
+   "id": "capital-one-venture",
+   "name": "Capital One Venture Rewards",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/credit-cards/venture/"
+  },
+  {
+   "id": "capital-one-venture-x",
+   "name": "Capital One Venture X Rewards",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/credit-cards/venture-x/"
+  },
+  {
+   "id": "capital-one-ventureone",
+   "name": "Capital One VentureOne Rewards",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/credit-cards/ventureone/"
+  },
+  {
+   "id": "amex-gold",
+   "name": "American Express Gold Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/"
+  },
+  {
+   "id": "amex-platinum",
+   "name": "The Platinum Card from American Express",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/us/credit-cards/card/platinum/"
+  },
+  {
+   "id": "bofa-travel-rewards",
+   "name": "Bank of America Travel Rewards credit card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/"
+  },
+  {
+   "id": "marcus-high-yield-cd",
+   "name": "Marcus High-Yield CD",
+   "group": "savings",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.marcus.com/us/en/savings/high-yield-cds"
+  },
+  {
+   "id": "marcus-no-penalty-cd",
+   "name": "Marcus No-Penalty CD",
+   "group": "savings",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.marcus.com/us/en/savings/no-penalty-cds"
+  },
+  {
+   "id": "ally-high-yield-cd",
+   "name": "Ally Bank High Yield Certificate of Deposit (CD)",
+   "group": "savings",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.ally.com/bank/high-yield-cd/"
+  },
+  {
+   "id": "ally-no-penalty-cd",
+   "name": "Ally Bank No-Penalty Certificate of Deposit (CD)",
+   "group": "savings",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.ally.com/bank/no-penalty-cd/"
+  },
+  {
+   "id": "capital-one-360-cd",
+   "name": "Capital One 360 CD",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/bank/cds/online-cds/"
+  },
+  {
+   "id": "synchrony-cd",
+   "name": "Synchrony Bank Certificate of Deposit (CD)",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.synchrony.com/banking/products/cd"
+  },
+  {
+   "id": "barclays-online-cd",
+   "name": "Barclays Online CD",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://banking.us.barclays/online-cds.html"
+  },
+  {
+   "id": "cit-bank-term-cd",
+   "name": "CIT Bank Term CDs",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.cit.com/cit-bank/bank/cds/term-cds"
+  },
+  {
+   "id": "cit-bank-no-penalty-cd",
+   "name": "CIT Bank No-Penalty, 11-Month CD",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.cit.com/cit-bank/bank/cds/no-penalty-cd"
+  },
+  {
+   "id": "american-express-cd",
+   "name": "American Express Certificate of Deposit (CD)",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/en-us/banking/online-savings/cd-account/"
+  },
+  {
+   "id": "navy-federal-standard-certificate",
+   "name": "Navy Federal Standard Certificate",
+   "group": "savings",
+   "why": "a tabela não identifica os prazos com segurança",
+   "url": "https://www.navyfederal.org/checking-savings/savings/certificates/certificate-accounts.html"
+  },
+  {
+   "id": "alliant-certificate",
+   "name": "Alliant Certificate (Regular and Jumbo Share Certificates)",
+   "group": "savings",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.alliantcreditunion.org/bank/credit-union-certificate"
+  },
+  {
+   "id": "capital-one-money-teen-checking",
+   "name": "Capital One MONEY Teen Checking",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/bank/checking-accounts/teen-checking-account/"
+  },
+  {
+   "id": "citizens-access-savings",
+   "name": "Citizens Access Savings",
+   "group": "savings",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.secure.citizensaccess.com/Citizens/personal/savings-cds/savings"
+  },
+  {
+   "id": "ally-money-market",
+   "name": "Ally Bank Money Market Account",
+   "group": "savings",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.ally.com/bank/money-market-account/"
+  },
+  {
+   "id": "cit-bank-money-market",
+   "name": "CIT Bank Money Market Account",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.cit.com/cit-bank/bank/money-market-account"
+  },
+  {
+   "id": "delta-skymiles-gold-amex",
+   "name": "Delta SkyMiles Gold American Express Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/"
+  },
+  {
+   "id": "chase-united-explorer",
+   "name": "Chase United Explorer Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer"
+  },
+  {
+   "id": "chase-southwest-rapid-rewards-plus",
+   "name": "Chase Southwest Rapid Rewards Plus Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus"
+  },
+  {
+   "id": "atmos-rewards-ascent-visa-signature",
+   "name": "Bank of America Atmos Rewards Ascent Visa Signature Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/"
+  },
+  {
+   "id": "barclays-jetblue-plus",
+   "name": "Barclays JetBlue Plus Card",
+   "group": "cards",
+   "why": "o site recusou a leitura automática",
+   "url": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/"
+  },
+  {
+   "id": "chase-marriott-bonvoy-boundless",
+   "name": "Chase Marriott Bonvoy Boundless Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless"
+  },
+  {
+   "id": "amex-hilton-honors",
+   "name": "Hilton Honors American Express Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/"
+  },
+  {
+   "id": "amex-hilton-honors-surpass",
+   "name": "Hilton Honors American Express Surpass Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/"
+  },
+  {
+   "id": "chase-world-of-hyatt",
+   "name": "Chase World of Hyatt Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
+  },
+  {
+   "id": "chase-ihg-one-rewards-premier",
+   "name": "Chase IHG One Rewards Premier Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
+  },
+  {
+   "id": "citi-simplicity-card",
+   "name": "Citi Simplicity Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.citi.com/credit-cards/citi-simplicity-credit-card"
+  },
+  {
+   "id": "citi-diamond-preferred-card",
+   "name": "Citi Diamond Preferred Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card"
+  },
+  {
+   "id": "bankamericard-credit-card",
+   "name": "Bank of America BankAmericard credit card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/"
+  },
+  {
+   "id": "us-bank-shield-visa-card",
+   "name": "U.S. Bank Shield Visa Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.usbank.com/credit-cards/shield-visa-credit-card.html"
+  },
+  {
+   "id": "chase-slate-card",
+   "name": "Chase Slate Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/balance-transfer-credit-cards/slate"
+  },
+  {
+   "id": "discover-it-balance-transfer",
+   "name": "Discover it Balance Transfer",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/"
+  },
+  {
+   "id": "chase-ink-business-unlimited",
+   "name": "Chase Ink Business Unlimited Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/business-credit-cards/ink/unlimited"
+  },
+  {
+   "id": "chase-ink-business-cash",
+   "name": "Chase Ink Business Cash Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/business-credit-cards/ink/cash"
+  },
+  {
+   "id": "chase-ink-business-preferred",
+   "name": "Chase Ink Business Preferred Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred"
+  },
+  {
+   "id": "amex-blue-business-plus",
+   "name": "The Blue Business Plus Credit Card from American Express",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/"
+  },
+  {
+   "id": "amex-blue-business-cash",
+   "name": "The American Express Blue Business Cash Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/"
+  },
+  {
+   "id": "amex-business-gold",
+   "name": "American Express Business Gold Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/"
+  },
+  {
+   "id": "capital-one-spark-cash-plus",
+   "name": "Capital One Spark Cash Plus",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/"
+  },
+  {
+   "id": "capital-one-spark-cash-select",
+   "name": "Capital One Spark 1.5% Cash Select",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/"
+  },
+  {
+   "id": "us-bank-triple-cash-rewards-business",
+   "name": "U.S. Bank Triple Cash Rewards Visa Business Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html"
+  },
+  {
+   "id": "bofa-business-advantage-unlimited-cash-rewards",
+   "name": "Bank of America Business Advantage Unlimited Cash Rewards",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards"
+  },
+  {
+   "id": "capital-one-savor-cash-rewards",
+   "name": "Capital One Savor Rewards Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/credit-cards/savor/"
+  },
+  {
+   "id": "us-bank-cash-plus-visa-signature",
+   "name": "U.S. Bank Cash+ Visa Signature Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html"
+  },
+  {
+   "id": "us-bank-altitude-connect-visa-signature",
+   "name": "U.S. Bank Altitude Connect Visa Signature Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html"
+  },
+  {
+   "id": "citi-strata-card",
+   "name": "Citi Strata Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.citi.com/credit-cards/citi-strata-credit-card"
+  },
+  {
+   "id": "bilt-blue-card",
+   "name": "Bilt Blue Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.bilt.com/card/blue"
+  },
+  {
+   "id": "prime-visa",
+   "name": "Amazon Prime Visa",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards"
+  },
+  {
+   "id": "costco-anywhere-visa-by-citi",
+   "name": "Costco Anywhere Visa Card by Citi",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.citi.com/credit-cards/costco-anywhere-visa-card"
+  },
+  {
+   "id": "target-circle-card-credit",
+   "name": "Target Circle Card (credit)",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.target.com/circlecard"
+  },
+  {
+   "id": "capital-one-quicksilverone",
+   "name": "Capital One QuicksilverOne Cash Rewards Credit Card",
+   "group": "cards",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.capitalone.com/credit-cards/quicksilverone/"
+  },
+  {
+   "id": "connexus-simply-savings",
+   "name": "Connexus Simply Savings Account",
+   "group": "savings",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.connexuscu.org/accounts/savings"
+  },
+  {
+   "id": "bank-of-america-auto-loan",
+   "name": "Bank of America Auto Loan",
+   "group": "loans",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/auto-loans/"
+  },
+  {
+   "id": "us-bank-auto-loan",
+   "name": "U.S. Bank auto loan (dealer financing, lease buyout and refinance)",
+   "group": "loans",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.usbank.com/vehicle-loans/auto-loans.html"
+  },
+  {
+   "id": "penfed-auto-loan",
+   "name": "PenFed Auto Loan",
+   "group": "loans",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.penfed.org/auto"
+  },
+  {
+   "id": "rocket-mortgage",
+   "name": "Rocket Mortgage home loans",
+   "group": "mortgage",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.rocketmortgage.com/home-loans"
+  },
+  {
+   "id": "bank-of-america-mortgage",
+   "name": "Bank of America home loans",
+   "group": "mortgage",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/mortgage/home-mortgage/"
+  },
+  {
+   "id": "wells-fargo-home-mortgage",
+   "name": "Wells Fargo Home Mortgage",
+   "group": "mortgage",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.wellsfargo.com/mortgage/"
+  },
+  {
+   "id": "us-bank-mortgage",
+   "name": "U.S. Bank mortgage loans",
+   "group": "mortgage",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://www.usbank.com/home-loans/mortgage.html"
+  },
+  {
+   "id": "penfed-mortgage",
+   "name": "PenFed mortgages",
+   "group": "mortgage",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.penfed.org/mortgage"
+  },
+  {
+   "id": "better-mortgage",
+   "name": "Better Mortgage home loans",
+   "group": "mortgage",
+   "why": "a taxa não aparece de forma clara na página",
+   "url": "https://better.com/mortgage-rates"
+  }
+ ],
+ "outcome": "teste",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51792125897",
+ "changes": [],
+ "runs": [
+  {
+   "t": "2026-12-25T13:26:16+00:00",
+   "scope": "all",
+   "checked": 43,
+   "changed": 0,
+   "review": 0,
+   "outcome": "teste",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51792125897"
+  }
+ ]
+}
