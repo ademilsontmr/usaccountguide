@@ -1,0 +1,9 @@
+{
+  "name": "usaccountguide-monitor",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  // Read-only page: no secrets, no database. The checks run in GitHub Actions.
+  "vars": { "REPO": "ademilsontmr/usaccountguide", "SITE": "https://usaccountguide.com" }
+}

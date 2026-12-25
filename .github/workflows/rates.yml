@@ -1,0 +1,73 @@
+# Checks published rates once a day and commits only unambiguous changes.
+# Cloudflare Pages builds the site from that commit. See docs/automation.md.
+name: Check rates
+on:
+  schedule:
+    - cron: "20 16 * * *" # 13:20 in Brasilia, after US lenders post the day's rates
+  workflow_dispatch:
+    inputs:
+      group:
+        description: What to check
+        type: choice
+        options: [all, mortgage, savings, loans, cards]
+        default: all
+      dry_run:
+        description: Only look, publish nothing
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: rates
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GROUP: ${{ inputs.group || 'all' }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 -m unittest discover tests
+      - name: Check the official pages
+        id: check
+        run: |
+          python3 scripts/rate-watch.py check "$GROUP" ${{ inputs.dry_run && '--dry-run' || '' }}
+          git diff --quiet && echo "changed=no" >> "$GITHUB_OUTPUT" || echo "changed=yes" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.check.outputs.changed == 'yes'
+        with:
+          node-version: 24
+          cache: npm
+      - name: Build the whole site with the new numbers
+        if: steps.check.outputs.changed == 'yes'
+        run: |
+          python3 scripts/generate-products.py data/product-research src/data/products.generated.ts
+          npm ci --no-audit --no-fund
+          npx tsc --noEmit
+          npm run build
+      - name: Publish
+        id: publish
+        if: steps.check.outputs.changed == 'yes'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data src/data/products.generated.ts src/data/comparison-picks.ts public/sitemap.xml
+          git commit -m "Update published rates"
+          git push origin HEAD:main
+      - name: Update the Control Center
+        if: always() && steps.check.outcome == 'success'
+        env:
+          OUTCOME: ${{ steps.check.outputs.changed != 'yes' && (inputs.dry_run && 'teste' || 'nada novo') || steps.publish.outcome == 'success' && 'publicado' || 'falhou' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth 1 origin rate-status 2>/dev/null; then
+            git worktree add -B rate-status "$RUNNER_TEMP/status" FETCH_HEAD
+          else
+            git worktree add --detach "$RUNNER_TEMP/status" && git -C "$RUNNER_TEMP/status" checkout --orphan rate-status && git -C "$RUNNER_TEMP/status" rm -rfq .
+          fi
+          python3 scripts/rate-watch.py record "$RUNNER_TEMP/status/rate-status.json" "$OUTCOME" "$RUN_URL"
+          cp rate-status.json "$RUNNER_TEMP/status/rate-status.json"
+          cd "$RUNNER_TEMP/status" && git add rate-status.json && git commit -qm "[CF-Pages-Skip] Rate check: $OUTCOME" && git push origin rate-status

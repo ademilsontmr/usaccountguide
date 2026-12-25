@@ -11369,8 +11369,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed conventional: 6.990% rate / 7.181% APR",
-      "conditions": "Sample shown for demonstration purposes: $350,000 loan, 30-year fixed-rate conventional, ZIP code 60629, with 1.9 discount points. Rates as of 9:41 AM ET, December 21st, 2026."
+      "value": "30-year fixed conventional: 7.000% rate / 7.204% APR",
+      "conditions": "Sample shown for demonstration purposes: $350,000 loan, 30-year fixed-rate conventional, ZIP code 60629, with 2.029 discount points. Rates as of 9:31 AM ET, December 24th, 2026."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -11416,18 +11416,18 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "30-year fixed conventional, $350,000 loan, ZIP 60629, 1.9 points",
-        "value": "6.990% rate / 7.181% APR"
+        "label": "30-year fixed conventional, $350,000 loan, ZIP 60629, 2.029 points",
+        "value": "7.000% rate / 7.204% APR"
       }
     ],
     "officialUrl": "https://www.chase.com/personal/mortgage/mortgage-rates",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25",
     "editorial": {
       "bestFor": "Best for grants in eligible neighborhoods",
       "why": "Chase offers a $2,500 or $5,000 Homebuyer Grant in eligible census tracts, a 3% down DreaMaker mortgage, and a closing guarantee that pays $5,000 if an eligible loan does not close on time.",
       "goodFor": "Buyers with modest savings purchasing a primary home in an area where the Chase Homebuyer Grant is available.",
-      "watchOut": "The published sample rate includes 2.096 discount points. The grant depends on the property's census tract, DreaMaker has income limits, and the closing guarantee applies only to eligible products and qualifying borrowers."
+      "watchOut": "The published sample rate includes discount points. The grant depends on the property's census tract, DreaMaker has income limits, and the closing guarantee applies only to eligible products and qualifying borrowers."
     }
   },
   {
@@ -11926,8 +11926,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed VA purchase: 6.375% rate / 6.855% APR",
-      "conditions": "Rates as of December 21, 2026, with 1.9380 points ($5,717.10). Assumes a 720 credit score, $295,000 loan, no down payment, 30-day lock, owner-occupied primary residence, 181 days of active regular service, no service-connected disability and no prior VA loan use. APR includes the VA Funding Fee."
+      "value": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
+      "conditions": "Rates as of Dec 24, 2026, with 1.5630 points ($4,610.85). Assumes a 720 credit score, $295,000 loan, no down payment, 30-day lock, owner-occupied primary residence, 181 days of active regular service, no service-connected disability and no prior VA loan use. APR includes the VA Funding Fee."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "Sample rates use a $295,000 loan; jumbo is above the conforming limit",
@@ -11971,32 +11971,32 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "30-year fixed VA purchase (1.9380 points)",
-        "value": "6.375% rate / 6.855% APR"
+        "label": "30-year fixed VA purchase (1.5630 points)",
+        "value": "6.500% rate / 6.949% APR"
       },
       {
-        "label": "20-year fixed VA purchase (1.9380 points)",
-        "value": "6.375% rate / 7.008% APR"
+        "label": "20-year fixed VA purchase (1.5630 points)",
+        "value": "6.500% rate / 7.09% APR"
       },
       {
-        "label": "15-year fixed VA purchase (1.5630 points)",
-        "value": "5.875% rate / 6.599% APR"
+        "label": "15-year fixed VA purchase (1.9380 points)",
+        "value": "5.750% rate / 6.528% APR"
       },
       {
-        "label": "30-year fixed VA jumbo purchase (0.5000 points)",
-        "value": "6.875% rate / 7.231% APR"
+        "label": "30-year fixed VA jumbo purchase (1.1250 points)",
+        "value": "6.625% rate / 7.035% APR"
       },
       {
         "label": "30-year VA cash-out refinance (0.1250 points)",
         "value": "6.990% rate / 7.312% APR"
       },
       {
-        "label": "30-year VA cash-out jumbo refinance (0.2500 points)",
-        "value": "6.990% rate / 7.324% APR"
+        "label": "30-year VA cash-out jumbo refinance (0.8750 points)",
+        "value": "6.750% rate / 7.14% APR"
       },
       {
-        "label": "30-year Streamline (IRRRL) refinance (2.0000 points)",
-        "value": "6.625% rate / 6.961% APR"
+        "label": "30-year Streamline (IRRRL) refinance (1.8750 points)",
+        "value": "6.750% rate / 7.077% APR"
       },
       {
         "label": "30-year Streamline (IRRRL) jumbo refinance (1.3750 points)",
@@ -12004,13 +12004,13 @@ export const products: FinancialProduct[] = [
       }
     ],
     "officialUrl": "https://www.veteransunited.com/",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-25 (checked)",
+    "termsChanged": "2026-12-25",
     "editorial": {
       "bestFor": "Best for VA loan specialists",
       "why": "Veterans United says it provided more VA home loans by volume than any other lender as of Oct. 2026, and it publishes daily VA purchase, jumbo and refinance rates with the points behind them.",
       "goodFor": "Veterans, service members and surviving spouses who want a VA purchase loan or IRRRL from a lender focused on VA lending.",
-      "watchOut": "Advertised rates assume a 720 score and include up to about 1.8 discount points."
+      "watchOut": "Advertised rates assume a 720 score and include discount points."
     }
   },
   {

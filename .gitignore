@@ -33,3 +33,5 @@ dist-ssr
 
 # Open Graph images are generated at build time (scripts/generate-og-images.mjs)
 /public/og/
+/rate-status.json
+__pycache__
