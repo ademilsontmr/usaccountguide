@@ -1,3 +1,4 @@
+import { formatUpdated } from "@/components/editorial-byline";
 import { Link } from "@tanstack/react-router";
 import { ExternalLink } from "lucide-react";
 import { SiteShell } from "@/components/site-shell";
@@ -16,7 +17,6 @@ import { PRODUCTS_CHECKED } from "@/data/products.generated";
 import {
   absoluteUrl,
   breadcrumbSchema,
-  displayDate,
   faqPageSchema,
   fitTitle,
   jsonLdScript,
@@ -253,7 +253,7 @@ export function InstitutionPageView({ group }: { group: InstitutionGroup }) {
           {PRODUCTS_CHECKED}.
         </p>
         <p className="mt-2 text-sm text-muted-foreground">
-          Last reviewed <time dateTime={groupUpdated(group)}>{displayDate(groupUpdated(group))}</time>
+          Last reviewed <time dateTime={groupUpdated(group)}>{formatUpdated(groupUpdated(group))}</time>
         </p>
 
         <dl className="mt-6 grid gap-3 sm:grid-cols-3">
@@ -449,7 +449,7 @@ export function InstitutionsIndexView() {
         <p className="subtitle mt-3 max-w-2xl text-lg text-muted-foreground">{INDEX_DESC}</p>
         <p className="mt-2 text-sm text-muted-foreground">
           {institutions.length} institutions · Last reviewed{" "}
-          <time dateTime={allInstitutionsUpdated()}>{displayDate(allInstitutionsUpdated())}</time>
+          <time dateTime={allInstitutionsUpdated()}>{formatUpdated(allInstitutionsUpdated())}</time>
         </p>
         <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {institutions.map((g) => (

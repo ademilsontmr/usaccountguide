@@ -14,7 +14,7 @@ No database, paid API or AI. The only secret is the panel password. If any part 
   `python3 scripts/rate-watch.py learn` after adding products, then read the passages before committing:
   a matching number can belong to another account (see `BY_HAND` in the script).
 - Entries with `"scripted": true` are read with headless Chrome, because the page draws its rates with JavaScript.
-- Mortgage tables (Chase, Navy Federal, Veterans United, Wells Fargo, U.S. Bank) and four CD tables have their
+- Mortgage tables (Chase, Navy Federal, Veterans United, Wells Fargo, U.S. Bank, Better) and four CD tables have their
   own readers, because the whole table must change together.
 - `"lag"` marks a marketing page that still shows an older number than the bank's own terms (Chase after the Prime Rate
   rise of December 10, 2026). Before changing a card by 0.25 point by hand, check the Prime Rate in the Fed's H.15 release:

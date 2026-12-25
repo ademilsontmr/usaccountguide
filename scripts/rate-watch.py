@@ -14,12 +14,14 @@ import html
 import json
 import os
 import re
+import select
 import shutil
 import signal
 import subprocess
 import sys
 import tempfile
 import threading
+import time
 from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
@@ -35,7 +37,10 @@ BY_HAND = {"schwab-bank-investor-checking": "a página cita a mesma taxa para ou
 PCT = re.compile(r"(?<![\d.])\d{1,2}\.\d{1,3} ?%")
 YEAR_FILE = "src/data/year.ts"
 MONTH_CAP = 80  # site builds this robot may ask for in a month; Cloudflare Pages allows 500 per account
-WHOLE = 6000  # a page read with Chrome that is shorter than this is only the menu, not the content
+WHOLE = 5000  # a page read with Chrome that is shorter than this is only the menu, not the content
+BETTER = "https://better.com/mortgage-rates"
+READY = {BETTER: r"Rate \d\.\d+% APR"}  # read in real time, and only good once this text is there
+REFUSED = "o site recusou a leitura automática"
 CLOSED = "a página não abriu no navegador automático"
 NOW = datetime.datetime.now(ZoneInfo("America/New_York")).replace(second=0, microsecond=0).isoformat()  # 2026-12-25T11:20:00-05:00
 TODAY = NOW[:10]
@@ -53,6 +58,68 @@ def curl(url):
 def chrome():
     mac = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
     return shutil.which("google-chrome") or shutil.which("chromium") or (mac if os.path.exists(mac) else None)
+
+
+def render_live(url, ready):
+    """Open the page in real time and wait until `ready` is there, or until the text stops growing. Talks to Chrome through a pipe."""
+    if not chrome():
+        return ""
+    home = tempfile.mkdtemp()
+    to_read, to_write = os.pipe()
+    from_read, from_write = os.pipe()
+
+    def wire():  # Chrome reads commands on 3 and answers on 4
+        a, b = os.dup(to_read), os.dup(from_write)
+        os.dup2(a, 3)
+        os.dup2(b, 4)
+
+    p = subprocess.Popen([chrome(), "--headless=new", "--disable-gpu", "--no-first-run", "--user-data-dir=" + home, "--remote-debugging-pipe"],
+                         stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True,
+                         close_fds=False, preexec_fn=wire)
+    os.close(to_read)
+    os.close(from_write)
+    end, buffer, count, body, still = time.time() + 35, b"", 0, "", 0
+
+    def ask(method, session=None, **params):
+        nonlocal buffer, count
+        count += 1
+        os.write(to_write, json.dumps({"id": count, "method": method, "params": params, **({"sessionId": session} if session else {})}).encode() + b"\0")
+        while time.time() < end:
+            while b"\0" in buffer:
+                raw, _, buffer = buffer.partition(b"\0")
+                answer = json.loads(raw)
+                if answer.get("id") == count:
+                    return answer.get("result", {})
+            if select.select([from_read], [], [], 1)[0]:
+                piece = os.read(from_read, 1 << 20)
+                if not piece:
+                    break
+                buffer += piece
+        raise TimeoutError
+
+    try:
+        target = ask("Target.createTarget", url=url)["targetId"]
+        session = ask("Target.attachToTarget", targetId=target, flatten=True)["sessionId"]
+        while time.time() < end - 2:
+            time.sleep(1.5)
+            now = ask("Runtime.evaluate", session, expression="document.documentElement.outerHTML", returnByValue=True).get("result", {}).get("value", "")
+            still = still + 1 if len(now) == len(body) else 0
+            body = now
+            text = page_text(body)
+            if ready and re.search(ready, text) or not ready and still >= 3 and len(text) > WHOLE:
+                break
+    except (TimeoutError, OSError, KeyError, ValueError):
+        pass
+    finally:
+        for fd in (to_write, from_read):
+            os.close(fd)
+        try:
+            os.killpg(p.pid, signal.SIGKILL)
+        except (ProcessLookupError, PermissionError):
+            pass
+        p.wait()
+        shutil.rmtree(home, ignore_errors=True)
+    return body
 
 
 def render(url):
@@ -83,7 +150,7 @@ def render(url):
 
 def tidy(text):
     """The same page is served with small differences: footnote marks, link notes, spaces around dashes."""
-    text = re.sub(r"[†‡\u200b\ufeff]|\bOpens (?:in |pricing |and |terms |new |a |an )*(?:window|overlay|tab)\b|\bOpens ?$", " ", text)
+    text = re.sub(r"[†‡|\u200b\ufeff]|\bOpens (?:in |pricing |and |terms |new |a |an )*(?:window|overlay|tab)\b|\bOpens ?$", " ", text)
     text = re.sub(r"(?<=[\d\0]) ?% ?[–-] ?(?=[\d\0])", "% – ", text)
     text = re.sub(r"(?<=[\d\0]) %", "%", text)
     return re.sub(r"\s+", " ", text)
@@ -124,7 +191,7 @@ def fetch_all(urls, scripted=(), patience=2):
     with ThreadPoolExecutor(16) as pool:
         robots = dict(zip(hosts, pool.map(lambda h: curl(h + "/robots.txt"), hosts)))
 
-        def one(u):
+        def one(u, live=False):
             s = urlsplit(u)
             code, kind, body = robots["{0.scheme}://{0.netloc}".format(s)]
             if code == "200" and "html" not in kind and not robots_allows(body, s.path + ("?" + s.query if s.query else "")):
@@ -135,18 +202,23 @@ def fetch_all(urls, scripted=(), patience=2):
                     text = ""
                     if stuck[host] < patience:
                         with browsers:
-                            text = page_text(render(u))
+                            text = page_text(render_live(u, READY.get(u)) if live or u in READY else render(u))
+                        if "Access Denied" in text[:300]:
+                            return "", REFUSED
+                        if not re.search(READY.get(u, ""), text):
+                            text = ""
                         stuck[host] = 0 if len(text) > WHOLE else stuck[host] + 1
                     return (text, None) if len(text) > WHOLE else ("", CLOSED)
                 code, kind, body = curl(u)
             if code != "200":
-                return "", "o site recusou a leitura automática" if code in ("401", "403", "429") else f"não abriu (HTTP {code})"
+                return "", REFUSED if code in ("401", "403", "429") else f"não abriu (HTTP {code})"
             return (page_text(body), None) if "html" in kind else ("", "não é uma página comum (PDF)")
 
         pages = dict(zip(urls, pool.map(one, urls)))
-        again = [u for u in urls if pages[u][1] in (CLOSED, "não abriu (HTTP 000)")]
-        stuck = dict.fromkeys(hosts, 0)
-        pages.update(zip(again, pool.map(one, again)))
+        for _ in range(2):  # some pages only fill in when read in real time, or on another try
+            again = [u for u in urls if pages[u][1] in (CLOSED, "não abriu (HTTP 000)")]
+            stuck = dict.fromkeys(hosts, 0)
+            pages.update(zip(again, pool.map(lambda u: one(u, True), again)))
         return pages
 
 
@@ -190,7 +262,7 @@ def masked(words):
 def pattern(before, after):
     part = lambda s: re.escape(s).replace("\0", r"\d[\d.,]*").replace("\\\0", r"\d[\d.,]*")
     before, after = re.sub(r" ?% ?[–-]$", "% –", tidy(before).rstrip()), re.sub(r"^ ?[–-] ?", "– ", tidy(after).lstrip())
-    return part(before) + r" ?(?<![\d.])(\d{1,2}\.\d{1,3}) ?% ?" + part(after)
+    return "(?i)" + part(before) + r" ?(?<![\d.])(\d{1,2}\.\d{1,3}) ?% ?" + part(after)
 
 
 def learn_anchor(text, rate):
@@ -253,12 +325,23 @@ class Review(Exception):
     """A person must look at this one."""
 
 
+class Unsure(Review):
+    """The page may just have come in another version; a person looks only if it lasts."""
+
+
+def same_rates(p, text, lag={}):
+    """New wording around the same numbers: fresh anchors, when the page still shows both ends of our range."""
+    rates = main_rates(p)
+    anchors = {r: learn_anchor(text, lag.get(r, r)) for r in rates}
+    return anchors if len(rates) > 1 and all(anchors.values()) else None
+
+
 def compare(p, spec, text, group):
     moves = {}
     for old, (before, after) in spec["anchors"].items():
         found = set(re.findall(pattern(before, after), text))
         if len(found) != 1:
-            raise Review("a página mudou de formato; não achei a taxa com segurança")
+            raise Unsure("a página mudou de formato; não achei a taxa com segurança")
         now = found.pop() + "%"
         # Some banks update the terms before the marketing page: "lag" is the older number we know it still shows.
         moves[old] = old if spec.get("lag", {}).get(old) == now else now
@@ -457,7 +540,7 @@ def cd_table(p, text):
         if seen.setdefault(term, m["apy"]) != m["apy"]:
             raise Review(f"o prazo {term} aparece com duas taxas")
     if set(seen) != {r["label"] for r in p["rateTable"]}:
-        raise Review("os prazos da tabela mudaram")
+        raise Unsure("os prazos da tabela mudaram")
     if any(not 0 < float(a) < 9 for a in seen.values()):
         raise Review("há uma taxa fora do esperado na tabela")
     best = max(seen.values(), key=float)
@@ -468,15 +551,32 @@ def cd_table(p, text):
     return f"{seen[main]}% APY ({main})", conditions, [{"label": r["label"], "value": f"{seen[r['label']]}% APY"} for r in p["rateTable"]]
 
 
+BETTER_ROWS = {"30-year fixed": "30-yr fixed", "30-year fixed FHA": "30-yr fixed FHA", "20-year fixed": "20-yr fixed", "15-year fixed": "15-yr fixed",
+               "10-year fixed": "10-yr fixed", "10/6m ARM": "10/6m ARM", "7/6m ARM": "7/6m ARM", "5/6m ARM": "5/6m ARM"}
+
+
+def better(p, text):
+    need(r"30-year fixed mortgage rate in (37501) is", text, "o CEP do exemplo")
+    when = need(r"estimated rates current as of: .{5,30}? on ([A-Z][a-z]{2} \d+)", text, "a data das taxas")
+    table, first = [], None
+    for label, name in BETTER_ROWS.items():
+        rate, apr, points, cost = need(r"Term " + re.escape(name) + r" Get Started See my rates Rate ([\d.]+)% APR ([\d.]+)% Points \(cost\) ([\d.]+) \((\$[\d,]+)\)", text, name)
+        table.append({"label": f"{label} ({points} points, {cost})", "value": row(rate, apr, points)})
+        first = first or (points, cost)
+    conditions = re.sub(r"current as of .*? with [\d.]+ points \(\$[\d,]+\)", f"current as of {when}, {TODAY[:4]} with {first[0]} points ({first[1]})", p["rate"]["conditions"])
+    return "30-year fixed: " + table[0]["value"], conditions, table
+
+
 CD_PAGES = {
     "american-express-cd": "https://www.americanexpress.com/en-us/banking/online-savings/cd-account/",
     "capital-one-360-cd": "https://www.capitalone.com/bank/cds/online-cds/",
     "barclays-online-cd": "https://banking.us.barclays/online-cds.html",
     "cit-bank-term-cd": "https://www.cit.com/cit-bank/bank/cds/term-cds",
 }
-SCRIPTED = {*CD_PAGES.values(), "https://www.wellsfargo.com/mortgage/rates/", "https://www.usbank.com/home-loans/mortgage/mortgage-rates.html"}
+SCRIPTED = {BETTER, *CD_PAGES.values(), "https://www.wellsfargo.com/mortgage/rates/", "https://www.usbank.com/home-loans/mortgage/mortgage-rates.html"}
 MORTGAGES = {  # products whose whole table is read row by row
     **{i: (u, cd_table) for i, u in CD_PAGES.items()},
+    "better-mortgage": (BETTER, better),
     "wells-fargo-home-mortgage": ("https://www.wellsfargo.com/mortgage/rates/", wells),
     "us-bank-mortgage": ("https://www.usbank.com/home-loans/mortgage/mortgage-rates.html", usbank),
     "chase-home-lending": ("https://www.chase.com/personal/mortgage/mortgage-rates", chase),
@@ -538,7 +638,14 @@ def check(group, dry):
                     p.update(backup)
                     raise Review("a tabela mudou e altera quem tem a maior taxa; os textos precisam de revisão")
             else:
-                moves = compare(p, known["watch"][id_], text, g)
+                try:
+                    moves = compare(p, known["watch"][id_], text, g)
+                except Unsure:
+                    fresh = same_rates(p, text, known["watch"][id_].get("lag", {}))
+                    if not fresh:
+                        raise
+                    known["watch"][id_]["anchors"].update(fresh)
+                    moves = {}
                 checked[g] = checked.get(g, 0) + 1
                 if not moves:
                     continue
@@ -557,6 +664,8 @@ def check(group, dry):
                 spec["anchors"] = {moves.get(k, k): v for k, v in spec["anchors"].items()}
             p["termsChanged"] = NOW  # the time shows next to "Updated"
             changed.append({"id": id_, "name": name_of(p), "group": g, "from": old, "to": p["rate"]["value"], "url": url})
+        except Unsure as why:
+            closed.append({"id": id_, "name": name_of(p), "group": g, "why": str(why), "url": url})
         except Review as why:
             note(p, str(why))
 
@@ -625,7 +734,7 @@ def record(previous, outcome, run_url):
     # A page that fails now and then is normal; one that stays closed for 3 days (6 runs) needs a person.
     before = old.get("misses", {})
     status["misses"] = {**({} if status["scope"] == "all" else before), **{c["id"]: before.get(c["id"], 0) + 1 for c in status.get("closed", [])}}
-    status["review"] += [{**c, "why": "a página não abre há 3 dias"} for c in status.get("closed", []) if status["misses"][c["id"]] >= 6]
+    status["review"] += [{**c, "why": c["why"] + " (há 3 dias)"} for c in status.get("closed", []) if status["misses"][c["id"]] >= 6]
     status.update(outcome=outcome, run=run_url)
     changes = [{**c, "t": status["ran"]} for c in status["changed"]] if outcome == "publicado" else []
     status["changes"] = (changes + old.get("changes", []))[:60]

@@ -1,5 +1,92 @@
 {
  "watch": {
+  "capital-one-venture": {
+   "url": "https://www.capitalone.com/credit-cards/venture/",
+   "anchors": {
+    "19.99%": [
+     "through Capital One Travel. Annual fee $\u0000 Purchase rate ",
+     " – \u0000% variable APR Travel"
+    ],
+    "28.99%": [
+     "Capital One Travel. Annual fee $\u0000 Purchase rate \u0000% – ",
+     " variable APR Travel your way"
+    ]
+   },
+   "also": []
+  },
+  "capital-one-venture-x": {
+   "url": "https://www.capitalone.com/credit-cards/venture-x/",
+   "anchors": {
+    "19.99%": [
+     "PreCheck® application fee. \u0000 Annual fee $\u0000 Purchase rate ",
+     " – \u0000% variable APR Credit"
+    ],
+    "28.99%": [
+     "application fee. \u0000 Annual fee $\u0000 Purchase rate \u0000% – ",
+     " variable APR Credit level"
+    ]
+   },
+   "also": []
+  },
+  "capital-one-ventureone": {
+   "url": "https://www.capitalone.com/credit-cards/ventureone/",
+   "anchors": {
+    "18.99%": [
+     "APR for \u0000 months on purchases and balance transfers; ",
+     " – \u0000% variable APR after"
+    ],
+    "28.99%": [
+     "for \u0000 months on purchases and balance transfers; \u0000% – ",
+     " variable APR after that \u0000"
+    ]
+   },
+   "also": []
+  },
+  "amex-blue-business-plus": {
+   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+   "anchors": {
+    "17.24%": [
+     "opening. After that, your APR will be a variable rate, ",
+     " – \u0000%. ¤ Know if you're"
+    ],
+    "28.99%": [
+     "After that, your APR will be a variable rate, \u0000% – ",
+     ". ¤ Know if you're approved"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "amex-blue-business-cash": {
+   "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+   "anchors": {
+    "17.24%": [
+     "opening. After that, your APR will be a variable rate, ",
+     " – \u0000%. ¤ Know if you're"
+    ],
+    "28.99%": [
+     "After that, your APR will be a variable rate, \u0000% – ",
+     ". ¤ Know if you're approved"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
+  "amex-business-gold": {
+   "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+   "anchors": {
+    "18.24%": [
+     "Time balance. APR on purchases will be a variable rate, ",
+     " – \u0000%, based on your"
+    ],
+    "28.99%": [
+     "APR on purchases will be a variable rate, \u0000% – ",
+     ", based on your"
+    ]
+   },
+   "also": [],
+   "scripted": true
+  },
   "capital-one-quicksilver": {
    "url": "https://www.capitalone.com/credit-cards/quicksilver/",
    "anchors": {
@@ -1406,6 +1493,42 @@
    },
    "also": [],
    "scripted": true
+  },
+  "chase-sapphire-preferred": {
+   "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+   "anchors": {
+    "19.74%": [
+     "months from account opening. * Apply Now $\u0000 annual fee | ",
+     " – \u0000% variable APR. *"
+    ],
+    "27.99%": [
+     "account opening. * Apply Now $\u0000 annual fee | \u0000% – ",
+     " variable APR. * Offer"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "19.74%": "19.49%",
+    "27.99%": "27.74%"
+   }
+  },
+  "chase-sapphire-reserve": {
+   "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+   "anchors": {
+    "19.99%": [
+     "a guest $\u0000 annual fee ; $\u0000 for each authorized user * ",
+     " – \u0000% variable APR. *"
+    ],
+    "28.49%": [
+     "$\u0000 annual fee ; $\u0000 for each authorized user * \u0000% – ",
+     " variable APR. * Offer"
+    ]
+   },
+   "also": [],
+   "lag": {
+    "19.99%": "19.74%",
+    "28.49%": "28.24%"
+   }
   }
  },
  "manual": {
@@ -1414,40 +1537,31 @@
   "sofi-checking": "o site recusou a leitura automática",
   "ally-online-savings": "o site recusou a leitura automática",
   "marcus-online-savings": "o site recusou a leitura automática",
-  "synchrony-high-yield-savings": "a página não abriu no navegador automático",
+  "synchrony-high-yield-savings": "o site recusou a leitura automática",
   "sofi-checking-and-savings": "o site recusou a leitura automática",
-  "bofa-customized-cash-rewards": "a página não abriu no navegador automático",
-  "bank-of-america-customized-cash-rewards-secured": "a página não abriu no navegador automático",
-  "bank-of-america-customized-cash-rewards-students": "a página não abriu no navegador automático",
-  "chase-sapphire-preferred": "a taxa não aparece de forma clara na página",
-  "chase-sapphire-reserve": "a taxa não aparece de forma clara na página",
-  "capital-one-venture": "a taxa não aparece de forma clara na página",
-  "capital-one-venture-x": "a taxa não aparece de forma clara na página",
-  "capital-one-ventureone": "a taxa não aparece de forma clara na página",
-  "bofa-travel-rewards": "a página não abriu no navegador automático",
+  "bofa-customized-cash-rewards": "o site recusou a leitura automática",
+  "bank-of-america-customized-cash-rewards-secured": "o site recusou a leitura automática",
+  "bank-of-america-customized-cash-rewards-students": "o site recusou a leitura automática",
+  "bofa-travel-rewards": "o site recusou a leitura automática",
   "marcus-high-yield-cd": "o site recusou a leitura automática",
   "marcus-no-penalty-cd": "o site recusou a leitura automática",
   "ally-high-yield-cd": "o site recusou a leitura automática",
   "ally-no-penalty-cd": "o site recusou a leitura automática",
-  "synchrony-cd": "a página não abriu no navegador automático",
+  "synchrony-cd": "o site recusou a leitura automática",
   "navy-federal-standard-certificate": "a tabela não identifica os prazos com segurança",
   "alliant-certificate": "o site recusou a leitura automática",
   "citizens-access-savings": "o site recusou a leitura automática",
   "ally-money-market": "o site recusou a leitura automática",
-  "atmos-rewards-ascent-visa-signature": "a página não abriu no navegador automático",
+  "atmos-rewards-ascent-visa-signature": "o site recusou a leitura automática",
   "barclays-jetblue-plus": "o site recusou a leitura automática",
-  "bankamericard-credit-card": "a página não abriu no navegador automático",
-  "amex-blue-business-plus": "a página não abriu no navegador automático",
-  "amex-blue-business-cash": "a página não abriu no navegador automático",
-  "amex-business-gold": "a página não abriu no navegador automático",
+  "bankamericard-credit-card": "o site recusou a leitura automática",
   "capital-one-spark-cash-plus": "a taxa não aparece de forma clara na página",
-  "bofa-business-advantage-unlimited-cash-rewards": "a página não abriu no navegador automático",
+  "bofa-business-advantage-unlimited-cash-rewards": "o site recusou a leitura automática",
   "bilt-blue-card": "a taxa não aparece de forma clara na página",
-  "bank-of-america-auto-loan": "a página não abriu no navegador automático",
+  "bank-of-america-auto-loan": "o site recusou a leitura automática",
   "penfed-auto-loan": "o site recusou a leitura automática",
   "rocket-mortgage": "o site recusou a leitura automática",
-  "bank-of-america-mortgage": "a página não abriu no navegador automático",
-  "penfed-mortgage": "o site recusou a leitura automática",
-  "better-mortgage": "a página não abriu no navegador automático"
+  "bank-of-america-mortgage": "o site recusou a leitura automática",
+  "penfed-mortgage": "o site recusou a leitura automática"
  }
 }

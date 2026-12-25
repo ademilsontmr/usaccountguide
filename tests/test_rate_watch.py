@@ -111,7 +111,26 @@ class Mortgages(unittest.TestCase):
             rw.check_mortgage(old, page.replace("Austin", "Dallas"))
 
 
+    def test_better_reads_rate_points_and_cost(self):
+        page = ("Today’s 30-year fixed mortgage rate in 37501 is 6.750% " + " ".join(f"Term {n} Get Started See my rates Rate 6.750% APR 7.025% Points (cost) 2.30 ($8,051)" for n in rw.BETTER_ROWS.values())
+                + " estimated rates current as of: 2:22 p.m. UTC on Dec 25 Rates")
+        old = {"id": "better-mortgage", "type": "mortgage", "rate": {"value": "x", "conditions": "Estimated rate current as of Dec 21, 2026 (2:11 p.m. GMT-3) with 2.05 points ($7,176), shown"},
+               "rateTable": [{"label": f"{k} (2.05 points, $7,176)", "value": "6.500% rate / 6.999% APR"} for k in rw.BETTER_ROWS]}
+        new = rw.check_mortgage(old, page)
+        self.assertEqual(new["rateTable"][1], {"label": "30-year fixed FHA (2.30 points, $8,051)", "value": "6.750% rate / 7.025% APR"})
+        self.assertEqual(new["rate"]["conditions"], f"Estimated rate current as of Dec 25, {rw.TODAY[:4]} with 2.30 points ($8,051), shown")
+
+
 class Cards(unittest.TestCase):
+    def test_asterisks_tell_rows_apart(self):
+        self.assertIn("$9,999** 0.350%", rw.page_text("Flagship $1,500 to $9,999** | 0.350%"))
+
+    def test_new_wording_with_the_same_rates(self):
+        page = "a completely new sentence says the range is 18.49% to 27.99% for everybody who applies"
+        card = product(rate={"value": "18.49%–27.99%"})
+        self.assertEqual(set(rw.same_rates(card, page)), {"18.49%", "27.99%"})
+        self.assertIsNone(rw.same_rates(card, page.replace("27.99", "28.24")))
+
     def test_small_differences_in_the_same_page(self):
         a = rw.page_text("in value your first year Opens overlay . APR 19.49%–27.99% variable APR. † Opens pricing and terms in new window")
         b = rw.page_text("in value your first year . APR 19.24% - 27.74 % variable APR. ANNUAL FEE $95")

@@ -1,3 +1,4 @@
+import { formatUpdated } from "@/components/editorial-byline";
 import { Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { ComparisonLink } from "@/components/comparison-page";
@@ -8,7 +9,6 @@ import { PRODUCTS_CHECKED } from "@/data/products.generated";
 import {
   absoluteUrl,
   breadcrumbSchema,
-  displayDate,
   jsonLdScript,
   organizationRef,
   pageSeo,
@@ -136,7 +136,7 @@ export function ProductDirectoryView({ kind }: { kind: ProductKind }) {
           name for the full review: rates, fees, pros, cons, requirements and the official link.
         </p>
         <p className="mt-2 text-sm text-muted-foreground">
-          Last reviewed <time dateTime={directoryUpdated(kind)}>{displayDate(directoryUpdated(kind))}</time>
+          Last reviewed <time dateTime={directoryUpdated(kind)}>{formatUpdated(directoryUpdated(kind))}</time>
         </p>
         <EditorialDisclosure />
 
