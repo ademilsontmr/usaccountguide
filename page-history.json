@@ -1,5 +1,5 @@
 {
- "t": "2026-12-26T03:46:50+00:00",
+ "t": "2026-12-26T20:16:38+00:00",
  "events": [
   {
    "t": "2026-12-26T03:44:26Z",
@@ -2364,58 +2364,6 @@
     [
      "/best-credit-cards/cards/target-circle-card-credit/",
      "Target Circle Card (credit)"
-    ]
-   ]
-  },
-  {
-   "t": "2026-12-18T16:22:07-03:00",
-   "sha": "74371ea",
-   "robot": false,
-   "note": "Record IndexNow submission of the proof of funds guide and refreshed hubs",
-   "new": true,
-   "why": "Guia novo",
-   "pages": [
-    [
-     "/guides/proof-of-funds-us-visa/",
-     "Proof of Funds for a US Visa: How Much You Need and How to Show It"
-    ]
-   ]
-  },
-  {
-   "t": "2026-12-18T16:22:07-03:00",
-   "sha": "74371ea",
-   "robot": false,
-   "note": "Record IndexNow submission of the proof of funds guide and refreshed hubs",
-   "new": false,
-   "why": "Lista com guia novo: Proof of Funds for a US Visa: How Much You Need and How to Show It",
-   "pages": [
-    [
-     "/",
-     "Página inicial"
-    ],
-    [
-     "/guides/",
-     "Lista de guias"
-    ],
-    [
-     "/guides/page/2/",
-     "Lista de guias, página 2"
-    ],
-    [
-     "/guides/page/3/",
-     "Lista de guias, página 3"
-    ],
-    [
-     "/guides/page/4/",
-     "Lista de guias, página 4"
-    ],
-    [
-     "/guides/page/5/",
-     "Lista de guias, página 5"
-    ],
-    [
-     "/guides/page/6/",
-     "Lista de guias, página 6"
     ]
    ]
   }
