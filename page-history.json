@@ -1,6 +1,38 @@
 {
- "t": "2026-12-26T03:38:31+00:00",
+ "t": "2026-12-26T03:46:50+00:00",
  "events": [
+  {
+   "t": "2026-12-26T03:44:26Z",
+   "sha": "6d60687",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de Better Mortgage home loans",
+   "pages": [
+    [
+     "/best-loans/mortgage-lenders/",
+     "Best Mortgage Lenders in America"
+    ],
+    [
+     "/best-loans/lenders/",
+     "Lista de empréstimos"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-26T03:44:26Z",
+   "sha": "6d60687",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Taxa: 30-year fixed: 6.750% rate / 7.025% APR → 30-year fixed: 6.874% rate / 7.127% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/better-mortgage/",
+     "Better Mortgage home loans"
+    ]
+   ]
+  },
   {
    "t": "2026-12-26T00:37:13-03:00",
    "sha": "5e7cb7a",
