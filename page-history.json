@@ -1,0 +1,2391 @@
+{
+ "t": "2026-12-26T03:38:31+00:00",
+ "events": [
+  {
+   "t": "2026-12-26T00:37:13-03:00",
+   "sha": "5e7cb7a",
+   "robot": false,
+   "note": "Guia novo sobre como contestar erros no relatório de crédito, com os prazos da lei federal.",
+   "new": true,
+   "why": "Guia novo",
+   "pages": [
+    [
+     "/guides/dispute-credit-report-errors/",
+     "How to Dispute Credit Report Errors: Steps and Deadlines"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-26T00:37:13-03:00",
+   "sha": "5e7cb7a",
+   "robot": false,
+   "note": "Guia novo sobre como contestar erros no relatório de crédito, com os prazos da lei federal.",
+   "new": false,
+   "why": "Lista com guia novo: How to Dispute Credit Report Errors: Steps and Deadlines",
+   "pages": [
+    [
+     "/",
+     "Página inicial"
+    ],
+    [
+     "/guides/",
+     "Lista de guias"
+    ],
+    [
+     "/guides/page/2/",
+     "Lista de guias, página 2"
+    ],
+    [
+     "/guides/page/3/",
+     "Lista de guias, página 3"
+    ],
+    [
+     "/guides/page/4/",
+     "Lista de guias, página 4"
+    ],
+    [
+     "/guides/page/5/",
+     "Lista de guias, página 5"
+    ],
+    [
+     "/guides/page/6/",
+     "Lista de guias, página 6"
+    ],
+    [
+     "/guides/page/7/",
+     "Lista de guias, página 7"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:37:37-03:00",
+   "sha": "da4dae4",
+   "robot": false,
+   "note": "Check Better and five more cards, and show the time on lender and institution pages",
+   "new": false,
+   "why": "Dados novos de Better Mortgage home loans",
+   "pages": [
+    [
+     "/best-loans/mortgage-lenders/",
+     "Best Mortgage Lenders in America"
+    ],
+    [
+     "/best-loans/lenders/",
+     "Lista de empréstimos"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:37:37-03:00",
+   "sha": "da4dae4",
+   "robot": false,
+   "note": "Check Better and five more cards, and show the time on lender and institution pages",
+   "new": false,
+   "why": "Taxa: 30-year fixed: 6.750% rate / 6.999% APR → 30-year fixed: 6.750% rate / 7.025% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/better-mortgage/",
+     "Better Mortgage home loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de American Express Certificate of Deposit (CD)",
+   "pages": [
+    [
+     "/best-banks/cd-rates/",
+     "Best CD Rates"
+    ],
+    [
+     "/best-banks/accounts/",
+     "Lista de contas"
+    ],
+    [
+     "/institutions/american-express/",
+     "American Express"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Capital One Quicksilver Cash Rewards, Discover it Cash Back, Capital One Platinum Secured Credit Card e mais 12",
+   "pages": [
+    [
+     "/best-credit-cards/",
+     "Best Credit Cards in America"
+    ],
+    [
+     "/best-credit-cards/cards/",
+     "Lista de cartões"
+    ],
+    [
+     "/best-credit-cards/compare/",
+     "Compare"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de cartões que aparecem nesta comparação",
+   "pages": [
+    [
+     "/best-credit-cards/cash-back/",
+     "Best Cash Back Credit Cards"
+    ],
+    [
+     "/best-credit-cards/travel/",
+     "Best Travel Rewards Credit Cards"
+    ],
+    [
+     "/best-credit-cards/no-annual-fee/",
+     "Best Credit Cards with No Annual Fee"
+    ],
+    [
+     "/best-credit-cards/secured/",
+     "Best Secured Credit Cards"
+    ],
+    [
+     "/best-credit-cards/first-credit-card/",
+     "How to Choose Your First Credit Card"
+    ],
+    [
+     "/best-credit-cards/balance-transfer/",
+     "Best Balance Transfer and 0% APR Credit Cards"
+    ],
+    [
+     "/best-credit-cards/business/",
+     "Best Business Credit Cards"
+    ],
+    [
+     "/best-credit-cards/everyday-spending/",
+     "Best Credit Cards for Groceries, Gas and Shopping"
+    ],
+    [
+     "/best-credit-cards/student-credit-cards/",
+     "Best Student Credit Cards"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Wells Fargo Home Mortgage",
+   "pages": [
+    [
+     "/best-loans/mortgage-lenders/",
+     "Best Mortgage Lenders in America"
+    ],
+    [
+     "/best-loans/lenders/",
+     "Lista de empréstimos"
+    ],
+    [
+     "/institutions/",
+     "Instituições"
+    ],
+    [
+     "/institutions/wells-fargo/",
+     "Wells Fargo"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 18.74%–28.74% variable → 18.99%–28.99% variable",
+   "pages": [
+    [
+     "/best-credit-cards/cards/capital-one-quicksilver/",
+     "Capital One Quicksilver Cash Rewards"
+    ],
+    [
+     "/best-credit-cards/cards/discover-it-cash-back/",
+     "Discover it Cash Back"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 29.24% variable → 29.49% variable",
+   "pages": [
+    [
+     "/best-credit-cards/cards/capital-one-platinum-secured/",
+     "Capital One Platinum Secured Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-quicksilver-secured/",
+     "Capital One Quicksilver Secured Cash Rewards Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-platinum/",
+     "Capital One Platinum Credit Card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 18.74% - 28.74% variable → 18.99% - 28.99% variable",
+   "pages": [
+    [
+     "/best-credit-cards/cards/capital-one-savor-student/",
+     "Capital One Savor Student Cash Rewards (Savor Rewards for Students)"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-quicksilver-student/",
+     "Capital One Quicksilver Student Cash Rewards (Quicksilver Rewards for Students)"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 16.74% - 25.74% variable → 16.99% - 25.99% variable; mudou também: tarifa de transferência de saldo, outras tarifas",
+   "pages": [
+    [
+     "/best-credit-cards/cards/discover-it-student-cash-back/",
+     "Discover it Student Cash Back"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 19.74%, 24.74% or 28.74% variable → 19.99%–28.99% variable",
+   "pages": [
+    [
+     "/best-credit-cards/cards/capital-one-venture/",
+     "Capital One Venture Rewards"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-venture-x/",
+     "Capital One Venture X Rewards"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 18.74%, 24.74% or 28.74% variable → 18.99%–28.99% variable",
+   "pages": [
+    [
+     "/best-credit-cards/cards/capital-one-ventureone/",
+     "Capital One VentureOne Rewards"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 3.85% APY (12-month) → 3.95% APY (12-month)",
+   "pages": [
+    [
+     "/best-banks/accounts/american-express-cd/",
+     "American Express Certificate of Deposit (CD)"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 17.74% to 26.74% variable APR → 17.99% to 26.99% variable APR",
+   "pages": [
+    [
+     "/best-credit-cards/cards/discover-it-balance-transfer/",
+     "Discover it Balance Transfer"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 16.99% - 26.99% variable → 17.24% - 27.24% variable",
+   "pages": [
+    [
+     "/best-credit-cards/cards/capital-one-spark-cash-select/",
+     "Capital One Spark 1.5% Cash Select"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 18.74% - 28.74% variable APR → 18.99% - 28.99% variable APR; mudou também: outras tarifas",
+   "pages": [
+    [
+     "/best-credit-cards/cards/capital-one-savor-cash-rewards/",
+     "Capital One Savor Rewards Credit Card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 29.24% variable APR → 29.49% variable APR",
+   "pages": [
+    [
+     "/best-credit-cards/cards/capital-one-quicksilverone/",
+     "Capital One QuicksilverOne Cash Rewards Credit Card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 30-year fixed: 7.125% rate / 7.288% APR → 30-year fixed: 7.250% rate / 7.401% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/wells-fargo-home-mortgage/",
+     "Wells Fargo Home Mortgage"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Taxa: 30-year conventional fixed: 7.125% rate / 7.297% APR → 30-year conventional fixed: 7.125% rate / 7.308% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/us-bank-mortgage/",
+     "U.S. Bank mortgage loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Capital One Quicksilver Cash Rewards, Capital One Platinum Secured Credit Card, Capital One Quicksilver Secured Cash Rewards Credit Card e mais 9",
+   "pages": [
+    [
+     "/institutions/capital-one/",
+     "Capital One"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Discover it Cash Back, Discover it Student Cash Back, Discover it Balance Transfer",
+   "pages": [
+    [
+     "/institutions/discover/",
+     "Discover"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de U.S. Bank mortgage loans",
+   "pages": [
+    [
+     "/institutions/u-s-bank/",
+     "U.S. Bank"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Capital One Venture Rewards",
+   "pages": [
+    [
+     "/best-credit-cards/compare/chase-sapphire-preferred-vs-capital-one-venture/",
+     "Chase Sapphire Preferred Card x Capital One Venture Rewards"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Capital One Venture X Rewards",
+   "pages": [
+    [
+     "/best-credit-cards/compare/chase-sapphire-reserve-vs-capital-one-venture-x/",
+     "Chase Sapphire Reserve x Capital One Venture X Rewards"
+    ],
+    [
+     "/best-credit-cards/compare/capital-one-venture-x-vs-amex-platinum/",
+     "Capital One Venture X Rewards x The Platinum Card from American Express"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Capital One Venture Rewards, Capital One Venture X Rewards",
+   "pages": [
+    [
+     "/best-credit-cards/compare/capital-one-venture-vs-capital-one-venture-x/",
+     "Capital One Venture Rewards x Capital One Venture X Rewards"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Capital One VentureOne Rewards",
+   "pages": [
+    [
+     "/best-credit-cards/compare/capital-one-ventureone-vs-bofa-travel-rewards/",
+     "Capital One VentureOne Rewards x Bank of America Travel Rewards credit card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Capital One Quicksilver Cash Rewards",
+   "pages": [
+    [
+     "/best-credit-cards/compare/capital-one-quicksilver-vs-wells-fargo-active-cash/",
+     "Capital One Quicksilver Cash Rewards x Wells Fargo Active Cash Card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Discover it Cash Back",
+   "pages": [
+    [
+     "/best-credit-cards/compare/discover-it-cash-back-vs-chase-freedom-flex/",
+     "Discover it Cash Back x Chase Freedom Flex"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Capital One Savor Rewards Credit Card",
+   "pages": [
+    [
+     "/best-credit-cards/compare/capital-one-savor-cash-rewards-vs-amex-blue-cash-preferred/",
+     "Capital One Savor Rewards Credit Card x Blue Cash Preferred Card from American Express"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Capital One Platinum Secured Credit Card",
+   "pages": [
+    [
+     "/best-credit-cards/compare/capital-one-platinum-secured-vs-chime-card-secured/",
+     "Capital One Platinum Secured Credit Card x Chime Card (Secured Chime Visa Credit Card; formerly Chime Credit Builder Secured Visa)"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T11:15:11-03:00",
+   "sha": "5da481a",
+   "robot": false,
+   "note": "Check rates twice a day on 99 products, with times, year and IndexNow",
+   "new": false,
+   "why": "Dados novos de Capital One Savor Student Cash Rewards (Savor Rewards for Students), Discover it Student Cash Back",
+   "pages": [
+    [
+     "/best-credit-cards/compare/discover-it-student-cash-back-vs-capital-one-savor-student/",
+     "Discover it Student Cash Back x Capital One Savor Student Cash Rewards (Savor Rewards for Students)"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T10:25:52-03:00",
+   "sha": "d967511",
+   "robot": false,
+   "note": "Check published rates daily and add a Control Center",
+   "new": false,
+   "why": "Dados novos de Chase Home Lending mortgages, Veterans United VA home loans",
+   "pages": [
+    [
+     "/best-loans/",
+     "Best Loans in the USA"
+    ],
+    [
+     "/best-loans/lenders/",
+     "Lista de empréstimos"
+    ],
+    [
+     "/institutions/",
+     "Instituições"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T10:25:52-03:00",
+   "sha": "d967511",
+   "robot": false,
+   "note": "Check published rates daily and add a Control Center",
+   "new": false,
+   "why": "Dados novos de empréstimos que aparecem nesta comparação",
+   "pages": [
+    [
+     "/best-loans/mortgage-lenders/",
+     "Best Mortgage Lenders in America"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T10:25:52-03:00",
+   "sha": "d967511",
+   "robot": false,
+   "note": "Check published rates daily and add a Control Center",
+   "new": false,
+   "why": "Taxa: 30-year fixed conventional: 6.990% rate / 7.181% APR → 30-year fixed conventional: 7.000% rate / 7.204% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/chase-home-lending/",
+     "Chase Home Lending mortgages"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T10:25:52-03:00",
+   "sha": "d967511",
+   "robot": false,
+   "note": "Check published rates daily and add a Control Center",
+   "new": false,
+   "why": "Taxa: 30-year fixed VA purchase: 6.375% rate / 6.855% APR → 30-year fixed VA purchase: 6.500% rate / 6.949% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/veterans-united-home-loans/",
+     "Veterans United VA home loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-25T10:25:52-03:00",
+   "sha": "d967511",
+   "robot": false,
+   "note": "Check published rates daily and add a Control Center",
+   "new": false,
+   "why": "Dados novos de Chase Home Lending mortgages",
+   "pages": [
+    [
+     "/institutions/chase/",
+     "Chase"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-22T20:49:49-03:00",
+   "sha": "f6f1915",
+   "robot": false,
+   "note": "Add Trump Accounts guide",
+   "new": true,
+   "why": "Guia novo",
+   "pages": [
+    [
+     "/guides/trump-accounts/",
+     "Trump Accounts: How to Claim, $1,000 and SpaceX Shares"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-22T20:49:49-03:00",
+   "sha": "f6f1915",
+   "robot": false,
+   "note": "Add Trump Accounts guide",
+   "new": false,
+   "why": "Lista com guia novo: Trump Accounts: How to Claim, $1,000 and SpaceX Shares",
+   "pages": [
+    [
+     "/",
+     "Página inicial"
+    ],
+    [
+     "/guides/",
+     "Lista de guias"
+    ],
+    [
+     "/guides/page/2/",
+     "Lista de guias, página 2"
+    ],
+    [
+     "/guides/page/3/",
+     "Lista de guias, página 3"
+    ],
+    [
+     "/guides/page/4/",
+     "Lista de guias, página 4"
+    ],
+    [
+     "/guides/page/5/",
+     "Lista de guias, página 5"
+    ],
+    [
+     "/guides/page/6/",
+     "Lista de guias, página 6"
+    ],
+    [
+     "/guides/page/7/",
+     "Lista de guias, página 7"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T15:39:40-03:00",
+   "sha": "8c1900a",
+   "robot": false,
+   "note": "Add four glossary terms and a direct deposit checklist",
+   "new": true,
+   "why": "Termo novo no glossário",
+   "pages": [
+    [
+     "/glossary/28-36-rule/",
+     "28/36 Rule"
+    ],
+    [
+     "/glossary/assumable-mortgage/",
+     "Assumable Mortgage"
+    ],
+    [
+     "/glossary/home-equity-investment/",
+     "Home Equity Investment"
+    ],
+    [
+     "/glossary/gross-vs-net-pay/",
+     "Gross Pay vs. Net Pay"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T15:39:40-03:00",
+   "sha": "8c1900a",
+   "robot": false,
+   "note": "Add four glossary terms and a direct deposit checklist",
+   "new": false,
+   "why": "Conteúdo revisado",
+   "pages": [
+    [
+     "/guides/how-to-switch-banks/",
+     "How to Switch Banks: A Step-by-Step Checklist"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T15:39:40-03:00",
+   "sha": "8c1900a",
+   "robot": false,
+   "note": "Add four glossary terms and a direct deposit checklist",
+   "new": false,
+   "why": "Lista com termos novos: 28/36 Rule, Assumable Mortgage, Home Equity Investment e mais 1",
+   "pages": [
+    [
+     "/glossary/",
+     "Glossário"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T15:29:28-03:00",
+   "sha": "0943800",
+   "robot": false,
+   "note": "Add personal line of credit guide",
+   "new": true,
+   "why": "Guia novo",
+   "pages": [
+    [
+     "/guides/personal-line-of-credit/",
+     "Personal Line of Credit: How It Works, Rates and Where to Get One"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T15:29:28-03:00",
+   "sha": "0943800",
+   "robot": false,
+   "note": "Add personal line of credit guide",
+   "new": false,
+   "why": "Conteúdo revisado",
+   "pages": [
+    [
+     "/guides/how-to-get-a-personal-loan/",
+     "How to Get a Personal Loan: Step by Step"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T15:13:15-03:00",
+   "sha": "09b306a",
+   "robot": false,
+   "note": "Add guide comparing conventional, FHA, VA, USDA and jumbo loans",
+   "new": true,
+   "why": "Guia novo",
+   "pages": [
+    [
+     "/guides/types-of-mortgage-loans/",
+     "Conventional, FHA, VA, USDA and Jumbo Loans Compared (2027 Limits)"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T15:13:15-03:00",
+   "sha": "09b306a",
+   "robot": false,
+   "note": "Add guide comparing conventional, FHA, VA, USDA and jumbo loans",
+   "new": false,
+   "why": "Conteúdo revisado",
+   "pages": [
+    [
+     "/guides/first-time-buyer-mortgage-guide/",
+     "The First-Time Buyer's Mortgage Guide"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T15:01:44-03:00",
+   "sha": "c3a83f2",
+   "robot": false,
+   "note": "Add bridge loan guide",
+   "new": true,
+   "why": "Guia novo",
+   "pages": [
+    [
+     "/guides/what-is-a-bridge-loan/",
+     "What Is a Bridge Loan? How It Works, Costs and Alternatives"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T15:01:44-03:00",
+   "sha": "c3a83f2",
+   "robot": false,
+   "note": "Add bridge loan guide",
+   "new": false,
+   "why": "Conteúdo revisado",
+   "pages": [
+    [
+     "/guides/how-much-house-can-i-afford/",
+     "How Much House Can I Afford? The 28/36 Rule Explained"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:45:51-03:00",
+   "sha": "c85dfb6",
+   "robot": false,
+   "note": "Add teen checking comparison and student loans mortgage guide",
+   "new": true,
+   "why": "Comparação nova",
+   "pages": [
+    [
+     "/best-banks/teen-checking-accounts/",
+     "Best Checking Accounts for Teens"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:45:51-03:00",
+   "sha": "c85dfb6",
+   "robot": false,
+   "note": "Add teen checking comparison and student loans mortgage guide",
+   "new": true,
+   "why": "Conta nova",
+   "pages": [
+    [
+     "/best-banks/accounts/wells-fargo-clear-access-banking/",
+     "Wells Fargo Clear Access Banking"
+    ],
+    [
+     "/best-banks/accounts/us-bank-teen-checking/",
+     "Teen Checking (U.S. Bank Smartly Checking for ages 13-17)"
+    ],
+    [
+     "/best-banks/accounts/huntington-teen-banking-checking/",
+     "Huntington Teen Banking Checking"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:45:51-03:00",
+   "sha": "c85dfb6",
+   "robot": false,
+   "note": "Add teen checking comparison and student loans mortgage guide",
+   "new": true,
+   "why": "Nova página da lista de guias",
+   "pages": [
+    [
+     "/guides/page/7/",
+     "Lista de guias, página 7"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:45:51-03:00",
+   "sha": "c85dfb6",
+   "robot": false,
+   "note": "Add teen checking comparison and student loans mortgage guide",
+   "new": true,
+   "why": "Guia novo",
+   "pages": [
+    [
+     "/guides/student-loans-and-mortgage-approval/",
+     "How Student Loans Affect Getting a Mortgage (2026 Rules)"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:45:51-03:00",
+   "sha": "c85dfb6",
+   "robot": false,
+   "note": "Add teen checking comparison and student loans mortgage guide",
+   "new": false,
+   "why": "Lista com guia novo: How Student Loans Affect Getting a Mortgage (2026 Rules)",
+   "pages": [
+    [
+     "/",
+     "Página inicial"
+    ],
+    [
+     "/guides/",
+     "Lista de guias"
+    ],
+    [
+     "/guides/page/2/",
+     "Lista de guias, página 2"
+    ],
+    [
+     "/guides/page/3/",
+     "Lista de guias, página 3"
+    ],
+    [
+     "/guides/page/4/",
+     "Lista de guias, página 4"
+    ],
+    [
+     "/guides/page/5/",
+     "Lista de guias, página 5"
+    ],
+    [
+     "/guides/page/6/",
+     "Lista de guias, página 6"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:45:51-03:00",
+   "sha": "c85dfb6",
+   "robot": false,
+   "note": "Add teen checking comparison and student loans mortgage guide",
+   "new": false,
+   "why": "Conteúdo revisado",
+   "pages": [
+    [
+     "/guides/debt-to-income-ratio-explained/",
+     "Debt-to-Income Ratio Explained: What Lenders Want to See"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:28:40-03:00",
+   "sha": "504597c",
+   "robot": false,
+   "note": "Add amount-specific facts to the 119 payment pages",
+   "new": false,
+   "why": "Conteúdo revisado",
+   "pages": [
+    [
+     "/payments/100000-mortgage-payment/",
+     "$100,000 mortgage payment"
+    ],
+    [
+     "/payments/125000-mortgage-payment/",
+     "$125,000 mortgage payment"
+    ],
+    [
+     "/payments/150000-mortgage-payment/",
+     "$150,000 mortgage payment"
+    ],
+    [
+     "/payments/175000-mortgage-payment/",
+     "$175,000 mortgage payment"
+    ],
+    [
+     "/payments/200000-mortgage-payment/",
+     "$200,000 mortgage payment"
+    ],
+    [
+     "/payments/225000-mortgage-payment/",
+     "$225,000 mortgage payment"
+    ],
+    [
+     "/payments/250000-mortgage-payment/",
+     "$250,000 mortgage payment"
+    ],
+    [
+     "/payments/275000-mortgage-payment/",
+     "$275,000 mortgage payment"
+    ],
+    [
+     "/payments/300000-mortgage-payment/",
+     "$300,000 mortgage payment"
+    ],
+    [
+     "/payments/325000-mortgage-payment/",
+     "$325,000 mortgage payment"
+    ],
+    [
+     "/payments/350000-mortgage-payment/",
+     "$350,000 mortgage payment"
+    ],
+    [
+     "/payments/375000-mortgage-payment/",
+     "$375,000 mortgage payment"
+    ],
+    [
+     "/payments/400000-mortgage-payment/",
+     "$400,000 mortgage payment"
+    ],
+    [
+     "/payments/425000-mortgage-payment/",
+     "$425,000 mortgage payment"
+    ],
+    [
+     "/payments/450000-mortgage-payment/",
+     "$450,000 mortgage payment"
+    ],
+    [
+     "/payments/475000-mortgage-payment/",
+     "$475,000 mortgage payment"
+    ],
+    [
+     "/payments/500000-mortgage-payment/",
+     "$500,000 mortgage payment"
+    ],
+    [
+     "/payments/550000-mortgage-payment/",
+     "$550,000 mortgage payment"
+    ],
+    [
+     "/payments/600000-mortgage-payment/",
+     "$600,000 mortgage payment"
+    ],
+    [
+     "/payments/650000-mortgage-payment/",
+     "$650,000 mortgage payment"
+    ],
+    [
+     "/payments/700000-mortgage-payment/",
+     "$700,000 mortgage payment"
+    ],
+    [
+     "/payments/750000-mortgage-payment/",
+     "$750,000 mortgage payment"
+    ],
+    [
+     "/payments/800000-mortgage-payment/",
+     "$800,000 mortgage payment"
+    ],
+    [
+     "/payments/900000-mortgage-payment/",
+     "$900,000 mortgage payment"
+    ],
+    [
+     "/payments/1000000-mortgage-payment/",
+     "$1,000,000 mortgage payment"
+    ],
+    [
+     "/payments/1250000-mortgage-payment/",
+     "$1,250,000 mortgage payment"
+    ],
+    [
+     "/payments/1500000-mortgage-payment/",
+     "$1,500,000 mortgage payment"
+    ],
+    [
+     "/payments/2000000-mortgage-payment/",
+     "$2,000,000 mortgage payment"
+    ],
+    [
+     "/payments/10000-car-loan-payment/",
+     "$10,000 car loan payment"
+    ],
+    [
+     "/payments/15000-car-loan-payment/",
+     "$15,000 car loan payment"
+    ],
+    [
+     "/payments/20000-car-loan-payment/",
+     "$20,000 car loan payment"
+    ],
+    [
+     "/payments/25000-car-loan-payment/",
+     "$25,000 car loan payment"
+    ],
+    [
+     "/payments/30000-car-loan-payment/",
+     "$30,000 car loan payment"
+    ],
+    [
+     "/payments/35000-car-loan-payment/",
+     "$35,000 car loan payment"
+    ],
+    [
+     "/payments/40000-car-loan-payment/",
+     "$40,000 car loan payment"
+    ],
+    [
+     "/payments/45000-car-loan-payment/",
+     "$45,000 car loan payment"
+    ],
+    [
+     "/payments/50000-car-loan-payment/",
+     "$50,000 car loan payment"
+    ],
+    [
+     "/payments/60000-car-loan-payment/",
+     "$60,000 car loan payment"
+    ],
+    [
+     "/payments/70000-car-loan-payment/",
+     "$70,000 car loan payment"
+    ],
+    [
+     "/payments/80000-car-loan-payment/",
+     "$80,000 car loan payment"
+    ],
+    [
+     "/payments/3000-personal-loan-payment/",
+     "$3,000 personal loan payment"
+    ],
+    [
+     "/payments/5000-personal-loan-payment/",
+     "$5,000 personal loan payment"
+    ],
+    [
+     "/payments/10000-personal-loan-payment/",
+     "$10,000 personal loan payment"
+    ],
+    [
+     "/payments/15000-personal-loan-payment/",
+     "$15,000 personal loan payment"
+    ],
+    [
+     "/payments/20000-personal-loan-payment/",
+     "$20,000 personal loan payment"
+    ],
+    [
+     "/payments/25000-personal-loan-payment/",
+     "$25,000 personal loan payment"
+    ],
+    [
+     "/payments/30000-personal-loan-payment/",
+     "$30,000 personal loan payment"
+    ],
+    [
+     "/payments/40000-personal-loan-payment/",
+     "$40,000 personal loan payment"
+    ],
+    [
+     "/payments/50000-personal-loan-payment/",
+     "$50,000 personal loan payment"
+    ],
+    [
+     "/payments/75000-personal-loan-payment/",
+     "$75,000 personal loan payment"
+    ],
+    [
+     "/payments/100000-personal-loan-payment/",
+     "$100,000 personal loan payment"
+    ],
+    [
+     "/payments/mortgage-on-150k-house/",
+     "Mortgage on 150k house"
+    ],
+    [
+     "/payments/mortgage-on-200k-house/",
+     "Mortgage on 200k house"
+    ],
+    [
+     "/payments/mortgage-on-250k-house/",
+     "Mortgage on 250k house"
+    ],
+    [
+     "/payments/mortgage-on-300k-house/",
+     "Mortgage on 300k house"
+    ],
+    [
+     "/payments/mortgage-on-350k-house/",
+     "Mortgage on 350k house"
+    ],
+    [
+     "/payments/mortgage-on-400k-house/",
+     "Mortgage on 400k house"
+    ],
+    [
+     "/payments/mortgage-on-450k-house/",
+     "Mortgage on 450k house"
+    ],
+    [
+     "/payments/mortgage-on-500k-house/",
+     "Mortgage on 500k house"
+    ],
+    [
+     "/payments/mortgage-on-550k-house/",
+     "Mortgage on 550k house"
+    ],
+    [
+     "/payments/mortgage-on-600k-house/",
+     "Mortgage on 600k house"
+    ],
+    [
+     "/payments/mortgage-on-650k-house/",
+     "Mortgage on 650k house"
+    ],
+    [
+     "/payments/mortgage-on-700k-house/",
+     "Mortgage on 700k house"
+    ],
+    [
+     "/payments/mortgage-on-750k-house/",
+     "Mortgage on 750k house"
+    ],
+    [
+     "/payments/mortgage-on-800k-house/",
+     "Mortgage on 800k house"
+    ],
+    [
+     "/payments/mortgage-on-900k-house/",
+     "Mortgage on 900k house"
+    ],
+    [
+     "/payments/mortgage-on-1-million-house/",
+     "Mortgage on 1 million house"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-40k-salary/",
+     "How much house can i afford on 40k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-50k-salary/",
+     "How much house can i afford on 50k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-60k-salary/",
+     "How much house can i afford on 60k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-70k-salary/",
+     "How much house can i afford on 70k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-75k-salary/",
+     "How much house can i afford on 75k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-80k-salary/",
+     "How much house can i afford on 80k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-85k-salary/",
+     "How much house can i afford on 85k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-90k-salary/",
+     "How much house can i afford on 90k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-95k-salary/",
+     "How much house can i afford on 95k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-100k-salary/",
+     "How much house can i afford on 100k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-110k-salary/",
+     "How much house can i afford on 110k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-120k-salary/",
+     "How much house can i afford on 120k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-125k-salary/",
+     "How much house can i afford on 125k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-130k-salary/",
+     "How much house can i afford on 130k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-140k-salary/",
+     "How much house can i afford on 140k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-150k-salary/",
+     "How much house can i afford on 150k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-175k-salary/",
+     "How much house can i afford on 175k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-200k-salary/",
+     "How much house can i afford on 200k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-250k-salary/",
+     "How much house can i afford on 250k salary"
+    ],
+    [
+     "/payments/how-much-house-can-i-afford-on-300k-salary/",
+     "How much house can i afford on 300k salary"
+    ],
+    [
+     "/payments/heloc-payment-on-10k/",
+     "Heloc payment on 10k"
+    ],
+    [
+     "/payments/heloc-payment-on-15k/",
+     "Heloc payment on 15k"
+    ],
+    [
+     "/payments/heloc-payment-on-20k/",
+     "Heloc payment on 20k"
+    ],
+    [
+     "/payments/heloc-payment-on-25k/",
+     "Heloc payment on 25k"
+    ],
+    [
+     "/payments/heloc-payment-on-30k/",
+     "Heloc payment on 30k"
+    ],
+    [
+     "/payments/heloc-payment-on-35k/",
+     "Heloc payment on 35k"
+    ],
+    [
+     "/payments/heloc-payment-on-40k/",
+     "Heloc payment on 40k"
+    ],
+    [
+     "/payments/heloc-payment-on-50k/",
+     "Heloc payment on 50k"
+    ],
+    [
+     "/payments/heloc-payment-on-60k/",
+     "Heloc payment on 60k"
+    ],
+    [
+     "/payments/heloc-payment-on-75k/",
+     "Heloc payment on 75k"
+    ],
+    [
+     "/payments/heloc-payment-on-100k/",
+     "Heloc payment on 100k"
+    ],
+    [
+     "/payments/heloc-payment-on-125k/",
+     "Heloc payment on 125k"
+    ],
+    [
+     "/payments/heloc-payment-on-150k/",
+     "Heloc payment on 150k"
+    ],
+    [
+     "/payments/heloc-payment-on-200k/",
+     "Heloc payment on 200k"
+    ],
+    [
+     "/payments/heloc-payment-on-250k/",
+     "Heloc payment on 250k"
+    ],
+    [
+     "/payments/how-long-to-pay-off-1000-credit-card/",
+     "How long to pay off 1000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-2000-credit-card/",
+     "How long to pay off 2000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-3000-credit-card/",
+     "How long to pay off 3000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-4000-credit-card/",
+     "How long to pay off 4000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-5000-credit-card/",
+     "How long to pay off 5000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-6000-credit-card/",
+     "How long to pay off 6000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-7000-credit-card/",
+     "How long to pay off 7000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-8000-credit-card/",
+     "How long to pay off 8000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-9000-credit-card/",
+     "How long to pay off 9000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-10000-credit-card/",
+     "How long to pay off 10000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-12000-credit-card/",
+     "How long to pay off 12000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-15000-credit-card/",
+     "How long to pay off 15000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-20000-credit-card/",
+     "How long to pay off 20000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-25000-credit-card/",
+     "How long to pay off 25000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-30000-credit-card/",
+     "How long to pay off 30000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-40000-credit-card/",
+     "How long to pay off 40000 credit card"
+    ],
+    [
+     "/payments/how-long-to-pay-off-50000-credit-card/",
+     "How long to pay off 50000 credit card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Dados novos de Chase Auto financing, PenFed Auto Loan, Rocket Mortgage home loans e mais 10",
+   "pages": [
+    [
+     "/best-loans/",
+     "Best Loans in the USA"
+    ],
+    [
+     "/best-loans/lenders/",
+     "Lista de empréstimos"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Dados novos de empréstimos que aparecem nesta comparação",
+   "pages": [
+    [
+     "/best-loans/personal-loans/",
+     "Best Personal Loans in the USA"
+    ],
+    [
+     "/best-loans/personal-loans-for-bad-credit/",
+     "Personal Loans for Bad and Fair Credit"
+    ],
+    [
+     "/best-loans/auto-loans/",
+     "Best Auto Loan Rates"
+    ],
+    [
+     "/best-loans/used-car-loans/",
+     "Best Used Car Loans"
+    ],
+    [
+     "/best-loans/auto-loan-refinance/",
+     "Best Auto Loan Refinance Lenders"
+    ],
+    [
+     "/best-loans/mortgage-lenders/",
+     "Best Mortgage Lenders in America"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Taxa: 6.14% APR (new car purchase, 60 months, online application); 6.19% APR (used car purchase, 60 months) → 6.09% APR (new car purchase, 60 months, online application); 6.14% APR (used car purchase, 60 months)",
+   "pages": [
+    [
+     "/best-loans/lenders/chase-auto-loan/",
+     "Chase Auto financing"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Mudou: restrições",
+   "pages": [
+    [
+     "/best-loans/lenders/penfed-auto-loan/",
+     "PenFed Auto Loan"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Taxa: 30-year fixed: 7.25% rate / 7.599% APR → 30-year fixed: 7.375% rate / 7.727% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/rocket-mortgage/",
+     "Rocket Mortgage home loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Taxa: 30-year fixed conventional: 6.875% rate / 7.061% APR → 30-year fixed conventional: 6.990% rate / 7.181% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/chase-home-lending/",
+     "Chase Home Lending mortgages"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Taxa: 30-year fixed: 7.375% rate / 7.583% APR → 30-year fixed: 7.375% rate / 7.620% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/bank-of-america-mortgage/",
+     "Bank of America home loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Taxa: 30-year fixed: 7.000% rate / 7.174% APR → 30-year fixed: 7.125% rate / 7.288% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/wells-fargo-home-mortgage/",
+     "Wells Fargo Home Mortgage"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Taxa: 30-year conventional fixed: 6.625% rate / 6.797% APR (as low as) → 30-year conventional fixed: 6.750% rate / 6.924% APR (as low as)",
+   "pages": [
+    [
+     "/best-loans/lenders/navy-federal-mortgage/",
+     "Navy Federal Credit Union Mortgages"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Taxa: 30-year conventional fixed: 6.990% rate / 7.161% APR → 30-year conventional fixed: 7.125% rate / 7.297% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/us-bank-mortgage/",
+     "U.S. Bank mortgage loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Taxa: 30-year fixed VA purchase: 6.375% rate / 6.82% APR → 30-year fixed VA purchase: 6.375% rate / 6.855% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/veterans-united-home-loans/",
+     "Veterans United VA home loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Taxa: 30-year conventional fixed: 6.625% rate / 6.800% APR → 30-year conventional fixed: 6.750% rate / 6.952% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/penfed-mortgage/",
+     "PenFed mortgages"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Taxa: 30-year fixed: 6.500% rate / 6.786% APR → 30-year fixed: 6.750% rate / 6.999% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/better-mortgage/",
+     "Better Mortgage home loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Mudou: taxa, outras tarifas, restrições",
+   "pages": [
+    [
+     "/best-loans/lenders/citi-personal-loan/",
+     "Citi Personal Loan"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Condições da taxa mudaram",
+   "pages": [
+    [
+     "/best-loans/lenders/happy-money-personal-loan/",
+     "Happy Money Personal Loan"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Dados novos de Wells Fargo Home Mortgage",
+   "pages": [
+    [
+     "/institutions/wells-fargo/",
+     "Wells Fargo"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Dados novos de Bank of America home loans",
+   "pages": [
+    [
+     "/institutions/bank-of-america/",
+     "Bank of America"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Dados novos de Navy Federal Credit Union Mortgages",
+   "pages": [
+    [
+     "/institutions/navy-federal/",
+     "Navy Federal"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:15:24-03:00",
+   "sha": "c4e0e2a",
+   "robot": false,
+   "note": "Refresh loans and mortgages checked on December 21, 2026",
+   "new": false,
+   "why": "Dados novos de PenFed Auto Loan, PenFed mortgages",
+   "pages": [
+    [
+     "/institutions/penfed/",
+     "PenFed"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:00:51-03:00",
+   "sha": "7ab417c",
+   "robot": false,
+   "note": "Date best pages by real changes to the products they pick",
+   "new": false,
+   "why": "Dados novos de U.S. Bank Smartly Checking, Ally Online Savings Account, Ally Bank High Yield Certificate of Deposit (CD) e mais 4",
+   "pages": [
+    [
+     "/best-banks/",
+     "Best Banks in the USA"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:00:51-03:00",
+   "sha": "7ab417c",
+   "robot": false,
+   "note": "Date best pages by real changes to the products they pick",
+   "new": false,
+   "why": "Dados novos de contas que aparecem nesta comparação",
+   "pages": [
+    [
+     "/best-banks/online-banks/",
+     "Best Online Banks in America"
+    ],
+    [
+     "/best-banks/high-yield-savings-accounts/",
+     "Best High-Yield Savings Accounts"
+    ],
+    [
+     "/best-banks/no-monthly-fee-banks/",
+     "Best Banks with No Monthly Fees"
+    ],
+    [
+     "/best-banks/cd-rates/",
+     "Best CD Rates"
+    ],
+    [
+     "/best-banks/money-market-accounts/",
+     "Best Money Market Accounts"
+    ],
+    [
+     "/best-banks/student-checking-accounts/",
+     "Best Student and Teen Checking Accounts"
+    ],
+    [
+     "/best-banks/international-students/",
+     "Bank Accounts and Credit Cards for International Students in the USA"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:00:51-03:00",
+   "sha": "7ab417c",
+   "robot": false,
+   "note": "Date best pages by real changes to the products they pick",
+   "new": false,
+   "why": "Dados novos de Citi Double Cash Card, Chase Freedom Unlimited, Chase Freedom Flex e mais 23",
+   "pages": [
+    [
+     "/best-credit-cards/",
+     "Best Credit Cards in America"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T14:00:51-03:00",
+   "sha": "7ab417c",
+   "robot": false,
+   "note": "Date best pages by real changes to the products they pick",
+   "new": false,
+   "why": "Dados novos de cartões que aparecem nesta comparação",
+   "pages": [
+    [
+     "/best-credit-cards/cash-back/",
+     "Best Cash Back Credit Cards"
+    ],
+    [
+     "/best-credit-cards/travel/",
+     "Best Travel Rewards Credit Cards"
+    ],
+    [
+     "/best-credit-cards/no-annual-fee/",
+     "Best Credit Cards with No Annual Fee"
+    ],
+    [
+     "/best-credit-cards/secured/",
+     "Best Secured Credit Cards"
+    ],
+    [
+     "/best-credit-cards/first-credit-card/",
+     "How to Choose Your First Credit Card"
+    ],
+    [
+     "/best-credit-cards/balance-transfer/",
+     "Best Balance Transfer and 0% APR Credit Cards"
+    ],
+    [
+     "/best-credit-cards/airline/",
+     "Best Airline Credit Cards"
+    ],
+    [
+     "/best-credit-cards/hotel/",
+     "Best Hotel Credit Cards"
+    ],
+    [
+     "/best-credit-cards/business/",
+     "Best Business Credit Cards"
+    ],
+    [
+     "/best-credit-cards/everyday-spending/",
+     "Best Credit Cards for Groceries, Gas and Shopping"
+    ],
+    [
+     "/best-credit-cards/student-credit-cards/",
+     "Best Student Credit Cards"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T13:55:47-03:00",
+   "sha": "e75fc48",
+   "robot": false,
+   "note": "Date product pages by when each product was last checked",
+   "new": false,
+   "why": "Conteúdo revisado",
+   "pages": [
+    [
+     "/best-credit-cards/cards/",
+     "Lista de cartões"
+    ],
+    [
+     "/best-banks/accounts/",
+     "Lista de contas"
+    ],
+    [
+     "/institutions/",
+     "Instituições"
+    ],
+    [
+     "/institutions/chase/",
+     "Chase"
+    ],
+    [
+     "/institutions/wells-fargo/",
+     "Wells Fargo"
+    ],
+    [
+     "/institutions/citi/",
+     "Citi"
+    ],
+    [
+     "/institutions/capital-one/",
+     "Capital One"
+    ],
+    [
+     "/institutions/ally/",
+     "Ally"
+    ],
+    [
+     "/institutions/american-express/",
+     "American Express"
+    ],
+    [
+     "/institutions/discover/",
+     "Discover"
+    ],
+    [
+     "/institutions/bank-of-america/",
+     "Bank of America"
+    ],
+    [
+     "/institutions/navy-federal/",
+     "Navy Federal"
+    ],
+    [
+     "/institutions/u-s-bank/",
+     "U.S. Bank"
+    ],
+    [
+     "/best-credit-cards/compare/",
+     "Compare"
+    ],
+    [
+     "/best-credit-cards/compare/chase-sapphire-preferred-vs-capital-one-venture/",
+     "Chase Sapphire Preferred Card x Capital One Venture Rewards"
+    ],
+    [
+     "/best-credit-cards/compare/chase-sapphire-preferred-vs-chase-sapphire-reserve/",
+     "Chase Sapphire Preferred Card x Chase Sapphire Reserve"
+    ],
+    [
+     "/best-credit-cards/compare/chase-sapphire-preferred-vs-amex-gold/",
+     "Chase Sapphire Preferred Card x American Express Gold Card"
+    ],
+    [
+     "/best-credit-cards/compare/chase-sapphire-preferred-vs-citi-strata-premier/",
+     "Chase Sapphire Preferred Card x Citi Strata Premier Card"
+    ],
+    [
+     "/best-credit-cards/compare/chase-sapphire-reserve-vs-amex-platinum/",
+     "Chase Sapphire Reserve x The Platinum Card from American Express"
+    ],
+    [
+     "/best-credit-cards/compare/chase-sapphire-reserve-vs-capital-one-venture-x/",
+     "Chase Sapphire Reserve x Capital One Venture X Rewards"
+    ],
+    [
+     "/best-credit-cards/compare/capital-one-venture-x-vs-amex-platinum/",
+     "Capital One Venture X Rewards x The Platinum Card from American Express"
+    ],
+    [
+     "/best-credit-cards/compare/capital-one-venture-vs-capital-one-venture-x/",
+     "Capital One Venture Rewards x Capital One Venture X Rewards"
+    ],
+    [
+     "/best-credit-cards/compare/capital-one-ventureone-vs-bofa-travel-rewards/",
+     "Capital One VentureOne Rewards x Bank of America Travel Rewards credit card"
+    ],
+    [
+     "/best-credit-cards/compare/citi-double-cash-vs-wells-fargo-active-cash/",
+     "Citi Double Cash Card x Wells Fargo Active Cash Card"
+    ],
+    [
+     "/best-credit-cards/compare/chase-freedom-unlimited-vs-citi-double-cash/",
+     "Chase Freedom Unlimited x Citi Double Cash Card"
+    ],
+    [
+     "/best-credit-cards/compare/chase-freedom-unlimited-vs-chase-freedom-flex/",
+     "Chase Freedom Unlimited x Chase Freedom Flex"
+    ],
+    [
+     "/best-credit-cards/compare/capital-one-quicksilver-vs-wells-fargo-active-cash/",
+     "Capital One Quicksilver Cash Rewards x Wells Fargo Active Cash Card"
+    ],
+    [
+     "/best-credit-cards/compare/discover-it-cash-back-vs-chase-freedom-flex/",
+     "Discover it Cash Back x Chase Freedom Flex"
+    ],
+    [
+     "/best-credit-cards/compare/capital-one-savor-cash-rewards-vs-amex-blue-cash-preferred/",
+     "Capital One Savor Rewards Credit Card x Blue Cash Preferred Card from American Express"
+    ],
+    [
+     "/best-credit-cards/compare/wells-fargo-reflect-card-vs-citi-simplicity-card/",
+     "Wells Fargo Reflect Visa Credit Card x Citi Simplicity Credit Card"
+    ],
+    [
+     "/best-credit-cards/compare/citi-diamond-preferred-card-vs-bankamericard-credit-card/",
+     "Citi Diamond Preferred Credit Card x Bank of America BankAmericard credit card"
+    ],
+    [
+     "/best-credit-cards/compare/capital-one-platinum-secured-vs-chime-card-secured/",
+     "Capital One Platinum Secured Credit Card x Chime Card (Secured Chime Visa Credit Card; formerly Chime Credit Builder Secured Visa)"
+    ],
+    [
+     "/best-credit-cards/compare/discover-it-student-cash-back-vs-capital-one-savor-student/",
+     "Discover it Student Cash Back x Capital One Savor Student Cash Rewards (Savor Rewards for Students)"
+    ],
+    [
+     "/best-credit-cards/compare/delta-skymiles-gold-amex-vs-chase-united-explorer/",
+     "Delta SkyMiles Gold American Express Card x Chase United Explorer Card"
+    ],
+    [
+     "/best-credit-cards/compare/chase-marriott-bonvoy-boundless-vs-chase-world-of-hyatt/",
+     "Chase Marriott Bonvoy Boundless Credit Card x Chase World of Hyatt Credit Card"
+    ],
+    [
+     "/best-credit-cards/compare/chase-ink-business-unlimited-vs-capital-one-spark-cash-plus/",
+     "Chase Ink Business Unlimited Credit Card x Capital One Spark Cash Plus"
+    ],
+    [
+     "/best-credit-cards/compare/amex-blue-business-plus-vs-chase-ink-business-unlimited/",
+     "The Blue Business Plus Credit Card from American Express x Chase Ink Business Unlimited Credit Card"
+    ],
+    [
+     "/best-banks/compare/",
+     "Compare"
+    ],
+    [
+     "/best-banks/compare/ally-online-savings-vs-marcus-online-savings/",
+     "Ally Online Savings Account x Marcus Online Savings Account (High-Yield Savings)"
+    ],
+    [
+     "/best-banks/compare/ally-online-savings-vs-capital-one-360-performance-savings/",
+     "Ally Online Savings Account x Capital One 360 Performance Savings"
+    ],
+    [
+     "/best-banks/compare/sofi-checking-and-savings-vs-ally-online-savings/",
+     "SoFi Checking and Savings (Savings) x Ally Online Savings Account"
+    ],
+    [
+     "/best-banks/compare/barclays-online-savings-vs-ally-online-savings/",
+     "Barclays Online Savings x Ally Online Savings Account"
+    ],
+    [
+     "/best-banks/compare/ally-high-yield-cd-vs-marcus-high-yield-cd/",
+     "Ally Bank High Yield Certificate of Deposit (CD) x Marcus High-Yield CD"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T13:55:47-03:00",
+   "sha": "e75fc48",
+   "robot": false,
+   "note": "Date product pages by when each product was last checked",
+   "new": false,
+   "why": "Dados do produto revisados",
+   "pages": [
+    [
+     "/best-banks/accounts/ally-online-savings/",
+     "Ally Online Savings Account"
+    ],
+    [
+     "/best-credit-cards/cards/chase-freedom-unlimited/",
+     "Chase Freedom Unlimited"
+    ],
+    [
+     "/best-credit-cards/cards/chase-freedom-flex/",
+     "Chase Freedom Flex"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-quicksilver/",
+     "Capital One Quicksilver Cash Rewards"
+    ],
+    [
+     "/best-credit-cards/cards/discover-it-cash-back/",
+     "Discover it Cash Back"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-platinum-secured/",
+     "Capital One Platinum Secured Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-quicksilver-secured/",
+     "Capital One Quicksilver Secured Cash Rewards Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-platinum/",
+     "Capital One Platinum Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-savor-student/",
+     "Capital One Savor Student Cash Rewards (Savor Rewards for Students)"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-quicksilver-student/",
+     "Capital One Quicksilver Student Cash Rewards (Quicksilver Rewards for Students)"
+    ],
+    [
+     "/best-credit-cards/cards/discover-it-student-cash-back/",
+     "Discover it Student Cash Back"
+    ],
+    [
+     "/best-credit-cards/cards/chase-sapphire-preferred/",
+     "Chase Sapphire Preferred Card"
+    ],
+    [
+     "/best-credit-cards/cards/chase-sapphire-reserve/",
+     "Chase Sapphire Reserve"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-venture/",
+     "Capital One Venture Rewards"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-venture-x/",
+     "Capital One Venture X Rewards"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-ventureone/",
+     "Capital One VentureOne Rewards"
+    ],
+    [
+     "/best-credit-cards/cards/citi-strata-premier/",
+     "Citi Strata Premier Card"
+    ],
+    [
+     "/best-banks/accounts/ally-high-yield-cd/",
+     "Ally Bank High Yield Certificate of Deposit (CD)"
+    ],
+    [
+     "/best-banks/accounts/ally-no-penalty-cd/",
+     "Ally Bank No-Penalty Certificate of Deposit (CD)"
+    ],
+    [
+     "/best-banks/accounts/american-express-cd/",
+     "American Express Certificate of Deposit (CD)"
+    ],
+    [
+     "/best-banks/accounts/ally-money-market/",
+     "Ally Bank Money Market Account"
+    ],
+    [
+     "/best-credit-cards/cards/chase-united-explorer/",
+     "Chase United Explorer Card"
+    ],
+    [
+     "/best-credit-cards/cards/citi-aadvantage-platinum-select/",
+     "Citi / AAdvantage Platinum Select World Elite Mastercard"
+    ],
+    [
+     "/best-credit-cards/cards/chase-slate-card/",
+     "Chase Slate Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/discover-it-balance-transfer/",
+     "Discover it Balance Transfer"
+    ],
+    [
+     "/best-credit-cards/cards/chase-ink-business-unlimited/",
+     "Chase Ink Business Unlimited Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/chase-ink-business-cash/",
+     "Chase Ink Business Cash Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/chase-ink-business-preferred/",
+     "Chase Ink Business Preferred Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-spark-cash-select/",
+     "Capital One Spark 1.5% Cash Select"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-savor-cash-rewards/",
+     "Capital One Savor Rewards Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/prime-visa/",
+     "Amazon Prime Visa"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-quicksilverone/",
+     "Capital One QuicksilverOne Cash Rewards Credit Card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T13:55:47-03:00",
+   "sha": "e75fc48",
+   "robot": false,
+   "note": "Date product pages by when each product was last checked",
+   "new": false,
+   "why": "Taxa: 18.49%–28.74% variable → 18.74%–28.99% variable; mudou também: taxa promocional, bônus de entrada",
+   "pages": [
+    [
+     "/best-credit-cards/cards/citi-double-cash/",
+     "Citi Double Cash Card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T13:55:47-03:00",
+   "sha": "e75fc48",
+   "robot": false,
+   "note": "Date product pages by when each product was last checked",
+   "new": false,
+   "why": "Taxa: 4.45% APY (12-month) → 4.70% APY (12-month)",
+   "pages": [
+    [
+     "/best-banks/accounts/capital-one-360-cd/",
+     "Capital One 360 CD"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T13:55:47-03:00",
+   "sha": "e75fc48",
+   "robot": false,
+   "note": "Date product pages by when each product was last checked",
+   "new": false,
+   "why": "Mudou: bônus de entrada",
+   "pages": [
+    [
+     "/best-banks/accounts/chase-secure-banking-young-adult/",
+     "Chase Secure Banking (ages 17-24 fee waiver)"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T13:55:47-03:00",
+   "sha": "e75fc48",
+   "robot": false,
+   "note": "Date product pages by when each product was last checked",
+   "new": false,
+   "why": "Taxa: 19.49%–27.99% variable APR → 19.74%–28.24% variable APR",
+   "pages": [
+    [
+     "/best-credit-cards/cards/chase-southwest-rapid-rewards-plus/",
+     "Chase Southwest Rapid Rewards Plus Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/chase-marriott-bonvoy-boundless/",
+     "Chase Marriott Bonvoy Boundless Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/chase-world-of-hyatt/",
+     "Chase World of Hyatt Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/chase-ihg-one-rewards-premier/",
+     "Chase IHG One Rewards Premier Credit Card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T13:55:47-03:00",
+   "sha": "e75fc48",
+   "robot": false,
+   "note": "Date product pages by when each product was last checked",
+   "new": false,
+   "why": "Taxa: 17.74% - 28.49% variable APR → 17.99% - 28.74% variable APR",
+   "pages": [
+    [
+     "/best-credit-cards/cards/citi-simplicity-card/",
+     "Citi Simplicity Credit Card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T13:55:47-03:00",
+   "sha": "e75fc48",
+   "robot": false,
+   "note": "Date product pages by when each product was last checked",
+   "new": false,
+   "why": "Taxa: 16.74% - 27.49% variable APR → 16.99% - 27.74% variable APR",
+   "pages": [
+    [
+     "/best-credit-cards/cards/citi-diamond-preferred-card/",
+     "Citi Diamond Preferred Credit Card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T13:55:47-03:00",
+   "sha": "e75fc48",
+   "robot": false,
+   "note": "Date product pages by when each product was last checked",
+   "new": false,
+   "why": "Taxa: 17.24% - 28.24% variable APR → 17.49% - 28.49% variable APR",
+   "pages": [
+    [
+     "/best-credit-cards/cards/us-bank-shield-visa-card/",
+     "U.S. Bank Shield Visa Card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T13:55:47-03:00",
+   "sha": "e75fc48",
+   "robot": false,
+   "note": "Date product pages by when each product was last checked",
+   "new": false,
+   "why": "Taxa: 18.74% to 28.74% variable APR → 18.99% to 28.99% variable APR",
+   "pages": [
+    [
+     "/best-credit-cards/cards/citi-strata-card/",
+     "Citi Strata Card"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T13:55:47-03:00",
+   "sha": "e75fc48",
+   "robot": false,
+   "note": "Date product pages by when each product was last checked",
+   "new": false,
+   "why": "Taxa: 18.99% to 27.49% variable APR → 19.24% to 27.74% variable APR",
+   "pages": [
+    [
+     "/best-credit-cards/cards/costco-anywhere-visa-by-citi/",
+     "Costco Anywhere Visa Card by Citi"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-21T13:55:47-03:00",
+   "sha": "e75fc48",
+   "robot": false,
+   "note": "Date product pages by when each product was last checked",
+   "new": false,
+   "why": "Taxa: 28.20% variable APR → 28.45% variable APR",
+   "pages": [
+    [
+     "/best-credit-cards/cards/target-circle-card-credit/",
+     "Target Circle Card (credit)"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-18T16:22:07-03:00",
+   "sha": "74371ea",
+   "robot": false,
+   "note": "Record IndexNow submission of the proof of funds guide and refreshed hubs",
+   "new": true,
+   "why": "Guia novo",
+   "pages": [
+    [
+     "/guides/proof-of-funds-us-visa/",
+     "Proof of Funds for a US Visa: How Much You Need and How to Show It"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-18T16:22:07-03:00",
+   "sha": "74371ea",
+   "robot": false,
+   "note": "Record IndexNow submission of the proof of funds guide and refreshed hubs",
+   "new": false,
+   "why": "Lista com guia novo: Proof of Funds for a US Visa: How Much You Need and How to Show It",
+   "pages": [
+    [
+     "/",
+     "Página inicial"
+    ],
+    [
+     "/guides/",
+     "Lista de guias"
+    ],
+    [
+     "/guides/page/2/",
+     "Lista de guias, página 2"
+    ],
+    [
+     "/guides/page/3/",
+     "Lista de guias, página 3"
+    ],
+    [
+     "/guides/page/4/",
+     "Lista de guias, página 4"
+    ],
+    [
+     "/guides/page/5/",
+     "Lista de guias, página 5"
+    ],
+    [
+     "/guides/page/6/",
+     "Lista de guias, página 6"
+    ]
+   ]
+  }
+ ]
+}
