@@ -125,7 +125,9 @@ export function panel({ status: s, error, history, historyError, repo, site, now
   const pages = (isNew) => recent.filter((x) => x.new === isNew).reduce((n, x) => n + x.pages.length, 0);
 
   const articles = s?.articles ?? [];
-  const lastArticle = articles.find((a) => a.result === "publicado");
+  // From the pages themselves, so a day in which the writer delivered nothing also shows.
+  const guides = (history?.events ?? []).filter((x) => x.new && x.pages.some(([path]) => /^\/guides\/(?!page\/)/.test(path)));
+  const lastGuide = Math.max(0, ...guides.map((x) => Date.parse(x.t)));
   const alerts = [
     error && `Não consegui ler o relatório: ${e(error)}`,
     !s && !error && "A primeira verificação ainda não rodou.",
@@ -134,7 +136,7 @@ export function panel({ status: s, error, history, historyError, repo, site, now
     s && month >= cap && "O robô chegou ao limite de publicações do mês.",
     s?.notice && s.notice.result !== "ok" && `O último aviso ao IndexNow falhou, em ${when(s.notice.t)}.`,
     articles[0] && articles[0].result !== "publicado" && `O artigo “${e(articles[0].title)}” não foi publicado: ${e(articles[0].why || articles[0].result)}`,
-    articles[0]?.result === "publicado" && now - Date.parse(lastArticle.t) > 40 * 36e5 && `Nenhum artigo novo desde ${when(lastArticle.t)}.`,
+    history && now - lastGuide > 40 * 36e5 && `Nenhum artigo novo ${lastGuide ? `desde ${when(lastGuide)}` : "nos últimos dias"}. ${link("https://claude.ai/code/routines", "Ver a rotina")}`,
     review.length > 0 && `<a href="#revisar">${plural(review.length, "taxa precisa", "taxas precisam")} da sua revisão</a>`,
   ].filter(Boolean);
   const kpi = (label, value, note, bad) => `<div${bad ? ' class="bad"' : ""}><span>${label}</span><b>${value}</b><small>${note}</small></div>`;
