@@ -924,41 +924,41 @@
     "category": "online",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed: 6.750% rate / 7.025% APR",
-      "conditions": "Estimated rate current as of Dec 25, 2026 with 2.30 points ($8,051), shown for the site's default ZIP code 37501. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
+      "value": "30-year fixed: 6.874% rate / 7.127% APR",
+      "conditions": "Estimated rate current as of Dec 26, 2026 with 2.07 points ($7,231), shown for ZIP code 23917. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
     },
     "rateTable": [
       {
-        "label": "30-year fixed (2.30 points, $8,051)",
-        "value": "6.750% rate / 7.025% APR"
+        "label": "30-year fixed (2.07 points, $7,231)",
+        "value": "6.874% rate / 7.127% APR"
       },
       {
-        "label": "30-year fixed FHA (2.01 points, $7,033)",
-        "value": "6.375% rate / 7.414% APR"
+        "label": "30-year fixed FHA (2.31 points, $8,102)",
+        "value": "6.375% rate / 7.446% APR"
       },
       {
-        "label": "20-year fixed (2.40 points, $8,418)",
-        "value": "6.375% rate / 6.743% APR"
+        "label": "20-year fixed (2.24 points, $7,833)",
+        "value": "6.490% rate / 6.838% APR"
       },
       {
         "label": "15-year fixed (2.27 points, $7,935)",
         "value": "6.000% rate / 6.434% APR"
       },
       {
-        "label": "10-year fixed (2.13 points, $7,441)",
-        "value": "6.000% rate / 6.581% APR"
+        "label": "10-year fixed (2.16 points, $7,546)",
+        "value": "6.125% rate / 6.714% APR"
       },
       {
-        "label": "10/6m ARM (2.08 points, $7,278)",
-        "value": "6.625% rate / 6.917% APR"
+        "label": "10/6m ARM (2.12 points, $7,428)",
+        "value": "6.750% rate / 7.007% APR"
       },
       {
-        "label": "7/6m ARM (2.18 points, $7,623)",
-        "value": "6.490% rate / 6.993% APR"
+        "label": "7/6m ARM (2.24 points, $7,838)",
+        "value": "6.500% rate / 6.885% APR"
       },
       {
-        "label": "5/6m ARM (2.22 points, $7,785)",
-        "value": "6.250% rate / 6.812% APR"
+        "label": "5/6m ARM (2.05 points, $7,188)",
+        "value": "6.500% rate / 6.897% APR"
       }
     ],
     "introApr": null,
@@ -1001,7 +1001,7 @@
       "https://better.com/faq"
     ],
     "asOf": "2026-12-25 (checked)",
-    "termsChanged": "2026-12-25T09:29:00-05:00",
+    "termsChanged": "2026-12-25T22:39:00-05:00",
     "editorial": {
       "bestFor": "Best for fast online rate quotes",
       "why": "Better shows rates, APRs and the dollar cost of points for eight loan types and offers a personalized quote in as little as 3 minutes with no impact to your credit score.",
