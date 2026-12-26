@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-26T03:43:21+00:00",
+ "ran": "2026-12-26T20:16:18+00:00",
  "scope": "all",
  "checked": {
   "cards": 58,
@@ -7,16 +7,7 @@
   "loans": 15,
   "mortgage": 6
  },
- "changed": [
-  {
-   "id": "better-mortgage",
-   "name": "Better Mortgage home loans",
-   "group": "mortgage",
-   "from": "30-year fixed: 6.750% rate / 7.025% APR",
-   "to": "30-year fixed: 6.874% rate / 7.127% APR",
-   "url": "https://better.com/mortgage-rates"
-  }
- ],
+ "changed": [],
  "review": [],
  "manual": [
   {
@@ -458,8 +449,8 @@
   }
  ],
  "misses": {},
- "outcome": "publicado",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51891611325",
+ "outcome": "nada novo",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52002337069",
  "changes": [
   {
    "id": "better-mortgage",
@@ -473,6 +464,15 @@
  ],
  "articles": [],
  "runs": [
+  {
+   "t": "2026-12-26T20:16:18+00:00",
+   "scope": "all",
+   "checked": 108,
+   "changed": 0,
+   "review": 0,
+   "outcome": "nada novo",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52002337069"
+  },
   {
    "t": "2026-12-26T03:43:21+00:00",
    "scope": "all",
