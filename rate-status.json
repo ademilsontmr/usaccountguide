@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-26T02:30:36+00:00",
+ "ran": "2026-12-26T03:43:21+00:00",
  "scope": "all",
  "checked": {
   "cards": 58,
@@ -7,7 +7,16 @@
   "loans": 15,
   "mortgage": 6
  },
- "changed": [],
+ "changed": [
+  {
+   "id": "better-mortgage",
+   "name": "Better Mortgage home loans",
+   "group": "mortgage",
+   "from": "30-year fixed: 6.750% rate / 7.025% APR",
+   "to": "30-year fixed: 6.874% rate / 7.127% APR",
+   "url": "https://better.com/mortgage-rates"
+  }
+ ],
  "review": [],
  "manual": [
   {
@@ -230,11 +239,249 @@
  ],
  "closed": [],
  "year": null,
+ "banks": [
+  {
+   "name": "Alliant",
+   "accounts": 1,
+   "checked": 0,
+   "changed": 0,
+   "review": 0,
+   "manual": 1,
+   "closed": 0
+  },
+  {
+   "name": "Ally",
+   "accounts": 5,
+   "checked": 0,
+   "changed": 0,
+   "review": 0,
+   "manual": 5,
+   "closed": 0
+  },
+  {
+   "name": "American Express",
+   "accounts": 2,
+   "checked": 2,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "Axos Bank",
+   "accounts": 2,
+   "checked": 2,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "Barclays",
+   "accounts": 2,
+   "checked": 2,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "Bluevine",
+   "accounts": 1,
+   "checked": 1,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "Capital One",
+   "accounts": 4,
+   "checked": 4,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "Charles Schwab",
+   "accounts": 1,
+   "checked": 0,
+   "changed": 0,
+   "review": 0,
+   "manual": 1,
+   "closed": 0
+  },
+  {
+   "name": "CIT Bank",
+   "accounts": 4,
+   "checked": 4,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "Citizens Access",
+   "accounts": 1,
+   "checked": 0,
+   "changed": 0,
+   "review": 0,
+   "manual": 1,
+   "closed": 0
+  },
+  {
+   "name": "Connexus",
+   "accounts": 2,
+   "checked": 2,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "DCU",
+   "accounts": 1,
+   "checked": 1,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "EverBank",
+   "accounts": 1,
+   "checked": 1,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "Marcus",
+   "accounts": 3,
+   "checked": 0,
+   "changed": 0,
+   "review": 0,
+   "manual": 3,
+   "closed": 0
+  },
+  {
+   "name": "Navy Federal",
+   "accounts": 3,
+   "checked": 2,
+   "changed": 0,
+   "review": 0,
+   "manual": 1,
+   "closed": 0
+  },
+  {
+   "name": "Openbank",
+   "accounts": 1,
+   "checked": 1,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "Relay",
+   "accounts": 1,
+   "checked": 1,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "Sallie Mae",
+   "accounts": 1,
+   "checked": 1,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "SoFi",
+   "accounts": 2,
+   "checked": 0,
+   "changed": 0,
+   "review": 0,
+   "manual": 2,
+   "closed": 0
+  },
+  {
+   "name": "Synchrony",
+   "accounts": 2,
+   "checked": 0,
+   "changed": 0,
+   "review": 0,
+   "manual": 2,
+   "closed": 0
+  },
+  {
+   "name": "U.S. Bank",
+   "accounts": 2,
+   "checked": 2,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "UFB Direct",
+   "accounts": 1,
+   "checked": 1,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "Varo",
+   "accounts": 1,
+   "checked": 1,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  },
+  {
+   "name": "Wealthfront",
+   "accounts": 1,
+   "checked": 1,
+   "changed": 0,
+   "review": 0,
+   "manual": 0,
+   "closed": 0
+  }
+ ],
  "misses": {},
- "outcome": "nada novo",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51883825792",
- "changes": [],
+ "outcome": "publicado",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51891611325",
+ "changes": [
+  {
+   "id": "better-mortgage",
+   "name": "Better Mortgage home loans",
+   "group": "mortgage",
+   "from": "30-year fixed: 6.750% rate / 7.025% APR",
+   "to": "30-year fixed: 6.874% rate / 7.127% APR",
+   "url": "https://better.com/mortgage-rates",
+   "t": "2026-12-26T03:43:21+00:00"
+  }
+ ],
+ "articles": [],
  "runs": [
+  {
+   "t": "2026-12-26T03:43:21+00:00",
+   "scope": "all",
+   "checked": 108,
+   "changed": 1,
+   "review": 0,
+   "outcome": "publicado",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/51891611325"
+  },
   {
    "t": "2026-12-26T02:30:36+00:00",
    "scope": "all",
