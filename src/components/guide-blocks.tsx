@@ -10,6 +10,9 @@ const calloutStyles = {
 
 function Block({ block }: { block: GuideBlock }) {
   switch (block.type) {
+    case "subheading":
+      return <h3>{block.text}</h3>;
+
     case "list": {
       const Tag = block.ordered ? "ol" : "ul";
       return (
@@ -171,6 +174,8 @@ export function guidePlainText(body: GuideContent[]): string {
     .map((item) => {
       if (typeof item === "string") return item;
       switch (item.type) {
+        case "subheading":
+          return item.text;
         case "list":
           return item.items.join(" ");
         case "table":

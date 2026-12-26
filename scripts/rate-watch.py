@@ -609,7 +609,7 @@ def check(group, dry):
     specs.update({i: u for i, (u, _) in MORTGAGES.items() if in_group(products[i])})
     pages = fetch_all(sorted(set(specs.values())), SCRIPTED | {s["url"] for s in known["watch"].values() if s.get("scripted")})
     picks = open(PICKS, encoding="utf8").read()
-    checked, changed, review, closed = {}, [], [], []
+    checked, changed, review, closed, read = {}, [], [], [], set()
     leaders = {k: order(products, k) for k in ("savings", "money-market", "cd")}
     note = lambda p, why: review.append({"id": p["id"], "name": name_of(p), "group": GROUPS[p["type"]], "why": why, "url": specs[p["id"]]})
 
@@ -627,6 +627,7 @@ def check(group, dry):
             if id_ in MORTGAGES:
                 new = check_mortgage(p, text)
                 checked[g] = checked.get(g, 0) + 1
+                read.add(id_)
                 if not new:
                     continue
                 stale = {r: r for r in pct(old) if r not in pct(new["rate"]["value"])}
@@ -648,6 +649,7 @@ def check(group, dry):
                     known["watch"][id_]["anchors"].update(fresh)
                     moves = {}
                 checked[g] = checked.get(g, 0) + 1
+                read.add(id_)
                 if not moves:
                     continue
                 elsewhere = other_mentions(p, moves)
@@ -685,12 +687,33 @@ def check(group, dry):
     year = None if dry else turn_year()
     status = {"ran": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "scope": group, "checked": checked,
               "changed": changed, "review": review, "manual": manual, "closed": closed, "year": year}
+    if group in ("all", "savings"):
+        status["banks"] = by_bank(products, site_brands(), read, changed, review, manual, closed)
     json.dump(status, open(STATUS, "w", encoding="utf8"), indent=1, ensure_ascii=False)
     print(f"checked {sum(checked.values())}, changed {len(changed)}, review {len(review)}, did not open {len(closed)}, manual {len(manual)}")
     for c in changed:
         print("  changed", c["id"], "|", c["from"], "->", c["to"])
     for r in review + closed:
         print("  review " if r in review else "  closed ", r["id"], "|", r["why"])
+
+
+def site_brands():
+    """Product id -> the short bank name the site shows ("Ally", not "Ally Bank")."""
+    source = open("src/data/products.generated.ts", encoding="utf8").read()
+    return {p["id"]: p["brand"] for p in json.loads(source[source.index("= [") + 2:source.rindex("];") + 1])}
+
+
+def by_bank(products, brands, read, changed, review, manual, closed):
+    """Deposit accounts of each bank: how many were read, changed, need a review, are checked by hand or did not open."""
+    banks = {}
+    lists = {"checked": read, **{k: {x["id"] for x in rows} for k, rows in (("changed", changed), ("review", review), ("manual", manual), ("closed", closed))}}
+    for i, p in products.items():
+        if GROUPS[p["type"]] == "savings" and any(i in ids for ids in lists.values()):
+            row = banks.setdefault(brands.get(i) or p["institution"], {"accounts": 0, **dict.fromkeys(lists, 0)})
+            row["accounts"] += 1
+            for key, ids in lists.items():
+                row[key] += i in ids
+    return [{"name": name, **banks[name]} for name in sorted(banks, key=str.lower)]
 
 
 def turn_year():
@@ -736,11 +759,18 @@ def record(previous, outcome, run_url):
     before = old.get("misses", {})
     status["misses"] = {**({} if status["scope"] == "all" else before), **{c["id"]: before.get(c["id"], 0) + 1 for c in status.get("closed", [])}}
     status["review"] += [{**c, "why": c["why"] + " (há 3 dias)"} for c in status.get("closed", []) if status["misses"][c["id"]] >= 6]
+    status.setdefault("banks", old.get("banks", []))
     status.update(outcome=outcome, run=run_url)
     changes = [{**c, "t": status["ran"]} for c in status["changed"]] if outcome == "publicado" else []
     status["changes"] = (changes + old.get("changes", []))[:60]
     line = {"t": status["ran"], "scope": status["scope"], "checked": sum(status["checked"].values()), "changed": len(status["changed"]),
             "review": len(status["review"]), "outcome": outcome, "run": run_url}
+    # The guide scripts/add-guide.py picked in this run. One held by the build limit waits for the next run.
+    article = status.pop("article", None)
+    if article:
+        ok = article["result"] == "aceito"
+        article["result"] = article["result"] if not ok else "publicado" if outcome == "publicado" else outcome
+    status["articles"] = (([{**article, "t": status["ran"]}] if article else []) + old.get("articles", []))[:60]
     status["runs"] = ([line] + old.get("runs", []))[:120]
     status["notice"] = old.get("notice")
     status["cap"] = MONTH_CAP

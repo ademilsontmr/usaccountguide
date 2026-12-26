@@ -19,6 +19,15 @@ def watch(page=PAGE):
     return {"anchors": {"3.75%": rw.learn_anchor(page, "3.75%")}, "also": []}
 
 
+class Banks(unittest.TestCase):
+    def test_counts_deposit_accounts_by_bank(self):
+        rows = {"a": product(), "b": product(), "c": product(institution="Chase"), "d": product(type="credit-card"), "e": product()}
+        got = rw.by_bank(rows, {"a": "Ally", "b": "Ally"}, {"a", "c", "d"}, [{"id": "c"}], [], [{"id": "b"}], [])
+        zero = {"review": 0, "closed": 0}
+        self.assertEqual(got, [{"name": "Ally", "accounts": 2, "checked": 1, "changed": 0, "manual": 1, **zero},
+                               {"name": "Chase", "accounts": 1, "checked": 1, "changed": 1, "manual": 0, **zero}])
+
+
 class Compare(unittest.TestCase):
     def test_same_rate(self):
         self.assertEqual(rw.compare(product(), watch(), PAGE.replace("12/21", "1/02"), "savings"), {})

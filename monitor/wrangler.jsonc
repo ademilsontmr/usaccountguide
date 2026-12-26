@@ -5,6 +5,6 @@
   "workers_dev": true,
   "observability": { "enabled": true },
   // Read-only page, no database. The checks run in GitHub Actions.
-  // Optional secret, never written here: ADMIN_PASSWORD (12 characters or more).
+  // Required secret, never written here: ADMIN_PASSWORD (12 characters or more). Without it the page stays closed.
   "vars": { "REPO": "ademilsontmr/usaccountguide", "SITE": "https://usaccountguide.com" }
 }

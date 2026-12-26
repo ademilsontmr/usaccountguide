@@ -1,4 +1,4 @@
-# Checks published rates twice a day and commits only unambiguous changes.
+# Checks published rates twice a day and commits only unambiguous changes. The same commit carries the day's new guide, if one is waiting.
 # Cloudflare Pages builds the site from that commit. See docs/automation.md.
 name: Check rates
 on:
@@ -35,6 +35,11 @@ jobs:
         id: check
         run: |
           python3 scripts/rate-watch.py check "$GROUP" ${{ inputs.dry_run && '--dry-run' || '' }}
+          # A new guide waits in a claude/ branch as one JSON file. A problem with it must not stop the rates.
+          if [ "${{ inputs.dry_run }}" != "true" ]; then
+            git fetch --depth 1 origin '+refs/heads/claude/*:refs/remotes/origin/claude/*' || true
+            python3 scripts/add-guide.py pick || true
+          fi
           git diff --quiet && echo "changed=no" >> "$GITHUB_OUTPUT" || echo "changed=yes" >> "$GITHUB_OUTPUT"
       - name: Stop at the monthly build limit
         id: cap
@@ -52,16 +57,22 @@ jobs:
         run: |
           python3 scripts/generate-products.py data/product-research src/data/products.generated.ts
           npm ci --no-audit --no-fund
-          npx tsc --noEmit
-          npm run build
+          build() { npx tsc --noEmit && npm run build && python3 scripts/add-guide.py og; }
+          if ! build; then
+            # Without the new guide the rates may still be fine.
+            python3 scripts/add-guide.py drop "o site não montou com o artigo" || exit 1
+            git diff --quiet -- data src && exit 1
+            build
+          fi
       - name: Publish
         id: publish
         if: steps.check.outputs.changed == 'yes'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data src/data/year.ts src/data/products.generated.ts src/data/comparison-picks.ts public/sitemap.xml
-          git commit -m "Update published rates"
+          git add data src/data/year.ts src/data/products.generated.ts src/data/comparison-picks.ts src/data/guides.ts public/sitemap.xml
+          python3 scripts/add-guide.py message > "$RUNNER_TEMP/message.txt"
+          git commit -F "$RUNNER_TEMP/message.txt"
           git push origin HEAD:main
       - name: Update the Control Center
         if: always() && steps.check.outcome == 'success'

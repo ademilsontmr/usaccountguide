@@ -77,7 +77,7 @@ function buildHead(guide: Guide, params: { slug: string }) {
             articleSection: guide.category,
             keywords: guide.keywords.join(", "),
             wordCount: guidePlainText(guide.sections.flatMap((s) => s.body)).split(/\s+/).length,
-            citation: guide.sources.map((s) => citationHref(s) ?? s),
+            citation: guide.sources.map((s) => guide.sourceLinks?.[s] ?? citationHref(s) ?? s),
           }
         : {}),
       author: author ? authorPersonSchema(author) : undefined,
@@ -193,7 +193,7 @@ function GuidePage() {
           <h2>Sources</h2>
           <ul>
             {g.sources.map((s) => {
-              const href = citationHref(s);
+              const href = g.sourceLinks?.[s] ?? citationHref(s);
               return (
                 <li key={s}>
                   {href ? (

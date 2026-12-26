@@ -45,15 +45,30 @@ Pages allows for the whole account. Status commits start with `[CF-Pages-Skip]`,
 `src/data/year.ts` holds the year shown in comparison titles. The first check after January 1 (New York time) moves it.
 URLs never contain it, and it does not change "Updated". Years that belong to a fact (tax limits, laws) are not touched.
 
+## One new guide a day
+
+A cloud scheduled task on claude.ai writes one guide a day and leaves it in a `claude/` branch as a single JSON file
+(`docs/guide-format.md`). The next rate check publishes it in the same commit and build as the rates. Only that file is read
+from the branch. If the guide is refused or breaks the build, the rates are published without it. Pause it at
+claude.ai/code/routines.
+
 ## IndexNow
 
 `.github/workflows/indexnow.yml` runs after every publication, waits for Cloudflare, reads the live sitemap and sends only
 the pages whose date changed. What was already sent is kept on the `rate-status` branch.
 
+## Pages changed in the last 7 days
+
+After each publication, and after each rate check, `indexnow.yml` runs `scripts/page-history.py`. It compares the sitemap of
+each commit with the one before: a new address is a new page, a later `<lastmod>` is an update. The reason comes from the
+product terms, guides or title year that changed in the same commit. To explain an editorial change in the panel, add a line
+`Motivo: ...` to the commit message. Changes of layout that do not move the page date are not listed.
+
 ## Panel password
 
 Cloudflare > Workers & Pages > usaccountguide-monitor > Settings > Variables and Secrets > Add: type Secret, name
-`ADMIN_PASSWORD`, 12 characters or more. Any user name works with it. Without the secret the panel is open.
+`ADMIN_PASSWORD`, 12 characters or more. Any user name works with it. Without the secret the panel stays closed (503). The password
+protects the panel only: the report it shows is on the public `rate-status` branch.
 
 ## Stop or undo
 

@@ -1,4 +1,4 @@
-// Read-only Control Center. It shows the last report of the "Check rates" workflow; visitors of the site never reach it.
+// Read-only Control Center. It shows the last report of the "Check rates" workflow and the pages changed in the last 7 days; visitors of the site never reach it.
 import { panel } from "./panel.js";
 
 const HEAD = {
@@ -10,6 +10,8 @@ const HEAD = {
   "referrer-policy": "no-referrer",
   "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
 };
+
+const PLAIN = { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store", "x-robots-tag": "noindex" };
 
 const digest = async (s) => new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)));
 
@@ -32,26 +34,30 @@ async function allowed(request, password) {
 export default {
   async fetch(request, env) {
     if (new URL(request.url).pathname !== "/") return new Response("Not found", { status: 404 });
-    // Open until the secret exists: everything shown here is already public on GitHub.
-    if (env.ADMIN_PASSWORD) {
-      if (env.ADMIN_PASSWORD.length < 12) return new Response("A senha ADMIN_PASSWORD precisa ter pelo menos 12 caracteres.", { status: 503 });
-      if (!(await allowed(request, env.ADMIN_PASSWORD)))
-        return new Response("Acesso restrito", {
-          status: 401,
-          headers: { "www-authenticate": 'Basic realm="USAccountGuide Control Center", charset="UTF-8"', "cache-control": "no-store" },
-        });
-    }
-    let status = null;
-    let error = null;
-    try {
-      const r = await fetch(`https://raw.githubusercontent.com/${env.REPO}/rate-status/rate-status.json`, { cf: { cacheTtl: 60 } });
-      if (r.status !== 404) {
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        status = await r.json();
-      }
-    } catch (e) {
-      error = e.message;
-    }
-    return new Response(panel({ status, error, repo: env.REPO, site: env.SITE, now: Date.now() }), { headers: HEAD });
+    // Closed by default: without the secret nobody gets in, instead of everybody.
+    if ((env.ADMIN_PASSWORD ?? "").length < 12)
+      return new Response("Painel fechado: cadastre a senha ADMIN_PASSWORD com pelo menos 12 caracteres.", { status: 503, headers: PLAIN });
+    if (!(await allowed(request, env.ADMIN_PASSWORD)))
+      return new Response("Acesso restrito", {
+        status: 401,
+        headers: { ...PLAIN, "www-authenticate": 'Basic realm="USAccountGuide Control Center", charset="UTF-8"' },
+      });
+    const read = async (file) => {
+      const r = await fetch(`https://raw.githubusercontent.com/${env.REPO}/rate-status/${file}`, { cf: { cacheTtl: 60 } });
+      if (r.status === 404) return null;
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      return r.json();
+    };
+    const [status, history] = await Promise.allSettled([read("rate-status.json"), read("page-history.json")]);
+    const page = panel({
+      status: status.value ?? null,
+      error: status.reason?.message,
+      history: history.value ?? null,
+      historyError: history.reason?.message,
+      repo: env.REPO,
+      site: env.SITE,
+      now: Date.now(),
+    });
+    return new Response(page, { headers: HEAD });
   },
 };

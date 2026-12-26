@@ -21,6 +21,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0 # scripts/page-history.py reads the commits of the last days
       - name: Wait for Cloudflare Pages
         env:
           GH_TOKEN: ${{ github.token }}
@@ -61,6 +62,8 @@ jobs:
           cp "$RUNNER_TEMP/status/rate-status.json" rate-status.json
           python3 scripts/rate-watch.py announced "$sent" "$result"
           cp rate-status.json "$RUNNER_TEMP/status/rate-status.json"
+          # The list of changed pages is only for the Control Center: a problem there must not stop the rest.
+          python3 scripts/page-history.py "$RUNNER_TEMP/pages.json" && cp "$RUNNER_TEMP/pages.json" "$RUNNER_TEMP/status/page-history.json" || true
           cd "$RUNNER_TEMP/status"
           git add -A
           git diff --cached --quiet || git commit -qm "[CF-Pages-Skip] IndexNow: $sent pages, $result"

@@ -68,7 +68,7 @@ export function EditorialByline({
 }: EditorialBylineProps) {
   const primary = author ?? reviewer;
   if (!primary) return null;
-  const primaryLabel = author ? "Written and checked by" : "Checked by";
+  const primaryLabel = !author ? "Checked by" : reviewer ? "Written and checked by" : "Written by";
   const secondReviewer = author && reviewer && reviewer.slug !== author.slug ? reviewer : undefined;
 
   return (
