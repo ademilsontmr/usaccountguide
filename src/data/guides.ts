@@ -2,6 +2,7 @@ import type { ChangeNote } from "@/components/editorial-byline";
 
 /** Rich content blocks a guide section can mix with plain paragraphs. Strings support [[label|/path]] links. */
 export type GuideBlock =
+  | { type: "subheading"; text: string }
   | { type: "list"; ordered?: boolean; items: string[] }
   | { type: "table"; caption: string; columns: string[]; rows: string[][]; note?: string }
   | { type: "callout"; tone: "tip" | "warning" | "info"; title: string; text: string }
@@ -19,6 +20,7 @@ export interface Guide {
   keywords: string[];
   readTime: string;
   author: string;
+  /** Empty when nobody reviewed the guide after it was written; the page then does not claim a check. */
   reviewer: string;
   published: string;
   updated: string;
@@ -29,6 +31,8 @@ export interface Guide {
   sections: { id: string; heading: string; body: GuideContent[] }[];
   faqs: { q: string; a: string }[];
   sources: string[];
+  /** Addresses of sources that have no rule in sources.ts, by source text (added by scripts/add-guide.py). */
+  sourceLinks?: Record<string, string>;
   calculators: string[];
   related: string[];
   terms?: string[];
@@ -7218,6 +7222,291 @@ export const guides: Guide[] = [
     calculators: ["compound-interest-calculator", "interest-calculator"],
     related: ["taxes-for-immigrants", "fdic-insurance-explained", "cd-ladder-guide", "student-loan-repayment-plans-and-forgiveness"],
     terms: ["compound-interest", "interest"],
+  },
+  {
+    slug: "dispute-credit-report-errors",
+    title: "How to Dispute Credit Report Errors: Steps and Deadlines",
+    excerpt: "How to dispute credit report errors with the bureau and the lender, what to send, how long the investigation can take, and what to do if the answer is no.",
+    category: "Credit",
+    keywords: [
+      "dispute credit report errors",
+      "how to dispute credit report",
+      "credit report error",
+      "credit dispute letter",
+      "how long does a credit dispute take",
+      "dispute credit report with furnisher",
+      "credit dispute rejected",
+    ],
+    readTime: "6 min",
+    author: "editorial-team",
+    reviewer: "",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    keyTakeaways: [
+      "Disputing is free. Send the dispute to every bureau that shows the error and to the company that reported it.",
+      "A bureau generally has 30 days to investigate. The limit can reach 45 days in two situations set by federal law.",
+      "Information that is wrong, incomplete or cannot be verified must be corrected or deleted.",
+      "An accurate late payment cannot be removed by a dispute. Most negative items leave the report after seven years.",
+      "If the dispute fails, you can send new evidence, add a statement to your file and complain to the CFPB.",
+    ],
+    sections: [
+      {
+        id: "what-counts",
+        heading: "Which credit report errors are worth disputing?",
+        body: [
+          "You can dispute credit report errors for free, and federal law gives the credit bureau a deadline to answer. The process works best when you name one specific mistake and prove it. Start by separating real errors from information that is accurate but unwelcome.",
+          {
+            type: "table",
+            caption: "What to dispute and what to leave alone",
+            columns: [
+              "What you see",
+              "Dispute it?",
+              "Useful proof",
+            ],
+            rows: [
+              [
+                "An account that is not yours",
+                "Yes; check for identity theft first",
+                "Identity theft report, proof of identity",
+              ],
+              [
+                "A payment marked late that you paid on time",
+                "Yes",
+                "Bank statement or payment confirmation",
+              ],
+              [
+                "A wrong balance, credit limit or account status",
+                "Yes",
+                "Recent account statement, payoff letter",
+              ],
+              [
+                "The same debt listed twice as if it were two debts",
+                "Yes",
+                "Letters showing the debt was sold or transferred",
+              ],
+              [
+                "A negative item older than the legal limit",
+                "Yes",
+                "Records showing the original date",
+              ],
+              [
+                "A late payment that really happened",
+                "No",
+                "None; a dispute does not erase accurate information",
+              ],
+            ],
+          },
+          "Most negative items can stay for [[seven years, and bankruptcies for up to ten|https://www.law.cornell.edu/uscode/text/15/1681c]]. A misspelled old address usually does no harm, but an address you never lived at can be a sign that someone else's data was mixed with yours.",
+        ],
+      },
+      {
+        id: "get-reports",
+        heading: "Get all three reports first",
+        body: [
+          "Equifax, Experian and TransUnion keep separate files, so an error can appear in one and not in the others. Order all three at [[AnnualCreditReport.com|https://www.annualcreditreport.com/index.action]], which offers free reports every week. Checking your own report does not affect your credit scores.",
+          "Save a copy of each report on the day you open it. Mark the account number, the wrong information and what it should say. That copy is your evidence of what the bureau was showing.",
+        ],
+      },
+      {
+        id: "how-to-dispute",
+        heading: "How to dispute an error, step by step",
+        body: [
+          {
+            type: "steps",
+            items: [
+              {
+                title: "Collect proof for one error at a time",
+                text: "Use copies, never originals. A statement that shows the payment date is stronger than a long explanation.",
+              },
+              {
+                title: "Dispute with each bureau that shows the error",
+                text: "You can file online, by mail or by phone. Correcting one bureau's file does not mean the other two will be corrected at the same time.",
+              },
+              {
+                title: "Dispute with the company that reported it",
+                text: "The law calls this company the furnisher. It can be a bank, a card issuer or a debt collector. Use the dispute address shown on your report or given by the company.",
+              },
+              {
+                title: "Keep a record of the date",
+                text: "The deadline runs from the day the dispute is received. Certified mail with a return receipt proves that day; for online disputes, save the confirmation number.",
+              },
+              {
+                title: "Read the result and check the report again",
+                text: "The bureau must send written results within five business days after it finishes, with a report based on your updated file.",
+              },
+            ],
+          },
+          {
+            type: "subheading",
+            text: "What to write in the dispute",
+          },
+          "Keep it short. Identify yourself and the account, say what is wrong, say what is right, and ask for a correction or deletion. For example:",
+          {
+            type: "callout",
+            tone: "info",
+            title: "Sample wording",
+            text: "I am disputing the 30-day late payment reported for May 2026 on account ending 1234. The payment was made on May 3, before the due date of May 10. I enclose the bank statement showing it. Please correct the payment history to show that May 2026 was paid on time.",
+          },
+          "The FTC also publishes [[a sample letter for credit bureaus|https://consumer.ftc.gov/articles/sample-letter-credit-bureaus-disputing-errors-credit-reports]]. Do not send your full Social Security number by email.",
+          {
+            type: "subheading",
+            text: "Why the furnisher matters",
+          },
+          "The bureau repeats what the furnisher sends. If the source is not corrected, the same mistake can return with a later update. A furnisher must investigate disputes about your liability, the account terms or your payments. It [[does not have to investigate|https://www.law.cornell.edu/cfr/text/12/1022.43]] a direct dispute about your name or address, past employers, credit inquiries or most public records. Send those to the bureau.",
+        ],
+      },
+      {
+        id: "how-long",
+        heading: "How long does a credit dispute take?",
+        body: [
+          "The usual limit is 30 days, but two rules can stretch it to 45. The second one surprises many people, because it depends on where the report came from.",
+          {
+            type: "table",
+            caption: "Legal deadlines in a credit report dispute",
+            columns: [
+              "Step",
+              "Deadline",
+            ],
+            rows: [
+              [
+                "Bureau tells the furnisher about the dispute",
+                "5 business days after receiving it",
+              ],
+              [
+                "Bureau finishes the investigation",
+                "30 days after receiving the dispute",
+              ],
+              [
+                "You send more relevant information during those 30 days",
+                "Up to 15 extra days",
+              ],
+              [
+                "You dispute after getting your free yearly report",
+                "45 days",
+              ],
+              [
+                "Bureau sends you the written result",
+                "5 business days after finishing",
+              ],
+              [
+                "Bureau warns you that a deleted item was put back",
+                "5 business days after putting it back",
+              ],
+            ],
+            note: "Sources: 15 U.S. Code § 1681i and § 1681j(a)(3).",
+          },
+          "The practical lesson is to send complete proof at the start. If you plan to apply for a mortgage or a car loan, check your reports at least two or three months earlier. That leaves time for one full dispute and a second attempt.",
+        ],
+      },
+      {
+        id: "after-result",
+        heading: "What happens after the investigation",
+        body: [
+          "If the information is inaccurate, incomplete or cannot be verified, the bureau must correct or delete it. A deleted item can return only if the furnisher certifies that it is complete and accurate, and the bureau has to tell you in writing.",
+          "You can also ask the bureau to notify anyone who recently received the wrong report: the last six months for most purposes, or the last two years for employment. This is useful if you were just denied credit or a job.",
+          "A correction does not guarantee a higher [[credit score|/glossary/credit-score]]. Removing a late payment you never made can help. Fixing a spelling error will not. To see what a better score is worth, read [[what your credit score costs you in dollars|/guides/credit-score-and-borrowing-costs]].",
+        ],
+      },
+      {
+        id: "if-rejected",
+        heading: "What to do if your dispute is rejected",
+        body: [
+          "A bureau or furnisher can close a dispute as frivolous when it lacks enough information, and a furnisher can do so when it repeats one already answered. It must tell you why within five business days of that decision. Sending the same letter again rarely helps. These steps do:",
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "**Ask how it was checked.** On request, the bureau must describe the procedure it used, within 15 days.",
+              "**Send evidence that was not in the first dispute.** New documents make it a new dispute, not a repeat.",
+              "**Add a statement to your file.** The bureau may limit it to 100 words if it helps you write it. It appears in later reports, but it does not change the data.",
+              "**Complain to the CFPB.** Use the [[official complaint page|https://www.consumerfinance.gov/complaint/]] and attach the dispute and the answer.",
+              "**Talk to a consumer lawyer** if the error is costing you a loan, a home or a job. The Fair Credit Reporting Act allows lawsuits in some cases.",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "Be careful with credit repair offers",
+            text: "A credit repair company cannot do anything you cannot do for free. Federal law [[bars it from charging before the work is done|https://www.law.cornell.edu/uscode/text/15/1679b]] and from telling you to make false statements. Walk away from anyone who promises to remove accurate information.",
+          },
+        ],
+      },
+      {
+        id: "identity-theft",
+        heading: "If the account was opened by a thief",
+        body: [
+          "An unknown account needs more than a normal dispute. Report it first at [[IdentityTheft.gov|https://www.identitytheft.gov/]], the federal government's site for victims, which creates a report and a recovery plan. Then contact the company where the account was opened and send the report to the bureaus with your dispute.",
+          "Place a free credit freeze at all three bureaus as well. A dispute fixes what already happened, while a freeze makes it harder to open the next account.",
+        ],
+      },
+      {
+        id: "next-steps",
+        heading: "Start with the error that costs you most",
+        body: [
+          "Order the three reports, choose the mistake most likely to affect a lender's decision, and send one complete dispute to the bureau and to the furnisher. Put the 30-day date in your calendar and check the report again when the answer arrives.",
+          "While you wait, keep paying every bill on time. Our guide on [[how to build your credit score|/guides/how-to-build-credit-score]] shows what to work on next, and the [[personal loan calculator|/calculators/personal-loan-calculator]] shows how much a lower rate would save.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does disputing a credit report hurt your credit score?",
+        a: "Filing a dispute is not a credit application and does not by itself lower your score. The score can change if the investigation changes the information in your report.",
+      },
+      {
+        q: "Can I dispute a late payment that is accurate?",
+        a: "A dispute is meant for wrong, incomplete or unverifiable information. If the late payment is accurate, it can stay for up to seven years. You can ask the lender for a goodwill correction, but it has no obligation to agree.",
+      },
+      {
+        q: "Do I need to dispute with all three credit bureaus?",
+        a: "Only with the ones that show the error. Each bureau keeps its own file, so check all three reports before you decide.",
+      },
+      {
+        q: "Is it better to dispute online or by mail?",
+        a: "The legal deadlines are the same. Online is faster. Mail with a return receipt gives stronger proof of the date and of what you sent, which matters if the case is complex.",
+      },
+      {
+        q: "How much does it cost to dispute an error?",
+        a: "Nothing. The bureau must investigate free of charge, and you do not need to hire a credit repair company.",
+      },
+    ],
+    sources: [
+      "15 U.S. Code § 1681i — Procedure in case of disputed accuracy",
+      "15 U.S. Code § 1681j — Charges for certain disclosures (45-day rule for free reports)",
+      "15 U.S. Code § 1681c — How long information can be reported",
+      "12 CFR § 1022.43 — Direct disputes with furnishers",
+      "15 U.S. Code § 1679b — Prohibited practices of credit repair organizations",
+      "CFPB — How do I dispute an error on my credit report?",
+      "FTC — Sample letter to credit bureaus disputing errors",
+      "AnnualCreditReport.com — Free weekly credit reports",
+    ],
+    sourceLinks: {
+      "15 U.S. Code § 1681i — Procedure in case of disputed accuracy": "https://www.law.cornell.edu/uscode/text/15/1681i",
+      "15 U.S. Code § 1681j — Charges for certain disclosures (45-day rule for free reports)": "https://www.law.cornell.edu/uscode/text/15/1681j",
+      "15 U.S. Code § 1681c — How long information can be reported": "https://www.law.cornell.edu/uscode/text/15/1681c",
+      "12 CFR § 1022.43 — Direct disputes with furnishers": "https://www.law.cornell.edu/cfr/text/12/1022.43",
+      "15 U.S. Code § 1679b — Prohibited practices of credit repair organizations": "https://www.law.cornell.edu/uscode/text/15/1679b",
+      "CFPB — How do I dispute an error on my credit report?": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+      "FTC — Sample letter to credit bureaus disputing errors": "https://consumer.ftc.gov/articles/sample-letter-credit-bureaus-disputing-errors-credit-reports",
+      "AnnualCreditReport.com — Free weekly credit reports": "https://www.annualcreditreport.com/index.action",
+    },
+    calculators: [
+      "personal-loan-calculator",
+      "auto-loan-calculator",
+    ],
+    related: [
+      "how-to-build-credit-score",
+      "credit-score-and-borrowing-costs",
+      "debt-to-income-ratio-explained",
+      "how-to-get-a-personal-loan",
+    ],
+    terms: [
+      "credit-report",
+      "credit-score",
+      "charge-off",
+      "delinquency",
+      "hard-inquiry",
+    ],
   },
 ];
 
