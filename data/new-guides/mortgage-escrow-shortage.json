@@ -1,0 +1,299 @@
+{
+ "slug": "mortgage-escrow-shortage",
+ "title": "Escrow Shortage: Why Your Mortgage Payment Went Up",
+ "excerpt": "An escrow shortage can raise your mortgage payment even with a fixed rate. See how servicers calculate it, your repayment options and how to dispute errors.",
+ "category": "Mortgages",
+ "mainKeyword": "escrow shortage",
+ "keywords": [
+  "why did my mortgage payment go up",
+  "escrow analysis",
+  "annual escrow account statement",
+  "escrow shortage vs deficiency",
+  "escrow cushion",
+  "pay escrow shortage in full"
+ ],
+ "keyTakeaways": [
+  "An escrow shortage means the account balance is below the target set by your servicer's analysis, usually because tax or insurance bills rose.",
+  "Your payment can rise twice over: a higher monthly deposit for next year's bills, plus an amount to repay the shortage.",
+  "A shortage of one month's escrow payment or more can only be required in equal installments over at least 12 months.",
+  "Paying the shortage in a lump sum does not cancel the increase caused by higher bills.",
+  "You can dispute a mistake in writing, and the servicer may not charge a fee for answering."
+ ],
+ "sections": [
+  {
+   "id": "short-answer",
+   "heading": "Why an escrow shortage raises your payment",
+   "body": [
+    "An **escrow shortage** means your mortgage escrow account holds less than it should on the day your servicer reviews it. The most common reason a fixed-rate borrower sees a higher payment is that property taxes or homeowners insurance premiums went up. Your interest rate and your principal-and-interest amount did not have to change at all.",
+    "An [[escrow account|/glossary/escrow]], also called an impound account, collects part of each mortgage payment. The servicer, the company that handles your payments, uses that money to pay your tax and insurance bills. Since those bills can change every year, [[the Consumer Financial Protection Bureau (CFPB) notes|https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/]] that your total monthly payment can change too.",
+    "When bills rise, the increase often has two parts. You need to deposit more each month to cover next year's bills, and you may also have to make up the gap that already exists. The second part is temporary. The first lasts as long as the bills stay at that level."
+   ]
+  },
+  {
+   "id": "escrow-analysis",
+   "heading": "How the yearly escrow analysis works",
+   "body": [
+    "Federal rules in [[Regulation X|https://www.law.cornell.edu/cfr/text/12/1024.17]] require the servicer to analyze the account at the end of each 12-month escrow year. It then has 30 days from the end of that year to send you an annual escrow account statement.",
+    {
+     "type": "subheading",
+     "text": "What the servicer can collect"
+    },
+    "Each month, the servicer may charge one-twelfth of the yearly bills it reasonably expects to pay from the account. It may also keep a **cushion**, a reserve for surprises, of no more than one-sixth of the estimated yearly payments out of the account. That equals about two months of escrow deposits. Your loan documents or state law may set a lower limit.",
+    "If the servicer already knows next year's charge, it must use that figure. If it does not, it may use last year's charge, or last year's charge adjusted by no more than the latest annual change in the Consumer Price Index.",
+    {
+     "type": "subheading",
+     "text": "Shortage, deficiency and surplus"
+    },
+    {
+     "type": "table",
+     "caption": "Three possible results of an escrow analysis",
+     "columns": [
+      "Result",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Shortage",
+       "The balance is below the target balance at the time of the analysis"
+      ],
+      [
+       "Deficiency",
+       "The balance is negative, for example after the servicer advanced its own money to pay a bill"
+      ],
+      [
+       "Surplus",
+       "The balance is above the target balance"
+      ]
+     ]
+    },
+    "A surplus of $50 or more must be refunded within 30 days of the analysis if you are current, meaning the servicer receives your payments within 30 days of the due date. A smaller surplus can be refunded or credited toward next year."
+   ]
+  },
+  {
+   "id": "worked-example",
+   "heading": "Example: how much the payment can rise",
+   "body": [
+    "Suppose your servicer had planned for $3,600 in property taxes and $1,800 in insurance. The new figures are $4,200 and $2,400. Assume the statement also shows a $900 shortage and the servicer spreads it over 12 months. Principal and interest stay at $1,600.",
+    {
+     "type": "table",
+     "caption": "Monthly payment before and after the escrow analysis (hypothetical)",
+     "columns": [
+      "Part of the payment",
+      "Before",
+      "After"
+     ],
+     "rows": [
+      [
+       "Principal and interest",
+       "$1,600",
+       "$1,600"
+      ],
+      [
+       "Escrow for taxes and insurance",
+       "$450",
+       "$550"
+      ],
+      [
+       "Shortage repayment",
+       "$0",
+       "$75"
+      ],
+      [
+       "Total",
+       "$2,050",
+       "$2,225"
+      ]
+     ],
+     "note": "Simplified example. A real statement projects the balance month by month, including the cushion and the dates each bill is due."
+    },
+    "The payment rises by $175. Of that, $100 comes from the higher bills and $75 from the shortage. If nothing else changed, the $75 would end once the shortage was repaid, but the $100 would remain.",
+    "To see how taxes and insurance fit into a full housing payment, enter your numbers in the [[mortgage calculator|/calculators/mortgage-calculator]]."
+   ]
+  },
+  {
+   "id": "repayment-options",
+   "heading": "Your options for repaying a shortage or deficiency",
+   "body": [
+    "What the servicer may require depends on how the gap compares with one month's escrow payment.",
+    {
+     "type": "table",
+     "caption": "Repayment rules under 12 CFR 1024.17(f)",
+     "columns": [
+      "Amount",
+      "Shortage",
+      "Deficiency"
+     ],
+     "rows": [
+      [
+       "Less than one month's escrow payment",
+       "Leave it, require payment within 30 days, or require equal monthly payments over at least 12 months",
+       "Leave it, require payment within 30 days, or require 2 or more equal monthly payments"
+      ],
+      [
+       "One month's escrow payment or more",
+       "Leave it, or require equal monthly payments over at least 12 months",
+       "Leave it, or require 2 or more equal monthly payments"
+      ]
+     ],
+     "note": "The deficiency rules apply if you are current. If you are not, the servicer may recover a deficiency as your loan documents allow."
+    },
+    {
+     "type": "subheading",
+     "text": "Can you pay the shortage in full?"
+    },
+    "Often, yes, if you choose to. The [[CFPB's mortgage servicing FAQs|https://files.consumerfinance.gov/f/documents/cfpb_mortgage-servicing_frequently-asked-questions.pdf]] say a servicer may accept a lump sum you offer on your own, even for a large shortage. For a shortage of one month's payment or more, it cannot require a lump sum or list it as an option on the annual statement. It may mention that voluntary choice in a separate communication.",
+    "In the example above, paying the $900 voluntarily would remove the $75 installment. The payment would still be $2,150, because the higher tax and insurance deposits remain. Ask the servicer how to label an extra payment so it goes to escrow and not to principal, then check that the new payment amount reflects it.",
+    "Spreading it out keeps cash in your pocket. Paying at once lowers the monthly bill. Do not drain money you may need for emergencies just to shrink the installment."
+   ]
+  },
+  {
+   "id": "check-statement",
+   "heading": "How to check your escrow statement",
+   "body": [
+    "The annual statement must show your old and new monthly payments, the escrow share of each, what went into and out of the account, the ending balance, and how any shortage, deficiency or surplus will be handled. Compare it with your own documents.",
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Match the tax figures",
+       "text": "Compare the amounts paid and projected with the bills from your local tax office. If the assessed value looks wrong, ask that office about its deadline and process for appeals."
+      },
+      {
+       "title": "Match the insurance premium",
+       "text": "Compare it with your policy's renewal notice. Make sure an old and a new policy are not both being charged."
+      },
+      {
+       "title": "Check the cushion",
+       "text": "It should be no more than one-sixth of the estimated yearly disbursements. In the example, $6,600 in bills allows a cushion of up to $1,100."
+      },
+      {
+       "title": "Look for other changes",
+       "text": "The CFPB also lists a new adjustable rate, the end of a temporary buydown, the end of an interest-only period, a change in mortgage insurance, new fees and servicer mistakes as [[reasons a payment changes|https://www.consumerfinance.gov/ask-cfpb/why-did-my-monthly-mortgage-payment-go-up-or-change-en-213/]]."
+      }
+     ]
+    },
+    "A large jump after your first year in a newly built home can happen when the first estimate did not reflect the finished property's tax assessment. If your loan carries private mortgage insurance, see [[how to get rid of PMI|/guides/how-to-get-rid-of-pmi]], a separate cost that may be adding to the total.",
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "If your bill drops during the year",
+     "text": "Say you switch to a cheaper policy or win a tax appeal. Send the servicer proof and ask for a new escrow analysis. It may run one during the year and issue a short year statement, but this rule does not require it to do so just because you ask."
+    }
+   ]
+  },
+  {
+   "id": "dispute-errors",
+   "heading": "What to do if the servicer made a mistake",
+   "body": [
+    "Call first and ask for a corrected statement. Write down the date, the representative's name and a reference number. If the call does not fix it, send a written **notice of error** under [[12 CFR 1024.35|https://www.law.cornell.edu/cfr/text/12/1024.35]]. Include your name, information that identifies the loan and the error you believe happened. Use the servicer's designated address for errors, which may differ from the payment address. A note on the payment coupon does not have to be treated as a notice.",
+    "If you need records to find the problem, send a written **request for information** under [[12 CFR 1024.36|https://www.law.cornell.edu/cfr/text/12/1024.36]], for example for the escrow account history.",
+    {
+     "type": "table",
+     "caption": "Servicer deadlines, not counting weekends and legal public holidays",
+     "columns": [
+      "Step",
+      "Notice of error",
+      "Information request"
+     ],
+     "rows": [
+      [
+       "Written acknowledgment",
+       "5 days",
+       "5 days"
+      ],
+      [
+       "General response",
+       "30 days",
+       "30 days"
+      ],
+      [
+       "Possible extension, with written notice",
+       "15 more days",
+       "15 more days"
+      ]
+     ],
+     "note": "Some types of requests and errors have different deadlines, and the rules list exceptions."
+    },
+    "The servicer cannot charge a fee or demand a payment as a condition of responding to a notice of error. For 60 days after receiving it, the servicer also may not report negative information to credit bureaus about the payment in dispute. That protection does not erase the amount owed or stop every other remedy, so ask before paying less than the billed amount.",
+    "Still unresolved? You can file a complaint with the CFPB online or by phone at (855) 411-2372."
+   ]
+  },
+  {
+   "id": "next-steps",
+   "heading": "Plan for the new payment",
+   "body": [
+    "Start by separating the temporary part of the increase from the lasting part. Then verify the two bills behind it, decide whether a voluntary lump sum is worth the cash, and dispute anything that does not match your records.",
+    "Do not skip the new amount while you sort it out. A servicer generally has to pay escrow bills on time while your payment is no more than 30 days overdue, and falling further behind weakens your protections. If you cannot afford the higher payment, contact the servicer right away and ask what help is available.",
+    "Refinancing does not lower property taxes or insurance premiums by itself. If you are also considering it for the rate, read [[how to find your refinance break-even point|/guides/mortgage-refinance-break-even]] first. Then run your updated taxes and insurance through the [[mortgage calculator|/calculators/mortgage-calculator]] to set next month's budget."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why did my mortgage payment go up if I have a fixed rate?",
+   "a": "A fixed rate keeps the interest rate the same, but not the escrow deposit. Higher property taxes or insurance premiums can raise the total payment. New fees, mortgage insurance changes or a servicer error are other possibilities."
+  },
+  {
+   "q": "Is an escrow shortage my fault?",
+   "a": "Usually it is not a sign that you did anything wrong. A shortage is a gap between the account balance and the target balance, and it can appear when bills come in higher than the servicer estimated."
+  },
+  {
+   "q": "How long do I have to repay an escrow shortage?",
+   "a": "If it equals one month's escrow payment or more, the servicer can only require equal monthly payments over at least 12 months, or leave it in place. A smaller shortage may be required within 30 days or spread over at least 12 months."
+  },
+  {
+   "q": "Will my payment go back down after the shortage is paid?",
+   "a": "The shortage installment ends, but the higher deposit for larger bills stays. A later analysis can raise or lower the payment again."
+  },
+  {
+   "q": "What happens to money left in escrow when I pay off the loan?",
+   "a": "The servicer generally must return the remaining balance within 20 days, not counting weekends and legal public holidays. If you agree, it may instead credit the money to a new loan's escrow account in certain cases."
+  }
+ ],
+ "sources": [
+  {
+   "label": "12 CFR 1024.17, Escrow accounts",
+   "href": "https://www.law.cornell.edu/cfr/text/12/1024.17"
+  },
+  {
+   "label": "12 CFR 1024.34, Timely escrow payments and account balances",
+   "href": "https://www.law.cornell.edu/cfr/text/12/1024.34"
+  },
+  {
+   "label": "12 CFR 1024.35, Error resolution procedures",
+   "href": "https://www.law.cornell.edu/cfr/text/12/1024.35"
+  },
+  {
+   "label": "12 CFR 1024.36, Requests for information",
+   "href": "https://www.law.cornell.edu/cfr/text/12/1024.36"
+  },
+  {
+   "label": "CFPB: Mortgage Servicing FAQs",
+   "href": "https://files.consumerfinance.gov/f/documents/cfpb_mortgage-servicing_frequently-asked-questions.pdf"
+  },
+  {
+   "label": "CFPB: Why did my monthly mortgage payment go up or change?",
+   "href": "https://www.consumerfinance.gov/ask-cfpb/why-did-my-monthly-mortgage-payment-go-up-or-change-en-213/"
+  },
+  {
+   "label": "CFPB: What is an escrow or impound account?",
+   "href": "https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/"
+  }
+ ],
+ "calculators": [
+  "mortgage-calculator",
+  "affordability-calculator"
+ ],
+ "related": [
+  "how-to-get-rid-of-pmi",
+  "mortgage-refinance-break-even",
+  "first-time-buyer-mortgage-guide"
+ ],
+ "terms": [
+  "escrow",
+  "piti",
+  "property-tax",
+  "homeowners-insurance",
+  "loan-servicer"
+ ]
+}
