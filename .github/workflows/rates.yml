@@ -15,6 +15,7 @@ on:
         type: boolean
         default: false
 permissions:
+  actions: write
   contents: write
 concurrency: rates
 jobs:
@@ -87,3 +88,8 @@ jobs:
           python3 scripts/rate-watch.py record "$RUNNER_TEMP/status/rate-status.json" "$OUTCOME" "$RUN_URL"
           cp rate-status.json "$RUNNER_TEMP/status/rate-status.json"
           cd "$RUNNER_TEMP/status" && git add rate-status.json && git commit -qm "[CF-Pages-Skip] Rate check: $OUTCOME" && git push origin rate-status
+      - name: Announce the changed pages
+        if: always() && steps.check.outcome == 'success' && !inputs.dry_run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run indexnow.yml -R "$GITHUB_REPOSITORY" --ref main

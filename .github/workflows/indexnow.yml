@@ -1,13 +1,10 @@
 # Tells Bing and the other IndexNow engines which pages changed, once they are live.
-# Runs after a push to main and after "Check rates" (whose own pushes do not start workflows).
+# Runs after a push to main. "Check rates" starts it at its end, because a push or a finished run of a workflow starts no other one.
 name: Announce changed pages
 on:
   push:
     branches: [main]
     paths: ["src/**", "public/**", "data/**", "scripts/**"]
-  workflow_run:
-    workflows: [Check rates]
-    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write
