@@ -7,49 +7,9 @@
   "loans": 15,
   "mortgage": 6
  },
- "changed": [
-  {
-   "id": "better-mortgage",
-   "name": "Better Mortgage home loans",
-   "group": "mortgage",
-   "from": "30-year fixed: 6.874% rate / 7.127% APR",
-   "to": "30-year fixed: 6.750% rate / 7.025% APR",
-   "url": "https://better.com/mortgage-rates"
-  },
-  {
-   "id": "wells-fargo-home-mortgage",
-   "name": "Wells Fargo Home Mortgage",
-   "group": "mortgage",
-   "from": "30-year fixed: 7.250% rate / 7.401% APR",
-   "to": "30-year fixed: 7.250% rate / 7.401% APR",
-   "url": "https://www.wellsfargo.com/mortgage/rates/"
-  },
-  {
-   "id": "us-bank-mortgage",
-   "name": "U.S. Bank mortgage loans",
-   "group": "mortgage",
-   "from": "30-year conventional fixed: 7.125% rate / 7.308% APR",
-   "to": "30-year conventional fixed: 7.125% rate / 7.303% APR",
-   "url": "https://www.usbank.com/home-loans/mortgage/mortgage-rates.html"
-  },
-  {
-   "id": "chase-home-lending",
-   "name": "Chase Home Lending mortgages",
-   "group": "mortgage",
-   "from": "30-year fixed conventional: 7.000% rate / 7.204% APR",
-   "to": "30-year fixed conventional: 7.000% rate / 7.200% APR",
-   "url": "https://www.chase.com/personal/mortgage/mortgage-rates"
-  },
-  {
-   "id": "veterans-united-home-loans",
-   "name": "Veterans United VA home loans",
-   "group": "mortgage",
-   "from": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
-   "to": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
-   "url": "https://www.veteransunited.com/va-loans/va-mortgage-rates/"
-  }
- ],
+ "changed": [],
  "review": [],
+ "year": null,
  "manual": [
   {
    "id": "ally-spending-account",
@@ -270,7 +230,6 @@
   }
  ],
  "closed": [],
- "year": null,
  "banks": [
   {
    "name": "Alliant",
@@ -490,8 +449,8 @@
   }
  ],
  "misses": {},
- "outcome": "publicado",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52341797800",
+ "outcome": "nada novo",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52342956345",
  "changes": [
   {
    "id": "better-mortgage",
@@ -565,6 +524,15 @@
   }
  ],
  "runs": [
+  {
+   "t": "2026-12-28T17:02:15+00:00",
+   "scope": "guide",
+   "checked": 0,
+   "changed": 0,
+   "review": 0,
+   "outcome": "nada novo",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52342956345"
+  },
   {
    "t": "2026-12-28T17:00:25+00:00",
    "scope": "all",
