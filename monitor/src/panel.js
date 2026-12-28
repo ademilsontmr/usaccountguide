@@ -1,5 +1,9 @@
+import { lastCheck, nextCheck } from "./calendar.js";
+
 const TZ = "America/Sao_Paulo";
 const DAY = 864e5;
+/** GitHub may start a check hours after its time. */
+const LATE = 6 * 36e5;
 const e = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const link = (u, text) => (/^https:\/\//.test(u ?? "") ? `<a href="${e(u)}" target="_blank" rel="noopener noreferrer">${e(text)}</a>` : e(text));
 const format = (options) => {
@@ -12,19 +16,13 @@ const weekday = format({ weekday: "short" });
 const longDay = format({ weekday: "long", day: "numeric", month: "long" });
 const when = (t) => (t ? `${date(t)}, ${clock(t)}` : "Nunca");
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
-const GROUPS = { mortgage: "Hipotecas", savings: "Contas e poupança", loans: "Empréstimos", cards: "Cartões", all: "Tudo" };
+const GROUPS = { mortgage: "Hipotecas", savings: "Contas e poupança", loans: "Empréstimos", cards: "Cartões", all: "Tudo", guide: "Só o artigo do dia" };
 
 /** "há 3 h", "em 40 min". */
 function relative(t, now) {
   const minutes = Math.round(Math.abs(now - t) / 6e4);
   const text = minutes < 60 ? `${minutes} min` : minutes < 48 * 60 ? `${Math.round(minutes / 60)} h` : `${Math.round(minutes / 1440)} dias`;
   return t > now ? `em ${text}` : `há ${text}`;
-}
-
-/** The workflow starts at 16:20 and 22:20 UTC every day. */
-export function nextRun(now) {
-  const at = (day, hour) => new Date(now).setUTCHours(hour, 20, 0, 0) + day * DAY;
-  return [at(0, 16), at(0, 22), at(1, 16)].find((t) => t > now);
 }
 
 const table = (head, rows, empty) =>
@@ -118,7 +116,7 @@ export function panel({ status: s, error, history, historyError, repo, site, now
   const month = runs.filter((r) => r.outcome === "publicado" && r.t.slice(0, 7) === new Date(now).toISOString().slice(0, 7)).length;
   const cap = s?.cap ?? 80;
   const review = s?.review ?? [];
-  const next = nextRun(now);
+  const next = nextCheck(now);
   const count = (list, g) => (list ?? []).filter((x) => x.group === g).length;
   const items = (list) => (list ?? []).map((r) => [`<b>${e(r.name)}</b>`, e(GROUPS[r.group]), e(r.why), link(r.url, "Página oficial")]);
   const recent = (history?.events ?? []).filter((x) => now - Date.parse(x.t) <= 7 * DAY);
@@ -131,7 +129,7 @@ export function panel({ status: s, error, history, historyError, repo, site, now
   const alerts = [
     error && `Não consegui ler o relatório: ${e(error)}`,
     !s && !error && "A primeira verificação ainda não rodou.",
-    s && now - Date.parse(s.ran) > 26 * 36e5 && "A verificação está atrasada. Abra o GitHub para ver o motivo.",
+    s && Date.parse(s.ran) < lastCheck(now - LATE) && "A verificação está atrasada. Abra o GitHub para ver o motivo.",
     s?.outcome === "falhou" && `A última verificação falhou. ${link(s.run, "Ver o erro")}`,
     s && month >= cap && "O robô chegou ao limite de publicações do mês.",
     s?.notice && s.notice.result !== "ok" && `O último aviso ao IndexNow falhou, em ${when(s.notice.t)}.`,
@@ -145,7 +143,7 @@ export function panel({ status: s, error, history, historyError, repo, site, now
   return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>USAccountGuide Control Center</title><style>${CSS}</style></head>
 <body><header><div class="in"><div><h1>USAccountGuide Control Center</h1><p>Horários de Brasília</p></div><nav>${link(run, "Verificar agora")}${link(site, "Abrir o site")}</nav></div></header><main>
 <div class="state${alerts.length ? " bad" : ""}" role="status">${alerts.length ? `Precisa de atenção<ul>${alerts.map((a) => `<li>${a}</li>`).join("")}</ul>` : "Tudo em dia. Nada precisa da sua revisão."}</div>
-<div class="box kpis">${kpi("Última verificação", s ? relative(Date.parse(s.ran), now) : "Nunca", s ? `${when(s.ran)}, ${e(s.outcome)}` : "Ainda não rodou")}${kpi("Próxima verificação", relative(next, now), `${when(next)}; o GitHub pode atrasar`)}${kpi("Mudanças em páginas, 7 dias", history ? pages(true) + pages(false) : "–", history ? `${plural(pages(true), "nova", "novas")}, ${plural(pages(false), "atualização", "atualizações")}` : "Sem histórico ainda")}${kpi("Para revisar", review.length, `${plural(checked, "produto conferido", "produtos conferidos")} na última`, review.length)}</div>
+<div class="box kpis">${kpi("Última verificação", s ? relative(Date.parse(s.ran), now) : "Nunca", s ? `${when(s.ran)}, ${e(s.outcome)}` : "Ainda não rodou")}${kpi("Próxima verificação", relative(next, now), `${when(next)}; só em dias úteis nos EUA`)}${kpi("Mudanças em páginas, 7 dias", history ? pages(true) + pages(false) : "–", history ? `${plural(pages(true), "nova", "novas")}, ${plural(pages(false), "atualização", "atualizações")}` : "Sem histórico ainda")}${kpi("Para revisar", review.length, `${plural(checked, "produto conferido", "produtos conferidos")} na última`, review.length)}</div>
 ${review.length ? `<h2 id="revisar">Para revisar</h2>${table(["Produto", "Categoria", "Motivo", "Fonte"], items(review))}` : ""}
 ${pagesSection({ history, historyError, repo, site, now })}
 <h2>Robô de taxas</h2>${table(

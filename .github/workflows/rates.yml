@@ -1,16 +1,14 @@
-# Checks published rates twice a day and commits only unambiguous changes. The same commit carries the day's new guide, if one is waiting.
+# Checks published rates and commits only unambiguous changes. The same commit carries the day's new guide, if one is waiting.
+# rates-timer.yml starts it twice on each US business day; on other days it only publishes the guide (group "guide").
 # Cloudflare Pages builds the site from that commit. See docs/automation.md.
 name: Check rates
 on:
-  schedule:
-    - cron: "20 16 * * *" # 13:20 in Brasilia, after US lenders post the day's rates
-    - cron: "20 22 * * *" # 19:20 in Brasilia, after the US business day
   workflow_dispatch:
     inputs:
       group:
         description: What to check
         type: choice
-        options: [all, mortgage, savings, loans, cards]
+        options: [all, mortgage, savings, loans, cards, guide]
         default: all
       dry_run:
         description: Only look, publish nothing

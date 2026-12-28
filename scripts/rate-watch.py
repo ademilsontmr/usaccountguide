@@ -3,6 +3,8 @@
   python3 scripts/rate-watch.py learn            # (re)build data/rate-watch.json from pages that still show our rates
   python3 scripts/rate-watch.py check [group]    # compare; apply safe changes; write rate-status.json
       group: all (default), mortgage, savings, loans, cards      --dry-run: change no data file
+      group guide: read no rate, only let the day's guide out (days when US banks are closed)
+  python3 scripts/rate-watch.py due previous.json  # what rates-timer.yml must start now: "all <since>", "guide <since>" or "no"
 
 Rules: read only pages robots.txt allows, never work around a site that refuses
 automated reading, and publish a new number only when it is unambiguous. All
@@ -44,6 +46,7 @@ REFUSED = "o site recusou a leitura automática"
 CLOSED = "a página não abriu no navegador automático"
 NOW = datetime.datetime.now(ZoneInfo("America/New_York")).replace(second=0, microsecond=0).isoformat()  # 2026-12-25T11:20:00-05:00
 TODAY = NOW[:10]
+TURNS = ((11, 20), (17, 20))  # New York: after lenders post the day's rates, and after the business day
 
 
 # ---------------------------------------------------------------- reading
@@ -601,6 +604,36 @@ def check_mortgage(p, text):
 
 
 # ---------------------------------------------------------------- run
+def bank_holidays(year):
+    """Federal Reserve holidays. One that falls on a Sunday moves to Monday; on a Saturday, banks open on the Friday before."""
+    def nth(month, weekday, n):
+        first = datetime.date(year, month, 1)
+        return first + datetime.timedelta((weekday - first.weekday()) % 7 + 7 * (n - 1))
+    last_may = datetime.date(year, 5, 31)
+    fixed = [datetime.date(year, *d) for d in ((1, 1), (6, 19), (7, 4), (11, 11), (12, 25))]
+    return {d + datetime.timedelta(d.weekday() == 6) for d in fixed} | {
+        nth(1, 0, 3), nth(2, 0, 3), last_may - datetime.timedelta(last_may.weekday()), nth(9, 0, 1), nth(10, 0, 2), nth(11, 3, 4)}
+
+
+def due(runs, now):
+    """The run that should start now, New York time: ("all" or "guide", start of its turn), or None."""
+    day = now.date()
+    open_day = day.weekday() < 5 and day not in bank_holidays(day.year)
+    turns = [now.replace(hour=h, minute=m, second=0, microsecond=0) for h, m in (TURNS if open_day else TURNS[:1])]
+    since = max((t for t in turns if t <= now), default=None)
+    group = "all" if open_day else "guide"
+    done = lambda r: r["scope"] in ("all", group) and r["outcome"] not in ("falhou", "teste") and datetime.datetime.fromisoformat(r["t"]) >= since
+    return (group, since) if since and not any(map(done, runs)) else None
+
+
+def only_guide():
+    """No rate is read. The new year still reaches the titles, because January 1 is a holiday."""
+    status = {"ran": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "scope": "guide", "checked": {},
+              "changed": [], "review": [], "year": turn_year()}
+    json.dump(status, open(STATUS, "w", encoding="utf8"), indent=1, ensure_ascii=False)
+    print("no rates today, only the guide")
+
+
 def check(group, dry):
     files, products = load()
     known = json.load(open(WATCH, encoding="utf8"))
@@ -755,22 +788,27 @@ def record(previous, outcome, run_url):
         old = json.load(open(previous, encoding="utf8"))
     except (OSError, ValueError):
         old = {}
-    # A page that fails now and then is normal; one that stays closed for 3 days (6 runs) needs a person.
-    before = old.get("misses", {})
-    status["misses"] = {**({} if status["scope"] == "all" else before), **{c["id"]: before.get(c["id"], 0) + 1 for c in status.get("closed", [])}}
-    status["review"] += [{**c, "why": c["why"] + " (há 3 dias)"} for c in status.get("closed", []) if status["misses"][c["id"]] >= 6]
-    status.setdefault("banks", old.get("banks", []))
+    guide_only = status["scope"] == "guide"
+    line = {"t": status["ran"], "scope": status["scope"]}
+    if guide_only:  # the panel keeps showing the last check of the rates
+        status = {**status, **old, "changed": [], "article": status.get("article")}
+    else:
+        # A page that fails now and then is normal; one that stays closed for 3 days (6 runs) needs a person.
+        before = old.get("misses", {})
+        status["misses"] = {**({} if status["scope"] == "all" else before), **{c["id"]: before.get(c["id"], 0) + 1 for c in status.get("closed", [])}}
+        status["review"] += [{**c, "why": c["why"] + " (há 3 dias)"} for c in status.get("closed", []) if status["misses"][c["id"]] >= 6]
+        status.setdefault("banks", old.get("banks", []))
     status.update(outcome=outcome, run=run_url)
-    changes = [{**c, "t": status["ran"]} for c in status["changed"]] if outcome == "publicado" else []
+    changes = [{**c, "t": line["t"]} for c in status["changed"]] if outcome == "publicado" else []
     status["changes"] = (changes + old.get("changes", []))[:60]
-    line = {"t": status["ran"], "scope": status["scope"], "checked": sum(status["checked"].values()), "changed": len(status["changed"]),
-            "review": len(status["review"]), "outcome": outcome, "run": run_url}
+    line.update(checked=0 if guide_only else sum(status["checked"].values()), changed=len(status["changed"]),
+                review=0 if guide_only else len(status["review"]), outcome=outcome, run=run_url)
     # The guide scripts/add-guide.py picked in this run. One held by the build limit waits for the next run.
     article = status.pop("article", None)
     if article:
         ok = article["result"] == "aceito"
         article["result"] = article["result"] if not ok else "publicado" if outcome == "publicado" else outcome
-    status["articles"] = (([{**article, "t": status["ran"]}] if article else []) + old.get("articles", []))[:60]
+    status["articles"] = (([{**article, "t": line["t"]}] if article else []) + old.get("articles", []))[:60]
     status["runs"] = ([line] + old.get("runs", []))[:120]
     status["notice"] = old.get("notice")
     status["cap"] = MONTH_CAP
@@ -789,6 +827,11 @@ if __name__ == "__main__":
         learn(load()[1], args[1:])
     elif args[:1] == ["check"] and (args[1:] or ["all"])[0] in ("all", "mortgage", "savings", "loans", "cards"):
         check((args[1:] or ["all"])[0], "--dry-run" in sys.argv)
+    elif args == ["check", "guide"]:
+        only_guide()
+    elif args[:1] == ["due"] and len(args) == 2:
+        turn = due(json.load(open(args[1], encoding="utf8")).get("runs", []), datetime.datetime.now(ZoneInfo("America/New_York")))
+        print(f"{turn[0]} {turn[1].astimezone(datetime.timezone.utc):%Y-%m-%dT%H:%M:%SZ}" if turn else "no")
     elif args[:1] == ["cap"] and len(args) == 2:
         cap(args[1])
     elif args[:1] == ["announced"] and len(args) == 3:

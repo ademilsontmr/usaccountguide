@@ -1,12 +1,19 @@
 # Automatic rate updates
 
 ```
-GitHub Actions (daily, 16:20 and 22:20 UTC) -> reads official pages -> unambiguous change? -> full build -> commit to main -> Cloudflare Pages
+GitHub Actions (US business days, 11:20 and 17:20 New York time) -> reads official pages -> unambiguous change? -> full build -> commit to main -> Cloudflare Pages
                                              |
                                     rate-status branch -> Control Center (Cloudflare Worker, read-only)
 ```
 
 No database, paid API or AI. The only secret is the panel password. If any part stops, the site stays online with its last numbers.
+
+## When it runs
+
+Rates are checked twice on each US business day: after 11:20 and after 17:20 in New York. On weekends and Federal Reserve
+holidays no rate is read; one run after 11:20 only publishes the daily guide. GitHub starts scheduled runs hours late, so
+`rates-timer.yml` tries every half hour and `rate-watch.py due` says whether a turn is open and not done yet. A failed run
+gets one more try. The hours are in `TURNS` (`scripts/rate-watch.py`) and in `monitor/src/calendar.js`; change both.
 
 ## What is checked
 
@@ -36,8 +43,8 @@ Sites that refuse automated reading, or whose robots.txt forbids it, are never w
 
 ## Limits
 
-GitHub Actions is free for this public repository. The check runs twice a day and publishes only when a rate changed, so
-at most about 62 builds a month. The robot stops at 80 builds in a month (`MONTH_CAP`), out of the 500 that Cloudflare
+GitHub Actions is free for this public repository. The check runs twice on business days and publishes only when a rate changed or a guide
+is ready, so at most about 55 builds a month. The robot stops at 80 builds in a month (`MONTH_CAP`), out of the 500 that Cloudflare
 Pages allows for the whole account. Status commits start with `[CF-Pages-Skip]`, so they build nothing.
 
 ## Year in titles
@@ -72,5 +79,5 @@ protects the panel only: the report it shows is on the public `rate-status` bran
 
 ## Stop or undo
 
-- Stop: GitHub > Actions > Check rates > Disable workflow.
+- Stop: GitHub > Actions > Check rates > Disable workflow, and the same for Rate timer.
 - Undo: `git revert` the "Update published rates" commit and push.

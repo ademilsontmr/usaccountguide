@@ -1,4 +1,5 @@
 """python3 -m unittest discover tests"""
+import datetime
 import importlib.util
 import json
 import tempfile
@@ -189,6 +190,52 @@ class Limits(unittest.TestCase):
                     self.assertRaises(SystemExit, rw.cap, d + "/s.json")
                 else:
                     rw.cap(d + "/s.json")
+
+
+
+class Turns(unittest.TestCase):
+    def at(self, text):
+        return datetime.datetime.fromisoformat(text).replace(tzinfo=rw.ZoneInfo("America/New_York"))
+
+    def due(self, now, *runs):
+        got = rw.due([dict(zip(("t", "scope", "outcome"), r)) for r in runs], self.at(now))
+        return got and (got[0], f"{got[1]:%H:%M}")
+
+    def test_two_checks_on_a_business_day(self):
+        first, second = ("2026-12-28T16:30:00+00:00", "all", "nada novo"), ("2026-12-28T22:30:00+00:00", "all", "publicado")
+        self.assertIsNone(self.due("2026-12-28T11:19"))
+        self.assertEqual(self.due("2026-12-28T11:20"), ("all", "11:20"))
+        self.assertIsNone(self.due("2026-12-28T15:00", first))
+        self.assertEqual(self.due("2026-12-28T17:20", first), ("all", "17:20"))
+        self.assertIsNone(self.due("2026-12-28T23:59", second, first))
+        # An early run, a partial one, a test or a failure does not count.
+        for run in (("2026-12-28T14:00:00+00:00", "all", "nada novo"), ("2026-12-28T16:30:00+00:00", "cards", "nada novo"),
+                    ("2026-12-28T16:30:00+00:00", "all", "teste"), ("2026-12-28T16:30:00+00:00", "all", "falhou")):
+            self.assertEqual(self.due("2026-12-28T12:00", run), ("all", "11:20"))
+
+    def test_only_the_guide_when_banks_are_closed(self):
+        for day in ("2026-12-26", "2026-12-27", "2027-01-01", "2027-07-05"):
+            self.assertEqual(self.due(day + "T18:00"), ("guide", "11:20"))
+            self.assertIsNone(self.due(day + "T18:00", (day + "T18:00:00+00:00", "guide", "nada novo")))
+
+    def test_bank_holidays(self):
+        days = {f"{d:%m-%d}" for d in rw.bank_holidays(2027)}
+        self.assertEqual(days, {"01-01", "01-18", "02-15", "05-31", "06-19", "07-05", "09-06", "10-11", "11-11", "11-25", "12-25"})
+
+    def test_guide_run_keeps_the_last_rates(self):
+        old = {"ran": "2026-12-25T22:30:00+00:00", "scope": "all", "checked": {"cards": 5}, "review": [{"id": "x"}], "misses": {"y": 2}, "runs": []}
+        with tempfile.TemporaryDirectory() as d:
+            rw.STATUS, keep = d + "/now.json", rw.STATUS
+            try:
+                json.dump(old, open(d + "/old.json", "w"))
+                json.dump({"ran": "2026-12-26T18:00:00+00:00", "scope": "guide", "checked": {}, "changed": [], "review": [], "year": None,
+                           "article": {"slug": "a", "title": "A", "result": "aceito", "why": ""}}, open(rw.STATUS, "w"))
+                rw.record(d + "/old.json", "publicado", "u")
+                got = json.load(open(rw.STATUS))
+            finally:
+                rw.STATUS = keep
+        self.assertEqual([got[k] for k in ("ran", "scope", "checked", "review", "misses")], [old[k] for k in ("ran", "scope", "checked", "review", "misses")])
+        self.assertEqual((got["runs"][0]["scope"], got["runs"][0]["outcome"], got["articles"][0]["result"]), ("guide", "publicado", "publicado"))
 
 
 if __name__ == "__main__":
