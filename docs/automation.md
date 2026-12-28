@@ -26,7 +26,12 @@ gets one more try. The hours are in `TURNS` (`scripts/rate-watch.py`) and in `mo
 - `"lag"` marks a marketing page that still shows an older number than the bank's own terms (Chase after the Prime Rate
   rise of December 10, 2026). Before changing a card by 0.25 point by hand, check the Prime Rate in the Fed's H.15 release:
   the page may be the one that is behind.
-- Only rates are checked. Fees, bonuses and eligibility still need a person.
+- Annual fees, monthly fees, welcome bonuses and intro APRs are read by `scripts/terms.py`. It keeps one passage of the page with
+  all figures of the field ("Earn $200 after you spend $500 ... first 3 months") and reads them together, so numbers of two
+  offers never mix. Banks show different offers to different visits, so a new value goes out only when two checks in a row
+  read the same one; until then it is in `pending` of the report. Rebuild the passages with
+  `python3 scripts/rate-watch.py learn-terms` after adding products or editing these fields.
+- Eligibility, credit requirements, perks and rewards still need a person.
 
 ## When a change is not published
 

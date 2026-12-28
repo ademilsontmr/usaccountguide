@@ -1563,5 +1563,1653 @@
   "rocket-mortgage": "o site recusou a leitura automática",
   "bank-of-america-mortgage": "o site recusou a leitura automática",
   "penfed-mortgage": "o site recusou a leitura automática"
+ },
+ "terms": {
+  "chase-total-checking": {
+   "monthlyFee": {
+    "url": "https://www.chase.com/personal/checking/total-checking",
+    "passage": "by millions Monthly Service Fee $15 or $0 fee with qualifying electronic",
+    "at": [
+     0
+    ]
+   }
+  },
+  "bank-of-america-advantage-plus-banking": {
+   "monthlyFee": {
+    "url": "https://www.bankofamerica.com/deposits/checking/advantage-banking/",
+    "passage": "What is the monthly maintenance fee? $12 or $0 Ways to avoid the fee Effective February 19, 2027, the monthly maintenance fee will be $15 or $0. $4.95 or $0 Ways to avoid the",
+    "at": [
+     0,
+     4
+    ]
+   }
+  },
+  "bank-of-america-advantage-safebalance-banking": {
+   "monthlyFee": {
+    "url": "https://www.bankofamerica.com/deposits/checking/advantage-banking/",
+    "passage": "maintenance fee will be $15 or $0. $4.95 or $0 Ways to avoid the fee $25 or $0",
+    "at": [
+     2
+    ]
+   }
+  },
+  "wells-fargo-everyday-checking": {
+   "monthlyFee": {
+    "url": "https://www.wellsfargo.com/checking/everyday/",
+    "passage": "checking account Open now > Avoid the $15 monthly service fee ‍ Best account for",
+    "at": [
+     0
+    ]
+   }
+  },
+  "wells-fargo-clear-access-banking": {
+   "monthlyFee": {
+    "url": "https://www.wellsfargo.com/checking/clear-access-banking/",
+    "passage": "no overdraft fees. Period. Avoid the $5 monthly service fee Open now > Make an",
+    "at": [
+     0
+    ]
+   }
+  },
+  "citi-regular-checking": {
+   "monthlyFee": {
+    "url": "https://www.citi.com/banking/checking-account",
+    "passage": "Monthly Service Fees You can avoid a $15 Regular Checking Monthly Service Fee",
+    "at": [
+     0
+    ]
+   }
+  },
+  "citi-access-checking": {
+   "monthlyFee": {
+    "url": "https://www.citi.com/banking/access-checking",
+    "passage": "Checking Monthly Service Fee (MSF) $5 $15 Minimum Direct Deposits or other",
+    "at": [
+     0
+    ]
+   }
+  },
+  "us-bank-smartly-checking": {
+   "monthlyFee": {
+    "url": "https://www.usbank.com/bank-accounts/checking-accounts/bank-smartly-checking.html",
+    "passage": "with $0 Monthly Maintenance Fee 1 $12 Monthly Maintenance Fee 1",
+    "at": [
+     2
+    ]
+   }
+  },
+  "capital-one-360-checking": {
+   "monthlyFee": {
+    "url": "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
+    "free": "monthlyFee"
+   }
+  },
+  "schwab-bank-investor-checking": {
+   "monthlyFee": {
+    "url": "https://www.schwab.com/checking",
+    "free": "monthlyFee"
+   }
+  },
+  "amex-high-yield-savings": {
+   "monthlyFee": {
+    "url": "https://www.americanexpress.com/en-us/banking/online-savings/account/",
+    "free": "monthlyFee"
+   }
+  },
+  "capital-one-360-performance-savings": {
+   "monthlyFee": {
+    "url": "https://www.capitalone.com/bank/savings-accounts/online-performance-savings-account/",
+    "passage": "open or maintain the account. Plus, a $0 monthly maintenance fee. No minimums",
+    "at": [
+     0
+    ]
+   }
+  },
+  "synchrony-high-yield-savings": {
+   "monthlyFee": {
+    "url": "https://www.synchrony.com/banking/products/high-yield-savings",
+    "free": "monthlyFee"
+   }
+  },
+  "barclays-online-savings": {
+   "monthlyFee": {
+    "url": "https://banking.us.barclays/online-savings.html",
+    "free": "monthlyFee"
+   }
+  },
+  "cit-platinum-savings": {
+   "monthlyFee": {
+    "url": "https://www.cit.com/cit-bank/platinum-savings",
+    "free": "monthlyFee"
+   }
+  },
+  "varo-savings": {
+   "monthlyFee": {
+    "url": "https://www.varomoney.com/savings-account/",
+    "free": "monthlyFee"
+   }
+  },
+  "citi-double-cash": {
+   "annualFee": {
+    "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+    "passage": "you buy, 1% as you pay 2 Annual Fee 1 $0 No Authorized User fee 1 Intro APR on",
+    "at": [
+     3
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+    "passage": "for cash back on purchases Earn $ 200 cash back bonus after $ 1,500 in purchases in the first 6 months of account opening No Annual",
+    "at": [
+     0,
+     1,
+     2
+    ],
+    "part": true
+   },
+   "introApr": {
+    "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+    "passage": "Pricing Details Introductory rate of 0% for 12 months from date of account opening on purchases and for 18 months from date of account opening for balance transfers completed within 4 months of account opening. After each promotional period ends, a variable APR of 18.74% – 28.99%, based on your creditworthiness,",
+    "at": [
+     0,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "chase-freedom-unlimited": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+    "passage": "* 1.5% or more on all purchases * $0 annual fee NEW CARDMEMBER OFFER Earn a",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+    "passage": "OFFER Earn a $200 bonus Earn a $200 bonus after you spend $500 on purchases in the first 3 months from account opening. * AT A",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "introApr": {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+    "passage": "* and 1.5% on all other purchases. APR 0% intro APR for 15 months from account opening on",
+    "at": [
+     1,
+     2
+    ]
+   }
+  },
+  "chase-freedom-flex": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+    "passage": "* 5% quarterly bonus categories * $0 annual fee NEW CARDMEMBER OFFER Earn a",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+    "passage": "OFFER Earn a $200 bonus Earn a $200 bonus after you spend $500 on purchases in the first 3 months from account opening. * AT A",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "introApr": {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+    "passage": "with no foreign transaction fee. APR 0% intro APR for 15 months from account opening on",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "wells-fargo-active-cash": {
+   "annualFee": {
+    "url": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+    "passage": "2% cash rewards on purchases. 2 $0 annual fee Important credit terms",
+    "at": [
+     2
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+    "passage": "Card Active Cash ® Credit Card Earn a $100 cash rewards bonus when you spend $500 in purchases in the first 3 months 1 Plus, enjoy unlimited 2% cash",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+    "passage": "open Plus, low intro APR for 12 months 0% intro APR for 12 months from account opening on purchases and qualifying balance transfers. After that your variable APR will be 18.99%, 24.99% or 28.99%. Balance transfers made within 120 days qualify for the intro rate and",
+    "at": [
+     1,
+     2,
+     6
+    ]
+   }
+  },
+  "capital-one-quicksilver": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/credit-cards/quicksilver/",
+    "passage": "3 months from account opening. 1 $0 annual fee Earn unlimited cash back",
+    "at": [
+     2
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.capitalone.com/credit-cards/quicksilver/",
+    "passage": "reviews Earn $200 Earn a one-time $200 cash bonus once you spend $500 on purchases within 3 months from account opening. 1 $0",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "introApr": {
+    "url": "https://www.capitalone.com/credit-cards/quicksilver/",
+    "passage": "transaction fees. Low intro APR 0% intro APR for 15 months on purchases and balance",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "discover-it-cash-back": {
+   "annualFee": {
+    "url": "https://www.discover.com/credit-cards/cash-back/it-card/",
+    "free": "annualFee"
+   },
+   "welcomeBonus": {
+    "url": "https://www.discover.com/credit-cards/cash-back/it-card/",
+    "passage": "Credit Card Earn a $200 Bonus Earn a $200 bonus statement credit when you spend $500 in the first 3 months. 1 a]:lg:dfs-tw-w-full\"> Apply",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "introApr": {
+    "url": "https://www.discover.com/credit-cards/cash-back/it-card/",
+    "passage": "Start out right with our low intro APR 0% intro APR for 15 months on purchases and balance",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "amex-blue-cash-preferred": {
+   "annualFee": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+    "passage": "annual fee for the first year, then $95 ¤ Annual Fee: $0 intro annual fee for the first year,",
+    "at": [
+     1,
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+    "passage": "out your welcome offer As High As $300 Cash Back 1 after you spend $3,000 in purchases on your new Card within the first 6 months of Card Membership. Welcome",
+    "at": [
+     0,
+     2,
+     3
+    ]
+   }
+  },
+  "amex-blue-cash-everyday": {
+   "annualFee": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+    "passage": "Cash Preferred ® Card Annual Fee: $0 intro annual fee for the first year,",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+    "passage": "offer. ¤ Learn how this works. Earn $200 Cash Back after you spend $2,000 in purchases on your new Card in the first 6 months of Card Membership. Cash Back",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+    "passage": "and find out your Intro APR duration 0% intro APR for up to 18 months on purchases and balance transfers from the date of account opening. Then a variable APR, 19.99% to 28.99%. Your intro APR offer duration may be as short as 6 months and you may not be eligible for",
+    "at": [
+     0,
+     1,
+     4
+    ]
+   }
+  },
+  "bofa-customized-cash-rewards": {
+   "annualFee": {
+    "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+    "free": "annualFee"
+   }
+  },
+  "discover-it-secured-cash-back": {
+   "annualFee": {
+    "url": "https://www.discover.com/credit-cards/secured/",
+    "free": "annualFee"
+   }
+  },
+  "capital-one-platinum-secured": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/credit-cards/platinum-secured/",
+    "passage": "Rebuilding credit 14,207 reviews $0 annual fee Plus, there are no hidden",
+    "at": [
+     1
+    ]
+   }
+  },
+  "capital-one-quicksilver-secured": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/credit-cards/quicksilver-secured/",
+    "passage": "back on every purchase, every day $0 annual fee Plus, there are no hidden",
+    "at": [
+     0
+    ]
+   }
+  },
+  "bank-of-america-customized-cash-rewards-secured": {
+   "annualFee": {
+    "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/",
+    "free": "annualFee"
+   }
+  },
+  "us-bank-altitude-go-secured": {
+   "annualFee": {
+    "url": "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
+    "free": "annualFee"
+   }
+  },
+  "capital-one-platinum": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/credit-cards/platinum/",
+    "passage": "Fair credit 9,570 reviews $0 annual fee Plus, there are no hidden",
+    "at": [
+     1
+    ]
+   }
+  },
+  "capital-one-savor-student": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/credit-cards/savor-student/",
+    "passage": "back at grocery stores and on dining. $0 annual fee. Plus, earn a $100 cash",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.capitalone.com/credit-cards/savor-student/",
+    "passage": "new cardmembers can earn an elevated $100 cash bonus once you spend $300 within the first 3 months from account opening 3 $0",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "capital-one-quicksilver-student": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/credit-cards/quicksilver-student/",
+    "passage": "first 3 months from account opening 1 $0 annual fee Plus, there are no hidden",
+    "at": [
+     2
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.capitalone.com/credit-cards/quicksilver-student/",
+    "passage": "new cardmembers can earn an elevated $100 cash bonus once you spend $300 within the first 3 months from account opening 1 $0",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "discover-it-student-cash-back": {
+   "annualFee": {
+    "url": "https://www.discover.com/credit-cards/student-credit-card/",
+    "passage": "APR that we may offer you Annual Fee: $0 Discover it Student Chrome Card",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.discover.com/credit-cards/student-credit-card/",
+    "passage": "Eligibility LIMITED-TIME OFFER Earn a $100 Bonus as a statement credit when you spend $300 in the first 3 months. 3 Check My Eligibility ★ ★ ★ ★",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://www.discover.com/credit-cards/student-credit-card/",
+    "passage": "No annual fee Intro APR Offer 0% intro APR for 6 months on purchases See rates,",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "bank-of-america-customized-cash-rewards-students": {
+   "annualFee": {
+    "url": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
+    "free": "annualFee"
+   }
+  },
+  "chase-sapphire-preferred": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+    "passage": "opening. * + Check for pre-approval $95 annual fee 19.49% – 27.74% variable",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+    "passage": "and terms in new window --> Earn 75,000 points after you spend $5,000 on purchases in the first 3 months from account opening. * + Check",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "chase-sapphire-reserve": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+    "passage": "in to apply faster Apply as a guest $795 annual fee ; $195 for each authorized",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+    "passage": "Earn 100,000 points after you spend $6,000 on purchases in the first 3 months from account opening * $2,000 value of 100,000 points for select flights and hotels",
+    "at": [
+     4,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "capital-one-venture": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/credit-cards/venture/",
+    "passage": "Capital One Travel. Annual fee $95 Purchase rate 19.99% – 28.99% variable",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.capitalone.com/credit-cards/venture/",
+    "passage": "10,922 reviews 75,000 bonus miles Earn 75,000 bonus miles once you spend $4,000 on purchases within the first 3 months from account opening. 1",
+    "at": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "capital-one-venture-x": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/credit-cards/venture-x/",
+    "passage": "application fee. 4 Annual fee $395 Purchase rate 19.99% – 28.99% variable",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.capitalone.com/credit-cards/venture-x/",
+    "passage": "1,344 reviews 75,000 bonus miles Earn 75,000 bonus miles once you spend $4,000 on purchases within the first 3 months from account opening. 1 10,000",
+    "at": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "capital-one-ventureone": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/credit-cards/ventureone/",
+    "passage": "dollar on every purchase, every day. $0 annual fee Plus, there are no hidden",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.capitalone.com/credit-cards/ventureone/",
+    "passage": "6,740 reviews 20,000 bonus miles Earn 20,000 bonus miles once you spend $500 on purchases within the first 3 months from account opening. 1",
+    "at": [
+     2,
+     3,
+     4
+    ]
+   },
+   "introApr": {
+    "url": "https://www.capitalone.com/credit-cards/ventureone/",
+    "passage": "Capital One Travel. Low intro APR 0% intro APR for 15 months on purchases and balance",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "amex-gold": {
+   "annualFee": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+    "passage": "Express ® Gold Card Annual Fee: $325 ¤ Annual Fee: $325 ¤ Welcome Offer &",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+    "passage": "find out your welcome offer AS HIGH AS 100,000 Membership Rewards ® points after you spend $8,000 in purchases on your new Card within the first 6 months of Card Membership. Welcome",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "amex-platinum": {
+   "annualFee": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+    "passage": "There's nothing like it. Annual Fee: $895 ¤ Annual Fee: $895 ¤ ↑ Top Welcome",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+    "passage": "find out your welcome offer AS HIGH AS 175,000 Membership Rewards ® points after you spend $12,000 in purchases on your new Card within the first 6 months of Card Membership. Welcome",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "citi-strata-premier": {
+   "annualFee": {
+    "url": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+    "passage": "charge – $ 0.50 . Annual fee - $95 . Fee for foreign purchases - None.",
+    "at": [
+     1
+    ]
+   }
+  },
+  "bofa-travel-rewards": {
+   "annualFee": {
+    "url": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+    "free": "annualFee"
+   }
+  },
+  "wells-fargo-autograph": {
+   "annualFee": {
+    "url": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
+    "passage": "many ways to keep life in motion. 2 $0 annual fee Important credit terms",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
+    "passage": "Wells Fargo Autograph ® Card Earn 20,000 bonus points when you spend $1,000 in purchases in the first 3 months 1 – that’s a $200 cash redemption value Important Credit",
+    "at": [
+     0,
+     1,
+     2,
+     4
+    ]
+   },
+   "introApr": {
+    "url": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
+    "passage": ". Low intro APR for 12 months 0% intro APR for 12 months from account",
+    "at": [
+     1,
+     0
+    ]
+   }
+  },
+  "capital-one-360-cd": {
+   "monthlyFee": {
+    "url": "https://www.capitalone.com/bank/cds/online-cds/",
+    "free": "monthlyFee"
+   }
+  },
+  "synchrony-cd": {
+   "monthlyFee": {
+    "url": "https://www.synchrony.com/banking/products/cd",
+    "free": "monthlyFee"
+   }
+  },
+  "barclays-online-cd": {
+   "monthlyFee": {
+    "url": "https://banking.us.barclays/online-cds.html",
+    "free": "monthlyFee"
+   }
+  },
+  "cit-bank-term-cd": {
+   "monthlyFee": {
+    "url": "https://www.cit.com/cit-bank/bank/cds/term-cds",
+    "free": "monthlyFee"
+   }
+  },
+  "american-express-cd": {
+   "monthlyFee": {
+    "url": "https://www.americanexpress.com/en-us/banking/online-savings/cd-account/",
+    "free": "monthlyFee"
+   }
+  },
+  "varo-bank-account": {
+   "monthlyFee": {
+    "url": "https://www.varomoney.com/bank-account/",
+    "free": "monthlyFee"
+   }
+  },
+  "wealthfront-cash-account": {
+   "monthlyFee": {
+    "url": "https://www.wealthfront.com/cash",
+    "passage": "like direct deposit) Account Fee $0 Typically $5-$8/month Up to $5/month",
+    "at": [
+     0
+    ]
+   }
+  },
+  "axos-checking": {
+   "monthlyFee": {
+    "url": "https://www.axosbank.com/personal/bank/checking-accounts/axos-checking",
+    "free": "monthlyFee"
+   }
+  },
+  "chase-secure-banking-young-adult": {
+   "monthlyFee": {
+    "url": "https://personal.chase.com/personal/secure-banking",
+    "passage": "essentials with no overdraft fees 2 $4.95 or $0 Monthly Service Fee 3 You can waive",
+    "at": [
+     1,
+     2
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.chase.com/personal/offers/chase-college-checking-offer",
+    "passage": "Secure Banking college offer Enjoy $175 Bonus Please turn on JavaScript in",
+    "at": [
+     0
+    ],
+    "part": true
+   }
+  },
+  "chase-high-school-checking": {
+   "monthlyFee": {
+    "url": "https://www.chase.com/personal/checking/high-school-checking",
+    "passage": "up your teen’s financial journey $0 Monthly Service Fee Let your teen",
+    "at": [
+     0
+    ]
+   }
+  },
+  "capital-one-money-teen-checking": {
+   "monthlyFee": {
+    "url": "https://www.capitalone.com/bank/checking-accounts/teen-checking-account/",
+    "free": "monthlyFee"
+   }
+  },
+  "bofa-advantage-safebalance-under-25": {
+   "monthlyFee": {
+    "url": "https://info.bankofamerica.com/en/student-banking/banking-accounts",
+    "passage": "for Family Banking will have the $4.95 monthly maintenance fee waived each",
+    "at": [
+     0
+    ]
+   }
+  },
+  "us-bank-smartly-checking-student": {
+   "monthlyFee": {
+    "url": "https://www.usbank.com/bank-accounts/checking-accounts/student-checking-account.html",
+    "passage": "no Monthly Maintenance Fees . Those $12 fees are waived from day one. 1 Open",
+    "at": [
+     0
+    ]
+   }
+  },
+  "us-bank-teen-checking": {
+   "monthlyFee": {
+    "url": "https://www.usbank.com/bank-accounts/checking-accounts/teen.html",
+    "passage": "Learn about Bank Smartly Checking $0 Monthly Maintenance Fee $12 fee is waived for clients under 18 1",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "ufb-direct-portfolio-savings": {
+   "monthlyFee": {
+    "url": "https://www.ufbdirect.com/savings/high-yield-savings-account",
+    "free": "monthlyFee"
+   },
+   "welcomeBonus": {
+    "url": "https://www.ufbdirect.com/savings/high-yield-savings-account",
+    "passage": "Compare Accounts Features Earn up to 4.01% APY * for up to 6 months. No",
+    "at": [
+     0
+    ]
+   }
+  },
+  "everbank-performance-savings": {
+   "monthlyFee": {
+    "url": "https://www.everbank.com/banking/performance-savings",
+    "passage": "deposit fees. View account summary $0 Monthly maintenance fee $0 Mobile",
+    "at": [
+     0
+    ]
+   }
+  },
+  "axos-one-savings": {
+   "monthlyFee": {
+    "url": "https://www.axosbank.com/personal/bank/axos-one",
+    "free": "monthlyFee"
+   }
+  },
+  "sallie-mae-money-market": {
+   "monthlyFee": {
+    "url": "https://www.salliemae.com/savings/money-market-account/",
+    "free": "monthlyFee"
+   }
+  },
+  "cit-bank-money-market": {
+   "monthlyFee": {
+    "url": "https://www.cit.com/cit-bank/bank/money-market-account",
+    "free": "monthlyFee"
+   }
+  },
+  "delta-skymiles-gold-amex": {
+   "annualFee": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+    "passage": "annual fee for the first year, then $150. ¤ Annual Fee: $0 introductory annual fee for the first",
+    "at": [
+     1,
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+    "passage": "find out your welcome offer AS HIGH AS 80,000 Bonus Miles after you spend $2,000 in purchases on your new Card within the first 6 months of Card Membership. Welcome",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "chase-united-explorer": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+    "passage": "– 28.49% variable APR. ANNUAL FEE $0 intro annual fee for the first year, then $150 Sign in to apply faster Apply as a",
+    "at": [
+     1,
+     2
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+    "passage": "NEW CARDMEMBER OFFER Earn up to 60,000 80,000 bonus miles Earn 70,000 bonus miles after you spend $3,000 on purchases in the first 3 months your account is open. * Plus, earn 10,000 bonus miles after you add an",
+    "at": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     4
+    ],
+    "part": true
+   }
+  },
+  "chase-southwest-rapid-rewards-plus": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+    "passage": "– 27.99% variable APR. ANNUAL FEE $99 applied to first billing statement.",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+    "passage": "purchases * NEW CARDMEMBER OFFER Earn 50,000 bonus points after you spend $1,000 on purchases in the first 3 months from account opening * AT A",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "citi-aadvantage-platinum-select": {
+   "annualFee": {
+    "url": "https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/",
+    "passage": "annual fee for this credit card is $99. However, this fee is waived for the first 12 months of account opening. Minimum",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "chase-marriott-bonvoy-boundless": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+    "passage": "– 27.99% variable APR. ANNUAL FEE $95 Sign in to apply faster Apply as a",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+    "passage": "Free Night Awards Earn 3 Free Night Awards after spending $3,000 on eligible purchases within 3 months of account opening with the Marriott Bonvoy Boundless ® Credit Card . * Each Free Night Award valued up to 50,000 points. Certain hotels have resort fees. Special Offer",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "amex-hilton-honors": {
+   "annualFee": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+    "free": "annualFee"
+   },
+   "welcomeBonus": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+    "passage": "+ A Free Night Reward after you spend $2,000 in purchases on the Hilton Honors American Express Card in the first 6 months of Card Membership. Offer ends",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "amex-hilton-honors-surpass": {
+   "annualFee": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+    "passage": "Express Surpass ® Card Annual Fee: $150 ¤ Annual Fee: $150 ¤ ↑ Top Welcome",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+    "passage": "+ A Free Night Reward after you spend $3,000 in purchases on the Hilton Honors American Express Surpass ® Card in the first 6 months of Card Membership. Offer ends",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "chase-world-of-hyatt": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+    "passage": "– 27.99% variable APR. ANNUAL FEE $95. Sign in to apply faster Apply as a",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+    "passage": "30,000 Bonus Points after you spend $3,000 on purchases in your first 3 months of account opening * and up to 30,000 more Bonus Points by earning 2 Bonus Points total per $1 spent in the first 6 months from account opening on purchases that normally earn 1 Bonus Point, on up to $15,000 spent. * Points can be redeemed for up",
+    "at": [
+     3,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "part": true
+   }
+  },
+  "chase-ihg-one-rewards-premier": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+    "passage": "– 27.99% variable APR. ANNUAL FEE $150 Sign in to apply faster Apply as a",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+    "passage": "& Benefits NEW CARDMEMBER OFFER Earn 140,000 Bonus Points after you spend $3,000 on purchases in the first 3 months from account opening. * Plus, earn 10,000 bonus points after you add an",
+    "at": [
+     0,
+     1,
+     2,
+     3,
+     2
+    ],
+    "part": true
+   }
+  },
+  "wells-fargo-reflect-card": {
+   "annualFee": {
+    "url": "https://creditcards.wellsfargo.com/reflect-visa-credit-card/",
+    "passage": "qualify for the introductory rate. $0 Annual Fee Important Credit Terms",
+    "at": [
+     0
+    ]
+   },
+   "introApr": {
+    "url": "https://creditcards.wellsfargo.com/reflect-visa-credit-card/",
+    "passage": "Card Wells Fargo Reflect® Card 0% intro APR for 21 months from account opening on purchases and qualifying balance transfers. 17.99%, 24.49% or 28.74% variable APR thereafter. Balance transfers made within 120 days from account opening qualify for",
+    "at": [
+     0,
+     1,
+     5
+    ]
+   }
+  },
+  "citi-simplicity-card": {
+   "annualFee": {
+    "url": "https://www.citi.com/credit-cards/citi-simplicity-credit-card",
+    "passage": "2 Additional Information Annual Fee 1 $0 No Authorized User fee 1 Intro APR 1",
+    "at": [
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://www.citi.com/credit-cards/citi-simplicity-credit-card",
+    "passage": "1 Balance transfers Get a 0% Intro APR for 18 months on balance transfers from date of account opening; after that, the variable APR will be 17.99% – 28.74% based on your creditworthiness. 1 All balance transfers must be completed in the first 4 months of account opening. 1 This",
+    "at": [
+     1,
+     2,
+     6
+    ]
+   }
+  },
+  "citi-diamond-preferred-card": {
+   "annualFee": {
+    "url": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card",
+    "passage": "month by the due date. Annual Fee 1 $0 No Authorized User fee 1 Intro APR on",
+    "at": [
+     1
+    ]
+   },
+   "introApr": {
+    "url": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card",
+    "passage": "Pricing Details Introductory rate of 0% for 12 months from date of account opening on purchases and for 21 months from date of account opening for balance transfers completed within 4 months of account opening. After each",
+    "at": [
+     0,
+     2,
+     0,
+     1,
+     3
+    ],
+    "part": true
+   }
+  },
+  "bankamericard-credit-card": {
+   "annualFee": {
+    "url": "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/",
+    "free": "annualFee"
+   }
+  },
+  "us-bank-shield-visa-card": {
+   "annualFee": {
+    "url": "https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
+    "passage": "variable, currently 17.49% – 28.49% . $0 Annual fee Enjoy great benefits with",
+    "at": [
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
+    "passage": "purchases and is valid for the first 21 billing cycles. The 0% introductory APR applies to balance transfers made within 60 days of account opening and is valid",
+    "at": [
+     1,
+     0,
+     2
+    ]
+   }
+  },
+  "chase-slate-card": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/balance-transfer-credit-cards/slate",
+    "passage": "same window. Slate ® Credit Card 21 month low intro APR $0 Zero Liability Protection * $0 annual fee NEW CARDMEMBER",
+    "at": [
+     1
+    ]
+   },
+   "introApr": {
+    "url": "https://creditcards.chase.com/balance-transfer-credit-cards/slate",
+    "passage": "annual fee NEW CARDMEMBER OFFER Enjoy 0% Intro APR for 21 months on purchases and balance",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "discover-it-balance-transfer": {
+   "annualFee": {
+    "url": "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
+    "free": "annualFee"
+   },
+   "introApr": {
+    "url": "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
+    "passage": "APR on balance transfers until 2028 0% intro APR for 18 months on balance transfers and 6 months on purchases; 17.99% to 26.99%",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "navy-federal-platinum-card": {
+   "introApr": {
+    "url": "https://www.navyfederal.org/loans-cards/credit-cards/platinum.html",
+    "passage": "card can help you save on them. Get a 0.99% intro APR for 12 months from account opening on balances transferred within your first 60 days . You'll also pay no balance",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "chase-ink-business-unlimited": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+    "passage": "– 24.99% variable APR. Annual Fee $0 Winner of Nerdwallet's Best of Awards",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+    "passage": "& Terms NEW CARDMEMBER OFFER Earn $750 cash back after you spend $6,000 on purchases in the first 3 months after account opening. * AT A",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+    "passage": "1.5% cash back on every purchase. APR 0% intro APR for 12 months from account opening on",
+    "at": [
+     1,
+     2
+    ]
+   }
+  },
+  "chase-ink-business-cash": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+    "passage": "– 24.99% variable APR. Annual Fee $0 Business Credit Card Rewards &",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+    "passage": "& Terms NEW CARDMEMBER OFFER Earn $750 cash back after you spend $6,000 on purchases in the first 3 months after account opening. * AT A",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+    "passage": "on $25K max combined spend. * APR 0% intro APR for 12 months from account opening on",
+    "at": [
+     1,
+     2
+    ]
+   }
+  },
+  "chase-ink-business-preferred": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+    "passage": "– 28.74% variable APR. ANNUAL FEE $95 Winner of WalletHub's Best of Awards",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+    "passage": "& Terms NEW CARDMEMBER OFFER Earn 100,000 bonus points after you spend $8,000 on purchases in the first 3 months after account opening. * AT A",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "amex-blue-business-plus": {
+   "annualFee": {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+    "passage": "® Plus Credit Card Annual Fee: $0 ¤ Annual Fee: $0 ¤ Welcome Offer & Key",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+    "passage": "find out your welcome offer AS HIGH AS 50,000 Membership Rewards ® Points after you spend $5,000 in purchases on your new Card within the first 3 months of Card Membership. Welcome",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+    "passage": "3 months Receive the points Intro APR 0% introductory APR on purchases for 12 months from the date of account",
+    "at": [
+     1,
+     2
+    ]
+   }
+  },
+  "amex-blue-business-cash": {
+   "annualFee": {
+    "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+    "passage": "Blue Business Cash ® Card Annual Fee: $0 ¤ Annual Fee: $0 ¤ Welcome Offer & Key",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+    "passage": "out your welcome offer AS HIGH AS $500 Statement Credit after you spend $5,000 in purchases on your new Card within the first 3 months of Card Membership. Welcome",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+    "passage": "Receive the statement credit Intro APR 0% introductory APR on purchases for 12 months from the date of account",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "amex-business-gold": {
+   "annualFee": {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+    "passage": "Card Reward Your Growth Annual Fee: $375 ¤ Choose Your Color: Gold gold-card",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+    "passage": "find out your welcome offer AS HIGH AS 200,000 Membership Rewards ® Points after you spend $15,000 in purchases on your new Card within the first 3 months of Card Membership. Welcome",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "capital-one-spark-cash-plus": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+    "passage": "profile. 5 Annual fee refund Get your $150 annual fee refunded every year you spend at least $150,000. 6 Apply now Rates and fees",
+    "at": [
+     1,
+     1,
+     2
+    ],
+    "part": true
+   },
+   "welcomeBonus": {
+    "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+    "passage": "a $2,000 cash bonus when you spend $30,000 in the first 3 months. 2 $2000+ in year one bonuses Earn an additional $2,000 bonus for every $500,000 spent in the first year. You can truly",
+    "at": [
+     5,
+     1,
+     2,
+     5,
+     6
+    ],
+    "part": true
+   }
+  },
+  "capital-one-spark-cash-select": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+    "passage": "unlimited cash back $750 cash bonus $0 annual fee Apply now Excellent credit",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+    "passage": "p]:grv-tw-m-none\"> Earn a one-time $750 cash bonus once you spend $6,000 on purchases within the first 3 months from account opening. 1 $0",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+    "passage": "your vendors with ease. Purchase rate 0% intro APR for 9 months; 17.24% – 27.24% variable APR",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "us-bank-triple-cash-rewards-business": {
+   "annualFee": {
+    "url": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
+    "free": "annualFee"
+   },
+   "welcomeBonus": {
+    "url": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
+    "passage": "first-year cash back of $1,258. *Earn $750 after you spend $6,000 in the first 180 days. Yearly cash back $ $408 $100",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "introApr": {
+    "url": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
+    "passage": "purchases and is valid for the first 12 billing cycles. The 0% introductory APR applies to balance transfers made within 30 days of account opening and is valid",
+    "at": [
+     1,
+     0,
+     2
+    ]
+   }
+  },
+  "bofa-business-advantage-unlimited-cash-rewards": {
+   "annualFee": {
+    "url": "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards",
+    "passage": "as long as your account remains open. $0 No annual fee Enjoy no annual fee",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards",
+    "passage": "tier. --> Online offer terms Get a $500 cash rewards bonus after you make at least $5,000 in purchases within 90 days of your account opening. This",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "wells-fargo-signify-business-cash": {
+   "annualFee": {
+    "url": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card/",
+    "passage": "business in the first 3 months. 1 $0 Annual Fee Important credit terms",
+    "at": [
+     2
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card/",
+    "passage": "Signify Business Cash ® Card Earn a $500 cash rewards bonus when you spend $5,000 in purchases for your business in the first 3 months. 1 $0 Annual Fee Important",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card/",
+    "passage": "fee . More value for your business 12 months 0% introductory APR on purchases for 12",
+    "at": [
+     1,
+     0
+    ]
+   }
+  },
+  "capital-one-savor-cash-rewards": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/credit-cards/savor/",
+    "passage": "3 months from account opening. 1 $0 annual fee Plus, there are no hidden",
+    "at": [
+     2
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.capitalone.com/credit-cards/savor/",
+    "passage": "reviews Earn $200 Earn a one-time $200 cash bonus once you spend $500 on purchases within the first 3 months from account opening. 1 $0",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "introApr": {
+    "url": "https://www.capitalone.com/credit-cards/savor/",
+    "passage": "Capital One Travel. LOW INTRO APR 0% intro APR for 12 months on purchases and balance",
+    "at": [
+     0,
+     1
+    ]
+   }
+  },
+  "us-bank-cash-plus-visa-signature": {
+   "annualFee": {
+    "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+    "passage": "no limit on how much you can earn. $0 Annual fee ANNUAL FEE $0 Annual fee",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+    "passage": "*Earn the Cash+ welcome offer of $200 with $1,000 in eligible spend in the first 90 days. Apply now Awards for the Cash+®",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+    "passage": "purchases and is valid for the first 15 billing cycles. The 0% introductory APR applies to balance transfers made within 60 days of account opening and is valid",
+    "at": [
+     1,
+     0,
+     2
+    ]
+   }
+  },
+  "us-bank-altitude-connect-visa-signature": {
+   "annualFee": {
+    "url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+    "free": "annualFee"
+   },
+   "welcomeBonus": {
+    "url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+    "passage": "an eligible U.S. Bank account. *Earn 20,000 points if you spend $1,000 in the first 90 days. 1 point = $.01 Yearly points: 0",
+    "at": [
+     0,
+     1,
+     2
+    ]
+   },
+   "introApr": {
+    "url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+    "passage": "Purchases and is valid for the first 15 billing cycles. The 0% introductory APR applies to Balance Transfers made within 60 days of account opening and is valid",
+    "at": [
+     1,
+     0,
+     2
+    ]
+   }
+  },
+  "citi-strata-card": {
+   "welcomeBonus": {
+    "url": "https://www.citi.com/credit-cards/citi-strata-credit-card",
+    "passage": "Strata ® Card No Annual Fee 1 Earn 20,000 bonus points after spending $ 1,000 in the first 3 months 2 $0 Annual fee 1 Low intro APR",
+    "at": [
+     1,
+     2,
+     3
+    ]
+   },
+   "introApr": {
+    "url": "https://www.citi.com/credit-cards/citi-strata-credit-card",
+    "passage": "No Authorized User Fee 1 Intro APR 1 0% for 15 months on purchases and balance transfers from date of account opening Variable APR after intro rate expires 1 18.99% – 28.99% on purchases and balance transfers based on your creditworthiness Intro balance transfer fee 1 3% ($ 5 minimum) of each transfer, completed within first 4 months of account opening Balance",
+    "at": [
+     2,
+     3,
+     10
+    ]
+   }
+  },
+  "bilt-blue-card": {
+   "annualFee": {
+    "url": "https://www.bilt.com/card/blue",
+    "passage": "and mortgage up to 1.25X Apply now $0 annual fee 1 Offer details Rates &",
+    "at": [
+     1
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.bilt.com/card/blue",
+    "passage": "with no annual fee Sign-up bonus 1 $100 of Bilt Cash Spend across the Bilt",
+    "at": [
+     1
+    ]
+   }
+  },
+  "prime-visa": {
+   "annualFee": {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+    "passage": "– 27.74% variable APR ANNUAL FEE $0 Apply Now * Offer Details Opens offer",
+    "at": [
+     1
+    ],
+    "part": true
+   },
+   "welcomeBonus": {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+    "passage": "OFFER! LIMITED-TIME OFFER! $150 Strike through $200 Amazon Gift Card * on approval 5% back",
+    "at": [
+     1,
+     0
+    ]
+   }
+  },
+  "target-circle-card-credit": {
+   "welcomeBonus": {
+    "url": "https://www.target.com/circlecard",
+    "passage": "approval 9 . Earn $50 in ◎ circle Rewards when you spend $50 on qualifying purchases within 60 days * Apply for credit *Redeemable through Target Circle.",
+    "at": [
+     2,
+     2,
+     3
+    ],
+    "part": true
+   }
+  },
+  "capital-one-quicksilverone": {
+   "annualFee": {
+    "url": "https://www.capitalone.com/credit-cards/quicksilverone/",
+    "passage": "credit line in as little as 6 months. $39 annual fee Plus, there are no hidden",
+    "at": [
+     1
+    ]
+   }
+  },
+  "chase-business-complete-banking": {
+   "monthlyFee": {
+    "url": "https://www.chase.com/business/banking/checking/business-complete-banking",
+    "passage": "Choose from five ways to waive the $15 Monthly Service Fee, like keeping a",
+    "at": [
+     0
+    ]
+   }
+  },
+  "bank-of-america-business-advantage-fundamentals": {
+   "monthlyFee": {
+    "url": "https://business.bankofamerica.com/en/deposits/checking-accounts",
+    "passage": "Quickbooks® integration 7 Open now $0 or $16 monthly fee - How to avoid fee After 12 months, meet one of the following",
+    "at": [
+     2,
+     3,
+     1,
+     2
+    ],
+    "part": true
+   }
+  },
+  "wells-fargo-initiate-business-checking": {
+   "monthlyFee": {
+    "url": "https://www.wellsfargo.com/biz/checking/initiate/",
+    "passage": "Business Checking ® fees and details $15 or $0 monthly service fee. Avoid the",
+    "at": [
+     0
+    ]
+   }
+  },
+  "us-bank-business-essentials": {
+   "monthlyFee": {
+    "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/business-essentials.html",
+    "passage": "earn $400 for your business. 1 Enjoy $0 monthly maintenance fee. Receive your",
+    "at": [
+     2
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/business-essentials.html",
+    "passage": "Payment solutions Earn up to $400 with a streamlined payments solution",
+    "at": [
+     0
+    ],
+    "part": true
+   }
+  },
+  "capital-one-basic-business-checking": {
+   "monthlyFee": {
+    "url": "https://www.capitalone.com/small-business/bank/products/checking/",
+    "passage": "a glance Basic Checking Monthly Fee $15 Waived with $2,000 minimum balance",
+    "at": [
+     0
+    ]
+   }
+  },
+  "axos-basic-business-checking": {
+   "welcomeBonus": {
+    "url": "https://www.axosbank.com/business/business-checking-accounts/basic-business-checking",
+    "passage": "business grow and succeed. Apply Now $200 welcome bonus offer: Open a Basic",
+    "at": [
+     0
+    ],
+    "part": true
+   }
+  },
+  "relay-business-checking": {
+   "monthlyFee": {
+    "url": "https://relayfi.com/pricing/",
+    "passage": "an FDIC-insured bank. Banking Starter $0/month Grow $30/month Scale $120 $90/month Discounted for a limited time",
+    "at": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "dcu-free-checking": {
+   "monthlyFee": {
+    "url": "https://www.dcu.org/bank/checking/free-checking.html",
+    "passage": "Now View Disclosures Membership Required 0 0 / 5 stars $0.00 MINIMUM TO OPEN $0.00 MONTHLY MAINTENANCE FEE Membership",
+    "at": [
+     3
+    ]
+   }
+  },
+  "dcu-primary-savings": {
+   "monthlyFee": {
+    "url": "https://www.dcu.org/bank/savings/primary-savings.html",
+    "passage": "Minimum To Open $5.00 Monthly Fee $0.00 Savings Account Calculator Now is the",
+    "at": [
+     1
+    ]
+   }
+  },
+  "connexus-xtraordinary-checking": {
+   "welcomeBonus": {
+    "url": "https://www.connexuscu.org/accounts/checking",
+    "passage": "Accounts Earn a bonus of up to $300.‍ 7 Apply for Xtraordinary Checking",
+    "at": [
+     0
+    ],
+    "part": true
+   }
+  },
+  "connexus-simply-savings": {
+   "monthlyFee": {
+    "url": "https://www.connexuscu.org/accounts/savings",
+    "passage": "no activity occurs on the account in 12 months, you do not have other accounts or loans, and the month-end balance is under $100, a $5/month Inactivity Fee is charged.",
+    "at": [
+     2,
+     0,
+     1
+    ]
+   }
+  },
+  "chase-total-checking-newcomer": {
+   "monthlyFee": {
+    "url": "https://www.chase.com/personal/checking/total-checking",
+    "passage": "by millions Monthly Service Fee $15 or $0 fee with qualifying electronic",
+    "at": [
+     0
+    ]
+   }
+  },
+  "wells-fargo-everyday-checking-newcomer": {
+   "monthlyFee": {
+    "url": "https://www.wellsfargo.com/checking/everyday/",
+    "passage": "checking account Open now > Avoid the $15 monthly service fee ‍ Best account for",
+    "at": [
+     0
+    ]
+   }
+  },
+  "citi-access-checking-newcomer": {
+   "monthlyFee": {
+    "url": "https://www.citi.com/banking/access-checking",
+    "passage": "Monthly Service Fee Access Checking $5.00 If you receive at least $250 in Direct",
+    "at": [
+     0
+    ]
+   }
+  },
+  "hsbc-premier-checking-newcomer": {
+   "monthlyFee": {
+    "url": "https://www.us.hsbc.com/checking-accounts/products/premier/",
+    "passage": "these criteria, we will charge you a $50 monthly maintenance fee. There are no",
+    "at": [
+     0
+    ]
+   },
+   "welcomeBonus": {
+    "url": "https://www.us.hsbc.com/checking-accounts/products/premier/",
+    "passage": "for global lifestyles. Earn up to $3,000 when you start a Premier relationship",
+    "at": [
+     0
+    ]
+   }
+  },
+  "navy-federal-auto-loan": {
+   "welcomeBonus": {
+    "url": "https://www.navyfederal.org/loans-cards/auto-loans.html",
+    "passage": "2) the refinance loan amount must be $5,000 or more; and 3) the auto refinance loan must be open for at least 90 days. Within 15 days of all above requirements being met, the $250 bonus will be deposited into the",
+    "at": [
+     5,
+     1,
+     3
+    ]
+   }
+  }
  }
 }

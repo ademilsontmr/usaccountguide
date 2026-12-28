@@ -146,7 +146,7 @@ export function panel({ status: s, error, history, historyError, repo, site, now
 <div class="box kpis">${kpi("Última verificação", s ? relative(Date.parse(s.ran), now) : "Nunca", s ? `${when(s.ran)}, ${e(s.outcome)}` : "Ainda não rodou")}${kpi("Próxima verificação", relative(next, now), `${when(next)}; só em dias úteis nos EUA`)}${kpi("Mudanças em páginas, 7 dias", history ? pages(true) + pages(false) : "–", history ? `${plural(pages(true), "nova", "novas")}, ${plural(pages(false), "atualização", "atualizações")}` : "Sem histórico ainda")}${kpi("Para revisar", review.length, `${plural(checked, "produto conferido", "produtos conferidos")} na última`, review.length)}</div>
 ${review.length ? `<h2 id="revisar">Para revisar</h2>${table(["Produto", "Categoria", "Motivo", "Fonte"], items(review))}` : ""}
 ${pagesSection({ history, historyError, repo, site, now })}
-<h2>Robô de taxas</h2>${table(
+<h2>Robô de taxas</h2>${s?.terms ? `<p class="sub">Também conferiu ${plural(s.terms, "tarifa, bônus ou taxa promocional", "tarifas, bônus e taxas promocionais")}. Um valor novo desses só é publicado quando aparece igual em duas verificações seguidas${Object.keys(s.pending ?? {}).length ? `; ${plural(Object.keys(s.pending).length, "aguarda", "aguardam")} a confirmação` : ""}.</p>` : ""}${table(
     ["Categoria", "Conferidos", "Alterados", "Para revisar", "Manual"],
     ["mortgage", "savings", "loans", "cards"].map((g) => [`<b>${GROUPS[g]}</b>`, s?.checked?.[g] ?? "–", count(s?.changed, g), count(review, g), count(s?.manual, g)]),
   )}
@@ -160,7 +160,7 @@ ${fold(
     table(["Quando", "Artigo", "Resultado", "Motivo"], articles.slice(0, 40).map((a) => [when(a.t), a.result === "publicado" ? link(`${site}/guides/${a.slug}/`, a.title) : `<b>${e(a.title)}</b>`, e(a.result), e(a.why || "–")]), "Nenhum artigo ainda."),
   )}
 ${fold(
-    `Taxas publicadas pelo robô (${(s?.changes ?? []).length})`,
+    `Taxas, tarifas e bônus publicados pelo robô (${(s?.changes ?? []).length})`,
     table(["Quando", "Produto", "Antes", "Agora", "Fonte"], (s?.changes ?? []).slice(0, 40).map((c) => [when(c.t), `<b>${e(c.name)}</b>`, e(c.from), e(c.to), link(c.url, "Página oficial")]), "O robô ainda não publicou nenhuma mudança."),
   )}
 ${fold(`Conferência manual (${(s?.manual ?? []).length})`, table(["Produto", "Categoria", "Motivo", "Fonte"], items(s?.manual), "Nenhum produto."))}

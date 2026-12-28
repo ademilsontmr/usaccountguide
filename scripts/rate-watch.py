@@ -4,6 +4,7 @@
   python3 scripts/rate-watch.py check [group]    # compare; apply safe changes; write rate-status.json
       group: all (default), mortgage, savings, loans, cards      --dry-run: change no data file
       group guide: read no rate, only let the day's guide out (days when US banks are closed)
+  python3 scripts/rate-watch.py learn-terms        # the same for fees, welcome bonuses and intro APRs (scripts/terms.py)
   python3 scripts/rate-watch.py due previous.json  # what rates-timer.yml must start now: "all <since>", "guide <since>" or "no"
 
 Rules: read only pages robots.txt allows, never work around a site that refuses
@@ -27,6 +28,9 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import terms  # noqa: E402
 
 AGENT = "Mozilla/5.0 (compatible; rate-check/1.0)"
 WATCH, STATUS, PICKS = "data/rate-watch.json", "rate-status.json", "src/data/comparison-picks.ts"
@@ -294,7 +298,7 @@ def learn(products, only=()):
         manual = {**saved["manual"], **manual}
     for id_ in watch:
         manual.pop(id_, None)
-    json.dump({"watch": watch, "manual": manual}, open(WATCH, "w", encoding="utf8"), indent=1, ensure_ascii=False)
+    json.dump({**saved, "watch": watch, "manual": manual}, open(WATCH, "w", encoding="utf8"), indent=1, ensure_ascii=False)
     open(WATCH, "a").write("\n")
     print(f"{len(watch)} watched ({sum(bool(w.get('scripted')) for w in watch.values())} with Chrome), {len(manual)} manual, {len(MORTGAGES)} mortgage tables")
 
@@ -322,6 +326,24 @@ def learn_from(products, scripted, watch, manual):
                 break
         else:
             manual[id_] = problems[0] if problems and len(problems) == len(mine) else "a taxa não aparece de forma clara na página"
+
+
+def learn_terms(products):
+    """Read each page the way the check will read it, so the passages match."""
+    known = json.load(open(WATCH, encoding="utf8"))
+    scripted = SCRIPTED | {s["url"] for s in known["watch"].values() if s.get("scripted")}
+    wanted = {i: [f for f in terms.FIELDS if terms.figures(p.get(f))] for i, p in products.items()}
+    links = {i: [u for u in urls_of(products[i]) if not u.lower().endswith(".pdf")] for i, fields in wanted.items() if fields}
+    pages = fetch_all(sorted({u for urls in links.values() for u in urls}), scripted, patience=6)
+    known["terms"] = {}
+    for i, urls in links.items():
+        for f in wanted[i]:
+            spec = next(({"url": u, **s} for u in urls if pages[u][0] for s in [terms.learn(pages[u][0], f, products[i][f])] if s), None)
+            if spec:
+                known["terms"].setdefault(i, {})[f] = spec
+    json.dump(known, open(WATCH, "w", encoding="utf8"), indent=1, ensure_ascii=False)
+    open(WATCH, "a").write("\n")
+    print(f"{sum(map(len, known['terms'].values()))} of {sum(map(len, wanted.values()))} fees, bonuses and intro APRs watched")
 
 
 class Review(Exception):
@@ -407,6 +429,65 @@ def other_mentions(p, moves):
                 hits.append(path.split("/")[-1])
                 break
     return hits
+
+
+def new_terms(p, field, spec, text, pending):
+    """The field's new figures when they can go out now, else None. A new reading waits for the next check to confirm it:
+    banks show different offers to different visits."""
+    value, key = p[field], f"{p['id']}:{field}"
+    now = terms.read(text, spec)
+    if now is None:
+        fresh = terms.learn(text, field, value)  # new wording around the same figures
+        if not fresh:
+            raise Unsure("a página mudou de texto; não achei o valor com segurança")
+        url = spec["url"]
+        spec.clear()
+        spec.update(url=url, **fresh)
+        return None
+    if not terms.moved(value, now):
+        return None
+    shown = ", ".join(f"{a} para {b}" for a, b in terms.moved(value, now).items())
+    if terms.doubt(value, now):
+        raise Review(terms.doubt(value, now))
+    if spec.get("part"):
+        raise Review(f"mudou de {shown}, mas só parte do nosso texto pôde ser confirmada na página")
+    if pending.get(key) != now:
+        pending[key] = now
+        return None
+    return now
+
+
+def apply_terms(p, field, now, picks):
+    """Change the field and the sentences about it in the product's other texts and picks. Returns the picks."""
+    moves = terms.moved(p[field], now)
+    shown = ", ".join(f"{a} para {b}" for a, b in moves.items())
+    left = []
+
+    def walk(value):
+        if isinstance(value, str):
+            text, unclear = terms.follow(field, moves, value)
+            left.append(unclear)
+            return text
+        if isinstance(value, list):
+            return [walk(v) for v in value]
+        return {k: walk(v) for k, v in value.items()} if isinstance(value, dict) else value
+
+    fixed = {k: walk(v) for k, v in p.items() if k in ("highlights", "perks", "editorial", "restrictions", "rewards")}
+    fixed[field] = terms.put(p[field], now)
+    pick = re.compile(r'\bp\(\s*"%s",(?:\s*"(?:[^"\\]|\\.)*",?)+\s*\)' % re.escape(p["id"]))
+    texts = lambda m: re.sub(r'"((?:[^"\\]|\\.)*)"', lambda s: '"' + walk(s.group(1)) + '"', m.group())
+    new_picks = pick.sub(texts, picks)
+    if any(left):
+        raise Review(f"mudou de {shown}, mas o valor antigo também aparece em outra frase nossa sobre este produto")
+    brand = (p.get("brand") or p["institution"]).lower()
+    for path in sorted(glob.glob("src/data/*.ts")):
+        if not path.endswith(("products.generated.ts", "comparison-picks.ts")):
+            for line in open(path, encoding="utf8"):
+                if brand in line.lower() and any(terms.has(s, old) and re.search(terms.FIELDS[field][2], s, re.I)
+                                                 for s in re.split(r"(?<=[.;!?]) ", line) for old in moves):
+                    raise Review(f"mudou de {shown}, mas o valor antigo também está em textos de {path.split('/')[-1]}")
+    p.update(fixed)
+    return new_picks
 
 
 def order(products, kind):
@@ -640,7 +721,9 @@ def check(group, dry):
     in_group = lambda p: group in ("all", GROUPS[p["type"]])
     specs = {i: s["url"] for i, s in known["watch"].items() if i in products and in_group(products[i])}
     specs.update({i: u for i, (u, _) in MORTGAGES.items() if in_group(products[i])})
-    pages = fetch_all(sorted(set(specs.values())), SCRIPTED | {s["url"] for s in known["watch"].values() if s.get("scripted")})
+    watched = {i: s for i, s in known.get("terms", {}).items() if i in products and in_group(products[i])}
+    links = {s["url"] for fields in watched.values() for s in fields.values()}
+    pages = fetch_all(sorted(set(specs.values()) | links), SCRIPTED | {s["url"] for s in known["watch"].values() if s.get("scripted")})
     picks = open(PICKS, encoding="utf8").read()
     checked, changed, review, closed, read = {}, [], [], [], set()
     leaders = {k: order(products, k) for k in ("savings", "money-market", "cd")}
@@ -705,6 +788,32 @@ def check(group, dry):
         except Review as why:
             note(p, str(why))
 
+    banks = by_bank(products, site_brands(), read, changed, review, manual_of(products, known), closed) if group in ("all", "savings") else None
+    seen, before = 0, last_report().get("pending", {})
+    pending = {k: v for k, v in before.items() if k.split(":")[0] not in watched}
+    for id_, fields in watched.items():
+        p, g = products[id_], GROUPS[products[id_]["type"]]
+        for field, spec in fields.items():
+            text, problem = pages[spec["url"]]
+            row = {"id": f"{id_}:{field}", "name": f"{name_of(p)} ({terms.FIELDS[field][0]})", "group": g, "url": spec["url"]}
+            try:
+                if problem:
+                    raise Unsure(problem)
+                waiting = {row["id"]: before[row["id"]]} if row["id"] in before else {}
+                old, now = p[field], new_terms(p, field, spec, text, waiting)
+                seen += 1
+                if now:
+                    picks = apply_terms(p, field, now, picks)
+                    p["termsChanged"] = NOW
+                    changed.append({**row, "from": old, "to": p[field]})
+                elif terms.read(text, spec) == waiting.get(row["id"]):
+                    pending.update(waiting)
+            except Unsure as why:
+                if not any(c["url"] == row["url"] for c in closed):  # one line per page is enough
+                    closed.append({**row, "why": str(why)})
+            except Review as why:
+                review.append({**row, "why": str(why)})
+
     if changed and not dry:
         for path, rows in files.items():
             text = json.dumps(rows, indent=INDENT[path], ensure_ascii=False) + NEWLINE[path]
@@ -713,21 +822,38 @@ def check(group, dry):
         open(PICKS, "w", encoding="utf8").write(picks)
         json.dump(known, open(WATCH, "w", encoding="utf8"), indent=1, ensure_ascii=False)
         open(WATCH, "a").write("\n")
+    manual = manual_of(products, known)
+    manual += [{"id": f"{i}:{f}", "name": f"{name_of(p)} ({label})", "group": GROUPS[p["type"]], "why": "o valor não aparece de forma clara na página", "url": p["officialUrl"]}
+               for i, p in products.items() for f, (label, *_) in terms.FIELDS.items() if terms.figures(p.get(f)) and f not in known.get("terms", {}).get(i, {})]
+    year = None if dry else turn_year()
+    status = {"ran": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "scope": group, "checked": checked,
+              "changed": changed, "review": review, "manual": manual, "closed": closed, "year": year, "terms": seen, "pending": pending}
+    if banks is not None:
+        status["banks"] = banks
+    json.dump(status, open(STATUS, "w", encoding="utf8"), indent=1, ensure_ascii=False)
+    print(f"checked {sum(checked.values())} rates and {seen} fees or bonuses, changed {len(changed)}, waiting {len(pending)}, review {len(review)}, did not open {len(closed)}, manual {len(manual)}")
+    for c in changed:
+        print("  changed", c["id"], "|", c["from"], "->", c["to"])
+    for k, v in pending.items():
+        print("  waiting", k, "|", *v)
+    for r in review + closed:
+        print("  review " if r in review else "  closed ", r["id"], "|", r["why"])
+
+
+def last_report():
+    """The report of the check before this one, given by the workflow."""
+    try:
+        return json.load(open(os.environ.get("PREVIOUS", ""), encoding="utf8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def manual_of(products, known):
     manual = [{"id": i, "name": name_of(products[i]), "group": GROUPS[products[i]["type"]], "why": why, "url": products[i]["officialUrl"]}
               for i, why in known["manual"].items() if i in products]
     manual += [{"id": i, "name": name_of(p), "group": "mortgage", "why": "a taxa não aparece de forma clara na página", "url": p["officialUrl"]}
                for i, p in products.items() if p["type"] == "mortgage" and i not in MORTGAGES and main_rates(p) and i not in known["manual"]]
-    year = None if dry else turn_year()
-    status = {"ran": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "scope": group, "checked": checked,
-              "changed": changed, "review": review, "manual": manual, "closed": closed, "year": year}
-    if group in ("all", "savings"):
-        status["banks"] = by_bank(products, site_brands(), read, changed, review, manual, closed)
-    json.dump(status, open(STATUS, "w", encoding="utf8"), indent=1, ensure_ascii=False)
-    print(f"checked {sum(checked.values())}, changed {len(changed)}, review {len(review)}, did not open {len(closed)}, manual {len(manual)}")
-    for c in changed:
-        print("  changed", c["id"], "|", c["from"], "->", c["to"])
-    for r in review + closed:
-        print("  review " if r in review else "  closed ", r["id"], "|", r["why"])
+    return manual
 
 
 def site_brands():
@@ -825,6 +951,8 @@ if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if args[:1] == ["learn"]:
         learn(load()[1], args[1:])
+    elif args == ["learn-terms"]:
+        learn_terms(load()[1])
     elif args[:1] == ["check"] and (args[1:] or ["all"])[0] in ("all", "mortgage", "savings", "loans", "cards"):
         check((args[1:] or ["all"])[0], "--dry-run" in sys.argv)
     elif args == ["check", "guide"]:

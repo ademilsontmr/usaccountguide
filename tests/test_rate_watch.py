@@ -238,5 +238,49 @@ class Turns(unittest.TestCase):
         self.assertEqual((got["runs"][0]["scope"], got["runs"][0]["outcome"], got["articles"][0]["result"]), ("guide", "publicado", "publicado"))
 
 
+
+class Terms(unittest.TestCase):
+    PAGE = ("Compare cards. No foreign fee on $200 orders. New offer: Earn a $200 bonus after you spend $500 on purchases in the first 3 months "
+            "from account opening. $95 annual fee. 0% intro APR for 15 months on purchases.")
+    CARD = {"id": "x-card", "type": "credit-card", "institution": "X Bank", "product": "Card", "annualFee": "$95", "highlights": ["$95 annual fee", "Fast approval"],
+            "welcomeBonus": "$200 bonus after $500 in purchases in the first 3 months", "introApr": "0% intro APR for 15 months on purchases"}
+
+    def next(self, field, page, pending):
+        spec = {"url": "u", **rw.terms.learn(self.PAGE, field, self.CARD[field])}
+        return rw.new_terms(self.CARD, field, spec, page, pending)
+
+    def test_reads_the_whole_offer_together(self):
+        spec = rw.terms.learn(self.PAGE, "welcomeBonus", self.CARD["welcomeBonus"])
+        self.assertEqual(rw.terms.read(self.PAGE.replace("$200 bonus after you spend $500", "$250 bonus after you spend $1,000"), spec), ["250", "1,000", "3"])
+        self.assertIsNone(rw.terms.read(self.PAGE.replace("bonus after", "gift after"), spec))
+
+    def test_a_change_needs_two_equal_checks(self):
+        page, pending = self.PAGE.replace("$200 bonus", "$300 bonus"), {}
+        self.assertIsNone(self.next("welcomeBonus", page, pending))
+        self.assertEqual(self.next("welcomeBonus", page, pending), ["300", "500", "3"])
+        self.assertIsNone(self.next("welcomeBonus", self.PAGE.replace("$200 bonus", "$250 bonus"), pending))
+        self.assertIsNone(self.next("welcomeBonus", self.PAGE, {}))
+
+    def test_holds_doubtful_changes(self):
+        for field, old, new in (("annualFee", "$95", "$0"), ("welcomeBonus", "$200 bonus", "$2,000 bonus"), ("introApr", "0% intro", "3% intro")):
+            with self.assertRaises(rw.Review):
+                self.next(field, self.PAGE.replace(old, new), {})
+        with self.assertRaises(rw.Unsure):
+            self.next("annualFee", self.PAGE.replace("annual fee", "yearly cost"), {})
+
+    def test_free_in_words(self):
+        spec = rw.terms.learn("A checking account with no monthly service fee.", "monthlyFee", "$0 (no fees)")
+        self.assertEqual(rw.terms.read("Now with no monthly service fee!", spec), ["0"])
+        self.assertIsNone(rw.terms.read("A $5 monthly service fee.", spec))
+
+    def test_our_other_sentences_follow(self):
+        p = json.loads(json.dumps(self.CARD))
+        picks = rw.apply_terms(p, "annualFee", ["125"], 'p("x-card", "Good for travel. The $95 annual fee is low.")')
+        self.assertEqual((p["annualFee"], p["highlights"], p["welcomeBonus"]), ("$125", ["$125 annual fee", "Fast approval"], self.CARD["welcomeBonus"]))
+        self.assertIn("The $125 annual fee", picks)
+        with self.assertRaises(rw.Review):
+            rw.apply_terms({**self.CARD, "perks": ["Worth $95 every year"]}, "annualFee", ["125"], "")
+
+
 if __name__ == "__main__":
     unittest.main()
