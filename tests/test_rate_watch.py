@@ -263,8 +263,10 @@ class Terms(unittest.TestCase):
 
     def test_holds_doubtful_changes(self):
         for field, old, new in (("annualFee", "$95", "$0"), ("welcomeBonus", "$200 bonus", "$2,000 bonus"), ("introApr", "0% intro", "3% intro")):
+            pending = {}
+            self.assertIsNone(self.next(field, self.PAGE.replace(old, new), pending))
             with self.assertRaises(rw.Review):
-                self.next(field, self.PAGE.replace(old, new), {})
+                self.next(field, self.PAGE.replace(old, new), pending)
         with self.assertRaises(rw.Unsure):
             self.next("annualFee", self.PAGE.replace("annual fee", "yearly cost"), {})
 

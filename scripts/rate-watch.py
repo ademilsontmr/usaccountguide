@@ -447,13 +447,13 @@ def new_terms(p, field, spec, text, pending):
     if not terms.moved(value, now):
         return None
     shown = ", ".join(f"{a} para {b}" for a, b in terms.moved(value, now).items())
+    if pending.get(key) != now:
+        pending[key] = now
+        return None
     if terms.doubt(value, now):
         raise Review(terms.doubt(value, now))
     if spec.get("part"):
         raise Review(f"mudou de {shown}, mas só parte do nosso texto pôde ser confirmada na página")
-    if pending.get(key) != now:
-        pending[key] = now
-        return None
     return now
 
 
@@ -812,6 +812,7 @@ def check(group, dry):
                 if not any(c["url"] == row["url"] for c in closed):  # one line per page is enough
                     closed.append({**row, "why": str(why)})
             except Review as why:
+                pending.update(waiting)  # still confirmed at the next check
                 review.append({**row, "why": str(why)})
 
     if changed and not dry:

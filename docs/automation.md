@@ -28,7 +28,7 @@ gets one more try. The hours are in `TURNS` (`scripts/rate-watch.py`) and in `mo
   the page may be the one that is behind.
 - Annual fees, monthly fees, welcome bonuses and intro APRs are read by `scripts/terms.py`. It keeps one passage of the page with
   all figures of the field ("Earn $200 after you spend $500 ... first 3 months") and reads them together, so numbers of two
-  offers never mix. Banks show different offers to different visits, so a new value goes out only when two checks in a row
+  offers never mix. Banks show different offers to different visits, so a new value goes out, or to review, only when two checks in a row
   read the same one; until then it is in `pending` of the report. Rebuild the passages with
   `python3 scripts/rate-watch.py learn-terms` after adding products or editing these fields.
 - Eligibility, credit requirements, perks and rewards still need a person.
