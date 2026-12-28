@@ -924,13 +924,13 @@
     "category": "online",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed: 6.750% rate / 7.025% APR",
-      "conditions": "Estimated rate current as of Dec 28, 2026 with 2.30 points ($8,055), shown for ZIP code 50307. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
+      "value": "30-year fixed: 6.750% rate / 7.024% APR",
+      "conditions": "Estimated rate current as of Dec 28, 2026 with 2.29 points ($8,009), shown for ZIP code 50307. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
     },
     "rateTable": [
       {
-        "label": "30-year fixed (2.30 points, $8,055)",
-        "value": "6.750% rate / 7.025% APR"
+        "label": "30-year fixed (2.29 points, $8,009)",
+        "value": "6.750% rate / 7.024% APR"
       },
       {
         "label": "30-year fixed FHA (2.08 points, $7,272)",
@@ -949,16 +949,16 @@
         "value": "6.000% rate / 6.575% APR"
       },
       {
-        "label": "10/6m ARM (2.08 points, $7,278)",
-        "value": "6.625% rate / 6.958% APR"
+        "label": "10/6m ARM (2.06 points, $7,217)",
+        "value": "6.625% rate / 6.957% APR"
       },
       {
         "label": "7/6m ARM (2.17 points, $7,613)",
         "value": "6.490% rate / 7.052% APR"
       },
       {
-        "label": "5/6m ARM (2.22 points, $7,785)",
-        "value": "6.250% rate / 6.887% APR"
+        "label": "5/6m ARM (2.20 points, $7,691)",
+        "value": "6.250% rate / 6.884% APR"
       }
     ],
     "introApr": null,
@@ -1001,7 +1001,7 @@
       "https://better.com/faq"
     ],
     "asOf": "2026-12-28 (checked)",
-    "termsChanged": "2026-12-28T11:55:00-05:00",
+    "termsChanged": "2026-12-28T12:15:00-05:00",
     "editorial": {
       "bestFor": "Best for fast online rate quotes",
       "why": "Better shows rates, APRs and the dollar cost of points for eight loan types and offers a personalized quote in as little as 3 minutes with no impact to your credit score.",
