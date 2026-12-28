@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-28T17:00:25+00:00",
+ "ran": "2026-12-28T17:19:21+00:00",
  "scope": "all",
  "checked": {
   "cards": 58,
@@ -7,9 +7,25 @@
   "loans": 15,
   "mortgage": 6
  },
- "changed": [],
- "review": [],
- "year": null,
+ "changed": [
+  {
+   "id": "better-mortgage",
+   "name": "Better Mortgage home loans",
+   "group": "mortgage",
+   "from": "30-year fixed: 6.750% rate / 7.025% APR",
+   "to": "30-year fixed: 6.750% rate / 7.024% APR",
+   "url": "https://better.com/mortgage-rates"
+  }
+ ],
+ "review": [
+  {
+   "id": "citi-double-cash:welcomeBonus",
+   "name": "Citi Double Cash Card (bônus)",
+   "group": "cards",
+   "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+   "why": "mudança grande demais para publicar sozinho: 1,500 para 500"
+  }
+ ],
  "manual": [
   {
    "id": "ally-spending-account",
@@ -227,9 +243,271 @@
    "group": "mortgage",
    "why": "o site recusou a leitura automática",
    "url": "https://www.penfed.org/mortgage"
+  },
+  {
+   "id": "pnc-virtual-wallet:monthlyFee",
+   "name": "PNC Bank PNC Virtual Wallet (Spend account) (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.pnc.com/en/personal-banking/banking/checking/virtual-wallet.html"
+  },
+  {
+   "id": "ally-spending-account:monthlyFee",
+   "name": "Ally Bank Spending Account (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.ally.com/bank/interest-checking-account/"
+  },
+  {
+   "id": "sofi-checking:monthlyFee",
+   "name": "SoFi Bank SoFi Checking (SoFi Checking and Savings) (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.sofi.com/banking/checking-account/"
+  },
+  {
+   "id": "ally-online-savings:monthlyFee",
+   "name": "Ally Bank Online Savings Account (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.ally.com/bank/online-savings-account/"
+  },
+  {
+   "id": "marcus-online-savings:monthlyFee",
+   "name": "Goldman Sachs Bank USA (Marcus by Goldman Sachs) Online Savings Account (High-Yield Savings) (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.marcus.com/us/en/savings/high-yield-savings"
+  },
+  {
+   "id": "sofi-checking-and-savings:monthlyFee",
+   "name": "SoFi Bank, N.A. SoFi Checking and Savings (Savings) (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.sofi.com/banking/"
+  },
+  {
+   "id": "varo-savings:annualFee",
+   "name": "Varo Bank, N.A. Varo Savings Account (anuidade)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.varomoney.com/savings-account/"
+  },
+  {
+   "id": "amex-blue-cash-preferred:introApr",
+   "name": "Blue Cash Preferred Card from American Express (taxa promocional)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/"
+  },
+  {
+   "id": "bofa-customized-cash-rewards:welcomeBonus",
+   "name": "Bank of America Customized Cash Rewards (bônus)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/"
+  },
+  {
+   "id": "bofa-customized-cash-rewards:introApr",
+   "name": "Bank of America Customized Cash Rewards (taxa promocional)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/"
+  },
+  {
+   "id": "discover-it-secured-cash-back:welcomeBonus",
+   "name": "Discover (a Capital One company) Discover it Secured Cash Back Credit Card (formerly Discover it Secured) (bônus)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.discover.com/credit-cards/secured/"
+  },
+  {
+   "id": "bank-of-america-customized-cash-rewards-secured:welcomeBonus",
+   "name": "Bank of America Customized Cash Rewards Secured Credit Card (bônus)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-secured-credit-card/"
+  },
+  {
+   "id": "chime-card-secured:annualFee",
+   "name": "Chime (issued by Stride Bank, N.A. or The Bancorp Bank, N.A.) Chime Card (Secured Chime Visa Credit Card; formerly Chime Credit Builder Secured Visa) (anuidade)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.chime.com/credit/credit-builder/"
+  },
+  {
+   "id": "bank-of-america-customized-cash-rewards-students:welcomeBonus",
+   "name": "Bank of America Customized Cash Rewards Credit Card for Students (bônus)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/"
+  },
+  {
+   "id": "bank-of-america-customized-cash-rewards-students:introApr",
+   "name": "Bank of America Customized Cash Rewards Credit Card for Students (taxa promocional)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/"
+  },
+  {
+   "id": "citi-strata-premier:welcomeBonus",
+   "name": "Citi Strata Premier Card (bônus)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card"
+  },
+  {
+   "id": "bofa-travel-rewards:welcomeBonus",
+   "name": "Bank of America Travel Rewards credit card (bônus)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/"
+  },
+  {
+   "id": "bofa-travel-rewards:introApr",
+   "name": "Bank of America Travel Rewards credit card (taxa promocional)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/"
+  },
+  {
+   "id": "ally-high-yield-cd:monthlyFee",
+   "name": "Ally Bank High Yield Certificate of Deposit (CD) (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.ally.com/bank/high-yield-cd/"
+  },
+  {
+   "id": "ally-no-penalty-cd:monthlyFee",
+   "name": "Ally Bank No-Penalty Certificate of Deposit (CD) (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.ally.com/bank/no-penalty-cd/"
+  },
+  {
+   "id": "cit-bank-no-penalty-cd:monthlyFee",
+   "name": "CIT Bank No-Penalty, 11-Month CD (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.cit.com/cit-bank/bank/cds/no-penalty-cd"
+  },
+  {
+   "id": "chime-checking-account:monthlyFee",
+   "name": "Chime Checking Account (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.chime.com/online-banking/checking-account/"
+  },
+  {
+   "id": "huntington-teen-banking-checking:monthlyFee",
+   "name": "Huntington Teen Banking Checking (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.huntington.com/Personal/checking/teen"
+  },
+  {
+   "id": "citizens-access-savings:monthlyFee",
+   "name": "Citizens Access Savings (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.secure.citizensaccess.com/Citizens/personal/savings-cds/savings"
+  },
+  {
+   "id": "axos-one-savings:welcomeBonus",
+   "name": "Axos Bank Axos ONE Savings (bônus)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.axosbank.com/personal/bank/axos-one"
+  },
+  {
+   "id": "ally-money-market:monthlyFee",
+   "name": "Ally Bank Money Market Account (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.ally.com/bank/money-market-account/"
+  },
+  {
+   "id": "citi-aadvantage-platinum-select:welcomeBonus",
+   "name": "Citi / AAdvantage Platinum Select World Elite Mastercard (bônus)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard"
+  },
+  {
+   "id": "atmos-rewards-ascent-visa-signature:annualFee",
+   "name": "Bank of America Atmos Rewards Ascent Visa Signature Card (anuidade)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/"
+  },
+  {
+   "id": "atmos-rewards-ascent-visa-signature:welcomeBonus",
+   "name": "Bank of America Atmos Rewards Ascent Visa Signature Card (bônus)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/"
+  },
+  {
+   "id": "barclays-jetblue-plus:annualFee",
+   "name": "Barclays JetBlue Plus Card (anuidade)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/"
+  },
+  {
+   "id": "barclays-jetblue-plus:welcomeBonus",
+   "name": "Barclays JetBlue Plus Card (bônus)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/"
+  },
+  {
+   "id": "barclays-jetblue-plus:introApr",
+   "name": "Barclays JetBlue Plus Card (taxa promocional)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/"
+  },
+  {
+   "id": "bankamericard-credit-card:introApr",
+   "name": "Bank of America BankAmericard credit card (taxa promocional)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/"
+  },
+  {
+   "id": "discover-it-balance-transfer:welcomeBonus",
+   "name": "Discover it Balance Transfer (bônus)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/"
+  },
+  {
+   "id": "bofa-business-advantage-unlimited-cash-rewards:introApr",
+   "name": "Bank of America Business Advantage Unlimited Cash Rewards (taxa promocional)",
+   "group": "cards",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards"
+  },
+  {
+   "id": "bluevine-business-checking:monthlyFee",
+   "name": "Bluevine Business Checking (Standard plan) (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.bluevine.com/business-checking"
+  },
+  {
+   "id": "navy-federal-free-everyday-checking:monthlyFee",
+   "name": "Navy Federal Free EveryDay Checking (tarifa mensal)",
+   "group": "savings",
+   "why": "o valor não aparece de forma clara na página",
+   "url": "https://www.navyfederal.org/checking-savings/checking/everyday-checking.html"
   }
  ],
  "closed": [],
+ "year": null,
+ "terms": 189,
+ "pending": {},
  "banks": [
   {
    "name": "Alliant",
@@ -449,9 +727,18 @@
   }
  ],
  "misses": {},
- "outcome": "nada novo",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52342956345",
+ "outcome": "publicado",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52345421457",
  "changes": [
+  {
+   "id": "better-mortgage",
+   "name": "Better Mortgage home loans",
+   "group": "mortgage",
+   "from": "30-year fixed: 6.750% rate / 7.025% APR",
+   "to": "30-year fixed: 6.750% rate / 7.024% APR",
+   "url": "https://better.com/mortgage-rates",
+   "t": "2026-12-28T17:19:21+00:00"
+  },
   {
    "id": "better-mortgage",
    "name": "Better Mortgage home loans",
@@ -524,6 +811,15 @@
   }
  ],
  "runs": [
+  {
+   "t": "2026-12-28T17:19:21+00:00",
+   "scope": "all",
+   "checked": 108,
+   "changed": 1,
+   "review": 1,
+   "outcome": "publicado",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52345421457"
+  },
   {
    "t": "2026-12-28T17:02:15+00:00",
    "scope": "guide",
