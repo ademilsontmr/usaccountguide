@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-27T20:52:07+00:00",
+ "ran": "2026-12-28T02:18:58+00:00",
  "scope": "all",
  "checked": {
   "cards": 58,
@@ -449,8 +449,8 @@
   }
  ],
  "misses": {},
- "outcome": "publicado",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52169275010",
+ "outcome": "nada novo",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52207964999",
  "changes": [
   {
    "id": "better-mortgage",
@@ -472,6 +472,15 @@
   }
  ],
  "runs": [
+  {
+   "t": "2026-12-28T02:18:58+00:00",
+   "scope": "all",
+   "checked": 108,
+   "changed": 0,
+   "review": 0,
+   "outcome": "nada novo",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52207964999"
+  },
   {
    "t": "2026-12-27T20:52:07+00:00",
    "scope": "all",
