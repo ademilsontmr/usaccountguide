@@ -1,0 +1,301 @@
+{
+ "slug": "how-long-can-a-bank-hold-a-check",
+ "title": "How Long Can a Bank Hold a Check? Federal Time Limits",
+ "excerpt": "How long can a bank hold a check? Usually one or two business days, but some deposits can wait longer. See the federal limits, exceptions and your options.",
+ "category": "Banking",
+ "mainKeyword": "how long can a bank hold a check",
+ "keywords": [
+  "check hold",
+  "funds availability",
+  "when will my check clear",
+  "Regulation CC",
+  "large check deposit hold",
+  "new account check hold"
+ ],
+ "keyTakeaways": [
+  "For most checks, the first $275 is due the next business day and the rest on the second business day.",
+  "Check deposits over $6,725 in one day can be held longer, usually up to seven business days for the excess.",
+  "New accounts, repeated overdrafts, redeposited checks and doubtful checks can all justify longer holds.",
+  "A bank that uses an exception or a case-by-case delay generally must tell you in writing when the money will be available.",
+  "Available money is not proof the check is good: if it bounces, you can owe the bank."
+ ],
+ "sections": [
+  {
+   "id": "short-answer",
+   "heading": "How Long Can a Bank Hold a Check?",
+   "body": [
+    "How long can a bank hold a check? In the usual case, not long: for a personal or business check, the first $275 of your day's check deposits must be available by the **next business day**, and the rest by the **second business day**. Longer holds are allowed for large deposits, new accounts and a few other situations.",
+    "These limits come from a federal rule called Regulation CC, and they apply to banks and credit unions. They are maximums. Your bank may release money sooner, and its funds availability policy, usually part of your account agreement, tells you what it does in most cases.",
+    {
+     "type": "subheading",
+     "text": "What counts as a business day"
+    },
+    "A business day is Monday through Friday, excluding the federal holidays [[listed in the rule|https://www.law.cornell.edu/cfr/text/12/229.2]]. Saturday does not count, even if your branch is open.",
+    "Timing also depends on the [[cut-off time|https://www.law.cornell.edu/cfr/text/12/229.19]]. A bank may treat a deposit made after its cut-off as made on the next banking day. The cut-off cannot be earlier than 2:00 p.m. for deposits in general, or noon at ATMs and off-site facilities."
+   ]
+  },
+  {
+   "id": "time-limits",
+   "heading": "Check Hold Time Limits by Type of Deposit",
+   "body": [
+    "The table shows the latest time funds must generally be available in an established account, when no exception applies.",
+    {
+     "type": "table",
+     "caption": "Federal availability limits, in business days after the day of deposit",
+     "columns": [
+      "Type of deposit",
+      "Latest availability"
+     ],
+     "rows": [
+      [
+       "Cash handed to a bank employee",
+       "1st business day"
+      ],
+      [
+       "Electronic payment, such as direct deposit or a wire",
+       "1st business day after the bank receives it"
+      ],
+      [
+       "U.S. Treasury check deposited to the payee's account",
+       "1st business day"
+      ],
+      [
+       "Check drawn on the same bank, deposited at a branch",
+       "1st business day"
+      ],
+      [
+       "Cashier's, certified, teller's or state and local government check, in person, to the payee's account",
+       "1st business day"
+      ],
+      [
+       "The same cashier's or government checks, not deposited in person",
+       "2nd business day"
+      ],
+      [
+       "Other checks: first $275 of the day's deposits",
+       "1st business day"
+      ],
+      [
+       "Other checks: the rest, up to the large deposit limit",
+       "2nd business day"
+      ],
+      [
+       "Cash or check at an ATM your bank does not operate",
+       "5th business day"
+      ]
+     ],
+     "note": "Some checks in the next-day rows carry extra conditions, such as a special deposit slip if the bank requires one, or, for state and local government checks, a bank located in the issuing state. Sources: 12 CFR 229.10 and 229.12."
+    },
+    "Older guides mention five business days for out-of-area (nonlocal) checks. The Federal Reserve now processes checks in a single region, so [[there are no longer nonlocal checks|https://www.federalreserve.gov/supervisionreg/regcccg.htm]].",
+    "If your branch is in Alaska, Hawaii, Puerto Rico, Guam, American Samoa, the Northern Mariana Islands or the U.S. Virgin Islands, the bank may add one business day for many checks drawn on out-of-state banks.",
+    {
+     "type": "subheading",
+     "text": "Cash withdrawals can take one day longer"
+    },
+    "For cash withdrawals and similar transactions, such as electronic payments or buying a cashier's check, a bank may add [[one business day|https://www.law.cornell.edu/cfr/text/12/229.12]] to the schedule for ordinary check deposits. It must still let you use $550 of those funds that way by 5:00 p.m. on the day they would otherwise be due. That is on top of the $275 next-day amount.",
+    {
+     "type": "subheading",
+     "text": "Mobile deposits"
+    },
+    "The CFPB notes that [[mobile check deposits may follow a different timetable|https://www.consumerfinance.gov/ask-cfpb/how-quickly-can-i-get-money-after-i-deposit-a-check-into-my-checking-account-what-is-a-deposit-hold-en-1023/]]. Do not assume the table applies to a photo deposit. Check your bank's mobile deposit terms and the cut-off time shown in the app."
+   ]
+  },
+  {
+   "id": "longer-holds",
+   "heading": "When a Bank Can Hold a Check Longer",
+   "body": [
+    "The [[exceptions in the rule|https://www.law.cornell.edu/cfr/text/12/229.13]] let a bank go past the normal schedule:",
+    {
+     "type": "list",
+     "items": [
+      "**Large deposits:** the amount of your check deposits above $6,725 in one day.",
+      "**Redeposited checks:** a check that bounced and was deposited again. Checks returned only for a missing endorsement or for being postdated are excluded once the problem is fixed.",
+      "**Repeated overdrafts:** your account was negative (or would have been) on six or more banking days in the past six months, or by $6,725 or more on two or more banking days. The exception lasts six months after the last such overdraft.",
+      "**Reasonable cause to doubt the check:** the bank has facts suggesting it will not be paid. It cannot rest this only on the type of check or the type of customer.",
+      "**Emergencies:** equipment or communication outages, another bank suspending payments, war or similar events beyond the bank's control."
+     ]
+    },
+    "For an ordinary check, the rule treats up to five extra business days as a reasonable extension, which means a total of seven. For a check drawn on the same bank, the reasonable extension is one extra business day. A bank can hold longer than these periods only if it can show that the extra time is reasonable.",
+    {
+     "type": "subheading",
+     "text": "New accounts"
+    },
+    "An account is new for its first 30 calendar days, unless you already had another account at that bank for at least 30 days shortly before opening it. Cash and electronic payments still get next-day availability. So do the first $6,725 of a day's deposits of Treasury, cashier's, government and similar qualifying checks, subject to the same conditions as above; the excess is due by the ninth business day.",
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Personal checks in a new account",
+     "text": "The federal schedule for ordinary checks does not apply to new accounts, and there is no $275 next-day guarantee. Ask the bank for its new-account hold policy before you deposit money you need soon."
+    },
+    "This matters if you are [[moving to a new bank|/guides/how-to-switch-banks]] or [[opening your first U.S. account|/guides/bank-account-for-immigrants]]."
+   ]
+  },
+  {
+   "id": "examples",
+   "heading": "Examples: When Will My Check Clear?",
+   "body": [
+    "Suppose you hand a personal check to a teller on Thursday, December 31, 2026, before the cut-off. January 1 is a holiday and the weekend does not count, so the first business day is Monday, January 4.",
+    {
+     "type": "example",
+     "title": "$2,000 check, established account",
+     "rows": [
+      {
+       "label": "Monday, January 4",
+       "value": "$275 available"
+      },
+      {
+       "label": "Tuesday, January 5",
+       "value": "Remaining $1,725 available"
+      }
+     ],
+     "text": "If the bank uses the extra day for cash, $550 of the $1,725 is available for cash on Tuesday and the other $1,175 on Wednesday, January 6."
+    },
+    {
+     "type": "example",
+     "title": "$10,000 check with a large deposit hold",
+     "rows": [
+      {
+       "label": "Monday, January 4",
+       "value": "$275 available"
+      },
+      {
+       "label": "Tuesday, January 5",
+       "value": "$6,450 more, for $6,725 in total"
+      },
+      {
+       "label": "Tuesday, January 12",
+       "value": "Remaining $3,275, using a five-day extension"
+      }
+     ],
+     "text": "This shows the latest dates under the usual reasonable extension, before any extra day for cash withdrawals."
+    },
+    "The $275 and $6,725 amounts took effect on [[July 1, 2025|https://www.law.cornell.edu/cfr/text/12/229.11]]. Some web pages and older disclosures still show $225 and $5,525."
+   ]
+  },
+  {
+   "id": "notice-and-rights",
+   "heading": "Hold Notices, Fees and What to Do",
+   "body": [
+    "When a bank applies a large deposit, redeposit, overdraft or doubtful-check exception, it generally must give you a written notice with the deposit date, the amount delayed, the reason and when the money will be available. You should get it at the teller window. If the deposit was not made in person, or the bank learns of the problem later, it must mail or deliver the notice by the first business day after the deposit or after it learns the facts, whichever is later. Some business accounts and repeated-overdraft cases can get a single advance notice instead.",
+    "A bank that normally releases money faster than the law requires can also [[delay a particular deposit|https://www.law.cornell.edu/cfr/text/12/229.16]] up to the federal limits, if its policy says so. It must give you written notice of that delay too.",
+    "Fees have limits as well. If the bank delayed your funds case by case, or for doubt about the check, and did not give the notice at deposit, it generally cannot charge overdraft or returned-item fees caused only by the delay when the check is paid. It may charge them if its notice explains that you can get a refund, and then it must refund them when required if you ask.",
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Read the notice and your policy",
+       "text": "Find the reason for the hold and the release date, and compare them with the limits above."
+      },
+      {
+       "title": "Ask the bank to review it",
+       "text": "Bring anything that shows the check is legitimate, and ask whether part of the money can be released early. The bank is not required to beat the legal schedule."
+      },
+      {
+       "title": "Protect your payments",
+       "text": "Move due dates or use other funds so that bills do not hit money that is still held."
+      },
+      {
+       "title": "Complain if the hold looks wrong",
+       "text": "You can [[file a complaint with the CFPB|https://www.consumerfinance.gov/complaint/]] online or at (855) 411-2372. For a credit union, you can also use the [[NCUA consumer assistance center|https://mycreditunion.gov/consumer-assistance-center]]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fake-checks",
+   "heading": "Available Does Not Mean the Check Is Good",
+   "body": [
+    "A bank has to release money on a schedule even though it may not yet know the check is bad. The FTC warns that [[fake checks can take weeks to be discovered|https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams]], and if one bounces, you are stuck paying the money back to the bank.",
+    "Be very careful if someone sends you a check and asks you to send part of it back by wire, gift card, payment app or cryptocurrency. An overpayment from a buyer, a \"mystery shopper\" job or a prize that requires you to return money are classic warning signs. If you already sent money, contact your bank or the payment company right away and report the scam to the FTC."
+   ]
+  },
+  {
+   "id": "bottom-line",
+   "heading": "Bottom Line",
+   "body": [
+    "Plan on two business days for an ordinary check in an established account, and longer for a large amount, a new account or an account with a troubled recent history. Before depositing a check you will depend on, ask the teller for the exact release date and keep any hold notice.",
+    "If slow releases are a recurring problem, compare funds availability and mobile deposit terms before you move your money. Our [[step-by-step guide to switching banks|/guides/how-to-switch-banks]] shows how to do it without missing a payment, and [[FDIC insurance explained|/guides/fdic-insurance-explained]] covers how deposits are protected."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a bank hold a check for 7 days?",
+   "a": "Yes, when an exception applies, such as the part of a day's check deposits above $6,725. For an ordinary check, seven business days is the second-day deadline plus the five-day extension the rule treats as reasonable. A new account is different and can involve longer waits."
+  },
+  {
+   "q": "Do weekends count toward a check hold?",
+   "a": "No. Only business days count, meaning weekdays other than the federal holidays listed in Regulation CC. A Friday deposit made before the cut-off generally has Monday as its first business day, unless Monday is a holiday."
+  },
+  {
+   "q": "How long can a bank hold a cashier's check?",
+   "a": "If you are the payee and hand it to a bank employee, with any special deposit slip the bank requires, it is generally due the next business day. If not deposited in person, the second business day. Exceptions for large amounts, doubtful checks and other cases can still apply."
+  },
+  {
+   "q": "Does a direct deposit have a hold?",
+   "a": "A bank must make an electronic payment available by the business day after it receives both the money and the account information."
+  },
+  {
+   "q": "Can the bank hold more money than the check is worth?",
+   "a": "No. A bank that accepts a check for deposit may not place a hold on funds that exceed the amount of that check."
+  }
+ ],
+ "sources": [
+  {
+   "label": "12 CFR 229.10, next-day availability",
+   "href": "https://www.law.cornell.edu/cfr/text/12/229.10"
+  },
+  {
+   "label": "12 CFR 229.11, adjustment of dollar amounts",
+   "href": "https://www.law.cornell.edu/cfr/text/12/229.11"
+  },
+  {
+   "label": "12 CFR 229.12, availability schedule",
+   "href": "https://www.law.cornell.edu/cfr/text/12/229.12"
+  },
+  {
+   "label": "12 CFR 229.13, exceptions",
+   "href": "https://www.law.cornell.edu/cfr/text/12/229.13"
+  },
+  {
+   "label": "12 CFR 229.16, availability policy disclosure",
+   "href": "https://www.law.cornell.edu/cfr/text/12/229.16"
+  },
+  {
+   "label": "12 CFR 229.19, deposit timing and holds",
+   "href": "https://www.law.cornell.edu/cfr/text/12/229.19"
+  },
+  {
+   "label": "12 CFR 229.2, definitions",
+   "href": "https://www.law.cornell.edu/cfr/text/12/229.2"
+  },
+  {
+   "label": "Federal Reserve, Regulation CC compliance guide",
+   "href": "https://www.federalreserve.gov/supervisionreg/regcccg.htm"
+  },
+  {
+   "label": "CFPB, deposit holds",
+   "href": "https://www.consumerfinance.gov/ask-cfpb/how-quickly-can-i-get-money-after-i-deposit-a-check-into-my-checking-account-what-is-a-deposit-hold-en-1023/"
+  },
+  {
+   "label": "FTC, fake check scams",
+   "href": "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams"
+  },
+  {
+   "label": "CFPB, submit a complaint",
+   "href": "https://www.consumerfinance.gov/complaint/"
+  },
+  {
+   "label": "NCUA, consumer assistance center",
+   "href": "https://mycreditunion.gov/consumer-assistance-center"
+  }
+ ],
+ "calculators": [],
+ "related": [
+  "how-to-switch-banks",
+  "fdic-insurance-explained",
+  "bank-account-for-immigrants"
+ ],
+ "terms": []
+}
