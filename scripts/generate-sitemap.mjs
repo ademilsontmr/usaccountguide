@@ -46,20 +46,24 @@ const guideUpdated = Object.fromEntries(
   ),
 );
 const GUIDES_DATE = Object.values(guideUpdated).sort().at(-1);
-/** Guide categories (/debt): the later of the page's own date and its newest guide, like updatedOf in src/routes/$category.tsx. */
+/** Guide categories (/debt): the later of the page's own date and its newest guide, like updatedOf in src/components/guide-category-page.tsx. */
 const categorySrc = readFileSync("src/data/guide-categories.ts", "utf8");
 const GUIDE_CATEGORIES_DATE = categorySrc.match(/GUIDE_CATEGORIES_UPDATED = "([\d-]+)"/)[1];
-const guideCategoryEntries = [...categorySrc.matchAll(/slug: "([^"]+)",\s*name: "([^"]+)"/g)].map(([, slug, name]) => ({
-  path: `/${slug}`,
-  changefreq: "weekly",
-  priority: "0.8",
-  lastmod: [...readFileSync("src/data/guides.ts", "utf8").matchAll(/\n    slug: "[^"]+"[\s\S]*?\n    category: "([^"]+)"[\s\S]*?\n    updated: "([^"]+)"/g)]
-    .filter((m) => m[1] === name)
-    .map((m) => m[2])
-    .concat(GUIDE_CATEGORIES_DATE)
-    .sort()
-    .at(-1),
-}));
+const GUIDES_PER_CATEGORY_PAGE = Number(categorySrc.match(/GUIDES_PER_CATEGORY_PAGE = (\d+)/)[1]);
+const guideCategoryDates = [
+  ...readFileSync("src/data/guides.ts", "utf8").matchAll(/\n    slug: "[^"]+"[\s\S]*?\n    category: "([^"]+)"[\s\S]*?\n    updated: "([^"]+)"/g),
+];
+const guideCategoryEntries = [...categorySrc.matchAll(/slug: "([^"]+)",\s*name: "([^"]+)"/g)].flatMap(([, slug, name]) => {
+  const dates = guideCategoryDates.filter((m) => m[1] === name).map((m) => m[2]);
+  const lastmod = [...dates, GUIDE_CATEGORIES_DATE].sort().at(-1);
+  const pages = Math.max(1, Math.ceil(dates.length / GUIDES_PER_CATEGORY_PAGE));
+  return Array.from({ length: pages }, (_, i) => ({
+    path: i ? `/${slug}/page/${i + 1}` : `/${slug}`,
+    changefreq: "weekly",
+    priority: i ? "0.5" : "0.8",
+    lastmod,
+  }));
+});
 const CONTENT_DATE = [CALC_DATE, GLOSSARY_DATE, GUIDES_DATE].sort().at(-1);
 
 function absoluteUrl(path) {

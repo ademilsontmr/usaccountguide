@@ -1,5 +1,5 @@
 import { calculators, categories } from "../data/calculators";
-import { guideCategories } from "../data/guide-categories";
+import { GUIDES_PER_CATEGORY_PAGE, guideCategories } from "../data/guide-categories";
 import { guides } from "../data/guides";
 import { glossary } from "../data/glossary";
 import {
@@ -46,7 +46,14 @@ export function getPrerenderPaths(): string[] {
     ...institutions.map((g) => `/institutions/${g.slug}`),
     "/guides",
     ...Array.from({ length: guidesPageCount - 1 }, (_, i) => `/guides/page/${i + 2}`),
-    ...guideCategories.map((c) => `/${c.slug}`),
+    ...guideCategories.flatMap((c) => {
+      const total = guides.filter((g) => g.category === c.name).length;
+      const pages = Math.ceil(total / GUIDES_PER_CATEGORY_PAGE);
+      return [
+        `/${c.slug}`,
+        ...Array.from({ length: Math.max(0, pages - 1) }, (_, i) => `/${c.slug}/page/${i + 2}`),
+      ];
+    }),
     ...guides.map((g) => `/guides/${g.slug}`),
     "/glossary",
     ...glossary.map((g) => `/glossary/${g.slug}`),

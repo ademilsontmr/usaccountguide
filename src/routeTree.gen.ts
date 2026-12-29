@@ -11,7 +11,6 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as SplatRouteImport } from './routes/$'
-import { Route as CategoryRouteImport } from './routes/$category'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AffiliateDisclosureRouteImport } from './routes/affiliate-disclosure'
 import { Route as ContactRouteImport } from './routes/contact'
@@ -20,6 +19,7 @@ import { Route as HowWeCompareRouteImport } from './routes/how-we-compare'
 import { Route as MethodologyRouteImport } from './routes/methodology'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as CategoryIndexRouteImport } from './routes/$category.index'
 import { Route as BestBanksIndexRouteImport } from './routes/best-banks.index'
 import { Route as BestBanksSlugRouteImport } from './routes/best-banks.$slug'
 import { Route as BestCreditCardsIndexRouteImport } from './routes/best-credit-cards.index'
@@ -36,6 +36,7 @@ import { Route as InstitutionsIndexRouteImport } from './routes/institutions.ind
 import { Route as InstitutionsSlugRouteImport } from './routes/institutions.$slug'
 import { Route as PaymentsIndexRouteImport } from './routes/payments.index'
 import { Route as PaymentsSlugRouteImport } from './routes/payments.$slug'
+import { Route as CategoryPagePageRouteImport } from './routes/$category.page.$page'
 import { Route as BestBanksAccountsIndexRouteImport } from './routes/best-banks.accounts.index'
 import { Route as BestBanksAccountsIdRouteImport } from './routes/best-banks.accounts.$id'
 import { Route as BestBanksCompareIndexRouteImport } from './routes/best-banks.compare.index'
@@ -57,11 +58,6 @@ const IndexRoute = IndexRouteImport.update({
 const SplatRoute = SplatRouteImport.update({
   id: '/$',
   path: '/$',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CategoryRoute = CategoryRouteImport.update({
-  id: '/$category',
-  path: '/$category',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutRoute = AboutRouteImport.update({
@@ -102,6 +98,11 @@ const PrivacyRoute = PrivacyRouteImport.update({
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CategoryIndexRoute = CategoryIndexRouteImport.update({
+  id: '/$category/',
+  path: '/$category/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BestBanksIndexRoute = BestBanksIndexRouteImport.update({
@@ -184,6 +185,11 @@ const PaymentsSlugRoute = PaymentsSlugRouteImport.update({
   path: '/payments/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CategoryPagePageRoute = CategoryPagePageRouteImport.update({
+  id: '/$category/page/$page',
+  path: '/$category/page/$page',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BestBanksAccountsIndexRoute = BestBanksAccountsIndexRouteImport.update({
   id: '/best-banks/accounts/',
   path: '/best-banks/accounts/',
@@ -252,7 +258,6 @@ const GuidesPagePageRoute = GuidesPagePageRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$': typeof SplatRoute
-  '/$category': typeof CategoryRoute
   '/about': typeof AboutRoute
   '/affiliate-disclosure': typeof AffiliateDisclosureRoute
   '/contact': typeof ContactRoute
@@ -269,6 +274,7 @@ export interface FileRoutesByFullPath {
   '/guides/$slug': typeof GuidesSlugRoute
   '/institutions/$slug': typeof InstitutionsSlugRoute
   '/payments/$slug': typeof PaymentsSlugRoute
+  '/$category/': typeof CategoryIndexRoute
   '/best-banks/': typeof BestBanksIndexRoute
   '/best-credit-cards/': typeof BestCreditCardsIndexRoute
   '/best-loans/': typeof BestLoansIndexRoute
@@ -277,6 +283,7 @@ export interface FileRoutesByFullPath {
   '/guides/': typeof GuidesIndexRoute
   '/institutions/': typeof InstitutionsIndexRoute
   '/payments/': typeof PaymentsIndexRoute
+  '/$category/page/$page': typeof CategoryPagePageRoute
   '/best-banks/accounts/$id': typeof BestBanksAccountsIdRoute
   '/best-banks/compare/$slug': typeof BestBanksCompareSlugRoute
   '/best-credit-cards/cards/$id': typeof BestCreditCardsCardsIdRoute
@@ -293,7 +300,6 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$': typeof SplatRoute
-  '/$category': typeof CategoryRoute
   '/about': typeof AboutRoute
   '/affiliate-disclosure': typeof AffiliateDisclosureRoute
   '/contact': typeof ContactRoute
@@ -310,6 +316,7 @@ export interface FileRoutesByTo {
   '/guides/$slug': typeof GuidesSlugRoute
   '/institutions/$slug': typeof InstitutionsSlugRoute
   '/payments/$slug': typeof PaymentsSlugRoute
+  '/$category': typeof CategoryIndexRoute
   '/best-banks': typeof BestBanksIndexRoute
   '/best-credit-cards': typeof BestCreditCardsIndexRoute
   '/best-loans': typeof BestLoansIndexRoute
@@ -318,6 +325,7 @@ export interface FileRoutesByTo {
   '/guides': typeof GuidesIndexRoute
   '/institutions': typeof InstitutionsIndexRoute
   '/payments': typeof PaymentsIndexRoute
+  '/$category/page/$page': typeof CategoryPagePageRoute
   '/best-banks/accounts/$id': typeof BestBanksAccountsIdRoute
   '/best-banks/compare/$slug': typeof BestBanksCompareSlugRoute
   '/best-credit-cards/cards/$id': typeof BestCreditCardsCardsIdRoute
@@ -335,7 +343,6 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/$': typeof SplatRoute
-  '/$category': typeof CategoryRoute
   '/about': typeof AboutRoute
   '/affiliate-disclosure': typeof AffiliateDisclosureRoute
   '/contact': typeof ContactRoute
@@ -352,6 +359,7 @@ export interface FileRoutesById {
   '/guides/$slug': typeof GuidesSlugRoute
   '/institutions/$slug': typeof InstitutionsSlugRoute
   '/payments/$slug': typeof PaymentsSlugRoute
+  '/$category/': typeof CategoryIndexRoute
   '/best-banks/': typeof BestBanksIndexRoute
   '/best-credit-cards/': typeof BestCreditCardsIndexRoute
   '/best-loans/': typeof BestLoansIndexRoute
@@ -360,6 +368,7 @@ export interface FileRoutesById {
   '/guides/': typeof GuidesIndexRoute
   '/institutions/': typeof InstitutionsIndexRoute
   '/payments/': typeof PaymentsIndexRoute
+  '/$category/page/$page': typeof CategoryPagePageRoute
   '/best-banks/accounts/$id': typeof BestBanksAccountsIdRoute
   '/best-banks/compare/$slug': typeof BestBanksCompareSlugRoute
   '/best-credit-cards/cards/$id': typeof BestCreditCardsCardsIdRoute
@@ -378,7 +387,6 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/$'
-    | '/$category'
     | '/about'
     | '/affiliate-disclosure'
     | '/contact'
@@ -395,6 +403,7 @@ export interface FileRouteTypes {
     | '/guides/$slug'
     | '/institutions/$slug'
     | '/payments/$slug'
+    | '/$category/'
     | '/best-banks/'
     | '/best-credit-cards/'
     | '/best-loans/'
@@ -403,6 +412,7 @@ export interface FileRouteTypes {
     | '/guides/'
     | '/institutions/'
     | '/payments/'
+    | '/$category/page/$page'
     | '/best-banks/accounts/$id'
     | '/best-banks/compare/$slug'
     | '/best-credit-cards/cards/$id'
@@ -419,7 +429,6 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/$'
-    | '/$category'
     | '/about'
     | '/affiliate-disclosure'
     | '/contact'
@@ -436,6 +445,7 @@ export interface FileRouteTypes {
     | '/guides/$slug'
     | '/institutions/$slug'
     | '/payments/$slug'
+    | '/$category'
     | '/best-banks'
     | '/best-credit-cards'
     | '/best-loans'
@@ -444,6 +454,7 @@ export interface FileRouteTypes {
     | '/guides'
     | '/institutions'
     | '/payments'
+    | '/$category/page/$page'
     | '/best-banks/accounts/$id'
     | '/best-banks/compare/$slug'
     | '/best-credit-cards/cards/$id'
@@ -460,7 +471,6 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/$'
-    | '/$category'
     | '/about'
     | '/affiliate-disclosure'
     | '/contact'
@@ -477,6 +487,7 @@ export interface FileRouteTypes {
     | '/guides/$slug'
     | '/institutions/$slug'
     | '/payments/$slug'
+    | '/$category/'
     | '/best-banks/'
     | '/best-credit-cards/'
     | '/best-loans/'
@@ -485,6 +496,7 @@ export interface FileRouteTypes {
     | '/guides/'
     | '/institutions/'
     | '/payments/'
+    | '/$category/page/$page'
     | '/best-banks/accounts/$id'
     | '/best-banks/compare/$slug'
     | '/best-credit-cards/cards/$id'
@@ -502,7 +514,6 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   SplatRoute: typeof SplatRoute
-  CategoryRoute: typeof CategoryRoute
   AboutRoute: typeof AboutRoute
   AffiliateDisclosureRoute: typeof AffiliateDisclosureRoute
   ContactRoute: typeof ContactRoute
@@ -519,6 +530,7 @@ export interface RootRouteChildren {
   GuidesSlugRoute: typeof GuidesSlugRoute
   InstitutionsSlugRoute: typeof InstitutionsSlugRoute
   PaymentsSlugRoute: typeof PaymentsSlugRoute
+  CategoryIndexRoute: typeof CategoryIndexRoute
   BestBanksIndexRoute: typeof BestBanksIndexRoute
   BestCreditCardsIndexRoute: typeof BestCreditCardsIndexRoute
   BestLoansIndexRoute: typeof BestLoansIndexRoute
@@ -527,6 +539,7 @@ export interface RootRouteChildren {
   GuidesIndexRoute: typeof GuidesIndexRoute
   InstitutionsIndexRoute: typeof InstitutionsIndexRoute
   PaymentsIndexRoute: typeof PaymentsIndexRoute
+  CategoryPagePageRoute: typeof CategoryPagePageRoute
   BestBanksAccountsIdRoute: typeof BestBanksAccountsIdRoute
   BestBanksCompareSlugRoute: typeof BestBanksCompareSlugRoute
   BestCreditCardsCardsIdRoute: typeof BestCreditCardsCardsIdRoute
@@ -555,13 +568,6 @@ declare module '@tanstack/react-router' {
       path: '/$'
       fullPath: '/$'
       preLoaderRoute: typeof SplatRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/$category': {
-      id: '/$category'
-      path: '/$category'
-      fullPath: '/$category'
-      preLoaderRoute: typeof CategoryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about': {
@@ -618,6 +624,13 @@ declare module '@tanstack/react-router' {
       path: '/terms'
       fullPath: '/terms'
       preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$category/': {
+      id: '/$category/'
+      path: '/$category'
+      fullPath: '/$category/'
+      preLoaderRoute: typeof CategoryIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/best-banks/': {
@@ -732,6 +745,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PaymentsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$category/page/$page': {
+      id: '/$category/page/$page'
+      path: '/$category/page/$page'
+      fullPath: '/$category/page/$page'
+      preLoaderRoute: typeof CategoryPagePageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/best-banks/accounts/': {
       id: '/best-banks/accounts/'
       path: '/best-banks/accounts'
@@ -822,7 +842,6 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   SplatRoute: SplatRoute,
-  CategoryRoute: CategoryRoute,
   AboutRoute: AboutRoute,
   AffiliateDisclosureRoute: AffiliateDisclosureRoute,
   ContactRoute: ContactRoute,
@@ -839,6 +858,7 @@ const rootRouteChildren: RootRouteChildren = {
   GuidesSlugRoute: GuidesSlugRoute,
   InstitutionsSlugRoute: InstitutionsSlugRoute,
   PaymentsSlugRoute: PaymentsSlugRoute,
+  CategoryIndexRoute: CategoryIndexRoute,
   BestBanksIndexRoute: BestBanksIndexRoute,
   BestCreditCardsIndexRoute: BestCreditCardsIndexRoute,
   BestLoansIndexRoute: BestLoansIndexRoute,
@@ -847,6 +867,7 @@ const rootRouteChildren: RootRouteChildren = {
   GuidesIndexRoute: GuidesIndexRoute,
   InstitutionsIndexRoute: InstitutionsIndexRoute,
   PaymentsIndexRoute: PaymentsIndexRoute,
+  CategoryPagePageRoute: CategoryPagePageRoute,
   BestBanksAccountsIdRoute: BestBanksAccountsIdRoute,
   BestBanksCompareSlugRoute: BestBanksCompareSlugRoute,
   BestCreditCardsCardsIdRoute: BestCreditCardsCardsIdRoute,

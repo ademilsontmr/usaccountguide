@@ -17,52 +17,75 @@ export function guidesForPage(page: number) {
   return sortedGuides.slice(start, start + GUIDES_PER_PAGE);
 }
 
-function PageLink({ page, current, children, label }: { page: number; current?: boolean; children: React.ReactNode; label: string }) {
-  const className = `inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-md border px-3 text-sm font-medium transition-colors ${
-    current ? "border-primary bg-primary text-primary-foreground" : "border-border hover:bg-accent"
-  }`;
+interface PageLinkProps {
+  page: number;
+  /** Category slug, for the pages of one category; without it, the full guide list. */
+  category?: string | undefined;
+  current?: boolean;
+  children: React.ReactNode;
+  label: string;
+}
+
+function PageLink({ page, category, current, children, label }: PageLinkProps) {
+  const shared = {
+    activeOptions: { exact: true, includeSearch: false },
+    "aria-label": label,
+    "aria-current": current ? ("page" as const) : undefined,
+    className: `inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-md border px-3 text-sm font-medium transition-colors ${
+      current ? "border-primary bg-primary text-primary-foreground" : "border-border hover:bg-accent"
+    }`,
+  };
+  if (category) {
+    return page <= 1 ? (
+      <Link to="/$category/" params={{ category }} {...shared}>
+        {children}
+      </Link>
+    ) : (
+      <Link to="/$category/page/$page/" params={{ category, page: String(page) }} {...shared}>
+        {children}
+      </Link>
+    );
+  }
   return page <= 1 ? (
-    <Link
-      to="/guides/"
-      activeOptions={{ exact: true, includeSearch: false }}
-      aria-label={label}
-      aria-current={current ? "page" : undefined}
-      className={className}
-    >
+    <Link to="/guides/" {...shared}>
       {children}
     </Link>
   ) : (
-    <Link
-      to="/guides/page/$page/"
-      params={{ page: String(page) }}
-      activeOptions={{ exact: true, includeSearch: false }}
-      aria-label={label}
-      aria-current={current ? "page" : undefined}
-      className={className}
-    >
+    <Link to="/guides/page/$page/" params={{ page: String(page) }} {...shared}>
       {children}
     </Link>
   );
 }
 
-export function GuidesPagination({ page }: { page: number }) {
-  if (guidesPageCount <= 1) return null;
-  const pages = Array.from({ length: guidesPageCount }, (_, i) => i + 1);
+export function GuidesPagination({
+  page,
+  pageCount = guidesPageCount,
+  category,
+}: {
+  page: number;
+  pageCount?: number;
+  category?: string;
+}) {
+  if (pageCount <= 1) return null;
+  const pages = Array.from({ length: pageCount }, (_, i) => i + 1);
   return (
-    <nav aria-label="Guides pagination" className="mt-12 flex flex-wrap items-center justify-center gap-2">
+    <nav
+      aria-label="Guides pagination"
+      className="mt-12 flex flex-wrap items-center justify-center gap-2"
+    >
       {page > 1 ? (
-        <PageLink page={page - 1} label="Previous page">
+        <PageLink page={page - 1} category={category} label="Previous page">
           <ChevronLeft className="size-4" aria-hidden="true" />
           Previous
         </PageLink>
       ) : null}
       {pages.map((p) => (
-        <PageLink key={p} page={p} current={p === page} label={`Page ${p}`}>
+        <PageLink key={p} page={p} category={category} current={p === page} label={`Page ${p}`}>
           {p}
         </PageLink>
       ))}
-      {page < guidesPageCount ? (
-        <PageLink page={page + 1} label="Next page">
+      {page < pageCount ? (
+        <PageLink page={page + 1} category={category} label="Next page">
           Next
           <ChevronRight className="size-4" aria-hidden="true" />
         </PageLink>

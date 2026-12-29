@@ -87,6 +87,8 @@ def title_of(path, products, titles):
         return name_of(products[last])
     if path.startswith("/guides/page/"):
         return f"Lista de guias, página {last}"
+    if "/page/" in path:  # a later page of a guide category: /credit/page/2/
+        return f"Categoria {path.split('/')[1]}, página {last}"
     if "-vs-" in last and all(i in products for i in last.split("-vs-", 1)):
         return " x ".join(name_of(products[i]) for i in last.split("-vs-", 1))
     text = re.sub(r"^\d+", lambda n: f"${int(n.group()):,}", last.replace("-", " ")) if path.startswith("/payments/") else last.replace("-", " ")

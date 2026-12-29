@@ -15,8 +15,14 @@ const glossarySlugs = [
 ];
 /** Keep in sync with GUIDES_PER_PAGE in src/components/guides-listing.tsx. */
 const GUIDES_PER_PAGE = 6;
-/** Guide categories, one page each at the root (/debt). */
-const guideCategoryPaths = extractSlugs("src/data/guide-categories.ts", /slug: "([^"]+)"/g).map((slug) => `/${slug}`);
+/** Guide categories, one page each at the root (/debt), split when it has many guides (/debt/page/2). */
+const categorySrc = readFileSync("src/data/guide-categories.ts", "utf8");
+const GUIDES_PER_CATEGORY_PAGE = Number(categorySrc.match(/GUIDES_PER_CATEGORY_PAGE = (\d+)/)[1]);
+const guideCategoryNames = extractSlugs("src/data/guides.ts", /\n    category: "([^"]+)"/g);
+const guideCategoryPaths = [...categorySrc.matchAll(/slug: "([^"]+)",\s*name: "([^"]+)"/g)].flatMap(([, slug, name]) => {
+  const pages = Math.ceil(guideCategoryNames.filter((n) => n === name).length / GUIDES_PER_CATEGORY_PAGE);
+  return [`/${slug}`, ...Array.from({ length: Math.max(0, pages - 1) }, (_, i) => `/${slug}/page/${i + 2}`)];
+});
 const guidePagePaths = Array.from(
   { length: Math.max(0, Math.ceil(guideSlugs.length / GUIDES_PER_PAGE) - 1) },
   (_, i) => `/guides/page/${i + 2}`,

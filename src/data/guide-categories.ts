@@ -17,6 +17,9 @@ export interface GuideCategory {
 /** Date the category pages were created or last rewritten; a newer guide moves a page's date. */
 export const GUIDE_CATEGORIES_UPDATED = "2026-12-29";
 
+/** A category with more guides than this is split into /debt/page/2/ and so on. The build scripts read this number. */
+export const GUIDES_PER_CATEGORY_PAGE = 24;
+
 export const guideCategories: GuideCategory[] = [
   {
     slug: "debt",
