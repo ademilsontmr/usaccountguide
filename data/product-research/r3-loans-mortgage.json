@@ -925,7 +925,7 @@
     "rate": {
       "kind": "APR",
       "value": "30-year fixed: 6.750% rate / 7.024% APR",
-      "conditions": "Estimated rate current as of Dec 28, 2026 with 2.29 points ($8,009), shown for ZIP code 50307. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
+      "conditions": "Estimated rate current as of Dec 29, 2026 with 2.29 points ($8,009), shown for ZIP code 50307. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
     },
     "rateTable": [
       {
@@ -937,12 +937,12 @@
         "value": "6.375% rate / 7.421% APR"
       },
       {
-        "label": "20-year fixed (2.42 points, $8,455)",
-        "value": "6.375% rate / 6.745% APR"
+        "label": "20-year fixed (2.43 points, $8,509)",
+        "value": "6.375% rate / 6.747% APR"
       },
       {
-        "label": "15-year fixed (2.29 points, $8,026)",
-        "value": "6.000% rate / 6.438% APR"
+        "label": "15-year fixed (2.35 points, $8,218)",
+        "value": "6.000% rate / 6.447% APR"
       },
       {
         "label": "10-year fixed (2.10 points, $7,354)",
@@ -1001,7 +1001,7 @@
       "https://better.com/faq"
     ],
     "asOf": "2026-12-28 (checked)",
-    "termsChanged": "2026-12-28T12:15:00-05:00",
+    "termsChanged": "2026-12-28T19:55:00-05:00",
     "editorial": {
       "bestFor": "Best for fast online rate quotes",
       "why": "Better shows rates, APRs and the dollar cost of points for eight loan types and offers a personalized quote in as little as 3 minutes with no impact to your credit score.",
