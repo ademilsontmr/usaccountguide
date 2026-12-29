@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-29T16:51:59+00:00",
+ "ran": "2026-12-29T22:25:05+00:00",
  "scope": "all",
  "checked": {
   "cards": 58,
@@ -13,40 +13,8 @@
    "name": "Better Mortgage home loans",
    "group": "mortgage",
    "from": "30-year fixed: 6.750% rate / 7.024% APR",
-   "to": "30-year fixed: 6.750% rate / 7.024% APR",
+   "to": "30-year fixed: 6.750% rate / 7.032% APR",
    "url": "https://better.com/mortgage-rates"
-  },
-  {
-   "id": "wells-fargo-home-mortgage",
-   "name": "Wells Fargo Home Mortgage",
-   "group": "mortgage",
-   "from": "30-year fixed: 7.250% rate / 7.401% APR",
-   "to": "30-year fixed: 7.250% rate / 7.401% APR",
-   "url": "https://www.wellsfargo.com/mortgage/rates/"
-  },
-  {
-   "id": "us-bank-mortgage",
-   "name": "U.S. Bank mortgage loans",
-   "group": "mortgage",
-   "from": "30-year conventional fixed: 7.125% rate / 7.303% APR",
-   "to": "30-year conventional fixed: 7.125% rate / 7.313% APR",
-   "url": "https://www.usbank.com/home-loans/mortgage/mortgage-rates.html"
-  },
-  {
-   "id": "chase-home-lending",
-   "name": "Chase Home Lending mortgages",
-   "group": "mortgage",
-   "from": "30-year fixed conventional: 7.000% rate / 7.200% APR",
-   "to": "30-year fixed conventional: 7.000% rate / 7.208% APR",
-   "url": "https://www.chase.com/personal/mortgage/mortgage-rates"
-  },
-  {
-   "id": "veterans-united-home-loans",
-   "name": "Veterans United VA home loans",
-   "group": "mortgage",
-   "from": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
-   "to": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
-   "url": "https://www.veteransunited.com/va-loans/va-mortgage-rates/"
   }
  ],
  "review": [],
@@ -528,13 +496,21 @@
    "url": "https://www.navyfederal.org/checking-savings/checking/everyday-checking.html"
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "id": "amex-blue-cash-everyday:introApr",
+   "name": "Blue Cash Everyday Card from American Express (taxa promocional)",
+   "group": "cards",
+   "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+   "why": "a página mudou de texto; não achei o valor com segurança"
+  }
+ ],
  "year": null,
- "terms": 190,
+ "terms": 189,
  "pending": {
   "citi-double-cash:welcomeBonus": [
    "200",
-   "500",
+   "750",
    "3"
   ]
  },
@@ -756,10 +732,21 @@
    "closed": 0
   }
  ],
- "misses": {},
+ "misses": {
+  "amex-blue-cash-everyday:introApr": 1
+ },
  "outcome": "publicado",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52567515879",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52626327883",
  "changes": [
+  {
+   "id": "better-mortgage",
+   "name": "Better Mortgage home loans",
+   "group": "mortgage",
+   "from": "30-year fixed: 6.750% rate / 7.024% APR",
+   "to": "30-year fixed: 6.750% rate / 7.032% APR",
+   "url": "https://better.com/mortgage-rates",
+   "t": "2026-12-29T22:25:05+00:00"
+  },
   {
    "id": "better-mortgage",
    "name": "Better Mortgage home loans",
@@ -902,6 +889,15 @@
   }
  ],
  "runs": [
+  {
+   "t": "2026-12-29T22:25:05+00:00",
+   "scope": "all",
+   "checked": 108,
+   "changed": 1,
+   "review": 0,
+   "outcome": "publicado",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52626327883"
+  },
   {
    "t": "2026-12-29T16:51:59+00:00",
    "scope": "all",
