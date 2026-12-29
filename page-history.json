@@ -1,6 +1,178 @@
 {
- "t": "2026-12-29T01:01:42+00:00",
+ "t": "2026-12-29T15:10:11+00:00",
  "events": [
+  {
+   "t": "2026-12-29T12:08:34-03:00",
+   "sha": "9c691e7",
+   "robot": false,
+   "note": "Add dollar tables to 27 product pages, fix ad statements, shorten long titles",
+   "new": false,
+   "why": "Conteúdo revisado",
+   "pages": [
+    [
+     "/",
+     "Página inicial"
+    ],
+    [
+     "/about/",
+     "About"
+    ],
+    [
+     "/privacy/",
+     "Privacy"
+    ],
+    [
+     "/terms/",
+     "Terms"
+    ],
+    [
+     "/contact/",
+     "Contact"
+    ],
+    [
+     "/affiliate-disclosure/",
+     "Affiliate disclosure"
+    ],
+    [
+     "/how-we-compare/",
+     "How we compare"
+    ],
+    [
+     "/glossary/",
+     "Glossário"
+    ],
+    [
+     "/glossary/debt-to-income/",
+     "Debt-to-Income Ratio"
+    ],
+    [
+     "/glossary/appraisal/",
+     "Appraisal"
+    ],
+    [
+     "/payments/",
+     "Payments"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-29T12:08:34-03:00",
+   "sha": "9c691e7",
+   "robot": false,
+   "note": "Add dollar tables to 27 product pages, fix ad statements, shorten long titles",
+   "new": false,
+   "why": "Dados do produto revisados",
+   "pages": [
+    [
+     "/best-banks/accounts/sofi-checking/",
+     "SoFi Checking (SoFi Checking and Savings)"
+    ],
+    [
+     "/best-banks/accounts/capital-one-360-performance-savings/",
+     "Capital One 360 Performance Savings"
+    ],
+    [
+     "/best-banks/accounts/synchrony-high-yield-savings/",
+     "Synchrony High Yield Savings"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-quicksilver/",
+     "Capital One Quicksilver Cash Rewards"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-platinum-secured/",
+     "Capital One Platinum Secured Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/chime-card-secured/",
+     "Chime Card (Secured Chime Visa Credit Card; formerly Chime Credit Builder Secured Visa)"
+    ],
+    [
+     "/best-credit-cards/cards/chase-sapphire-preferred/",
+     "Chase Sapphire Preferred Card"
+    ],
+    [
+     "/best-banks/accounts/marcus-high-yield-cd/",
+     "Marcus High-Yield CD"
+    ],
+    [
+     "/best-banks/accounts/chase-high-school-checking/",
+     "Chase High School Checking"
+    ],
+    [
+     "/best-banks/accounts/capital-one-money-teen-checking/",
+     "Capital One MONEY Teen Checking"
+    ],
+    [
+     "/best-banks/accounts/us-bank-smartly-checking-student/",
+     "U.S. Bank Smartly Checking (young adult / student terms)"
+    ],
+    [
+     "/best-credit-cards/cards/delta-skymiles-gold-amex/",
+     "Delta SkyMiles Gold American Express Card"
+    ],
+    [
+     "/best-credit-cards/cards/citi-aadvantage-platinum-select/",
+     "Citi / AAdvantage Platinum Select World Elite Mastercard"
+    ],
+    [
+     "/best-credit-cards/cards/wells-fargo-reflect-card/",
+     "Wells Fargo Reflect Visa Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/citi-diamond-preferred-card/",
+     "Citi Diamond Preferred Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/chase-slate-card/",
+     "Chase Slate Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/amex-business-gold/",
+     "American Express Business Gold Card"
+    ],
+    [
+     "/best-credit-cards/cards/capital-one-savor-cash-rewards/",
+     "Capital One Savor Rewards Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/costco-anywhere-visa-by-citi/",
+     "Costco Anywhere Visa Card by Citi"
+    ],
+    [
+     "/best-credit-cards/cards/apple-card/",
+     "Apple Card"
+    ],
+    [
+     "/best-banks/accounts/chase-business-complete-banking/",
+     "Chase Business Complete Banking"
+    ],
+    [
+     "/best-loans/lenders/chase-auto-loan/",
+     "Chase Auto financing"
+    ],
+    [
+     "/best-loans/lenders/us-bank-auto-loan/",
+     "U.S. Bank auto loan (dealer financing, lease buyout and refinance)"
+    ],
+    [
+     "/best-loans/lenders/navy-federal-auto-loan/",
+     "Navy Federal Auto Loan"
+    ],
+    [
+     "/best-loans/lenders/dcu-auto-loan/",
+     "DCU Auto Loan"
+    ],
+    [
+     "/best-loans/lenders/best-egg-personal-loan/",
+     "Best Egg Personal Loan"
+    ],
+    [
+     "/best-loans/lenders/navy-federal-personal-loan/",
+     "Navy Federal Personal Expense Loan"
+    ]
+   ]
+  },
   {
    "t": "2026-12-29T00:59:20Z",
    "sha": "a370083",
@@ -2418,8 +2590,20 @@
    "why": "Dados do produto revisados",
    "pages": [
     [
+     "/best-banks/accounts/sofi-checking/",
+     "SoFi Checking (SoFi Checking and Savings)"
+    ],
+    [
      "/best-banks/accounts/ally-online-savings/",
      "Ally Online Savings Account"
+    ],
+    [
+     "/best-banks/accounts/capital-one-360-performance-savings/",
+     "Capital One 360 Performance Savings"
+    ],
+    [
+     "/best-banks/accounts/synchrony-high-yield-savings/",
+     "Synchrony High Yield Savings"
     ],
     [
      "/best-credit-cards/cards/chase-freedom-unlimited/",
@@ -2444,6 +2628,10 @@
     [
      "/best-credit-cards/cards/capital-one-quicksilver-secured/",
      "Capital One Quicksilver Secured Cash Rewards Credit Card"
+    ],
+    [
+     "/best-credit-cards/cards/chime-card-secured/",
+     "Chime Card (Secured Chime Visa Credit Card; formerly Chime Credit Builder Secured Visa)"
     ],
     [
      "/best-credit-cards/cards/capital-one-platinum/",
@@ -2486,6 +2674,10 @@
      "Citi Strata Premier Card"
     ],
     [
+     "/best-banks/accounts/marcus-high-yield-cd/",
+     "Marcus High-Yield CD"
+    ],
+    [
      "/best-banks/accounts/ally-high-yield-cd/",
      "Ally Bank High Yield Certificate of Deposit (CD)"
     ],
@@ -2498,8 +2690,24 @@
      "American Express Certificate of Deposit (CD)"
     ],
     [
+     "/best-banks/accounts/chase-high-school-checking/",
+     "Chase High School Checking"
+    ],
+    [
+     "/best-banks/accounts/capital-one-money-teen-checking/",
+     "Capital One MONEY Teen Checking"
+    ],
+    [
+     "/best-banks/accounts/us-bank-smartly-checking-student/",
+     "U.S. Bank Smartly Checking (young adult / student terms)"
+    ],
+    [
      "/best-banks/accounts/ally-money-market/",
      "Ally Bank Money Market Account"
+    ],
+    [
+     "/best-credit-cards/cards/delta-skymiles-gold-amex/",
+     "Delta SkyMiles Gold American Express Card"
     ],
     [
      "/best-credit-cards/cards/chase-united-explorer/",
@@ -2508,6 +2716,10 @@
     [
      "/best-credit-cards/cards/citi-aadvantage-platinum-select/",
      "Citi / AAdvantage Platinum Select World Elite Mastercard"
+    ],
+    [
+     "/best-credit-cards/cards/wells-fargo-reflect-card/",
+     "Wells Fargo Reflect Visa Credit Card"
     ],
     [
      "/best-credit-cards/cards/chase-slate-card/",
@@ -2530,6 +2742,10 @@
      "Chase Ink Business Preferred Credit Card"
     ],
     [
+     "/best-credit-cards/cards/amex-business-gold/",
+     "American Express Business Gold Card"
+    ],
+    [
      "/best-credit-cards/cards/capital-one-spark-cash-select/",
      "Capital One Spark 1.5% Cash Select"
     ],
@@ -2542,8 +2758,16 @@
      "Amazon Prime Visa"
     ],
     [
+     "/best-credit-cards/cards/apple-card/",
+     "Apple Card"
+    ],
+    [
      "/best-credit-cards/cards/capital-one-quicksilverone/",
      "Capital One QuicksilverOne Cash Rewards Credit Card"
+    ],
+    [
+     "/best-banks/accounts/chase-business-complete-banking/",
+     "Chase Business Complete Banking"
     ]
    ]
   },
