@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-28T17:19:21+00:00",
+ "ran": "2026-12-29T00:58:46+00:00",
  "scope": "all",
  "checked": {
   "cards": 58,
@@ -12,20 +12,12 @@
    "id": "better-mortgage",
    "name": "Better Mortgage home loans",
    "group": "mortgage",
-   "from": "30-year fixed: 6.750% rate / 7.025% APR",
+   "from": "30-year fixed: 6.750% rate / 7.024% APR",
    "to": "30-year fixed: 6.750% rate / 7.024% APR",
    "url": "https://better.com/mortgage-rates"
   }
  ],
- "review": [
-  {
-   "id": "citi-double-cash:welcomeBonus",
-   "name": "Citi Double Cash Card (bônus)",
-   "group": "cards",
-   "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
-   "why": "mudança grande demais para publicar sozinho: 1,500 para 500"
-  }
- ],
+ "review": [],
  "manual": [
   {
    "id": "ally-spending-account",
@@ -506,7 +498,7 @@
  ],
  "closed": [],
  "year": null,
- "terms": 189,
+ "terms": 190,
  "pending": {},
  "banks": [
   {
@@ -728,8 +720,17 @@
  ],
  "misses": {},
  "outcome": "publicado",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52345421457",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52420793823",
  "changes": [
+  {
+   "id": "better-mortgage",
+   "name": "Better Mortgage home loans",
+   "group": "mortgage",
+   "from": "30-year fixed: 6.750% rate / 7.024% APR",
+   "to": "30-year fixed: 6.750% rate / 7.024% APR",
+   "url": "https://better.com/mortgage-rates",
+   "t": "2026-12-29T00:58:46+00:00"
+  },
   {
    "id": "better-mortgage",
    "name": "Better Mortgage home loans",
@@ -811,6 +812,15 @@
   }
  ],
  "runs": [
+  {
+   "t": "2026-12-29T00:58:46+00:00",
+   "scope": "all",
+   "checked": 108,
+   "changed": 1,
+   "review": 0,
+   "outcome": "publicado",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52420793823"
+  },
   {
    "t": "2026-12-28T17:19:21+00:00",
    "scope": "all",
