@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-29T00:58:46+00:00",
+ "ran": "2026-12-29T16:51:59+00:00",
  "scope": "all",
  "checked": {
   "cards": 58,
@@ -15,6 +15,38 @@
    "from": "30-year fixed: 6.750% rate / 7.024% APR",
    "to": "30-year fixed: 6.750% rate / 7.024% APR",
    "url": "https://better.com/mortgage-rates"
+  },
+  {
+   "id": "wells-fargo-home-mortgage",
+   "name": "Wells Fargo Home Mortgage",
+   "group": "mortgage",
+   "from": "30-year fixed: 7.250% rate / 7.401% APR",
+   "to": "30-year fixed: 7.250% rate / 7.401% APR",
+   "url": "https://www.wellsfargo.com/mortgage/rates/"
+  },
+  {
+   "id": "us-bank-mortgage",
+   "name": "U.S. Bank mortgage loans",
+   "group": "mortgage",
+   "from": "30-year conventional fixed: 7.125% rate / 7.303% APR",
+   "to": "30-year conventional fixed: 7.125% rate / 7.313% APR",
+   "url": "https://www.usbank.com/home-loans/mortgage/mortgage-rates.html"
+  },
+  {
+   "id": "chase-home-lending",
+   "name": "Chase Home Lending mortgages",
+   "group": "mortgage",
+   "from": "30-year fixed conventional: 7.000% rate / 7.200% APR",
+   "to": "30-year fixed conventional: 7.000% rate / 7.208% APR",
+   "url": "https://www.chase.com/personal/mortgage/mortgage-rates"
+  },
+  {
+   "id": "veterans-united-home-loans",
+   "name": "Veterans United VA home loans",
+   "group": "mortgage",
+   "from": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
+   "to": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
+   "url": "https://www.veteransunited.com/va-loans/va-mortgage-rates/"
   }
  ],
  "review": [],
@@ -499,7 +531,13 @@
  "closed": [],
  "year": null,
  "terms": 190,
- "pending": {},
+ "pending": {
+  "citi-double-cash:welcomeBonus": [
+   "200",
+   "500",
+   "3"
+  ]
+ },
  "banks": [
   {
    "name": "Alliant",
@@ -720,8 +758,53 @@
  ],
  "misses": {},
  "outcome": "publicado",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52420793823",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52567515879",
  "changes": [
+  {
+   "id": "better-mortgage",
+   "name": "Better Mortgage home loans",
+   "group": "mortgage",
+   "from": "30-year fixed: 6.750% rate / 7.024% APR",
+   "to": "30-year fixed: 6.750% rate / 7.024% APR",
+   "url": "https://better.com/mortgage-rates",
+   "t": "2026-12-29T16:51:59+00:00"
+  },
+  {
+   "id": "wells-fargo-home-mortgage",
+   "name": "Wells Fargo Home Mortgage",
+   "group": "mortgage",
+   "from": "30-year fixed: 7.250% rate / 7.401% APR",
+   "to": "30-year fixed: 7.250% rate / 7.401% APR",
+   "url": "https://www.wellsfargo.com/mortgage/rates/",
+   "t": "2026-12-29T16:51:59+00:00"
+  },
+  {
+   "id": "us-bank-mortgage",
+   "name": "U.S. Bank mortgage loans",
+   "group": "mortgage",
+   "from": "30-year conventional fixed: 7.125% rate / 7.303% APR",
+   "to": "30-year conventional fixed: 7.125% rate / 7.313% APR",
+   "url": "https://www.usbank.com/home-loans/mortgage/mortgage-rates.html",
+   "t": "2026-12-29T16:51:59+00:00"
+  },
+  {
+   "id": "chase-home-lending",
+   "name": "Chase Home Lending mortgages",
+   "group": "mortgage",
+   "from": "30-year fixed conventional: 7.000% rate / 7.200% APR",
+   "to": "30-year fixed conventional: 7.000% rate / 7.208% APR",
+   "url": "https://www.chase.com/personal/mortgage/mortgage-rates",
+   "t": "2026-12-29T16:51:59+00:00"
+  },
+  {
+   "id": "veterans-united-home-loans",
+   "name": "Veterans United VA home loans",
+   "group": "mortgage",
+   "from": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
+   "to": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
+   "url": "https://www.veteransunited.com/va-loans/va-mortgage-rates/",
+   "t": "2026-12-29T16:51:59+00:00"
+  },
   {
    "id": "better-mortgage",
    "name": "Better Mortgage home loans",
@@ -797,6 +880,13 @@
  ],
  "articles": [
   {
+   "slug": "debt-validation-letter",
+   "title": "Debt Validation Letter: How to Dispute a Debt in 30 Days",
+   "result": "publicado",
+   "why": "",
+   "t": "2026-12-29T16:51:59+00:00"
+  },
+  {
    "slug": "how-long-can-a-bank-hold-a-check",
    "title": "How Long Can a Bank Hold a Check? Federal Time Limits",
    "result": "publicado",
@@ -812,6 +902,15 @@
   }
  ],
  "runs": [
+  {
+   "t": "2026-12-29T16:51:59+00:00",
+   "scope": "all",
+   "checked": 108,
+   "changed": 5,
+   "review": 0,
+   "outcome": "publicado",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52567515879"
+  },
   {
    "t": "2026-12-29T00:58:46+00:00",
    "scope": "all",
