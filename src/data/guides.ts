@@ -8096,6 +8096,291 @@ export const guides: Guide[] = [
     ],
     terms: [],
   },
+  {
+    slug: "debt-validation-letter",
+    title: "Debt Validation Letter: How to Dispute a Debt in 30 Days",
+    excerpt: "Got a call or notice about a debt? Learn how a debt validation letter works, what the collector must show you and how to dispute in writing within 30 days.",
+    category: "Debt",
+    keywords: [
+      "debt validation letter",
+      "validation notice",
+      "how to dispute a debt",
+      "debt verification letter",
+      "debt collector rights",
+      "30-day dispute period",
+      "time-barred debt",
+    ],
+    readTime: "7 min",
+    author: "editorial-team",
+    reviewer: "",
+    published: "2026-12-29",
+    updated: "2026-12-29",
+    keyTakeaways: [
+      "A debt collector generally must give you validation information in its first communication or within five days after it.",
+      "Dispute in writing within the 30-day validation period and the collector must pause collecting the disputed amount until it sends verification.",
+      "Not disputing is not a legal admission that you owe the debt, but the collector may assume the debt is valid.",
+      "A dispute or a stop-contact letter does not erase a real debt, and you still need to answer any lawsuit.",
+    ],
+    sections: [
+      {
+        id: "what-it-is",
+        heading: "What Is a Debt Validation Letter?",
+        body: [
+          "A debt validation letter is the written reply you send a debt collector to dispute a debt or ask for proof of it. The short answer: send it **within the 30-day validation period** shown on the collector's notice, and the collector must stop collecting the disputed amount until it sends you verification.",
+          "People also use the phrase for the document the collector sends you. Its formal name is the **validation notice**. The notice tells you what the collector says you owe. Your letter is how you challenge it.",
+          "These protections come from the Fair Debt Collection Practices Act and a federal rule called Regulation F. They cover debts for personal, family or household purposes. They mainly apply to [[third-party debt collectors|https://www.law.cornell.edu/uscode/text/15/1692a]], meaning businesses that collect debts or regularly collect for others. A lender collecting its own debt under its own name generally falls outside this federal definition, although state law may still protect you.",
+        ],
+      },
+      {
+        id: "notice",
+        heading: "What the Collector Has to Tell You",
+        body: [
+          "A collector generally must provide [[validation information|https://www.law.cornell.edu/cfr/text/12/1006.34]] in its first communication with you, or send it within five days after that contact. It can arrive by mail or electronically, and the rule also allows it to be given orally in the first communication. No separate notice is required if you pay the debt before it would be due.",
+          "According to the [[CFPB|https://www.consumerfinance.gov/ask-cfpb/what-information-does-a-debt-collector-have-to-give-me-about-a-debt-en-331/]], the notice should include:",
+          {
+            type: "list",
+            ordered: false,
+            items: [
+              "A statement that the message is from a debt collector, with the collector's name and mailing information",
+              "Your name and mailing information",
+              "The name of the creditor you owe and the account number, if any",
+              "An itemized amount showing interest, fees, payments and credits since a particular date",
+              "The current amount of the debt",
+              "How to respond, including how to dispute, and the date the 30-day period ends",
+            ],
+          },
+          "Read the itemization line by line. Compare it with your own statements, receipts and bank records. A balance that grew with charges you do not recognize is a good reason to ask questions.",
+          {
+            type: "subheading",
+            text: "How to spot a possible scam",
+          },
+          "A collector that cannot or will not give this information may not be legitimate. The CFPB advises you not to give sensitive financial information to a caller until you have confirmed who they are. Ask for the company name and mailing address, and wait for the validation information before you pay.",
+        ],
+      },
+      {
+        id: "deadline",
+        heading: "How the 30-Day Dispute Period Works",
+        body: [
+          "The validation period ends 30 days after you receive the information, or are assumed to receive it. A collector may assume you received a notice on a date at least five days after sending it, not counting Saturdays, Sundays and legal public holidays. The end date should appear on the notice, so go by that date.",
+          {
+            type: "example",
+            title: "A notice mailed on Monday, January 4, 2027",
+            rows: [
+              {
+                label: "Notice sent",
+                value: "January 4, 2027",
+              },
+              {
+                label: "Earliest assumed receipt (five business days later)",
+                value: "January 11, 2027",
+              },
+              {
+                label: "30 days after that date",
+                value: "February 10, 2027",
+              },
+            ],
+            text: "A collector may assume a later receipt date. Send your letter well before the date on your own notice.",
+          },
+          "During those 30 days the collector may keep contacting you and collecting, as long as you have not disputed and its activity does not overshadow or contradict your right to dispute.",
+        ],
+      },
+      {
+        id: "how-to-write",
+        heading: "How to Dispute a Debt in Writing",
+        body: [
+          "The notice usually has a response section with check boxes such as \"This is not my debt\" and \"The amount is wrong.\" You can use it or write your own letter. The CFPB also offers [[sample letters|https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-when-a-debt-collector-contacts-me-en-1695/]].",
+          {
+            type: "steps",
+            items: [
+              {
+                title: "Identify the account",
+                text: "Give your name, mailing address and the collector's reference or account number.",
+              },
+              {
+                title: "Say what you dispute",
+                text: "State that you do not owe the debt, or name the part of the amount you think is wrong, and ask for verification.",
+              },
+              {
+                title: "Ask for the original creditor",
+                text: "If you want it, request the original creditor's name and address in the same letter.",
+              },
+              {
+                title: "Attach copies only",
+                text: "Include proof such as a payment confirmation or a settlement letter. Keep the originals.",
+              },
+              {
+                title: "Send it with proof",
+                text: "Use the collector's dispute address on the notice. The FTC notes that certified mail with a return receipt shows the collector got it.",
+              },
+            ],
+          },
+          "Stick to the facts and leave out details the dispute does not need, such as bank account numbers. Do not rely on a phone call: the pause in collection is tied to a [[written dispute or request|https://www.law.cornell.edu/uscode/text/15/1692g]]. If your notice came electronically, it must explain how to dispute or ask for information that way.",
+          {
+            type: "example",
+            title: "Sample wording",
+            rows: [
+              {
+                label: "Reference",
+                value: "Account number from your notice",
+              },
+              {
+                label: "Dispute",
+                value: "I dispute this debt. Please send me verification of it.",
+              },
+              {
+                label: "Creditor",
+                value: "Please also send the name and address of the original creditor.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "after",
+        heading: "What Happens After You Send It",
+        body: [
+          "Once the collector receives a written dispute sent within the validation period, it must [[stop collecting the disputed portion|https://www.law.cornell.edu/cfr/text/12/1006.38]] until it sends you verification of the debt or a copy of a judgment. If you asked for the original creditor, it must pause until it sends that information. When the original and current creditor are the same, it may say so in writing instead.",
+          "Those rules do not give the collector a set number of days to answer. It can simply stay paused. If you dispute only part of the balance, it may keep collecting the rest.",
+          "A repeat dispute with no new and important information can be answered by pointing you to the earlier reply. Send new evidence if you have it.",
+          {
+            type: "subheading",
+            text: "If you miss the 30 days",
+          },
+          "You can still write to say the debt is wrong and ask for documents, and the CFPB says it is still worth asking. You just lose the automatic right to a collection pause. The collector may assume the debt is valid, but a court [[cannot treat your silence as an admission|https://www.law.cornell.edu/uscode/text/15/1692g]] that you owe it.",
+          {
+            type: "subheading",
+            text: "Check your credit reports too",
+          },
+          "A letter to a collector is separate from a credit report dispute. If the account shows up on your reports with wrong information, follow our guide to [[disputing credit report errors|/guides/dispute-credit-report-errors]]. Negative information generally stays on a report for seven years.",
+        ],
+      },
+      {
+        id: "other-rights",
+        heading: "Contact Limits, Old Debts and Lawsuits",
+        body: [
+          "Your rights do not end with the dispute. The main limits are these:",
+          {
+            type: "table",
+            caption: "Federal rules for debt collectors",
+            columns: [
+              "Topic",
+              "Rule",
+            ],
+            rows: [
+              [
+                "Time of contact",
+                "Before 8 a.m. or after 9 p.m. your local time is presumed inconvenient",
+              ],
+              [
+                "Work",
+                "No contact there if the collector knows or has reason to know your employer prohibits it",
+              ],
+              [
+                "Phone calls, per debt",
+                "Presumed excessive if more than 7 calls in 7 days, or a call within 7 days after a phone conversation about it",
+              ],
+              [
+                "Stop-contact letter",
+                "After a written request, contact must stop, with limited exceptions such as notice of a specific legal step",
+              ],
+              [
+                "Time-barred debt",
+                "The collector may not sue or threaten to sue (bankruptcy claim filings are treated separately)",
+              ],
+            ],
+            note: "Sources: 12 CFR 1006.6, 1006.14 and 1006.26. Exceptions apply, including when you give consent.",
+          },
+          {
+            type: "subheading",
+            text: "Be careful with old debts",
+          },
+          "A debt is time-barred when the statute of limitations for suing has run out. The period depends on the law that applies to the debt. In some states, a payment or a written acknowledgment can [[restart the clock|https://consumer.ftc.gov/articles/debt-collection-faqs]]. Consider talking to a lawyer before you pay or admit anything on an old account.",
+          {
+            type: "subheading",
+            text: "Never ignore court papers",
+          },
+          "A validation letter is not an answer to a lawsuit. Respond to the court by the deadline in the papers, even if you have disputed the debt or believe it is too old. Stopping contact does not cancel a real debt, and a collector may still sue on a debt that is not time-barred.",
+          {
+            type: "subheading",
+            text: "If the collector breaks the rules",
+          },
+          "Keep a log of calls and copies of every letter. You can [[submit a complaint to the CFPB|https://www.consumerfinance.gov/complaint/]] online or at (855) 411-2372, report the company to the FTC and contact your state attorney general. You may also sue within one year of a violation. Beyond actual damages, a court may award up to $1,000 more in an individual case, plus costs and reasonable attorney's fees.",
+        ],
+      },
+      {
+        id: "next-steps",
+        heading: "Your Next Steps",
+        body: [
+          "Start with the date on the notice, since it controls your strongest protection. Then check the figures against your records, put any disagreement in writing and keep proof that you sent it.",
+          "If verification shows the debt is yours and still enforceable, decide how to handle it. Ask for any settlement in writing before you pay. To see how long repayment would take at different monthly amounts, run your balances through the [[debt payoff calculator|/calculators/debt-payoff-calculator]]. If several debts are competing for the same money, compare the [[snowball and avalanche methods|/guides/debt-snowball-vs-avalanche]].",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is there a required form for a debt validation letter?",
+        a: "No. You can use the response section of the collector's notice, one of the CFPB sample letters or your own words. Say what you dispute or what information you want, and keep a copy.",
+      },
+      {
+        q: "Can I dispute a debt by phone?",
+        a: "You can tell the collector, but the federal pause in collection depends on a written dispute or request made within the validation period. Put it in writing.",
+      },
+      {
+        q: "Does disputing a debt remove it?",
+        a: "No. It pauses collection of the disputed amount until the collector sends verification. If the debt is verified, collection can resume.",
+      },
+      {
+        q: "Can a collector report the debt to the credit bureaus before contacting me?",
+        a: "Generally no. It must first speak with you about the debt, or send a letter or electronic message and wait a reasonable period for notice that it was undeliverable.",
+      },
+      {
+        q: "Should I ask the collector to stop contacting me?",
+        a: "You can, in writing. It limits further contact but does not erase the debt or prevent a lawsuit, and you may miss chances to resolve it.",
+      },
+    ],
+    sources: [
+      "12 CFR 1006.34, notice for validation of debts",
+      "12 CFR 1006.38, disputes and requests for original-creditor information",
+      "12 CFR 1006.6, communications in debt collection",
+      "12 CFR 1006.14, harassing or abusive conduct",
+      "12 CFR 1006.26, time-barred debts",
+      "12 CFR 1006.30, other prohibited practices",
+      "15 U.S.C. 1692g, validation of debts",
+      "15 U.S.C. 1692a, definitions",
+      "15 U.S.C. 1692k, civil liability",
+      "CFPB: information a debt collector has to give you",
+      "CFPB: what to do when a debt collector contacts you",
+      "CFPB: submit a complaint",
+      "FTC: debt collection FAQs",
+    ],
+    sourceLinks: {
+      "12 CFR 1006.34, notice for validation of debts": "https://www.law.cornell.edu/cfr/text/12/1006.34",
+      "12 CFR 1006.38, disputes and requests for original-creditor information": "https://www.law.cornell.edu/cfr/text/12/1006.38",
+      "12 CFR 1006.6, communications in debt collection": "https://www.law.cornell.edu/cfr/text/12/1006.6",
+      "12 CFR 1006.14, harassing or abusive conduct": "https://www.law.cornell.edu/cfr/text/12/1006.14",
+      "12 CFR 1006.26, time-barred debts": "https://www.law.cornell.edu/cfr/text/12/1006.26",
+      "12 CFR 1006.30, other prohibited practices": "https://www.law.cornell.edu/cfr/text/12/1006.30",
+      "15 U.S.C. 1692g, validation of debts": "https://www.law.cornell.edu/uscode/text/15/1692g",
+      "15 U.S.C. 1692a, definitions": "https://www.law.cornell.edu/uscode/text/15/1692a",
+      "15 U.S.C. 1692k, civil liability": "https://www.law.cornell.edu/uscode/text/15/1692k",
+      "CFPB: information a debt collector has to give you": "https://www.consumerfinance.gov/ask-cfpb/what-information-does-a-debt-collector-have-to-give-me-about-a-debt-en-331/",
+      "CFPB: what to do when a debt collector contacts you": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-when-a-debt-collector-contacts-me-en-1695/",
+      "CFPB: submit a complaint": "https://www.consumerfinance.gov/complaint/",
+      "FTC: debt collection FAQs": "https://consumer.ftc.gov/articles/debt-collection-faqs",
+    },
+    calculators: [
+      "debt-payoff-calculator",
+    ],
+    related: [
+      "dispute-credit-report-errors",
+      "debt-snowball-vs-avalanche",
+    ],
+    terms: [
+      "debt",
+      "default",
+      "credit-score",
+    ],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);
