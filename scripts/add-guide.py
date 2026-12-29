@@ -22,7 +22,8 @@ GUIDES, STATUS, INBOX = "src/data/guides.ts", "rate-status.json", "data/new-guid
 END = "\n];\n\nexport const guideBySlug"
 TODAY = datetime.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
 MAX_AGE_DAYS = 3
-CATEGORIES = {"Auto loans", "Banking", "Credit", "Debt", "Fundamentals", "Loans", "Mortgages", "Rates"}
+CATEGORIES = {"Auto loans", "Banking", "Credit", "Debt", "Fundamentals", "Loans", "Mortgages", "Rates"}  # names in src/data/guide-categories.ts
+SAME_CATEGORY = {"Rates": "Loans"}  # an older name that a guide in the queue may still use
 BLOCKS = {  # type: (required, optional)
     "subheading": ({"text"}, set()), "list": ({"items"}, {"ordered"}), "table": ({"caption", "columns", "rows"}, {"note"}),
     "callout": ({"tone", "title", "text"}, set()), "steps": ({"items"}, set()), "formula": ({"expression", "legend"}, set()),
@@ -173,7 +174,7 @@ def add(g, source):
     minutes = max(3, round(len(" ".join(visible(b) for s in g["sections"] for b in s["body"]).split()) / 200))
     keywords = list(dict.fromkeys([g["mainKeyword"], *g["keywords"]]))
     guide = {
-        "slug": g["slug"], "title": g["title"], "excerpt": g["excerpt"], "category": g["category"], "keywords": keywords, "readTime": f"{minutes} min",
+        "slug": g["slug"], "title": g["title"], "excerpt": g["excerpt"], "category": SAME_CATEGORY.get(g["category"], g["category"]), "keywords": keywords, "readTime": f"{minutes} min",
         "author": "editorial-team", "reviewer": "", "published": TODAY, "updated": TODAY, "keyTakeaways": g["keyTakeaways"], "sections": g["sections"],
         "faqs": g["faqs"], "sources": [s["label"] for s in g["sources"]], "sourceLinks": {s["label"]: s["href"] for s in g["sources"]},
         "calculators": g["calculators"], "related": g["related"], "terms": g["terms"],

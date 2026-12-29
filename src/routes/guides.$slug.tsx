@@ -4,6 +4,7 @@ import { RichParagraph, RichText } from "@/components/rich-text";
 import { GuideContentBlocks, guidePlainText } from "@/components/guide-blocks";
 import { EditorialByline } from "@/components/editorial-byline";
 import { authorBySlug } from "@/data/site";
+import { guideCategoryByName } from "@/data/guide-categories";
 import type { Guide } from "@/data/guides";
 import { citationHref } from "@/data/sources";
 import {
@@ -131,6 +132,7 @@ function buildHead(guide: Guide, params: { slug: string }) {
 
 function GuidePage() {
   const { g, terms, calcs, related } = Route.useLoaderData();
+  const category = guideCategoryByName(g.category);
   return (
     <SiteShell>
       <article className="mx-auto max-w-3xl px-4 py-12">
@@ -140,7 +142,17 @@ function GuidePage() {
           <Link to="/guides/" className="hover:text-foreground">Guides</Link>
         </nav>
         <p className="mt-4 text-sm text-muted-foreground">
-          <span className="font-medium text-accent-foreground">{g.category}</span>
+          {category ? (
+            <Link
+              to="/$category/"
+              params={{ category: category.slug }}
+              className="font-medium text-accent-foreground underline-offset-2 hover:underline"
+            >
+              {category.name}
+            </Link>
+          ) : (
+            <span className="font-medium text-accent-foreground">{g.category}</span>
+          )}
           <span className="px-2">·</span>
           {g.readTime} read
         </p>

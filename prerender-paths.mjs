@@ -15,6 +15,8 @@ const glossarySlugs = [
 ];
 /** Keep in sync with GUIDES_PER_PAGE in src/components/guides-listing.tsx. */
 const GUIDES_PER_PAGE = 6;
+/** Guide categories, one page each at the root (/debt). */
+const guideCategoryPaths = extractSlugs("src/data/guide-categories.ts", /slug: "([^"]+)"/g).map((slug) => `/${slug}`);
 const guidePagePaths = Array.from(
   { length: Math.max(0, Math.ceil(guideSlugs.length / GUIDES_PER_PAGE) - 1) },
   (_, i) => `/guides/page/${i + 2}`,
@@ -142,6 +144,7 @@ export const PRERENDER_PATHS = [
   ...versusPaths(),
   "/guides",
   ...guidePagePaths,
+  ...guideCategoryPaths,
   ...guideSlugs.map((slug) => `/guides/${slug}`),
   "/glossary",
   ...glossarySlugs.map((slug) => `/glossary/${slug}`),

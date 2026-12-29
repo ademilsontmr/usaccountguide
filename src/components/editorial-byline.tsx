@@ -68,6 +68,8 @@ export function EditorialByline({
 }: EditorialBylineProps) {
   const primary = author ?? reviewer;
   if (!primary) return null;
+  /** A page that never changed after publication shows only its publish date. */
+  const changed = !published || updated.slice(0, 10) > published.slice(0, 10);
   const primaryLabel = !author ? "Checked by" : reviewer ? "Written and checked by" : "Written by";
   const secondReviewer = author && reviewer && reviewer.slug !== author.slug ? reviewer : undefined;
 
@@ -98,10 +100,14 @@ export function EditorialByline({
                 {published ? (
                   <>
                     Published <time dateTime={published}>{formatDate(published)}</time>
-                    {" · "}
                   </>
                 ) : null}
-                Updated <time dateTime={updated}>{formatUpdated(updated)}</time>
+                {changed ? (
+                  <>
+                    {published ? " · " : null}
+                    Updated <time dateTime={updated}>{formatUpdated(updated)}</time>
+                  </>
+                ) : null}
               </p>
             </div>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{primary.bio}</p>

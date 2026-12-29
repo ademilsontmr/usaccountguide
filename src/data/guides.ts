@@ -46,7 +46,7 @@ export const guides: Guide[] = [
     title: "How Loan Interest Actually Works",
     excerpt:
       "Why your first payment is mostly interest, how amortization front-loads lender profit, and what that means for overpayments.",
-    category: "Fundamentals",
+    category: "Loans",
     keywords: [
       "how loan interest works",
       "loan interest explained",
@@ -115,7 +115,7 @@ export const guides: Guide[] = [
     title: "APR vs Interest Rate: What's the Difference? (With Examples)",
     excerpt:
       "The interest rate prices the money you borrow; the APR adds the fees. Worked personal loan and mortgage examples show when each number matters.",
-    category: "Rates",
+    category: "Loans",
     keywords: [
       "APR vs interest rate",
       "difference between APR and interest rate",
@@ -457,7 +457,7 @@ export const guides: Guide[] = [
     title: "The First-Time Buyer's Mortgage Guide",
     excerpt:
       "Deposit, DTI, PITI and PMI explained in order, with the numbers lenders actually test you against.",
-    category: "Mortgage",
+    category: "Mortgages",
     keywords: [
       "first time home buyer guide",
       "first mortgage guide",
@@ -580,7 +580,7 @@ export const guides: Guide[] = [
     title: "How to Calculate a Monthly Loan Payment (Formula + Examples)",
     excerpt:
       "The exact amortization formula lenders use, worked step by step on a $20,000 loan — plus how term length changes what you pay.",
-    category: "Fundamentals",
+    category: "Loans",
     keywords: [
       "how to calculate loan payment",
       "monthly payment formula",
@@ -3851,7 +3851,7 @@ export const guides: Guide[] = [
     title: "How to Get a Personal Loan: Step by Step",
     excerpt:
       "What lenders check, how to prequalify without hurting your credit, the documents to have ready and how to compare offers on APR and fees — with a worked example.",
-    category: "Debt",
+    category: "Loans",
     keywords: [
       "how to get a personal loan",
       "what is a personal loan",
@@ -5357,7 +5357,7 @@ export const guides: Guide[] = [
     seoTitle: "Loans for Immigrants: Personal, Car and Mortgage",
     excerpt:
       "What lenders may ask about your immigration status, which mortgage programs accept green card holders and visa holders after FHA's 2025 change, how to get a personal or car loan with little US credit, and what to have ready.",
-    category: "Credit",
+    category: "Loans",
     keywords: [
       "loans for immigrants",
       "personal loan for non US citizen",

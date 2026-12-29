@@ -41,6 +41,7 @@ const LABELS = [
   [/^guides\/page\//, "Guides"],
   [/^guides\/[^/]+$/, "Guide"],
   [/^guides$/, "Guides"],
+  [/^(debt|credit|mortgages|auto-loans|banking|loans|fundamentals)$/, "Guides"],
   [/^glossary\/[^/]+$/, "Glossary"],
   [/^glossary$/, "Glossary"],
   [/^best-banks\/accounts\/[^/]+$/, "Bank account review"],

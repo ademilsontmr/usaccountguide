@@ -1,4 +1,5 @@
 import { calculators, categories } from "../data/calculators";
+import { guideCategories } from "../data/guide-categories";
 import { guides } from "../data/guides";
 import { glossary } from "../data/glossary";
 import {
@@ -45,6 +46,7 @@ export function getPrerenderPaths(): string[] {
     ...institutions.map((g) => `/institutions/${g.slug}`),
     "/guides",
     ...Array.from({ length: guidesPageCount - 1 }, (_, i) => `/guides/page/${i + 2}`),
+    ...guideCategories.map((c) => `/${c.slug}`),
     ...guides.map((g) => `/guides/${g.slug}`),
     "/glossary",
     ...glossary.map((g) => `/glossary/${g.slug}`),

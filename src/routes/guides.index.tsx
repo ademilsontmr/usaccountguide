@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
-import { GuidesList, GuidesPagination, guidesForPage, guidesPageCount, sortedGuides } from "@/components/guides-listing";
+import { GuidesList, GuidesPagination, GuideTopics, guidesForPage, guidesPageCount, sortedGuides } from "@/components/guides-listing";
 import { absoluteUrl, breadcrumbSchema, displayDate, itemListSchema, jsonLdScript, latestDate, pageSeo, webPageSchema } from "@/lib/seo";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
@@ -60,10 +60,11 @@ function GuidesIndex() {
         <h1 className="mt-4 text-4xl">Financial guides</h1>
         <p className="subtitle mt-3 max-w-2xl text-lg text-muted-foreground">{DESC}</p>
         <p className="mt-2 text-sm text-muted-foreground">
-          {sortedGuides.length} guides · written and reviewed by our credentialed specialists
+          {sortedGuides.length} guides · written by the USAccountGuide Editorial Team
           {guidesPageCount > 1 ? ` · Page 1 of ${guidesPageCount}` : ""} · Updated{" "}
           <time dateTime={UPDATED}>{displayDate(UPDATED)}</time>
         </p>
+        <GuideTopics />
         <GuidesList page={1} />
         <GuidesPagination page={1} />
       </div>

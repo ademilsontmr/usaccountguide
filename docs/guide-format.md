@@ -12,7 +12,7 @@ Commit message: `[CF-Pages-Skip] New guide: <title>`, so Cloudflare does not bui
 | `slug` | Short words joined by hyphens; the same as the file name |
 | `title` | H1, 20 to 70 characters, with the main keyword |
 | `excerpt` | Meta description, 140 to 160 characters |
-| `category` | Auto loans, Banking, Credit, Debt, Fundamentals, Loans, Mortgages or Rates |
+| `category` | Auto loans, Banking, Credit, Debt, Fundamentals, Loans or Mortgages (each has its own page, such as `/debt/`) |
 | `mainKeyword`, `keywords` | Main keyword (in the title and first paragraph) and a list of secondary ones |
 | `keyTakeaways` | 3 to 5 one-line answers |
 | `sections` | 4 or more `{ "id", "heading", "body" }`; each heading is an H2. 600 words or more in all |

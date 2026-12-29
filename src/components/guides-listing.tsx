@@ -1,7 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { formatDate } from "@/components/editorial-byline";
-import { guidesNewestFirst } from "@/data/guides";
+import { guideCategories, guideCategoryByName } from "@/data/guide-categories";
+import { type Guide, guidesNewestFirst } from "@/data/guides";
 import { authorBySlug } from "@/data/site";
 
 /** Keep in sync with GUIDES_PER_PAGE in prerender-paths.mjs and scripts/generate-sitemap.mjs. */
@@ -71,26 +72,70 @@ export function GuidesPagination({ page }: { page: number }) {
 }
 
 export function GuidesList({ page }: { page: number }) {
+  return <GuideCards guides={guidesForPage(page)} />;
+}
+
+/** Links to every guide category, for the guide lists. */
+export function GuideTopics() {
+  return (
+    <nav aria-label="Guide topics" className="mt-6">
+      <ul className="flex flex-wrap gap-2">
+        {guideCategories.map((c) => (
+          <li key={c.slug}>
+            <a
+              href={`/${c.slug}/`}
+              className="inline-flex min-h-11 items-center rounded-md border border-border px-4 text-sm font-medium transition-colors hover:bg-accent"
+            >
+              {c.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
+
+/** The title link covers the whole card; the category above it is a link of its own. */
+export function GuideCards({ guides }: { guides: Guide[] }) {
   return (
     <ul className="mt-8 grid gap-4 sm:grid-cols-2">
-      {guidesForPage(page).map((g) => {
+      {guides.map((g) => {
         const author = authorBySlug(g.author);
+        const category = guideCategoryByName(g.category);
+        const changed = g.updated > g.published;
+        const date = changed ? g.updated : g.published;
         return (
-          <li key={g.slug}>
-            <Link
-              to="/guides/$slug/"
-              params={{ slug: g.slug }}
-              className="flex h-full flex-col rounded-2xl border border-border p-6 shadow-card transition-shadow hover:shadow-lift"
-            >
-              <p className="text-xs uppercase tracking-wide text-muted-foreground">
-                <span className="font-semibold text-accent-foreground">{g.category}</span> · {g.readTime} read
-              </p>
-              <h2 className="mt-2 font-display text-xl leading-snug">{g.title}</h2>
-              <p className="mt-2 flex-1 text-sm text-muted-foreground">{g.excerpt}</p>
-              <p className="mt-4 text-xs text-muted-foreground">
-                {author ? `By ${author.name} · ` : ""}Updated <time dateTime={g.updated}>{formatDate(g.updated)}</time>
-              </p>
-            </Link>
+          <li
+            key={g.slug}
+            className="relative flex h-full flex-col rounded-2xl border border-border p-6 shadow-card transition-shadow hover:shadow-lift"
+          >
+            <p className="text-xs uppercase tracking-wide text-muted-foreground">
+              {category ? (
+                <a
+                  href={`/${category.slug}/`}
+                  className="relative z-10 font-semibold text-accent-foreground underline-offset-2 hover:underline"
+                >
+                  {category.name}
+                </a>
+              ) : (
+                <span className="font-semibold text-accent-foreground">{g.category}</span>
+              )}{" "}
+              · {g.readTime} read
+            </p>
+            <h2 className="mt-2 font-display text-xl leading-snug">
+              <Link
+                to="/guides/$slug/"
+                params={{ slug: g.slug }}
+                className="after:absolute after:inset-0 after:rounded-2xl"
+              >
+                {g.title}
+              </Link>
+            </h2>
+            <p className="mt-2 flex-1 text-sm text-muted-foreground">{g.excerpt}</p>
+            <p className="mt-4 text-xs text-muted-foreground">
+              {author ? `By ${author.name} · ` : ""}
+              {changed ? "Updated" : "Published"} <time dateTime={date}>{formatDate(date)}</time>
+            </p>
           </li>
         );
       })}

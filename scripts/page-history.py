@@ -25,7 +25,8 @@ FIELDS = {
     "foreignTransactionFee": "tarifa no exterior", "rewards": "recompensas", "welcomeBonus": "bônus de entrada", "perks": "benefícios",
     "creditRequirement": "exigência de crédito", "eligibility": "elegibilidade", "otherFees": "outras tarifas", "restrictions": "restrições",
 }
-NEW = [("/guides/page/", "Nova página da lista de guias"), ("/guides/", "Guia novo"), ("/glossary/", "Termo novo no glossário"),
+NEW = [(p, "Página de categoria nova") for p in ("/debt/", "/credit/", "/mortgages/", "/auto-loans/", "/banking/", "/loans/", "/fundamentals/")] + [
+       ("/guides/page/", "Nova página da lista de guias"), ("/guides/", "Guia novo"), ("/glossary/", "Termo novo no glossário"),
        ("/calculators/", "Calculadora nova"), ("/payments/", "Tabela de pagamento nova"), ("/institutions/", "Instituição nova"),
        ("/best-credit-cards/cards/", "Cartão novo"), ("/best-banks/accounts/", "Conta nova"), ("/best-loans/lenders/", "Empréstimo novo"),
        ("/best-", "Comparação nova")]
