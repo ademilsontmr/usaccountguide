@@ -1498,11 +1498,11 @@
    "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
    "anchors": {
     "19.74%": [
-     "\u0000 months from account opening. * Apply Now $\u0000 annual fee ",
+     "account opening. * + Check for pre-approval $\u0000 annual fee ",
      " – \u0000% variable APR. *"
     ],
     "27.99%": [
-     "from account opening. * Apply Now $\u0000 annual fee \u0000% – ",
+     "* + Check for pre-approval $\u0000 annual fee \u0000% – ",
      " variable APR. * Offer"
     ]
    },
@@ -1738,7 +1738,7 @@
    },
    "introApr": {
     "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
-    "passage": "* and 1.5% on all other purchases. APR 0% intro APR for 15 months from account opening on",
+    "passage": "and 1.5% on all other purchases. * APR 0% intro APR for 15 months from account opening on",
     "at": [
      1,
      2
@@ -1858,11 +1858,11 @@
    },
    "welcomeBonus": {
     "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
-    "passage": "out your welcome offer As High As $300 Cash Back 1 after you spend $3,000 in purchases on your new Card within the first 6 months of Card Membership. Welcome",
+    "passage": "offer. ¤ Learn how this works. Earn $300 Cash Back after you spend $3,000 in purchases on your new Card within the first 6 months of Card Membership. Cash Back",
     "at": [
      0,
-     2,
-     3
+     1,
+     2
     ]
    }
   },
@@ -1876,11 +1876,11 @@
    },
    "welcomeBonus": {
     "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
-    "passage": "offer. ¤ Learn how this works. Earn $200 Cash Back after you spend $2,000 in purchases on your new Card in the first 6 months of Card Membership. Cash Back",
+    "passage": "out your welcome offer As High As $200 Cash Back 1 after you spend $2,000 in purchases on your new Card within the first 6 months of Card Membership. Welcome",
     "at": [
      0,
-     1,
-     2
+     2,
+     3
     ]
    },
    "introApr": {
@@ -2015,14 +2015,14 @@
   "chase-sapphire-preferred": {
    "annualFee": {
     "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
-    "passage": "from account opening. * Apply Now $95 annual fee 19.49% – 27.74% variable",
+    "passage": "opening. * + Check for pre-approval $95 annual fee 19.49% – 27.74% variable",
     "at": [
      0
     ]
    },
    "welcomeBonus": {
     "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
-    "passage": "than ever, same low annual fee. Earn 75,000 points after you spend $5,000 on purchases in the first 3 months from account opening. * Apply",
+    "passage": "and terms in new window --> Earn 75,000 points after you spend $5,000 on purchases in the first 3 months from account opening. * + Check",
     "at": [
      0,
      1,
@@ -2393,7 +2393,7 @@
    },
    "welcomeBonus": {
     "url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
-    "passage": "purchases * NEW CARDMEMBER OFFER Earn 50,000 bonus points after you spend $1,000 on purchases in the first 3 months from account opening * AT A",
+    "passage": "purchases * NEW CARDMEMBER OFFER Earn 50,000 bonus points after you spend $1,000 on purchases in the first 3 months from account opening. * AT A",
     "at": [
      0,
      1,
@@ -2470,7 +2470,7 @@
    },
    "welcomeBonus": {
     "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
-    "passage": "30,000 Bonus Points after you spend $3,000 on purchases in your first 3 months of account opening * and up to 30,000 more Bonus Points by earning 2 Bonus Points total per $1 spent in the first 6 months from account opening on purchases that normally earn 1 Bonus Point, on up to $15,000 spent. * Points can be redeemed for up",
+    "passage": "30,000 Bonus Points after you spend $3,000 on purchases in your first 3 months of account opening * and up to 30,000 more Bonus Points by earning 2 Bonus Points total per $1 spent in the first 6 months from account opening on purchases that normally earn 1 Bonus Point, on up to $15,000 spent * Points can be redeemed for up",
     "at": [
      3,
      1,
@@ -2691,7 +2691,7 @@
    },
    "welcomeBonus": {
     "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
-    "passage": "& Terms . NEW CARDMEMBER OFFER Earn 100,000 bonus points after you spend $8,000 on purchases in the first 3 months after account opening. * AT A",
+    "passage": "& Terms NEW CARDMEMBER OFFER Earn 100,000 bonus points after you spend $8,000 on purchases in the first 3 months after account opening. * AT A",
     "at": [
      0,
      1,
@@ -3003,7 +3003,7 @@
   "prime-visa": {
    "annualFee": {
     "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
-    "passage": "– 27.74% variable APR ANNUAL FEE $0 Apply Now * Offer Details Opens offer",
+    "passage": "– 27.74% variable APR ANNUAL FEE $0 Apply Now * Offer Details Pricing &",
     "at": [
      1
     ],
@@ -3011,7 +3011,7 @@
    },
    "welcomeBonus": {
     "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
-    "passage": "OFFER! LIMITED-TIME OFFER! $150 Strike through $200 Amazon Gift Card * on approval 5% back",
+    "passage": "home Prime Visa LIMITED-TIME OFFER! $150 $200 Amazon Gift Card * on approval 5% back",
     "at": [
      1,
      0

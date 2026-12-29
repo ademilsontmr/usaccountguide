@@ -12179,8 +12179,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed: 6.750% rate / 7.024% APR",
-      "conditions": "Estimated rate current as of Dec 29, 2026 with 2.29 points ($8,009), shown for ZIP code 97818. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
+      "value": "30-year fixed: 6.750% rate / 7.032% APR",
+      "conditions": "Estimated rate current as of Dec 29, 2026 with 2.37 points ($8,292), shown for ZIP code 50307. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -12227,8 +12227,8 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "30-year fixed (2.29 points, $8,009)",
-        "value": "6.750% rate / 7.024% APR"
+        "label": "30-year fixed (2.37 points, $8,292)",
+        "value": "6.750% rate / 7.032% APR"
       },
       {
         "label": "30-year fixed FHA (2.06 points, $7,222)",
@@ -12247,21 +12247,21 @@ export const products: FinancialProduct[] = [
         "value": "6.000% rate / 6.599% APR"
       },
       {
-        "label": "10/6m ARM (2.06 points, $7,217)",
-        "value": "6.625% rate / 6.957% APR"
+        "label": "10/6m ARM (2.20 points, $7,704)",
+        "value": "6.625% rate / 6.971% APR"
       },
       {
-        "label": "7/6m ARM (2.27 points, $7,942)",
-        "value": "6.375% rate / 6.881% APR"
+        "label": "7/6m ARM (2.04 points, $7,145)",
+        "value": "6.500% rate / 6.925% APR"
       },
       {
-        "label": "5/6m ARM (2.20 points, $7,691)",
-        "value": "6.250% rate / 6.884% APR"
+        "label": "5/6m ARM (2.05 points, $7,187)",
+        "value": "6.375% rate / 6.921% APR"
       }
     ],
     "officialUrl": "https://better.com/mortgage-rates",
     "asOf": "2026-12-29 (checked)",
-    "termsChanged": "2026-12-29T11:48:00-05:00",
+    "termsChanged": "2026-12-29T17:20:00-05:00",
     "editorial": {
       "bestFor": "Best for fast online rate quotes",
       "why": "Better shows rates, APRs and the dollar cost of points for eight loan types and offers a personalized quote in as little as 3 minutes with no impact to your credit score.",
