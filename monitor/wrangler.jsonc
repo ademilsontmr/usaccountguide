@@ -4,7 +4,9 @@
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "observability": { "enabled": true },
-  // Read-only page, no database. The checks run in GitHub Actions.
+  // Read-only page, no database. The checks run in GitHub Actions; the cron below only asks GitHub to start them on time (UTC).
   // Required secret, never written here: ADMIN_PASSWORD (12 characters or more). Without it the page stays closed.
+  // Secret for the clock: GITHUB_TOKEN, a fine-grained token for this repository only, with "Actions: Read and write".
+  "triggers": { "crons": ["*/10 15-23 * * *"] },
   "vars": { "REPO": "ademilsontmr/usaccountguide", "SITE": "https://usaccountguide.com" }
 }

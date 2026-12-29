@@ -26,3 +26,21 @@ function checks(now) {
 }
 export const nextCheck = (now) => checks(now).find((t) => t > now);
 export const lastCheck = (now) => checks(now).findLast((t) => t <= now);
+
+/**
+ * The run that should start now, or null. Same answer as due() in scripts/rate-watch.py: both turns on business days,
+ * and one run for the daily guide on other days.
+ */
+export function due(runs, now) {
+  const local = wall(now);
+  const day = new Date(Math.floor(local / DAY) * DAY);
+  const open = day.getUTCDay() % 6 !== 0 && !holiday(day);
+  const start = (open ? TURNS : TURNS.slice(0, 1))
+    .map((h) => Date.parse(`${day.toISOString().slice(0, 10)}T${h}:00Z`))
+    .findLast((t) => t <= local);
+  if (!start) return null;
+  const since = now - (now % 1000) - (local - start);
+  const group = open ? "all" : "guide";
+  const done = (r) => ["all", group].includes(r.scope) && !["falhou", "teste"].includes(r.outcome) && Date.parse(r.t) >= since;
+  return runs.some(done) ? null : { group, since };
+}

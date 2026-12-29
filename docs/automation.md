@@ -6,14 +6,20 @@ GitHub Actions (US business days, 11:20 and 17:20 New York time) -> reads offici
                                     rate-status branch -> Control Center (Cloudflare Worker, read-only)
 ```
 
-No database, paid API or AI. The only secret is the panel password. If any part stops, the site stays online with its last numbers.
+No database, paid API or AI. The secrets are the panel password and the GitHub token of the clock. If any part stops, the site stays online with its last numbers.
 
 ## When it runs
 
 Rates are checked twice on each US business day: after 11:20 and after 17:20 in New York. On weekends and Federal Reserve
-holidays no rate is read; one run after 11:20 only publishes the daily guide. GitHub starts scheduled runs hours late, so
-`rates-timer.yml` tries every half hour and `rate-watch.py due` says whether a turn is open and not done yet. A failed run
-gets one more try. The hours are in `TURNS` (`scripts/rate-watch.py`) and in `monitor/src/calendar.js`; change both.
+holidays no rate is read; one run after 11:20 only publishes the daily guide. GitHub starts scheduled runs hours late or
+skips them, so the Control Center's Worker looks every 10 minutes (`monitor/src/clock.js`) and starts `rates-timer.yml` when a turn is
+open and not done. GitHub's half-hour schedule and every push are the backup. `rate-watch.py due` decides in all cases, so nothing
+runs twice. A failed run gets two more tries. The hours are in `TURNS` (`scripts/rate-watch.py`) and in `monitor/src/calendar.js`;
+change both, and the `crons` in `monitor/wrangler.jsonc` if a turn leaves 15:00-23:59 UTC.
+
+The clock needs the secret `GITHUB_TOKEN` in Cloudflare > Workers & Pages > usaccountguide-monitor > Settings > Variables and Secrets:
+a fine-grained GitHub token for this repository only, with "Actions: Read and write". Without it, or when it expires, the
+panel says so and only the backup is left.
 
 ## What is checked
 

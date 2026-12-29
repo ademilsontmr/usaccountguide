@@ -1,9 +1,12 @@
 # Starts "Check rates" twice on each US business day, and once on other days when only the daily guide can go out.
-# GitHub starts scheduled runs hours late or skips them, so this one tries often and rate-watch.py says whether a run is due.
+# The Cloudflare clock (monitor/src/clock.js) starts it on time. GitHub's schedule, hours late at times, and pushes are the backup;
+# rate-watch.py says whether a run is due.
 name: Rate timer
 on:
   schedule:
     - cron: "7,37 11-23 * * *"
+  push:
+    branches: [main, "claude/**"]
   workflow_dispatch:
 permissions:
   actions: write
@@ -25,9 +28,9 @@ jobs:
           read -r group since <<< "$(python3 scripts/rate-watch.py due "$RUNNER_TEMP/previous.json")"
           echo "due: $group $since"
           [ "$group" = no ] && exit 0
-          # A run that is still going has not reported yet, and one that failed gets one more try, not one every half hour.
+          # A run that is still going has not reported yet, and one that failed gets two more tries, not one every half hour.
           read -r going tries <<< "$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/rates.yml/runs?per_page=50&created=%3E%3D$since" \
             --jq '"\([.workflow_runs[]|select(.status != "completed")]|length) \(.total_count)"')"
           echo "running: $going, already tried: $tries"
-          if [ "$going" -gt 0 ] || [ "$tries" -ge 2 ]; then exit 0; fi
+          if [ "$going" -gt 0 ] || [ "$tries" -ge 3 ]; then exit 0; fi
           gh workflow run rates.yml -R "$GITHUB_REPOSITORY" --ref main -f group="$group"

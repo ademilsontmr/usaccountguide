@@ -1,4 +1,6 @@
-// Read-only Control Center. It shows the last report of the "Check rates" workflow and the pages changed in the last 7 days; visitors of the site never reach it.
+// Control Center and clock. The page is read-only; every 10 minutes clock.js starts the robot if a check is due.
+// It shows the last report of the "Check rates" workflow and the pages changed in the last 7 days; visitors of the site never reach it.
+import { clockProblem, tick } from "./clock.js";
 import { panel } from "./panel.js";
 
 const HEAD = {
@@ -48,7 +50,7 @@ export default {
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return r.json();
     };
-    const [status, history] = await Promise.allSettled([read("rate-status.json"), read("page-history.json")]);
+    const [status, history, clock] = await Promise.allSettled([read("rate-status.json"), read("page-history.json"), clockProblem(env, Date.now())]);
     const page = panel({
       status: status.value ?? null,
       error: status.reason?.message,
@@ -56,8 +58,13 @@ export default {
       historyError: history.reason?.message,
       repo: env.REPO,
       site: env.SITE,
+      clock: clock.status === "fulfilled" ? clock.value : "Não consegui falar com o GitHub para conferir o token.",
+      onTime: Boolean(env.GITHUB_TOKEN),
       now: Date.now(),
     });
     return new Response(page, { headers: HEAD });
+  },
+  async scheduled(event, env) {
+    console.log(await tick(env, event.scheduledTime));
   },
 };

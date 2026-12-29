@@ -2,8 +2,8 @@ import { lastCheck, nextCheck } from "./calendar.js";
 
 const TZ = "America/Sao_Paulo";
 const DAY = 864e5;
-/** GitHub may start a check hours after its time. */
-const LATE = 6 * 36e5;
+/** GitHub may start a check hours after its time; with the Cloudflare clock on, one hour is already late. */
+const LATE = { github: 6 * 36e5, clock: 36e5 };
 const e = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const link = (u, text) => (/^https:\/\//.test(u ?? "") ? `<a href="${e(u)}" target="_blank" rel="noopener noreferrer">${e(text)}</a>` : e(text));
 const format = (options) => {
@@ -108,7 +108,7 @@ ul{overflow-wrap:anywhere}.evs{list-style:none;margin:0;padding:0}.ev{display:gr
 @media(max-width:700px){.kpis{grid-template-columns:1fr 1fr}.kpis div{padding:.8rem .9rem}.kpis div:nth-child(3){border-left:0}.kpis div:nth-child(n+3){border-top:1px solid var(--line)}.kpis b{font-size:1.15rem}.ev{grid-template-columns:1fr}.why small{display:block}nav a{flex:1;text-align:center}nav{width:100%}
 thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}table,tbody,tr,td{display:block}tr{padding:.7rem 1rem;border-top:1px solid var(--line)}tbody tr:first-child{border:0}td{border:0;padding:.12rem 0;display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.6rem;overflow-wrap:anywhere}td::before{content:attr(data-label);color:var(--soft);font-size:.85rem}}`;
 
-export function panel({ status: s, error, history, historyError, repo, site, now }) {
+export function panel({ status: s, error, history, historyError, repo, site, now, clock: clockAlert, onTime }) {
   const run = `https://github.com/${repo}/actions/workflows/rates.yml`;
   const runs = s?.runs ?? [];
   const checked = Object.values(s?.checked ?? {}).reduce((a, b) => a + b, 0);
@@ -129,7 +129,8 @@ export function panel({ status: s, error, history, historyError, repo, site, now
   const alerts = [
     error && `Não consegui ler o relatório: ${e(error)}`,
     !s && !error && "A primeira verificação ainda não rodou.",
-    s && Date.parse(s.ran) < lastCheck(now - LATE) && "A verificação está atrasada. Abra o GitHub para ver o motivo.",
+    s && Date.parse(s.ran) < lastCheck(now - (onTime ? LATE.clock : LATE.github)) && "A verificação está atrasada. Abra o GitHub para ver o motivo.",
+    clockAlert && e(clockAlert),
     s?.outcome === "falhou" && `A última verificação falhou. ${link(s.run, "Ver o erro")}`,
     s && month >= cap && "O robô chegou ao limite de publicações do mês.",
     s?.notice && s.notice.result !== "ok" && `O último aviso ao IndexNow falhou, em ${when(s.notice.t)}.`,
