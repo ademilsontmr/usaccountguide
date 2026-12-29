@@ -1,0 +1,42 @@
+{
+  "lang": "en",
+  "geo": [
+    "US"
+  ],
+  "about": "banks?|banking|credit|loans?|mortgages?|refinanc\\w+|debt|interest|apr|apy|savings|checking|cds?|escrow|heloc|home equity|fico|irs|tax|taxes|refund|refunds|overdraft|zelle|wire transfer|direct deposit|student loans?|fed|federal reserve|rate cut|collections?|bankruptcy|down payment|closing costs|fdic|debit|routing number",
+  "out": "near me|gta|login|log in|phone number|customer service|hours|app|reddit|stock|stocks|shares|crypto|bitcoin|calculator excel|jobs?|salary|holidays?|river|food bank|power bank|bank of america stadium|piggy|blood bank|movie|game|games|crossword|trump|biden|election|robbery|robbed|arrest\\w*|payday|no credit check|guaranteed approval|hack|generator|fake|open today|open tomorrow|open on|closed|karma|cast|canada|uk|india|australia|credits|spanish",
+  "seeds": [
+    "how to open a bank account",
+    "bank account without",
+    "bank account for",
+    "can a bank",
+    "why did my bank",
+    "why did my credit score",
+    "how to build credit",
+    "how to improve credit score",
+    "how long does a credit",
+    "credit card interest",
+    "credit card {year}",
+    "balance transfer",
+    "can i get a loan",
+    "personal loan",
+    "auto loan",
+    "car loan",
+    "mortgage rates {month}",
+    "why did my mortgage",
+    "refinance mortgage",
+    "home equity loan",
+    "heloc",
+    "high yield savings account",
+    "cd rates",
+    "debt collection",
+    "debt consolidation",
+    "student loan {year}",
+    "tax refund {year}",
+    "irs payment plan",
+    "overdraft fee",
+    "wire transfer how long",
+    "zelle scam",
+    "what happens if you don t pay"
+  ]
+}
