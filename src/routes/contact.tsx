@@ -30,7 +30,7 @@ export const Route = createFileRoute("/contact")({
             path: "/contact",
             name: TITLE,
             description: DESC,
-            updated: "2026-11-26",
+            updated: "2026-12-29",
             type: "ContactPage",
             mainEntityId: ORGANIZATION_ID,
           }),
@@ -51,7 +51,7 @@ function ContactPage() {
         <PageBreadcrumb items={CRUMBS} />
         <h1 className="mt-4 text-4xl">Contact us</h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          Last updated: <time dateTime="2026-11-26">November 26, 2026</time>
+          Last updated: <time dateTime="2026-12-29">December 29, 2026</time>
         </p>
         <p className="subtitle mt-3 text-lg text-muted-foreground">
           We welcome corrections, methodology questions and feedback on how we can improve {site.name}.
@@ -127,7 +127,7 @@ function ContactPage() {
           </p>
           <h3>Can I advertise on {site.name}?</h3>
           <p>
-            Ads on the site are served by Google AdSense; we do not sell ad space, sponsored posts or rankings directly.
+            No. The site currently shows no ads, and we do not sell ad space, sponsored posts or rankings directly.
             See our{" "}
             <a href="/affiliate-disclosure/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               advertising disclosure

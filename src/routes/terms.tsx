@@ -9,7 +9,7 @@ const DESC =
   "Terms governing use of USAccountGuide calculators, guides and glossary. Educational content only — not financial advice.";
 const KEYWORDS = ["terms of use", "usaccountguide terms", "website terms", "financial disclaimer terms"];
 
-const UPDATED = "2026-11-26";
+const UPDATED = "2026-12-29";
 const CRUMBS = [
   { name: "Home", path: "/" },
   { name: "Terms of Use", path: "/terms" },
@@ -37,7 +37,7 @@ function TermsPage() {
       <div className="mx-auto max-w-3xl px-4 py-14">
         <PageBreadcrumb items={CRUMBS} />
         <h1 className="mt-4 text-4xl">Terms of Use</h1>
-        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>November 26, 2026</time></p>
+        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>December 29, 2026</time></p>
         <div className="prose-content mt-8">
           <p>
             By using {site.name} ({site.domain}), you agree to these terms. If you do not agree, please do not use the
@@ -75,8 +75,8 @@ function TermsPage() {
           </p>
           <h2>Advertising and third-party sites</h2>
           <p>
-            The site shows ads served by Google AdSense and links to banks, lenders, regulators and other third-party
-            websites. We do not control those ads or sites and are not responsible for their content, products or
+            The site currently shows no ads, but it may do so in future. It links to banks, lenders, regulators and other third-party
+            websites. We do not control those sites, or any ads shown here, and are not responsible for their content, products or
             privacy practices; any agreement you make with a lender or advertiser is between you and them.
           </p>
           <h2>Limitation of liability</h2>

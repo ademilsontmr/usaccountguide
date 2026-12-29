@@ -86,6 +86,26 @@ function versusFaqs(v: VersusPage, h: HeadToHead) {
   ];
 }
 
+/** Names people search for when the official one is too long for a title. */
+const SHORT_NAMES: Record<string, string> = {
+  "amex-platinum": "Amex Platinum",
+  "amex-blue-cash-preferred": "Amex Blue Cash Preferred",
+  "amex-blue-cash-everyday": "Amex Blue Cash Everyday",
+  "amex-blue-business-plus": "Amex Blue Business Plus",
+  "amex-hilton-honors": "Amex Hilton Honors",
+  "amex-hilton-honors-surpass": "Amex Hilton Honors Surpass",
+};
+
+const shortName = (p: VersusPage["a"]) =>
+  SHORT_NAMES[p.id] ??
+  displayName(p)
+    .replace(/American Express/g, "Amex")
+    .replace(/Bank of America/g, "BofA")
+    .replace(/Certificate of Deposit/g, "CD")
+    .replace(/^(Capital One .+?) (?:Cash )?Rewards(?= Credit Card$|$)/, "$1")
+    .replace(/ (?:Visa )?(?:Credit )?Card$/i, "")
+    .replace(/ (?:Account|Banking)$/, "");
+
 export function versusHead(v: VersusPage) {
   const path = versusPath(v);
   const na = displayName(v.a);
@@ -96,6 +116,8 @@ export function versusHead(v: VersusPage) {
     `${na} vs ${nb}: Which Is Better?`,
     `${na} vs ${nb} | USAccountGuide`,
     `${na} vs ${nb}`,
+    `${shortName(v.a)} vs ${shortName(v.b)}: Which Is Better?`,
+    `${shortName(v.a)} vs ${shortName(v.b)}`,
   );
   const description = fitDescription(
     `${na} vs ${nb}, side by side: ${v.kind === "card" ? "annual fee, bonus, APR" : "APY, fees, deposit"} and our verdict.`,

@@ -15,7 +15,7 @@ const KEYWORDS = [
   "loan calculator reviews",
 ];
 
-const UPDATED = "2026-11-26";
+const UPDATED = "2026-12-29";
 const CRUMBS = [
   { name: "Home", path: "/" },
   { name: "About", path: "/about" },
@@ -59,7 +59,7 @@ function AboutPage() {
         <PageBreadcrumb items={CRUMBS} />
         <h1 className="mt-4 text-4xl">About {site.name}</h1>
         <p className="mt-3 text-sm text-muted-foreground">
-          Last updated: <time dateTime={UPDATED}>November 26, 2026</time>
+          Last updated: <time dateTime={UPDATED}>December 29, 2026</time>
         </p>
         <div className="prose-content mt-6">
           <p>
@@ -160,9 +160,9 @@ function AboutPage() {
           </ol>
           <h2 id="how-we-make-money">How we make money</h2>
           <p>
-            {site.name} is funded by display advertising served by Google AdSense. Ads are placed automatically, are
-            labelled by Google as advertising and are kept separate from our content; advertisers have no say in what we
-            write, how calculators work or how options are ranked. No lender pays for placement, ranking or favourable
+            {site.name} currently shows no advertising and earns no commissions. If we add display ads, such as
+            Google AdSense, they will be labelled as advertising and kept separate from our content: advertisers will
+            have no say in what we write, how calculators work or how options are ranked. No lender pays for placement, ranking or favourable
             coverage on this site, and links to banks and lenders are ordinary links, not paid or affiliate links. If
             that ever changes, it will be disclosed clearly on the page concerned and on our{" "}
             <Link to="/affiliate-disclosure/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
@@ -172,7 +172,7 @@ function AboutPage() {
             <Link to="/privacy/" hash="advertising" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               privacy policy
             </Link>{" "}
-            for how advertising cookies work.
+            for how advertising cookies would work.
           </p>
           <h2 id="corrections">Corrections and feedback</h2>
           <p>

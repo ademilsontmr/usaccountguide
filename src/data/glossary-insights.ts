@@ -105,6 +105,31 @@ const builders: Record<string, () => InsightTable[]> = {
     ];
   },
 
+  appraisal: () => {
+    const price = 425_000;
+    const values = [425_000, 415_000, 410_000, 400_000, 380_000];
+    const loanAt = (value: number, down: number) => Math.min(price, value) * (1 - down);
+    return [
+      {
+        id: "low-appraisal-cash",
+        title: "Extra cash needed when a $425,000 home appraises low",
+        intro:
+          "How much more you would bring to closing to keep the $425,000 price and the same [[loan-to-value ratio|/glossary/loan-to-value]], because the loan is based on the lower number.",
+        columns: ["Appraised value", "Gap", "Loan with 10% down", "Extra cash (10% down)", "Extra cash (20% down)"],
+        rows: values.map((v) => [
+          usd(v),
+          v === price ? "—" : usd(price - v),
+          usd(loanAt(v, 0.1)),
+          v === price ? "—" : usd(loanAt(price, 0.1) - loanAt(v, 0.1)),
+          v === price ? "—" : usd(loanAt(price, 0.2) - loanAt(v, 0.2)),
+        ]),
+        highlight: 2,
+        highlightLabel: "the example above",
+        note: "Closing costs not included. A buyer putting 20% down can often accept a slightly higher ratio and pay [[PMI|/glossary/pmi]] instead of bringing the cash.",
+      },
+    ];
+  },
+
   "debt-to-income": () => {
     const incomes = [50_000, 75_000, 100_000, 125_000, 150_000];
     return [
@@ -125,7 +150,7 @@ const builders: Record<string, () => InsightTable[]> = {
           const m = inc / 12;
           return [usd(inc), usd(m), usd(m * 0.28), usd(m * 0.36), usd(m * 0.43), usd(m * 0.5)];
         }),
-        note: "43% is the classic qualified-mortgage benchmark; some programs go to 50% with strong compensating factors.",
+        note: "These are guidelines, not promises: each loan program sets its own limit, and automated approvals can go up to 50% on conventional loans.",
       },
       {
         id: "dti-worked-example",

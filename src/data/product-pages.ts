@@ -3,6 +3,7 @@ import { comparisonPages } from "@/data/comparisons";
 import type { ComparisonPage, FinancialProduct, ProductPick } from "@/data/product-types";
 import { products } from "@/data/products.generated";
 import { PRODUCT_PAGES_UPDATED } from "@/data/site";
+import { PRODUCT_INSIGHTS_UPDATED, PRODUCT_INSIGHT_IDS } from "../../product-insight-ids.mjs";
 
 const pickedIds = new Set(Object.values(COMPARISON_PICKS).flatMap((list) => list.map((p) => p.productId)));
 
@@ -125,6 +126,14 @@ export function productCheckedDate(p: Pick<FinancialProduct, "asOf">): string | 
  */
 export function productPageUpdated(p: Pick<FinancialProduct, "termsChanged">): string {
   return p.termsChanged && p.termsChanged > PRODUCT_PAGES_UPDATED ? p.termsChanged : PRODUCT_PAGES_UPDATED;
+}
+
+const withInsights = new Set<string>(PRODUCT_INSIGHT_IDS);
+
+/** Date shown on the product's own page: also moves when its computed tables were added. Mirrored in scripts/generate-sitemap.mjs. */
+export function ownPageUpdated(p: Pick<FinancialProduct, "id" | "termsChanged">): string {
+  const terms = productPageUpdated(p);
+  return withInsights.has(p.id) && PRODUCT_INSIGHTS_UPDATED > terms ? PRODUCT_INSIGHTS_UPDATED : terms;
 }
 
 /** Latest page date among several products, for listings and comparisons that show them. */

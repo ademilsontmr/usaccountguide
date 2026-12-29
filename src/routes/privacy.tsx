@@ -6,10 +6,10 @@ import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
 const TITLE = "Privacy Policy: Cookies, Ads & Your Data | USAccountGuide";
 const DESC =
-  "How USAccountGuide collects, uses and protects your information, including advertising cookies from Google AdSense and how to opt out.";
+  "How USAccountGuide collects, uses and protects your information, including cookies, analytics and what would change if we show ads.";
 const KEYWORDS = ["privacy policy", "usaccountguide privacy", "data protection", "calculator privacy"];
 
-const UPDATED = "2026-11-26";
+const UPDATED = "2026-12-29";
 const CRUMBS = [
   { name: "Home", path: "/" },
   { name: "Privacy Policy", path: "/privacy" },
@@ -37,7 +37,7 @@ function PrivacyPage() {
       <div className="mx-auto max-w-3xl px-4 py-14">
         <PageBreadcrumb items={CRUMBS} />
         <h1 className="mt-4 text-4xl">Privacy Policy</h1>
-        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>November 26, 2026</time></p>
+        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>December 29, 2026</time></p>
         <div className="prose-content mt-8">
           <p>
             {site.name} ("we", "us") operates {site.domain}. This policy explains what information we collect when you
@@ -57,17 +57,17 @@ function PrivacyPage() {
           </p>
           <h2 id="advertising">Advertising</h2>
           <p>
-            We show advertising served by Google AdSense to keep our calculators and guides free. Advertising is kept
-            separate from editorial decisions: advertisers do not choose, review or influence our content, rankings or
-            calculator results.
+            We do not currently show ads or set advertising cookies. If we add ads served by Google AdSense to keep our
+            calculators and guides free, they will be kept separate from editorial decisions and the following will
+            apply:
           </p>
           <ul>
             <li>
-              Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website
+              Third-party vendors, including Google, would use cookies to serve ads based on your prior visits to this website
               or other websites.
             </li>
             <li>
-              Google&apos;s use of advertising cookies enables it and its partners to serve ads to you based on your visits
+              Google&apos;s use of advertising cookies would enable it and its partners to serve ads to you based on your visits
               to this site and/or other sites on the Internet.
             </li>
             <li>
@@ -106,7 +106,7 @@ function PrivacyPage() {
           </ul>
           <p>
             Where required by law — for example for visitors in the European Economic Area, the United Kingdom and
-            Switzerland — we ask for your consent before personalised advertising cookies are used, and you can change
+            Switzerland — we would ask for your consent before personalised advertising cookies are used, and you could change
             your choice at any time.
           </p>
           <h2 id="cookies">Cookies used on this site</h2>
@@ -116,28 +116,26 @@ function PrivacyPage() {
               do not identify you.
             </li>
             <li>
-              <strong>Advertising:</strong> cookies set by Google and its partners (including the DoubleClick cookie) to
-              show, limit and measure ads, and — where allowed — to personalise them.
+              <strong>Advertising:</strong> none at present. If we show ads, Google and its partners would set cookies to show, limit and measure them and, where allowed, to personalise them.
             </li>
             <li>
               <strong>Analytics:</strong> none. Cloudflare Web Analytics counts visits without cookies.
             </li>
           </ul>
           <p>
-            You can block or delete cookies in your browser settings at any time. Blocking advertising cookies does not
-            stop you using any calculator; you will still see ads, but they will not be personalised.
+            You can block or delete cookies in your browser settings at any time. Blocking cookies does not stop you using any calculator.
           </p>
           <h2 id="service-providers">Service providers</h2>
           <p>
-            We use a small number of providers to run the site: Cloudflare (hosting, content delivery, security and
-            cookie-free analytics) and Google (advertising through AdSense). They process data on our behalf or as
-            independent controllers under their own privacy policies.
+            We use Cloudflare to run the site: hosting, content delivery, security and cookie-free analytics. It processes
+            data on our behalf or as an independent controller under its own privacy policy. If we show ads through
+            Google AdSense, Google would become a provider too.
           </p>
           <h2>How we use information</h2>
           <ul>
             <li>Operate, secure and improve the website</li>
             <li>Respond to editorial or support enquiries</li>
-            <li>Show advertising that keeps the site free, as described above</li>
+            <li>Show ads, if we add them, as described above</li>
             <li>Comply with legal obligations</li>
           </ul>
           <h2>What we do not do</h2>
@@ -172,8 +170,7 @@ function PrivacyPage() {
           <p>
             Residents of California and other states with consumer privacy laws may have the right to know what personal
             information we hold, to correct or delete it, and to opt out of its "sale" or "sharing" for cross-context
-            behavioural advertising. We do not sell personal information for money. Showing personalised ads through
-            Google may count as "sharing" under some of these laws; you can opt out through{" "}
+            behavioural advertising. We do not sell personal information for money. If we show personalised ads through Google, that may count as "sharing" under some of these laws; you could opt out through{" "}
             <a
               href="https://adssettings.google.com"
               rel="noopener noreferrer"

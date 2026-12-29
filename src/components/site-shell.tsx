@@ -190,7 +190,7 @@ function SiteFooter() {
             with the institution.
           </p>
           <p className="mt-2">
-            The site is funded by display ads from Google AdSense. No bank, card issuer or lender
+            The site currently shows no ads and uses no affiliate links. No bank, card issuer or lender
             pays for placement or ranking — see our{" "}
             <a
               href="/affiliate-disclosure/"

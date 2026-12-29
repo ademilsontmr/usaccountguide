@@ -6,7 +6,7 @@ import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
 const TITLE = "Affiliate Disclosure | USAccountGuide";
 const DESC =
-  "How USAccountGuide is funded, why we use no affiliate or sponsored links, how Google AdSense ads work here and how we keep our rankings independent.";
+  "How USAccountGuide is funded, why we use no affiliate or sponsored links, what would change if we add ads and how we keep our rankings independent.";
 const KEYWORDS = [
   "affiliate disclosure",
   "editorial independence",
@@ -14,7 +14,7 @@ const KEYWORDS = [
   "usaccountguide affiliates",
 ];
 
-const UPDATED = "2026-11-26";
+const UPDATED = "2026-12-29";
 const CRUMBS = [
   { name: "Home", path: "/" },
   { name: "Affiliate Disclosure", path: "/affiliate-disclosure" },
@@ -47,7 +47,7 @@ function AffiliatePage() {
       <div className="mx-auto max-w-3xl px-4 py-14">
         <PageBreadcrumb items={CRUMBS} />
         <h1 className="mt-4 text-4xl">Affiliate disclosure</h1>
-        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>November 26, 2026</time></p>
+        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>December 29, 2026</time></p>
         <div className="prose-content mt-8">
           <p>
             Transparency about how {site.name} earns revenue is part of our editorial commitment. This page explains
@@ -76,9 +76,10 @@ function AffiliatePage() {
           </ul>
           <h2>Advertising</h2>
           <p>
-            The site is funded by display ads served by Google AdSense. Google chooses which ads appear and labels them
-            as advertising; we do not sell ad space directly, and advertisers cannot influence calculator methodology,
-            comparison order or guide conclusions. How advertising cookies work, and how to opt out of personalised ads,
+            The site currently shows no ads. If we add display ads, such as Google AdSense, they will be labelled as
+            advertising, we will update this page, and advertisers will not be able to influence calculator methodology,
+            comparison order or guide conclusions. How advertising cookies would work, and how to opt out of
+            personalised ads,
             is explained in our{" "}
             <Link to="/privacy/" hash="advertising" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               privacy policy

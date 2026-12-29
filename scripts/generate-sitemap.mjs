@@ -1,8 +1,11 @@
 import { readFileSync, writeFileSync } from "node:fs";
+import { PRODUCT_INSIGHTS_UPDATED, PRODUCT_INSIGHT_IDS } from "../product-insight-ids.mjs";
 import { GLOSSARY_INSIGHT_SLUGS, GLOSSARY_INSIGHTS_UPDATED, GLOSSARY_TERM_UPDATED } from "../glossary-insight-slugs.mjs";
 
 const DOMAIN = "usaccountguide.com";
-const LEGAL_DATE = "2026-11-26";
+const LEGAL_DATE = "2026-12-29";
+/** Keep in sync with UPDATED in src/routes/disclaimer.tsx. */
+const DISCLAIMER_DATE = "2026-08-07";
 /** Keep in sync with UPDATED in src/data/comparisons.ts. */
 const COMPARISONS_DATE = "2026-12-15";
 /** Keep in sync with UPDATED in src/routes/methodology.tsx. */
@@ -12,7 +15,7 @@ const HELOC_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match
 const CARD_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/CARD_PAGES_UPDATED = "([\d-]+)"/)[1];
 const PAYMENT_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/PAYMENT_PAGES_UPDATED = "([\d-]+)"/)[1];
 /** The /payments hub itself did not change with the per-amount insights. */
-const PAYMENTS_HUB_DATE = "2026-11-26";
+const PAYMENTS_HUB_DATE = "2026-12-29";
 const SALARY_PAGES_DATE = readFileSync("src/data/payment-pages.ts", "utf8").match(/SALARY_PAGES_UPDATED = "([\d-]+)"/)[1];
 
 /** Read `const UPDATED = "YYYY-MM-DD"` from a data file so sitemap lastmod matches on-page dates. */
@@ -122,6 +125,9 @@ const PRODUCT_PAGES_DATE = readFileSync("src/data/site.ts", "utf8").match(/PRODU
 function productPageDate(p) {
   return p.termsChanged && p.termsChanged > PRODUCT_PAGES_DATE ? p.termsChanged : PRODUCT_PAGES_DATE;
 }
+/** Mirrors ownPageUpdated in src/data/product-pages.ts. */
+const ownPageDate = (p) =>
+  [productPageDate(p), PRODUCT_INSIGHT_IDS.includes(p.id) ? PRODUCT_INSIGHTS_UPDATED : ""].sort().at(-1);
 const latestDate = (list) => list.map(productPageDate).reduce((a, b) => (b > a ? b : a), PRODUCT_PAGES_DATE);
 
 function productData() {
@@ -150,7 +156,7 @@ function productData() {
             : LOAN_TYPES.includes(p.type)
               ? `/best-loans/lenders/${p.id}`
               : `/best-banks/accounts/${p.id}`,
-        lastmod: productPageDate(p),
+        lastmod: ownPageDate(p),
       })),
     ],
     institutions: institutionSlugs.map((s) => ({ path: `/institutions/${s}`, lastmod: latestDate(byBrand[s]) })),
@@ -192,7 +198,7 @@ const entries = [
   { path: "/privacy", changefreq: "monthly", priority: "0.3", lastmod: LEGAL_DATE },
   { path: "/terms", changefreq: "monthly", priority: "0.3", lastmod: LEGAL_DATE },
   { path: "/contact", changefreq: "monthly", priority: "0.4", lastmod: LEGAL_DATE },
-  { path: "/disclaimer", changefreq: "monthly", priority: "0.3", lastmod: LEGAL_DATE },
+  { path: "/disclaimer", changefreq: "monthly", priority: "0.3", lastmod: DISCLAIMER_DATE },
   { path: "/affiliate-disclosure", changefreq: "monthly", priority: "0.3", lastmod: LEGAL_DATE },
   { path: "/calculators", changefreq: "weekly", priority: "0.9", lastmod: CONTENT_DATE },
   ...CATEGORY_IDS.map((id) => ({
@@ -220,7 +226,7 @@ const entries = [
     ...["cash-back", "travel", "no-annual-fee", "secured", "first-credit-card", "balance-transfer", "airline", "hotel", "business", "everyday-spending", "student-credit-cards"].map((s) => `/best-credit-cards/${s}`),
   ].map((path) => ({ path, changefreq: "weekly", priority: path.split("/").length === 2 ? "0.9" : "0.85", lastmod: COMPARISONS_DATE })),
   ...researchPagePaths().map((path) => ({ path, changefreq: "weekly", priority: "0.8", lastmod: COMPARISONS_DATE })),
-  { path: "/how-we-compare", changefreq: "monthly", priority: "0.4", lastmod: COMPARISONS_DATE },
+  { path: "/how-we-compare", changefreq: "monthly", priority: "0.4", lastmod: LEGAL_DATE },
   { path: "/methodology", changefreq: "monthly", priority: "0.5", lastmod: METHODOLOGY_DATE },
   ...productPagePaths().map(({ path, lastmod }) => ({ path, changefreq: "weekly", priority: "0.7", lastmod })),
   ...versusPaths().map(({ path, lastmod }) => ({ path, changefreq: "weekly", priority: path.endsWith("/compare") ? "0.8" : "0.7", lastmod })),

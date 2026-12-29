@@ -1,4 +1,14 @@
-import { term } from "./glossary-factory";
+import { term, type GlossaryEntry } from "./glossary-factory";
+
+/** Extra sections and questions for a term that needs more than the two-section template. */
+const withMore = (
+  entry: GlossaryEntry,
+  more: Pick<GlossaryEntry, "sections" | "faqs">,
+): GlossaryEntry => ({
+  ...entry,
+  sections: [...entry.sections, ...more.sections],
+  faqs: [...entry.faqs, ...more.faqs],
+});
 
 export const glossaryAdditions = [
   term(
@@ -1135,41 +1145,65 @@ export const glossaryAdditions = [
     ],
   ),
 
-  term(
-    "appraisal",
-    "Appraisal",
-    "Professional property valuation",
-    "An independent estimate of a property's market value, required for most mortgage lending.",
-    "Mortgage",
-    ["loan-to-value", "equity", "underwriting", "closing-costs"],
-    ["mortgage-calculator", "affordability-calculator", "heloc-calculator"],
-    "Role in mortgage approval",
-    [
-      "Lenders order an appraisal before funding to confirm collateral value supports the loan. If appraisal falls below contract price, [[LTV|/glossary/loan-to-value]] rises — buyer may renegotiate, bring cash, or walk away.",
-      "Appraisal fee is a standard [[closing cost|/glossary/closing-costs]], paid by buyer in most purchases. Refinances also require fresh appraisals unless automated valuation applies.",
-    ],
-    "Appraisal methods",
-    [
-      "Licensed appraisers compare recent sales, property condition, and market trends. Desktop and hybrid appraisals grew post-pandemic but follow same valuation principles.",
-      "Appraisal is not a home inspection — it estimates value, not detailed defect discovery. Low appraisal protects lender and buyer from overpaying.",
-    ],
-    "Contract price $425,000, appraisal $410,000: lender bases LTV on $410,000 — buyer needs extra $15,000 down or seller price cut to proceed at original terms.",
-    [
-      "Loan amount tied to appraised value, not always contract price.",
-      "Low appraisal is a renegotiation lever for buyers.",
-      "Distinct from inspection — value vs condition deep-dive.",
-    ],
-    [
-      {
-        q: "Can I challenge a low appraisal?",
-        a: "Reconsideration of value with additional comps is possible — success varies.",
-      },
-      {
-        q: "Who picks the appraiser?",
-        a: "Lender orders through an appraisal management company for independence.",
-      },
-    ],
-    ["first-time-buyer-mortgage-guide"],
+  withMore(
+    term(
+      "appraisal",
+      "Appraisal",
+      "Professional property valuation",
+      "An independent estimate of a property's market value, required for most mortgage lending.",
+      "Mortgage",
+      ["loan-to-value", "equity", "underwriting", "closing-costs"],
+      ["mortgage-calculator", "affordability-calculator", "heloc-calculator"],
+      "Why lenders order an appraisal",
+      [
+        "The home is the lender's security, so the lender wants an independent opinion of what it would sell for before it funds the loan. The loan is based on the appraised value or the purchase price, whichever is lower. If the appraisal comes in under the price, your [[loan-to-value ratio|/glossary/loan-to-value]] rises even though the price has not changed.",
+        "The buyer normally pays the fee as part of the [[closing costs|/glossary/closing-costs]], and a refinance or home equity loan often needs a new appraisal too. Some loans qualify for a waiver, where the lender accepts an automated estimate instead.",
+      ],
+      "How an appraiser reaches a value",
+      [
+        "For most homes the appraiser compares recent sales of similar properties nearby, then adjusts for differences such as size, condition, lot and features. Replacement cost and rental income are used as checks, mainly for new or rented homes. Some appraisals are done partly or fully from records instead of a full visit.",
+        "An appraisal is not a home inspection. It estimates value and notes obvious problems; it does not test the roof, wiring or plumbing. Buyers usually need both.",
+      ],
+      "You agree to pay $425,000 and the appraisal says $410,000. With 10% down, the lender will lend 90% of $410,000, or $369,000, instead of $382,500. To keep the same price you would need $13,500 more in cash.",
+      [
+        "The lender uses the lower of the price and the appraised value.",
+        "A low appraisal leaves you four options: renegotiate, pay the gap in cash, challenge the value or walk away if your contract allows it.",
+        "An appraisal estimates value; an inspection looks for defects.",
+      ],
+      [
+        {
+          q: "Can I challenge a low appraisal?",
+          a: "Yes. Ask your lender for a reconsideration of value and give it facts: errors in the report, such as a wrong size or a missing bathroom, or closer recent sales the appraiser did not use. The value may not change, but the lender has to pass on a supported request.",
+        },
+        {
+          q: "Who picks the appraiser?",
+          a: "The lender orders the appraisal, often through an appraisal management company. Neither the buyer, the seller nor the loan officer may pressure the appraiser toward a number.",
+        },
+      ],
+      ["first-time-buyer-mortgage-guide"],
+    ),
+    {
+      sections: [
+        {
+          id: "low-appraisal",
+          heading: "What to do if the appraisal is low",
+          body: [
+            "First read the report and check the facts about the home. Then look at the gap in dollars: the table below shows how much extra cash each size of gap takes. A seller may lower the price, split the difference or refuse, depending on how many other buyers there are.",
+            "An appraisal contingency in the contract lets you cancel and keep your deposit if the value comes in short. Without one, leaving can cost you that money, so check the contract before you decide.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Do I get a copy of the appraisal?",
+          a: "Yes. For a first mortgage on a home, the lender must send you a copy of the appraisal promptly, and at least three business days before closing, even if the loan is denied. You can waive that timing, but not the copy.",
+        },
+        {
+          q: "Is the appraised value the same as the assessed value?",
+          a: "No. The appraised value is an estimate of the market price for a loan. The assessed value is set by the local government to calculate [[property tax|/glossary/property-tax]] and is often lower or out of date.",
+        },
+      ],
+    },
   ),
 
   term(

@@ -542,22 +542,23 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
         heading: "How DTI is calculated",
         body: [
           "Front-end DTI includes housing costs only — mortgage, taxes, insurance, HOA. Back-end DTI adds all recurring debt obligations: car loans, student loans, minimum credit card payments, personal loans and child support.",
-          "Lenders use gross income (before taxes), not take-home pay. That means your felt burden is higher than the ratio suggests. Always stress-test with net income and real spending.",
+          "Lenders use gross income (before taxes), not take-home pay. That means the payments take a bigger share of the money you actually receive than the ratio suggests, so check your budget against net income too.",
         ],
       },
       {
         id: "underwriting-limits",
         heading: "Typical underwriting limits",
         body: [
-          "Many conventional mortgages cap back-end DTI near 43% for qualified loans, though strong compensating factors (high [[credit score|/glossary/credit-score]], reserves) can stretch higher. FHA may allow more flexibility. Auto and personal lenders set their own thresholds.",
-          "Below 36% back-end is generally considered comfortable. Above 43%, new credit becomes harder and financial shock — job loss, medical bills — leaves little margin. Model yours with the [[debt-to-income calculator|/calculators/debt-to-income-calculator]].",
+          "For conventional loans, Fannie Mae allows up to 36% when a person underwrites the loan by hand, or up to 45% with a strong enough [[credit score|/glossary/credit-score]] and cash reserves. Loans approved through its automated system can go up to 50%. Lenders can be stricter, and FHA, VA, auto and personal loans follow their own rules.",
+          "You will often read that 43% is the legal ceiling for a qualified mortgage. That was the older rule: the general definition now compares the loan's APR with the market average instead of using a fixed DTI. Many lenders still treat 43% as a caution line.",
+          "Below 36% is generally considered comfortable. Above 43%, new credit gets harder to find and a job loss or medical bill leaves little margin. Model yours with the [[debt-to-income calculator|/calculators/debt-to-income-calculator]].",
         ],
       },
       {
         id: "improving-dti",
         heading: "Improving DTI quickly",
         body: [
-          "Because DTI uses required payments, not balances, eliminating a small instalment loan entirely can improve ratio more than paying down a large card balance while keeping high minimums.",
+          "Because DTI uses required payments, not balances, paying off a small installment loan completely can lower the ratio more than putting the same money toward a large card balance.",
           "Increasing income also lowers DTI, but lenders prefer stable, documented earnings. Side income may count if history and tax records support it.",
         ],
       },
@@ -571,6 +572,14 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
     ],
     faqs: [
       {
+        q: "What is a good debt-to-income ratio?",
+        a: "36% or less for all debts, with 28% or less going to housing, is the usual target. On $6,000 of gross monthly income that is $2,160 for all debts and $1,680 for housing.",
+      },
+      {
+        q: "Does rent count in DTI?",
+        a: "Your current rent usually does not count when you apply for a mortgage on the home you will live in, because the new housing payment replaces it. It does matter for other loans, where lenders look at what you already pay for housing.",
+      },
+      {
         q: "Do utilities or groceries count in DTI?",
         a: "No. DTI includes debt obligations and housing costs, not living expenses.",
       },
@@ -580,7 +589,7 @@ const glossaryEntries: Omit<GlossaryTerm, "keywords">[] = [
       },
       {
         q: "What DTI do lenders prefer for mortgages?",
-        a: "Many aim for housing under 28% and total under 36%, with 43% as a common ceiling for qualified mortgages.",
+        a: "Many aim for housing under 28% and total under 36%, but approvals go higher: up to 45% or 50% on conventional loans, depending on how the loan is underwritten.",
       },
     ],
   },

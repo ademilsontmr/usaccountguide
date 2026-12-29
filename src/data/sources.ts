@@ -54,6 +54,14 @@ export const SOURCES = {
   },
   regDD: { label: "CFPB — Regulation DD (Truth in Savings) and APY", href: `${CFPB}/rules-policy/regulations/1030/a/` },
   qmRule: { label: "CFPB — 12 CFR 1026.43: ability to repay and qualified mortgages", href: `${CFPB}/rules-policy/regulations/1026/43/` },
+  fannieAppraisalQuality: {
+    label: "Fannie Mae Selling Guide — B4-1.3-12, Appraisal Quality Matters (reconsideration of value)",
+    href: "https://selling-guide.fanniemae.com/sel/b4-1.3-12/appraisal-quality-matters",
+  },
+  regBAppraisalCopies: {
+    label: "Cornell Law School — 12 CFR 1002.14: copies of appraisals and other valuations",
+    href: "https://www.law.cornell.edu/cfr/text/12/1002.14",
+  },
   cfpbDti: { label: "CFPB — What is a debt-to-income ratio?", href: `${CFPB}/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/` },
   cfpbPmi: {
     label: "CFPB — When can I remove private mortgage insurance (PMI)?",
@@ -765,6 +773,7 @@ const TERM_SOURCES: Record<string, Source[]> = {
   "soft-inquiry": [S.myFicoInquiries, S.cfpbCredit],
   "credit-utilization": [S.myFico, S.cfpbCredit],
   "debt-to-income": [S.cfpbDti, S.qmRule, S.fannieDti],
+  appraisal: [S.fannieAppraisalQuality, S.regBAppraisalCopies, S.cfpbHome],
   "closing-costs": [S.cfpbLoanEstimate, S.cfpbHome],
   "rate-lock": [S.cfpbLoanEstimate, S.freddiePmms],
   "mortgage-points": [S.cfpbLoanEstimate, S.irsPub936],

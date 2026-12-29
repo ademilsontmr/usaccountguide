@@ -8,7 +8,7 @@ const TITLE = "How We Compare Banks and Credit Cards | USAccountGuide";
 const DESC =
   "Our methodology for comparing bank accounts and credit cards: the data we collect, how we choose picks, how often we check terms and how we stay independent.";
 
-const UPDATED = "2026-11-26";
+const UPDATED = "2026-12-29";
 const CRUMBS = [
   { name: "Home", path: "/" },
   { name: "How we compare", path: "/how-we-compare" },
@@ -41,14 +41,14 @@ function HowWeCompare() {
       <div className="mx-auto max-w-3xl px-4 py-14">
         <PageBreadcrumb items={CRUMBS} />
         <h1 className="mt-4 text-4xl">How we compare banks and credit cards</h1>
-        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>November 26, 2026</time></p>
+        <p className="mt-3 text-sm text-muted-foreground">Last updated: <time dateTime={UPDATED}>December 29, 2026</time></p>
         <p className="subtitle mt-3 text-lg text-muted-foreground">{DESC}</p>
         <div className="prose-content mt-8">
           <h2 id="independence">Independence</h2>
           <p>
             No bank, credit union or card issuer pays to appear in our comparisons or to influence their order. We do not
             use affiliate links: every link goes to the institution&apos;s official page, and we earn nothing if you apply or
-            open an account. The site is funded by display advertising, which is kept separate from our picks. Our{" "}
+            open an account. The site currently shows no ads; any we add later will be kept separate from our picks. Our{" "}
             <a href="/affiliate-disclosure/" className="text-accent-foreground underline underline-offset-2 hover:decoration-2">
               advertising and affiliate disclosure
             </a>{" "}

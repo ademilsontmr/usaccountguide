@@ -15,6 +15,8 @@ export type GuideContent = string | GuideBlock;
 export interface Guide {
   slug: string;
   title: string;
+  /** Shorter <title> for search results, when the H1 is too long for one. */
+  seoTitle?: string;
   excerpt: string;
   category: string;
   keywords: string[];
@@ -4387,6 +4389,7 @@ export const guides: Guide[] = [
   {
     slug: "international-student-money-checklist",
     title: "Studying in the US: Bank Account and Credit Card Checklist for International Students",
+    seoTitle: "International Student Checklist: US Bank Account and Card",
     excerpt:
       "Arriving for the spring semester? Where to open your first US bank account, which student credit card to apply for, and a week-by-week money plan for your first 90 days.",
     category: "Banking",
@@ -4674,6 +4677,7 @@ export const guides: Guide[] = [
   {
     slug: "bank-account-for-immigrants",
     title: "How to Open a Bank Account as an Immigrant in the US: Documents by Status",
+    seoTitle: "How to Open a US Bank Account as an Immigrant",
     excerpt:
       "Green card, work visa, asylum or no SSN at all: what to bring to the bank in each situation, low-cost accounts, your rights when sending money home, and how to start building US credit.",
     category: "Banking",
@@ -4931,6 +4935,7 @@ export const guides: Guide[] = [
   {
     slug: "credit-cards-for-immigrants",
     title: "Credit Cards for Immigrants: How to Get Approved With an ITIN or No US Credit History",
+    seoTitle: "Credit Cards for Immigrants: ITIN or No US Credit",
     excerpt:
       "Your credit history from home does not follow you to the US. Which cards accept an ITIN, what to do if you already have an American Express card abroad, secured vs unsecured cards, and a first-year plan to build a US score.",
     category: "Credit",
@@ -5150,6 +5155,7 @@ export const guides: Guide[] = [
   {
     slug: "send-money-abroad",
     title: "How to Send Money Abroad From the US: Costs, the 2026 Remittance Tax and Your Rights",
+    seoTitle: "How to Send Money Abroad From the US: Costs and 2026 Tax",
     excerpt:
       "How to compare bank wires and money transfer services by the amount that actually arrives, the 1% federal tax on cash-funded transfers since 2026, your rights to cancel and fix errors, and the rules for large amounts.",
     category: "Banking",
@@ -5348,6 +5354,7 @@ export const guides: Guide[] = [
   {
     slug: "loans-for-immigrants",
     title: "Loans for Immigrants: Personal Loans, Car Loans and Mortgages by Immigration Status",
+    seoTitle: "Loans for Immigrants: Personal, Car and Mortgage",
     excerpt:
       "What lenders may ask about your immigration status, which mortgage programs accept green card holders and visa holders after FHA's 2025 change, how to get a personal or car loan with little US credit, and what to have ready.",
     category: "Credit",
@@ -5520,6 +5527,7 @@ export const guides: Guide[] = [
   {
     slug: "taxes-for-immigrants",
     title: "US Taxes for Immigrants: Resident or Nonresident, What to File and Foreign Accounts",
+    seoTitle: "US Taxes for Immigrants: What You Need to File",
     excerpt:
       "How the IRS decides whether you are a resident or nonresident for tax purposes, which return to file (1040 or 1040-NR) and when, reporting bank accounts back home (FBAR and Form 8938), tax treaties, and where to get free help.",
     category: "Fundamentals",
@@ -5713,6 +5721,7 @@ export const guides: Guide[] = [
   {
     slug: "health-insurance-for-immigrants",
     title: "Health Insurance for Immigrants: Marketplace, Medicaid and the 2027 Changes",
+    seoTitle: "Health Insurance for Immigrants: Options and 2027 Changes",
     excerpt:
       "Who can buy a Marketplace plan and who still gets savings from 2027, the Medicaid changes since October 2026, the 5-year wait, options for visa holders and students, and where to get care without insurance.",
     category: "Fundamentals",
@@ -5885,6 +5894,7 @@ export const guides: Guide[] = [
   {
     slug: "renting-for-immigrants",
     title: "Renting an Apartment as an Immigrant: No US Credit, Deposits and Your Rights",
+    seoTitle: "Renting an Apartment as an Immigrant With No US Credit",
     excerpt:
       "How landlords screen tenants, what to offer when you have no US credit history or SSN, your rights if a screening report gets you denied, rental scams aimed at newcomers, and how on-time rent can help you build credit and buy later.",
     category: "Credit",
@@ -6058,6 +6068,7 @@ export const guides: Guide[] = [
   {
     slug: "proof-of-funds-us-visa",
     title: "Proof of Funds for a US Visa: How Much You Need and How to Show It",
+    seoTitle: "Proof of Funds for a US Visa: How Much You Need",
     excerpt:
       "How much money you need to show for a US visitor, student or immigrant visa, which bank statements and sponsor documents work, the 2026 income minimums for green card sponsors, and the mistakes that get applications refused.",
     category: "Banking",
@@ -6654,6 +6665,7 @@ export const guides: Guide[] = [
   },  {
     slug: "types-of-mortgage-loans",
     title: "Conventional, FHA, VA, USDA and Jumbo Loans Compared (2027 Limits)",
+    seoTitle: "Types of Mortgage Loans: Conventional, FHA, VA and More",
     excerpt:
       "The five main mortgage types side by side: minimum down payment, credit score, DTI, mortgage insurance and who qualifies, with the 2027 conforming loan limit that separates conventional from jumbo loans.",
     category: "Mortgages",

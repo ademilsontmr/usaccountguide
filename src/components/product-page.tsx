@@ -4,7 +4,9 @@ import { SiteShell } from "@/components/site-shell";
 import { CompactByline } from "@/components/editorial-byline";
 import { ComparisonLink } from "@/components/comparison-page";
 import { EditorialDisclosure, ProductCard } from "@/components/product-comparison";
+import { InsightTableView } from "@/components/insight-table";
 import { RichText } from "@/components/rich-text";
+import { productInsights } from "@/data/product-insights";
 import type { FinancialProduct } from "@/data/product-types";
 import {
   KIND,
@@ -15,7 +17,7 @@ import {
   isCardProduct,
   productCheckedDate,
   productKind,
-  productPageUpdated,
+  ownPageUpdated,
   productPath,
   sentence,
   similarProducts,
@@ -259,8 +261,8 @@ export function productHead(p: FinancialProduct) {
           description,
           inLanguage: "en-US",
           isPartOf: { "@id": WEBSITE_ID },
-          dateModified: productPageUpdated(p),
-          lastReviewed: productPageUpdated(p),
+          dateModified: ownPageUpdated(p),
+          lastReviewed: ownPageUpdated(p),
           ...(reviewer ? { reviewedBy: authorPersonSchema(reviewer) } : {}),
           publisher: organizationRef,
           mainEntity: { "@id": productId },
@@ -329,7 +331,7 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
           </p>
         ) : null}
 
-        <CompactByline author={authorBySlug(team.author)} updated={productPageUpdated(product)} />
+        <CompactByline author={authorBySlug(team.author)} updated={ownPageUpdated(product)} />
 
         <dl className="mt-6 grid gap-3 sm:grid-cols-3">
           {[
@@ -363,6 +365,10 @@ export function ProductPageView({ product }: { product: FinancialProduct }) {
             <ProductCard pick={primary} product={product} variant="page" />
           </div>
         ) : null}
+
+        {productInsights(product).map((table) => (
+          <InsightTableView key={table.id} table={table} />
+        ))}
 
         {pros.length || cons.length ? (
           <section className="mt-10" aria-labelledby="pros-cons">

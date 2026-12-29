@@ -50,4 +50,6 @@ export const GLOSSARY_TERM_UPDATED = {
   "assumable-mortgage": "2026-12-21",
   "home-equity-investment": "2026-12-21",
   "gross-vs-net-pay": "2026-12-21",
+  "appraisal": "2026-12-29",
+  "debt-to-income": "2026-12-29",
 };

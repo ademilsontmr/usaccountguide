@@ -38,9 +38,13 @@ import {
   pageSeo,
   WEBSITE_ID,
 } from "@/lib/seo";
+import { InsightTableView } from "@/components/insight-table";
+import { amort, duration, pct as ratePct, usd2, type InsightTable } from "@/lib/insights";
 import { PageBreadcrumb } from "@/components/page-breadcrumb";
 
 const UPDATED = PAYMENT_PAGES_UPDATED;
+/** The /payments/ hub itself. Mirrored as PAYMENTS_HUB_DATE in scripts/generate-sitemap.mjs. */
+const HUB_UPDATED = "2026-12-29";
 /** First publication of the payment tables. Fixed: do not move it with updates. */
 const PUBLISHED = "2026-11-19";
 
@@ -287,8 +291,8 @@ export function paymentsHubHead() {
           inLanguage: "en-US",
           isPartOf: { "@id": WEBSITE_ID },
           datePublished: PUBLISHED,
-          dateModified: UPDATED,
-          lastReviewed: UPDATED,
+          dateModified: HUB_UPDATED,
+          lastReviewed: HUB_UPDATED,
           publisher: organizationRef,
           mainEntity: {
             "@type": "ItemList",
@@ -314,6 +318,31 @@ export function paymentsHubHead() {
   };
 }
 
+/** Common amounts answered on the hub itself; same formula and rates as the pages they summarise. */
+const HUB_TABLE: InsightTable = {
+  id: "common-amounts",
+  title: "Monthly payment on common loan amounts",
+  intro:
+    "Principal and interest at an example rate for each loan type. Open the page for an amount below to see every rate and term, or use the [[loan calculator|/calculators/loan-calculator]] for your own numbers.",
+  columns: ["Loan", "Example rate", "Term", "Monthly payment", "Total interest"],
+  rows: (
+    [
+      ["mortgage", 200_000, 6.5, 360],
+      ["mortgage", 300_000, 6.5, 360],
+      ["mortgage", 400_000, 6.5, 360],
+      ["car loan", 20_000, 7, 60],
+      ["car loan", 30_000, 7, 60],
+      ["car loan", 40_000, 7, 60],
+      ["personal loan", 10_000, 12, 36],
+      ["personal loan", 20_000, 12, 60],
+    ] as const
+  ).map(([noun, amount, rate, months]) => {
+    const a = amort(amount, rate, months);
+    return [`${usd(amount)} ${noun}`, ratePct(rate, 1), duration(months), usd2(a.payment), usd(a.interest)];
+  }),
+  note: "Taxes, insurance and fees not included. Example rates are for comparison only; yours depends on credit, term and lender.",
+};
+
 export function PaymentsHubView() {
   return (
     <SiteShell>
@@ -322,8 +351,9 @@ export function PaymentsHubView() {
         <h1 className="mt-4 text-4xl">Loan payment tables by amount</h1>
         <p className="subtitle mt-3 max-w-3xl text-lg text-muted-foreground">{HUB_DESC}</p>
         <p className="mt-2 text-sm text-muted-foreground">
-          Updated <time dateTime={UPDATED}>{displayDate(UPDATED)}</time>
+          Updated <time dateTime={HUB_UPDATED}>{displayDate(HUB_UPDATED)}</time>
         </p>
+        <InsightTableView table={HUB_TABLE} />
         <section className="mt-10" aria-labelledby="salary-h">
           <h2 id="salary-h" className="font-display text-2xl">
             How much house you can afford by salary
