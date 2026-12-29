@@ -114,18 +114,19 @@ function loadData(params: { slug: string }) {
 async function loadRelated(slug: string) {
   const calc = calculatorBySlug(slug);
   if (!calc) return null;
-  const [{ glossaryBySlug }, { guideBySlug }, { STATE_TAX_SOURCE, states }] =
+  const [{ glossaryBySlug }, { guideBySlug, guides }, { STATE_TAX_SOURCE, states }, { guideSlugsForCalculator }] =
     await Promise.all([
       import("@/data/glossary"),
       import("@/data/guides"),
       import("@/data/states"),
+      import("@/data/related-links"),
     ]);
   return {
     terms: glossarySlugsFromCalculator(calc).flatMap((t) => {
       const term = glossaryBySlug(t);
       return term ? [{ slug: term.slug, term: term.term, short: term.short }] : [];
     }),
-    guides: (calc.guides ?? []).flatMap((g) => {
+    guides: guideSlugsForCalculator(calc, guides).flatMap((g) => {
       const guide = guideBySlug(g);
       return guide ? [{ slug: g, title: guide.title, excerpt: guide.excerpt }] : [];
     }),

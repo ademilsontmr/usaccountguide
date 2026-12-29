@@ -32,10 +32,11 @@ export const Route = createFileRoute("/guides/$slug")({
 });
 
 async function loadData(params: { slug: string }) {
-  const [{ guideBySlug }, { calculatorBySlug }, { glossaryBySlug }] = await Promise.all([
+  const [{ guideBySlug, guides }, { calculatorBySlug }, { glossaryBySlug }, { relatedGuideSlugs }] = await Promise.all([
     import("@/data/guides"),
     import("@/data/calculators"),
     import("@/data/glossary"),
+    import("@/data/related-links"),
   ]);
   const g = guideBySlug(params.slug);
   if (!g) throw notFound();
@@ -49,7 +50,7 @@ async function loadData(params: { slug: string }) {
       const calc = calculatorBySlug(c);
       return calc ? [{ slug: c, name: calc.name, tagline: calc.tagline }] : [];
     }),
-    related: g.related.flatMap((r) => {
+    related: relatedGuideSlugs(g, guides).flatMap((r) => {
       const guide = guideBySlug(r);
       return guide ? [{ slug: r, title: guide.title, excerpt: guide.excerpt }] : [];
     }),

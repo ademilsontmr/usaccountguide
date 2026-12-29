@@ -118,3 +118,18 @@ export const versusBySlug = (kind: VersusKind, slug: string) =>
 /** Head-to-head pages that include a product, for links from its own page. */
 export const versusFor = (productId: string) =>
   versusPages.filter((v) => v.a.id === productId || v.b.id === productId);
+
+/**
+ * Other head-to-head pages worth reading after this one: first those that share a product,
+ * then the next ones of the same product type (the list wraps around, so every page gets links).
+ */
+export function relatedVersus(v: VersusPage, limit = 6): VersusPage[] {
+  const all = versusOfKind(v.kind);
+  const at = all.findIndex((o) => o.slug === v.slug);
+  const others = [...all.slice(at + 1), ...all.slice(0, at)];
+  const shares = (o: VersusPage) => [o.a.id, o.b.id].some((id) => id === v.a.id || id === v.b.id);
+  return [
+    ...others.filter(shares),
+    ...others.filter((o) => !shares(o) && o.a.type === v.a.type),
+  ].slice(0, limit);
+}

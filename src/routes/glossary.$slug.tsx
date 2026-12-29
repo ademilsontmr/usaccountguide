@@ -35,11 +35,18 @@ export const Route = createFileRoute("/glossary/$slug")({
 });
 
 async function loadData(params: { slug: string }) {
-  const [{ glossaryBySlug }, { glossaryInsights }, { calculatorBySlug }, { guideBySlug }] = await Promise.all([
+  const [
+    { glossary, glossaryBySlug },
+    { glossaryInsights },
+    { calculatorBySlug },
+    { guideBySlug, guides },
+    { guideSlugsForTerm, relatedTermSlugs },
+  ] = await Promise.all([
     import("@/data/glossary"),
     import("@/data/glossary-insights"),
     import("@/data/calculators"),
     import("@/data/guides"),
+    import("@/data/related-links"),
   ]);
   const g = glossaryBySlug(params.slug);
   if (!g) throw notFound();
@@ -51,8 +58,8 @@ async function loadData(params: { slug: string }) {
     g,
     tables: glossaryInsights(g.slug),
     calcs,
-    related: g.related.map((r) => ({ slug: r, term: glossaryBySlug(r)?.term ?? r })),
-    guides: (g.guides ?? []).flatMap((slug) => {
+    related: relatedTermSlugs(g, glossary).map((r) => ({ slug: r, term: glossaryBySlug(r)?.term ?? r })),
+    guides: guideSlugsForTerm(g, guides).flatMap((slug) => {
       const guide = guideBySlug(slug);
       return guide ? [{ slug, title: guide.title, excerpt: guide.excerpt }] : [];
     }),

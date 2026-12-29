@@ -18,6 +18,7 @@ import {
 import { PRODUCTS_CHECKED } from "@/data/products.generated";
 import { authorBySlug, EDITORIAL_TEAM_SLUG } from "@/data/site";
 import {
+  relatedVersus,
   VERSUS_BASE,
   versusOfKind,
   versusPath,
@@ -491,11 +492,7 @@ export function VersusPageView({ v }: { v: VersusPage }) {
   const nb = displayName(v.b);
   const faqs = versusFaqs(v, h);
   const team = authorBySlug(EDITORIAL_TEAM_SLUG);
-  const related = versusOfKind(v.kind)
-    .filter(
-      (o) => o.slug !== v.slug && [o.a.id, o.b.id].some((id) => id === v.a.id || id === v.b.id),
-    )
-    .slice(0, 6);
+  const related = relatedVersus(v);
 
   return (
     <SiteShell>

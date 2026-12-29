@@ -10,6 +10,7 @@ import {
   resolvePicks,
 } from "@/components/product-comparison";
 import { comparisonPath, comparisonsInHub, pageBy } from "@/data/comparisons";
+import { COMPARISON_GUIDES } from "@/data/related-links";
 import { displayName, pagedProductById, productPath } from "@/data/product-pages";
 import type { ComparisonHub, ComparisonPage, FinancialProduct } from "@/data/product-types";
 import { PRODUCTS_CHECKED } from "@/data/products.generated";
@@ -212,6 +213,7 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
   const related = page.related
     .map((r) => pageBy(r.hub, r.slug))
     .filter((p): p is ComparisonPage => Boolean(p));
+  const guides = COMPARISON_GUIDES[`${page.hub}/${page.slug}`] ?? [];
   const directory = HUB_DIRECTORY[page.hub];
   const popular = page.slug
     ? []
@@ -410,6 +412,27 @@ export function ComparisonPageView({ page }: { page: ComparisonPage }) {
               {directory.label} →
             </a>
           </p>
+        ) : null}
+
+        {guides.length ? (
+          <section className="mt-12" aria-labelledby="helpful-guides">
+            <h2 id="helpful-guides" className="font-display text-2xl">
+              Helpful guides
+            </h2>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+              {guides.map((g) => (
+                <li key={g.slug}>
+                  <Link
+                    to="/guides/$slug/"
+                    params={{ slug: g.slug }}
+                    className="block h-full rounded-xl border border-border p-4 font-medium transition-colors hover:bg-accent"
+                  >
+                    {g.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
         ) : null}
 
         {[...related, ...siblings].length ? (
