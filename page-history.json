@@ -1,6 +1,80 @@
 {
- "t": "2026-12-30T16:30:13+00:00",
+ "t": "2026-12-30T22:26:43+00:00",
  "events": [
+  {
+   "t": "2026-12-30T22:25:23Z",
+   "sha": "4aab7b1",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de empréstimos que aparecem nesta comparação",
+   "pages": [
+    [
+     "/best-loans/mortgage-lenders/",
+     "Best Mortgage Lenders in America"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T22:25:23Z",
+   "sha": "4aab7b1",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de U.S. Bank mortgage loans, Better Mortgage home loans",
+   "pages": [
+    [
+     "/best-loans/lenders/",
+     "Lista de empréstimos"
+    ],
+    [
+     "/institutions/",
+     "Instituições"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T22:25:23Z",
+   "sha": "4aab7b1",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Taxa: 30-year conventional fixed: 7.125% rate / 7.313% APR → 30-year conventional fixed: 7.375% rate / 7.511% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/us-bank-mortgage/",
+     "U.S. Bank mortgage loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T22:25:23Z",
+   "sha": "4aab7b1",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Mudou: taxa, tabela de taxas",
+   "pages": [
+    [
+     "/best-loans/lenders/better-mortgage/",
+     "Better Mortgage home loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T22:25:23Z",
+   "sha": "4aab7b1",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de U.S. Bank mortgage loans",
+   "pages": [
+    [
+     "/institutions/u-s-bank/",
+     "U.S. Bank"
+    ]
+   ]
+  },
   {
    "t": "2026-12-30T16:27:57Z",
    "sha": "3ebcad6",
