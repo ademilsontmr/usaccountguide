@@ -1,10 +1,10 @@
 {
- "ran": "2026-12-29T22:25:05+00:00",
+ "ran": "2026-12-30T16:26:50+00:00",
  "scope": "all",
  "checked": {
   "cards": 58,
   "savings": 29,
-  "loans": 15,
+  "loans": 14,
   "mortgage": 6
  },
  "changed": [
@@ -12,12 +12,44 @@
    "id": "better-mortgage",
    "name": "Better Mortgage home loans",
    "group": "mortgage",
-   "from": "30-year fixed: 6.750% rate / 7.024% APR",
-   "to": "30-year fixed: 6.750% rate / 7.032% APR",
+   "from": "30-year fixed: 6.750% rate / 7.032% APR",
+   "to": "30-year fixed: 6.750% rate / 7.042% APR",
    "url": "https://better.com/mortgage-rates"
+  },
+  {
+   "id": "wells-fargo-home-mortgage",
+   "name": "Wells Fargo Home Mortgage",
+   "group": "mortgage",
+   "from": "30-year fixed: 7.250% rate / 7.401% APR",
+   "to": "30-year fixed: 7.250% rate / 7.413% APR",
+   "url": "https://www.wellsfargo.com/mortgage/rates/"
+  },
+  {
+   "id": "chase-home-lending",
+   "name": "Chase Home Lending mortgages",
+   "group": "mortgage",
+   "from": "30-year fixed conventional: 7.000% rate / 7.208% APR",
+   "to": "30-year fixed conventional: 7.125% rate / 7.305% APR",
+   "url": "https://www.chase.com/personal/mortgage/mortgage-rates"
+  },
+  {
+   "id": "veterans-united-home-loans",
+   "name": "Veterans United VA home loans",
+   "group": "mortgage",
+   "from": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
+   "to": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
+   "url": "https://www.veteransunited.com/va-loans/va-mortgage-rates/"
   }
  ],
- "review": [],
+ "review": [
+  {
+   "id": "prosper-personal-loan",
+   "name": "Prosper Personal Loan",
+   "group": "loans",
+   "why": "o site recusou a leitura automática",
+   "url": "https://www.prosper.com/personal-loans"
+  }
+ ],
  "manual": [
   {
    "id": "ally-spending-account",
@@ -496,24 +528,10 @@
    "url": "https://www.navyfederal.org/checking-savings/checking/everyday-checking.html"
   }
  ],
- "closed": [
-  {
-   "id": "amex-blue-cash-everyday:introApr",
-   "name": "Blue Cash Everyday Card from American Express (taxa promocional)",
-   "group": "cards",
-   "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
-   "why": "a página mudou de texto; não achei o valor com segurança"
-  }
- ],
+ "closed": [],
  "year": null,
- "terms": 189,
- "pending": {
-  "citi-double-cash:welcomeBonus": [
-   "200",
-   "750",
-   "3"
-  ]
- },
+ "terms": 190,
+ "pending": {},
  "banks": [
   {
    "name": "Alliant",
@@ -732,12 +750,46 @@
    "closed": 0
   }
  ],
- "misses": {
-  "amex-blue-cash-everyday:introApr": 1
- },
+ "misses": {},
  "outcome": "publicado",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52626327883",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52790418685",
  "changes": [
+  {
+   "id": "better-mortgage",
+   "name": "Better Mortgage home loans",
+   "group": "mortgage",
+   "from": "30-year fixed: 6.750% rate / 7.032% APR",
+   "to": "30-year fixed: 6.750% rate / 7.042% APR",
+   "url": "https://better.com/mortgage-rates",
+   "t": "2026-12-30T16:26:50+00:00"
+  },
+  {
+   "id": "wells-fargo-home-mortgage",
+   "name": "Wells Fargo Home Mortgage",
+   "group": "mortgage",
+   "from": "30-year fixed: 7.250% rate / 7.401% APR",
+   "to": "30-year fixed: 7.250% rate / 7.413% APR",
+   "url": "https://www.wellsfargo.com/mortgage/rates/",
+   "t": "2026-12-30T16:26:50+00:00"
+  },
+  {
+   "id": "chase-home-lending",
+   "name": "Chase Home Lending mortgages",
+   "group": "mortgage",
+   "from": "30-year fixed conventional: 7.000% rate / 7.208% APR",
+   "to": "30-year fixed conventional: 7.125% rate / 7.305% APR",
+   "url": "https://www.chase.com/personal/mortgage/mortgage-rates",
+   "t": "2026-12-30T16:26:50+00:00"
+  },
+  {
+   "id": "veterans-united-home-loans",
+   "name": "Veterans United VA home loans",
+   "group": "mortgage",
+   "from": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
+   "to": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
+   "url": "https://www.veteransunited.com/va-loans/va-mortgage-rates/",
+   "t": "2026-12-30T16:26:50+00:00"
+  },
   {
    "id": "better-mortgage",
    "name": "Better Mortgage home loans",
@@ -867,6 +919,13 @@
  ],
  "articles": [
   {
+   "slug": "credit-freeze-vs-fraud-alert",
+   "title": "Credit Freeze vs Fraud Alert: Which One Do You Need?",
+   "result": "publicado",
+   "why": "",
+   "t": "2026-12-30T16:26:50+00:00"
+  },
+  {
    "slug": "debt-validation-letter",
    "title": "Debt Validation Letter: How to Dispute a Debt in 30 Days",
    "result": "publicado",
@@ -889,6 +948,15 @@
   }
  ],
  "runs": [
+  {
+   "t": "2026-12-30T16:26:50+00:00",
+   "scope": "all",
+   "checked": 107,
+   "changed": 4,
+   "review": 1,
+   "outcome": "publicado",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52790418685"
+  },
   {
    "t": "2026-12-29T22:25:05+00:00",
    "scope": "all",
