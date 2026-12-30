@@ -8381,6 +8381,290 @@ export const guides: Guide[] = [
       "credit-score",
     ],
   },
+  {
+    slug: "credit-freeze-vs-fraud-alert",
+    title: "Credit Freeze vs Fraud Alert: Which One Do You Need?",
+    excerpt: "Compare a credit freeze and a fraud alert: what each one blocks, how long it lasts, how to place or lift it for free, and what neither one can stop.",
+    category: "Credit",
+    keywords: [
+      "credit freeze",
+      "credit freeze vs fraud alert",
+      "how long does a credit freeze last",
+      "how to freeze your credit",
+      "how to unfreeze credit",
+      "extended fraud alert",
+      "credit lock",
+      "child credit freeze",
+    ],
+    readTime: "6 min",
+    author: "editorial-team",
+    reviewer: "",
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    keyTakeaways: [
+      "A credit freeze blocks new lenders from seeing your report and stays until you remove it; it is free.",
+      "A fraud alert lets lenders see your report but tells them to verify your identity first; the initial alert lasts one year.",
+      "A freeze has to be placed at all three credit bureaus, while a fraud alert needs only one request.",
+      "Online or phone freeze requests must take effect within one business day, and lifts within one hour.",
+      "Neither tool stops fraud on accounts you already have, so keep checking your statements.",
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "Credit Freeze or Fraud Alert: The Short Answer",
+        body: [
+          "A **credit freeze** is the stronger of the two protections: it stops a credit bureau from releasing your report to new lenders until you lift it. A fraud alert leaves your report visible but asks businesses to confirm who you are before they open credit in your name. Both are free.",
+          "If you are not planning to apply for credit soon, or your Social Security number has been exposed, a freeze is usually the better fit. If you expect to apply and want a warning flag without unlocking anything, a fraud alert may be enough. You can also use both.",
+          {
+            type: "table",
+            caption: "Credit freeze vs. fraud alerts",
+            columns: [
+              "Tool",
+              "Who can use it",
+              "How long it lasts",
+              "Where to request it",
+            ],
+            rows: [
+              [
+                "Credit freeze",
+                "Anyone",
+                "Until you remove it",
+                "Each of the three bureaus",
+              ],
+              [
+                "Initial fraud alert",
+                "Anyone who suspects fraud or identity theft",
+                "One year, renewable",
+                "Any one bureau",
+              ],
+              [
+                "Extended fraud alert",
+                "Identity theft victims with a report",
+                "Seven years",
+                "Any one bureau",
+              ],
+              [
+                "Active duty alert",
+                "Active duty servicemembers",
+                "One year, renewable for a deployment",
+                "Any one bureau",
+              ],
+            ],
+            note: "All four are free. The three nationwide bureaus are Equifax, Experian and TransUnion.",
+          },
+        ],
+      },
+      {
+        id: "what-a-freeze-blocks",
+        heading: "What a Credit Freeze Does and Does Not Block",
+        body: [
+          "Lenders usually will not approve an account when they cannot see your file. That makes it much harder for a thief to borrow as you. It also means your own applications can stall: a lender may treat one as incomplete if you leave the freeze on.",
+          "A freeze does not lower your credit score, according to the [[CFPB|https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-freeze-or-security-freeze-on-my-credit-report-en-1341/]]. If you are working on that number, see [[how to build your credit score|/guides/how-to-build-credit-score]].",
+          {
+            type: "subheading",
+            text: "Who can still see a frozen report",
+          },
+          "The [[federal freeze law|https://www.law.cornell.edu/uscode/text/15/1681c-1]] lists exceptions. A freeze does not apply to reports used by:",
+          {
+            type: "list",
+            items: [
+              "Companies you already have or had an account with, and their collectors, to review or collect the account",
+              "Insurers for underwriting",
+              "Employers, landlords and others doing background screening",
+              "Certain government and law enforcement requests, including child support agencies",
+              "Prescreened credit and insurance offers",
+              "Credit monitoring services you signed up for, and requests you make for your own report or score",
+            ],
+          },
+          {
+            type: "callout",
+            tone: "warning",
+            title: "A freeze does not guard existing accounts",
+            text: "Someone who steals your card number or gets into your bank login is not applying for new credit, so a freeze will not stop them. Review statements and report unfamiliar charges to the card issuer or bank right away.",
+          },
+        ],
+      },
+      {
+        id: "how-to-freeze",
+        heading: "How to Freeze Your Credit at All Three Bureaus",
+        body: [
+          "A freeze at one bureau does not carry over to the others, so you need three separate requests. The [[USA.gov credit freeze page|https://www.usa.gov/credit-freeze]] says you can ask online, by phone or by mail.",
+          {
+            type: "steps",
+            items: [
+              {
+                title: "Equifax",
+                text: "Use a myEquifax account or call (888) 298-0045, as listed on the [[Equifax freeze page|https://www.equifax.com/personal/credit-report-services/credit-freeze/]].",
+              },
+              {
+                title: "Experian",
+                text: "Use a free Experian account or call 888-397-3742. The [[Experian freeze center|https://www.experian.com/freeze/center.html]] also gives a mailing address.",
+              },
+              {
+                title: "TransUnion",
+                text: "Go to TransUnion's own website and follow its security freeze instructions for online, phone or mail requests.",
+              },
+              {
+                title: "Save the confirmations",
+                text: "Keep each confirmation and your account logins somewhere safe. You will need access to each account when you want to lift a freeze.",
+              },
+            ],
+          },
+          {
+            type: "subheading",
+            text: "Deadlines the bureaus must meet",
+          },
+          {
+            type: "table",
+            caption: "Federal deadlines for freeze requests",
+            columns: [
+              "Action",
+              "Online or phone",
+              "By mail",
+            ],
+            rows: [
+              [
+                "Place a freeze",
+                "1 business day",
+                "3 business days",
+              ],
+              [
+                "Lift or remove a freeze",
+                "1 hour",
+                "3 business days",
+              ],
+            ],
+            note: "Counted from when the bureau receives your request. Written confirmation of a new freeze is due within 5 business days of placing it.",
+          },
+          "Ignore any offer to sell you a freeze. Bureaus do sell **credit locks**, sometimes for a fee, and the CFPB says they are no more effective than a free security freeze.",
+        ],
+      },
+      {
+        id: "lifting-a-freeze",
+        heading: "How to Unfreeze Credit Before You Apply",
+        body: [
+          "You can remove a freeze for good or lift it temporarily for a period you choose. A temporary lift means the freeze comes back on its own, so you do not have to remember to restore it.",
+          "Ask the lender, landlord or other company which bureau it will check. If it can tell you, lifting only that one may be enough. If it cannot, lift all three.",
+          "Do this before you submit the application. Online and phone lifts are fast, but a mailed request can take three business days. Planning matters most for a mortgage or car loan, where a delay can hold up the whole purchase. Before applying, you can also check your numbers with the [[debt-to-income calculator|/calculators/debt-to-income-calculator]].",
+        ],
+      },
+      {
+        id: "fraud-alerts",
+        heading: "How Fraud Alerts Work",
+        body: [
+          "You request a fraud alert from just one of the three bureaus, and it must pass the request to the other two. You will have to prove your identity.",
+          {
+            type: "subheading",
+            text: "Initial fraud alert",
+          },
+          "This is for anyone who suspects in good faith that they are, or are about to become, a victim of fraud or identity theft. It lasts one year and you can renew it. A business that sees it must take reasonable steps to confirm your identity before opening a new credit plan, adding a card or raising a limit at your request. If you list a phone number, it must call you or otherwise verify the application.",
+          "Equifax, for example, takes alert requests online, by mail or on its automated line at 888-836-6351, as its [[fraud alert page|https://www.equifax.com/personal/credit-report-services/credit-fraud-alerts/]] explains.",
+          {
+            type: "subheading",
+            text: "Extended fraud alert",
+          },
+          "This lasts seven years and requires an identity theft report, such as an FTC report or a police report. Businesses must contact you in person or through the contact method you chose before extending that new credit. The bureaus also take you off prescreened credit and insurance offer lists for five years, unless you ask them not to.",
+          {
+            type: "subheading",
+            text: "Active duty alert",
+          },
+          "Servicemembers on active duty can add an alert that lasts at least one year and removes them from prescreened offer lists for two years.",
+          "You can ask a bureau to remove any alert early if you prove your identity. The [[FTC guide to freezes and fraud alerts|https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts]] summarizes each option.",
+        ],
+      },
+      {
+        id: "children",
+        heading: "Freezing a Child's Credit",
+        body: [
+          "Parents and guardians can request a free freeze for a child under 16. The process differs from an adult freeze, and bureaus may ask for your ID, proof of address, the child's birth certificate and Social Security card, or proof of guardianship, according to the [[FTC guide to child identity theft|https://consumer.ftc.gov/articles/how-protect-your-child-identity-theft]].",
+          "Teens who are 16 or 17 can request and remove a freeze themselves. A child's freeze stays until someone with the right to do so asks the bureaus to remove it. Adults with legal authority, such as a guardian or a person holding power of attorney, can also freeze the file of an incapacitated adult.",
+        ],
+      },
+      {
+        id: "identity-theft",
+        heading: "What to Do if Someone Already Used Your Identity",
+        body: [
+          "A freeze or alert helps prevent the next account. It does not clean up one that was already opened. Work through these steps:",
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Report the theft at [[IdentityTheft.gov|https://www.identitytheft.gov/]], the FTC's site.",
+              "Contact the company where the fraudulent account or charge appeared.",
+              "Place a freeze, and consider an extended fraud alert using your identity theft report.",
+              "Check your reports. [[AnnualCreditReport.com offers free weekly reports|https://consumer.ftc.gov/articles/free-credit-reports]] from all three bureaus, and you can also call 877-322-8228.",
+              "Dispute any account or inquiry that is not yours.",
+            ],
+          },
+          "Our guide to [[disputing credit report errors|/guides/dispute-credit-report-errors]] covers the steps and deadlines. If a collector contacts you about a debt you did not take on, read about the [[debt validation letter|/guides/debt-validation-letter]].",
+          "If a bureau misses a deadline or will not process your request, you can [[submit a complaint to the CFPB|https://www.consumerfinance.gov/complaint/]].",
+        ],
+      },
+      {
+        id: "bottom-line",
+        heading: "Bottom Line: Pick the Protection That Fits",
+        body: [
+          "Choose a freeze when you want to shut the door to new accounts and can plan a few lifts. Choose a fraud alert when you want one request that reaches all three bureaus and keeps your file available to lenders. Victims of identity theft have a longer alert option worth using alongside a freeze.",
+          "Either way, protection is only part of the job. Pull your reports this week, and if you find something that is not yours, follow our [[step-by-step dispute guide|/guides/dispute-credit-report-errors]].",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long does a credit freeze last?",
+        a: "Under federal law it stays in place until you ask the bureau to remove it. A bureau can also remove one placed because of a material misrepresentation, after notifying you in writing.",
+      },
+      {
+        q: "Is a credit freeze really free?",
+        a: "Yes. Placing, temporarily lifting and removing a security freeze at Equifax, Experian and TransUnion costs nothing. A credit lock is a different product and may carry a fee.",
+      },
+      {
+        q: "Can I have a freeze and a fraud alert at the same time?",
+        a: "Yes. The freeze limits who can get your report, and the alert tells businesses that can see it to verify your identity before extending new credit.",
+      },
+      {
+        q: "Will a credit freeze stop prescreened offers?",
+        a: "No. Prescreened offers are one of the exceptions to a freeze. Extended and active duty alerts remove you from those lists for a set period.",
+      },
+      {
+        q: "Do I need a PIN to lift my freeze?",
+        a: "Experian says you no longer need a PIN and can manage the freeze with a free account. Equifax lets phone callers verify identity with a one-time text code or questions based on the credit report.",
+      },
+    ],
+    sources: [
+      "15 U.S.C. 1681c-1: fraud alerts and security freezes (Cornell LII)",
+      "FTC: Credit freezes and fraud alerts",
+      "CFPB: What is a credit freeze or security freeze?",
+      "USA.gov: Credit freeze",
+      "FTC: How to protect your child from identity theft",
+      "FTC: Free credit reports",
+      "Equifax: Security freeze",
+      "Equifax: Fraud alerts",
+      "Experian: Security freeze center",
+    ],
+    sourceLinks: {
+      "15 U.S.C. 1681c-1: fraud alerts and security freezes (Cornell LII)": "https://www.law.cornell.edu/uscode/text/15/1681c-1",
+      "FTC: Credit freezes and fraud alerts": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts",
+      "CFPB: What is a credit freeze or security freeze?": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-freeze-or-security-freeze-on-my-credit-report-en-1341/",
+      "USA.gov: Credit freeze": "https://www.usa.gov/credit-freeze",
+      "FTC: How to protect your child from identity theft": "https://consumer.ftc.gov/articles/how-protect-your-child-identity-theft",
+      "FTC: Free credit reports": "https://consumer.ftc.gov/articles/free-credit-reports",
+      "Equifax: Security freeze": "https://www.equifax.com/personal/credit-report-services/credit-freeze/",
+      "Equifax: Fraud alerts": "https://www.equifax.com/personal/credit-report-services/credit-fraud-alerts/",
+      "Experian: Security freeze center": "https://www.experian.com/freeze/center.html",
+    },
+    calculators: [
+      "debt-to-income-calculator",
+    ],
+    related: [
+      "dispute-credit-report-errors",
+      "how-to-build-credit-score",
+      "debt-validation-letter",
+    ],
+    terms: [
+      "credit-score",
+    ],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);

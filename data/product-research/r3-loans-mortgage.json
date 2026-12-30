@@ -98,13 +98,13 @@
     "category": "bank",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed conventional: 7.000% rate / 7.208% APR",
-      "conditions": "Sample shown for demonstration purposes: $350,000 loan, 30-year fixed-rate conventional, ZIP code 60629, with 2.063 discount points. Rates as of 10:26 AM ET, December 29th, 2026."
+      "value": "30-year fixed conventional: 7.125% rate / 7.305% APR",
+      "conditions": "Sample shown for demonstration purposes: $350,000 loan, 30-year fixed-rate conventional, ZIP code 60629, with 1.78 discount points. Rates as of 9:51 AM ET, December 30th, 2026."
     },
     "rateTable": [
       {
-        "label": "30-year fixed conventional, $350,000 loan, ZIP 60629, 2.063 points",
-        "value": "7.000% rate / 7.208% APR"
+        "label": "30-year fixed conventional, $350,000 loan, ZIP 60629, 1.78 points",
+        "value": "7.125% rate / 7.305% APR"
       }
     ],
     "introApr": null,
@@ -145,8 +145,8 @@
       "https://www.chase.com/personal/mortgage/mortgage-rates",
       "https://www.chase.com/personal/mortgage/affordablelending"
     ],
-    "asOf": "2026-12-29 (checked)",
-    "termsChanged": "2026-12-29T11:48:00-05:00",
+    "asOf": "2026-12-30 (checked)",
+    "termsChanged": "2026-12-30T11:21:00-05:00",
     "editorial": {
       "bestFor": "Best for grants in eligible neighborhoods",
       "why": "Chase offers a $2,500 or $5,000 Homebuyer Grant in eligible census tracts, a 3% down DreaMaker mortgage, and a closing guarantee that pays $5,000 if an eligible loan does not close on time.",
@@ -265,25 +265,25 @@
     "category": "bank",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed: 7.250% rate / 7.401% APR",
-      "conditions": "Purchase sample based on a home in Austin, TX with a purchase price of $400,000 and a down payment of $80,000; points $2,400. Rates, terms and fees as of 12/29/2026 10:16 AM Eastern Standard Time. Credit score assumption not shown on the summary page."
+      "value": "30-year fixed: 7.250% rate / 7.413% APR",
+      "conditions": "Purchase sample based on a home in Austin, TX with a purchase price of $400,000 and a down payment of $80,000; points $2,800. Rates, terms and fees as of 12/30/2026 10:15 AM Eastern Standard Time. Credit score assumption not shown on the summary page."
     },
     "rateTable": [
       {
-        "label": "30-year fixed rate (points $2,400)",
-        "value": "7.250% rate / 7.401% APR"
+        "label": "30-year fixed rate (points $2,800)",
+        "value": "7.250% rate / 7.413% APR"
       },
       {
-        "label": "15-year fixed rate (points $2,400)",
-        "value": "6.500% rate / 6.738% APR"
+        "label": "15-year fixed rate (points $2,800)",
+        "value": "6.500% rate / 6.756% APR"
       },
       {
-        "label": "30-year fixed-rate VA (points $2,430)",
-        "value": "6.625% rate / 6.847% APR"
+        "label": "30-year fixed-rate VA (points $2,835)",
+        "value": "6.625% rate / 6.858% APR"
       },
       {
         "label": "7/6-month ARM (points $2,400)",
-        "value": "6.875% rate / 7.023% APR"
+        "value": "6.875% rate / 7.022% APR"
       }
     ],
     "introApr": null,
@@ -328,8 +328,8 @@
       "https://www.wellsfargo.com/mortgage/loan-programs/",
       "https://www.wellsfargo.com/mortgage/buying-a-house/affordable-options/"
     ],
-    "asOf": "2026-12-29 (checked)",
-    "termsChanged": "2026-12-29T11:48:00-05:00",
+    "asOf": "2026-12-30 (checked)",
+    "termsChanged": "2026-12-30T11:21:00-05:00",
     "editorial": {
       "bestFor": "Best for down payment grants",
       "why": "Wells Fargo offers a Homebuyer Access down payment grant starting at $5,000 and a Dream. Plan. Home. closing cost credit of up to $5,000 in certain areas, along with a 3% down fixed-rate mortgage.",
@@ -667,7 +667,7 @@
     "rate": {
       "kind": "APR",
       "value": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
-      "conditions": "Rates as of Dec 29, 2026, with 1.5625 points ($4,609.38). Assumes a 720 credit score, $295,000 loan, no down payment, 30-day lock, owner-occupied primary residence, 181 days of active regular service, no service-connected disability and no prior VA loan use. APR includes the VA Funding Fee."
+      "conditions": "Rates as of Dec 30, 2026, with 1.5625 points ($4,609.38). Assumes a 720 credit score, $295,000 loan, no down payment, 30-day lock, owner-occupied primary residence, 181 days of active regular service, no service-connected disability and no prior VA loan use. APR includes the VA Funding Fee."
     },
     "rateTable": [
       {
@@ -683,24 +683,24 @@
         "value": "5.875% rate / 6.618% APR"
       },
       {
-        "label": "30-year fixed VA jumbo purchase (1.2500 points)",
-        "value": "6.625% rate / 7.047% APR"
+        "label": "30-year fixed VA jumbo purchase (0.3750 points)",
+        "value": "6.875% rate / 7.219% APR"
       },
       {
         "label": "30-year VA cash-out refinance (0.2500 points)",
         "value": "6.990% rate / 7.324% APR"
       },
       {
-        "label": "30-year VA cash-out jumbo refinance (0.1250 points)",
-        "value": "6.990% rate / 7.312% APR"
+        "label": "30-year VA cash-out jumbo refinance (0.2500 points)",
+        "value": "6.990% rate / 7.324% APR"
       },
       {
         "label": "30-year Streamline (IRRRL) refinance (2.0000 points)",
         "value": "6.750% rate / 7.089% APR"
       },
       {
-        "label": "30-year Streamline (IRRRL) jumbo refinance (1.3750 points)",
-        "value": "6.990% rate / 7.273% APR"
+        "label": "30-year Streamline (IRRRL) jumbo refinance (1.5000 points)",
+        "value": "6.990% rate / 7.285% APR"
       }
     ],
     "introApr": null,
@@ -739,8 +739,8 @@
       "https://www.veteransunited.com/va-loans/va-mortgage-rates/",
       "https://www.veteransunited.com/"
     ],
-    "asOf": "2026-12-29 (checked)",
-    "termsChanged": "2026-12-29T11:48:00-05:00",
+    "asOf": "2026-12-30 (checked)",
+    "termsChanged": "2026-12-30T11:21:00-05:00",
     "editorial": {
       "bestFor": "Best for VA loan specialists",
       "why": "Veterans United says it provided more VA home loans by volume than any other lender as of Oct. 2026, and it publishes daily VA purchase, jumbo and refinance rates with the points behind them.",
@@ -924,40 +924,40 @@
     "category": "online",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed: 6.750% rate / 7.032% APR",
-      "conditions": "Estimated rate current as of Dec 29, 2026 with 2.37 points ($8,292), shown for ZIP code 50307. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
+      "value": "30-year fixed: 6.750% rate / 7.042% APR",
+      "conditions": "Estimated rate current as of Dec 30, 2026 with 2.47 points ($8,632), shown for ZIP code 97818. Assumes closing costs paid out of pocket, debt-to-income below 35%, single-family primary residence, 20% down payment and a credit score of 760 or higher. Subject to lender approval and not guaranteed."
     },
     "rateTable": [
       {
-        "label": "30-year fixed (2.37 points, $8,292)",
-        "value": "6.750% rate / 7.032% APR"
+        "label": "30-year fixed (2.47 points, $8,632)",
+        "value": "6.750% rate / 7.042% APR"
       },
       {
-        "label": "30-year fixed FHA (2.06 points, $7,222)",
-        "value": "6.375% rate / 7.419% APR"
+        "label": "30-year fixed FHA (2.11 points, $7,379)",
+        "value": "6.375% rate / 7.424% APR"
       },
       {
-        "label": "20-year fixed (2.06 points, $7,198)",
-        "value": "6.500% rate / 6.824% APR"
+        "label": "20-year fixed (2.18 points, $7,615)",
+        "value": "6.500% rate / 6.840% APR"
       },
       {
-        "label": "15-year fixed (2.01 points, $7,030)",
-        "value": "6.125% rate / 6.518% APR"
+        "label": "15-year fixed (2.00 points, $7,006)",
+        "value": "6.125% rate / 6.517% APR"
       },
       {
-        "label": "10-year fixed (2.21 points, $7,721)",
-        "value": "6.000% rate / 6.599% APR"
+        "label": "10-year fixed (2.25 points, $7,865)",
+        "value": "6.000% rate / 6.609% APR"
       },
       {
-        "label": "10/6m ARM (2.20 points, $7,704)",
-        "value": "6.625% rate / 6.971% APR"
+        "label": "10/6m ARM (2.23 points, $7,808)",
+        "value": "6.625% rate / 6.974% APR"
       },
       {
-        "label": "7/6m ARM (2.04 points, $7,145)",
-        "value": "6.500% rate / 6.925% APR"
+        "label": "7/6m ARM (2.06 points, $7,224)",
+        "value": "6.500% rate / 6.927% APR"
       },
       {
-        "label": "5/6m ARM (2.05 points, $7,187)",
+        "label": "5/6m ARM (2.06 points, $7,214)",
         "value": "6.375% rate / 6.921% APR"
       }
     ],
@@ -1000,8 +1000,8 @@
       "https://better.com/",
       "https://better.com/faq"
     ],
-    "asOf": "2026-12-29 (checked)",
-    "termsChanged": "2026-12-29T17:20:00-05:00",
+    "asOf": "2026-12-30 (checked)",
+    "termsChanged": "2026-12-30T11:21:00-05:00",
     "editorial": {
       "bestFor": "Best for fast online rate quotes",
       "why": "Better shows rates, APRs and the dollar cost of points for eight loan types and offers a personalized quote in as little as 3 minutes with no impact to your credit score.",
