@@ -1,10 +1,10 @@
 {
- "ran": "2026-12-30T16:26:50+00:00",
+ "ran": "2026-12-30T22:24:45+00:00",
  "scope": "all",
  "checked": {
   "cards": 58,
   "savings": 29,
-  "loans": 14,
+  "loans": 15,
   "mortgage": 6
  },
  "changed": [
@@ -12,44 +12,20 @@
    "id": "better-mortgage",
    "name": "Better Mortgage home loans",
    "group": "mortgage",
-   "from": "30-year fixed: 6.750% rate / 7.032% APR",
+   "from": "30-year fixed: 6.750% rate / 7.042% APR",
    "to": "30-year fixed: 6.750% rate / 7.042% APR",
    "url": "https://better.com/mortgage-rates"
   },
   {
-   "id": "wells-fargo-home-mortgage",
-   "name": "Wells Fargo Home Mortgage",
+   "id": "us-bank-mortgage",
+   "name": "U.S. Bank mortgage loans",
    "group": "mortgage",
-   "from": "30-year fixed: 7.250% rate / 7.401% APR",
-   "to": "30-year fixed: 7.250% rate / 7.413% APR",
-   "url": "https://www.wellsfargo.com/mortgage/rates/"
-  },
-  {
-   "id": "chase-home-lending",
-   "name": "Chase Home Lending mortgages",
-   "group": "mortgage",
-   "from": "30-year fixed conventional: 7.000% rate / 7.208% APR",
-   "to": "30-year fixed conventional: 7.125% rate / 7.305% APR",
-   "url": "https://www.chase.com/personal/mortgage/mortgage-rates"
-  },
-  {
-   "id": "veterans-united-home-loans",
-   "name": "Veterans United VA home loans",
-   "group": "mortgage",
-   "from": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
-   "to": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
-   "url": "https://www.veteransunited.com/va-loans/va-mortgage-rates/"
+   "from": "30-year conventional fixed: 7.125% rate / 7.313% APR",
+   "to": "30-year conventional fixed: 7.375% rate / 7.511% APR",
+   "url": "https://www.usbank.com/home-loans/mortgage/mortgage-rates.html"
   }
  ],
- "review": [
-  {
-   "id": "prosper-personal-loan",
-   "name": "Prosper Personal Loan",
-   "group": "loans",
-   "why": "o site recusou a leitura automática",
-   "url": "https://www.prosper.com/personal-loans"
-  }
- ],
+ "review": [],
  "manual": [
   {
    "id": "ally-spending-account",
@@ -752,8 +728,26 @@
  ],
  "misses": {},
  "outcome": "publicado",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52790418685",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52851916408",
  "changes": [
+  {
+   "id": "better-mortgage",
+   "name": "Better Mortgage home loans",
+   "group": "mortgage",
+   "from": "30-year fixed: 6.750% rate / 7.042% APR",
+   "to": "30-year fixed: 6.750% rate / 7.042% APR",
+   "url": "https://better.com/mortgage-rates",
+   "t": "2026-12-30T22:24:45+00:00"
+  },
+  {
+   "id": "us-bank-mortgage",
+   "name": "U.S. Bank mortgage loans",
+   "group": "mortgage",
+   "from": "30-year conventional fixed: 7.125% rate / 7.313% APR",
+   "to": "30-year conventional fixed: 7.375% rate / 7.511% APR",
+   "url": "https://www.usbank.com/home-loans/mortgage/mortgage-rates.html",
+   "t": "2026-12-30T22:24:45+00:00"
+  },
   {
    "id": "better-mortgage",
    "name": "Better Mortgage home loans",
@@ -948,6 +942,15 @@
   }
  ],
  "runs": [
+  {
+   "t": "2026-12-30T22:24:45+00:00",
+   "scope": "all",
+   "checked": 108,
+   "changed": 2,
+   "review": 0,
+   "outcome": "publicado",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/52851916408"
+  },
   {
    "t": "2026-12-30T16:26:50+00:00",
    "scope": "all",
