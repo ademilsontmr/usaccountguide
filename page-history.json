@@ -1,6 +1,200 @@
 {
- "t": "2026-12-29T22:28:00+00:00",
+ "t": "2026-12-30T16:30:13+00:00",
  "events": [
+  {
+   "t": "2026-12-30T16:27:57Z",
+   "sha": "3ebcad6",
+   "robot": true,
+   "note": "",
+   "new": true,
+   "why": "Guia novo",
+   "pages": [
+    [
+     "/guides/credit-freeze-vs-fraud-alert/",
+     "Credit Freeze vs Fraud Alert: Which One Do You Need?"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T16:27:57Z",
+   "sha": "3ebcad6",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Lista com guia novo: Credit Freeze vs Fraud Alert: Which One Do You Need?",
+   "pages": [
+    [
+     "/",
+     "Página inicial"
+    ],
+    [
+     "/guides/",
+     "Lista de guias"
+    ],
+    [
+     "/guides/page/2/",
+     "Lista de guias, página 2"
+    ],
+    [
+     "/guides/page/3/",
+     "Lista de guias, página 3"
+    ],
+    [
+     "/guides/page/4/",
+     "Lista de guias, página 4"
+    ],
+    [
+     "/guides/page/5/",
+     "Lista de guias, página 5"
+    ],
+    [
+     "/guides/page/6/",
+     "Lista de guias, página 6"
+    ],
+    [
+     "/guides/page/7/",
+     "Lista de guias, página 7"
+    ],
+    [
+     "/guides/page/8/",
+     "Lista de guias, página 8"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T16:27:57Z",
+   "sha": "3ebcad6",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de Chase Home Lending mortgages, Wells Fargo Home Mortgage, Veterans United VA home loans e mais 1",
+   "pages": [
+    [
+     "/best-loans/",
+     "Best Loans in the USA"
+    ],
+    [
+     "/best-loans/lenders/",
+     "Lista de empréstimos"
+    ],
+    [
+     "/institutions/",
+     "Instituições"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T16:27:57Z",
+   "sha": "3ebcad6",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de empréstimos que aparecem nesta comparação",
+   "pages": [
+    [
+     "/best-loans/mortgage-lenders/",
+     "Best Mortgage Lenders in America"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T16:27:57Z",
+   "sha": "3ebcad6",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Taxa: 30-year fixed conventional: 7.000% rate / 7.208% APR → 30-year fixed conventional: 7.125% rate / 7.305% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/chase-home-lending/",
+     "Chase Home Lending mortgages"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T16:27:57Z",
+   "sha": "3ebcad6",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Taxa: 30-year fixed: 7.250% rate / 7.401% APR → 30-year fixed: 7.250% rate / 7.413% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/wells-fargo-home-mortgage/",
+     "Wells Fargo Home Mortgage"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T16:27:57Z",
+   "sha": "3ebcad6",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Mudou: taxa, tabela de taxas",
+   "pages": [
+    [
+     "/best-loans/lenders/veterans-united-home-loans/",
+     "Veterans United VA home loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T16:27:57Z",
+   "sha": "3ebcad6",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Taxa: 30-year fixed: 6.750% rate / 7.032% APR → 30-year fixed: 6.750% rate / 7.042% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/better-mortgage/",
+     "Better Mortgage home loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T16:27:57Z",
+   "sha": "3ebcad6",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de Chase Home Lending mortgages",
+   "pages": [
+    [
+     "/institutions/chase/",
+     "Chase"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T16:27:57Z",
+   "sha": "3ebcad6",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de Wells Fargo Home Mortgage",
+   "pages": [
+    [
+     "/institutions/wells-fargo/",
+     "Wells Fargo"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-30T16:27:57Z",
+   "sha": "3ebcad6",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Conteúdo revisado",
+   "pages": [
+    [
+     "/credit/",
+     "Credit"
+    ]
+   ]
+  },
   {
    "t": "2026-12-29T22:26:08Z",
    "sha": "24dfe77",
