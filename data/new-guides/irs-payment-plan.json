@@ -1,0 +1,300 @@
+{
+  "slug": "irs-payment-plan",
+  "title": "IRS Payment Plan: Who Qualifies, Fees and Real Costs",
+  "excerpt": "Can't pay your tax bill? See how an IRS payment plan works, who can apply online, what the setup fees, interest and penalties cost, and how to keep it.",
+  "category": "Debt",
+  "mainKeyword": "IRS payment plan",
+  "keywords": [
+    "IRS payment plan online",
+    "IRS installment agreement",
+    "IRS payment plan fees",
+    "Form 9465",
+    "can't pay my taxes",
+    "IRS short-term payment plan",
+    "IRS payment plan interest rate"
+  ],
+  "keyTakeaways": [
+    "A short-term plan gives individuals up to 180 days to pay, with no setup fee.",
+    "A monthly plan set up online costs $29 with direct debit or $69 with other payment methods.",
+    "Interest and penalties keep growing until the balance is paid, so a shorter plan costs less.",
+    "You can apply online for a long-term plan if you owe $50,000 or less and have filed all required returns.",
+    "File your return on time even if you cannot pay, because the penalty for filing late is much larger."
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "heading": "What is an IRS payment plan?",
+      "body": [
+        "An IRS payment plan is an agreement that lets you pay a tax bill over time instead of all at once. The short answer: if you owe less than $100,000, you can ask online for up to 180 days to pay. If you owe $50,000 or less and have filed all required returns, you can ask online for monthly payments.",
+        "A plan does not freeze your bill. [[Interest|/glossary/interest]] and penalties keep building until you pay it off. Still, it is far better than ignoring the balance. This guide covers individuals, including sole proprietors and independent contractors. Other businesses follow different rules and cannot apply through the individual online tool.",
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "File on time, even without the money",
+          "text": "The [[failure-to-file penalty|https://www.irs.gov/payments/failure-to-file-penalty]] is 5% of the unpaid tax for each month or part of a month your return is late, up to 25%. The failure-to-pay penalty usually starts at 0.5% a month. An extension to file does not give you more time to pay."
+        }
+      ]
+    },
+    {
+      "id": "plan-types",
+      "heading": "Short-term and long-term plans compared",
+      "body": [
+        "The IRS offers [[two main kinds of plan|https://www.irs.gov/payments/payment-plans-installment-agreements]] for people who cannot pay in full today.",
+        {
+          "type": "table",
+          "caption": "IRS payment plan options for individuals",
+          "columns": [
+            "Feature",
+            "Short-term plan",
+            "Long-term plan"
+          ],
+          "rows": [
+            [
+              "Time to pay",
+              "180 days or less",
+              "Monthly payments"
+            ],
+            [
+              "Online limit (tax, penalties and interest)",
+              "Less than $100,000",
+              "$50,000 or less"
+            ],
+            [
+              "Setup fee online",
+              "$0",
+              "$29 direct debit, $69 other methods"
+            ],
+            [
+              "Setup fee by phone, mail or in person",
+              "$0",
+              "$107 direct debit, $178 other methods"
+            ]
+          ],
+          "note": "Card payments carry separate processing fees."
+        },
+        {
+          "type": "subheading",
+          "text": "The Simple Payment Plan"
+        },
+        "Many monthly plans fall under what the IRS calls a [[Simple Payment Plan|https://www.irs.gov/payments/simple-payment-plans-for-individuals-and-businesses]]. Individuals qualify with $50,000 or less in assessed tax, penalties and interest, as long as they are current on filing and payment requirements. You do not have to send a financial statement, and no lien determination is required. Most people get up to 10 years, which is generally how long the IRS has to collect.",
+        {
+          "type": "subheading",
+          "text": "The guaranteed installment agreement"
+        },
+        "Smaller balances have a [[guaranteed plan|https://www.irs.gov/instructions/i9465]]. You may qualify if all of these are true:",
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "You owe $10,000 or less in tax, not counting interest and penalties.",
+            "In the past 5 years, you filed all income tax returns, paid any income tax due and had no income tax payment plan.",
+            "You cannot pay the full amount when it is due.",
+            "You agree to pay within 3 years and to follow the tax laws while the plan is open."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "heading": "How much an IRS payment plan costs",
+      "body": [
+        "You pay three things: the setup fee, interest and the late-payment penalty.",
+        "For January through March 2027, the [[IRS interest rate|https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027]] on underpayments by individuals is 8% a year, compounded daily. It was 7% from October through December 2026, and it can change every quarter.",
+        "The [[failure-to-pay penalty|https://www.irs.gov/payments/failure-to-pay-penalty]] is 0.5% of the unpaid tax for each month or part of a month, up to 25%. If you filed on time, it drops to 0.25% a month while an approved payment plan is in effect.",
+        {
+          "type": "example",
+          "title": "Paying off a $6,000 tax balance",
+          "rows": [
+            {
+              "label": "12 months, about $530 a month",
+              "value": "About $358 in interest and penalties"
+            },
+            {
+              "label": "36 months, about $195 a month",
+              "value": "About $1,022 in interest and penalties"
+            },
+            {
+              "label": "72 months, about $112 a month",
+              "value": "About $2,040 in interest and penalties"
+            }
+          ],
+          "text": "These are our estimates, not an IRS quote. They assume the 8% rate never changes, a return filed on time, the 0.25% penalty from the first month and equal payments. Add the $29 online setup fee for direct debit. Your real bill will differ."
+        },
+        "Stretching the plan from one year to six cuts the payment sharply, but the extra cost is more than five times as high. Pick the largest payment you can reliably make. You can compare payoff speeds with the [[debt payoff calculator|/calculators/debt-payoff-calculator]], though it will not model IRS penalties exactly.",
+        {
+          "type": "subheading",
+          "text": "Lower fees for low-income taxpayers"
+        },
+        "If your adjusted gross income is at or below 250% of the federal poverty level, the IRS waives the setup fee on a long-term plan when you agree to direct debit. If you cannot use direct debit, the fee is $43, and you are reimbursed when you complete the agreement. If the IRS did not treat you as low income and you think you qualify, send Form 13844 within 30 days of the date on your acceptance letter."
+      ]
+    },
+    {
+      "id": "apply",
+      "heading": "How to apply for an IRS payment plan",
+      "body": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "File every required return",
+              "text": "Missing returns block the online application for a monthly plan."
+            },
+            {
+              "title": "Gather your details",
+              "text": "You need an IRS Online Account, which requires photo identification to create. Have your bank routing and account numbers ready for direct debit. If you just filed and have no notice yet, have the balance due from your return."
+            },
+            {
+              "title": "Use the online tool",
+              "text": "Apply through the [[Online Payment Agreement page|https://www.irs.gov/payments/online-payment-agreement-application]]. You find out right away whether the plan is approved."
+            },
+            {
+              "title": "Choose an amount and date",
+              "text": "Offer as much as you can afford each month, and pick a due date that falls after your paycheck."
+            },
+            {
+              "title": "Pay while you wait",
+              "text": "Sending what you can now lowers the balance that penalties and interest are charged on."
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "If you cannot or prefer not to apply online"
+        },
+        "You can call 800-829-1040, use the number on your notice, or mail [[Form 9465|https://www.irs.gov/instructions/i9465]], but setup fees for monthly plans are higher. On the form, you can choose a due date from the 1st through the 28th. If you leave the monthly amount blank, the IRS divides your balance by 72 months. The IRS usually answers within 30 days, though it can take longer for returns filed after March 31. To pay through payroll deduction, use Form 2159 instead."
+      ]
+    },
+    {
+      "id": "keep-plan",
+      "heading": "Refunds, levies and how to avoid default",
+      "body": [
+        "The IRS is generally prohibited from levying, meaning seizing money or property, while your request is pending. It also generally holds off while a plan is in effect, for 30 days after a rejection or termination, and during an appeal.",
+        "Your future federal refunds will be applied to the debt until it is paid. A refund does not replace your monthly payment, so keep paying on schedule.",
+        {
+          "type": "subheading",
+          "text": "Keeping the plan in good standing"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Make at least the minimum payment on time every month.",
+            "File all later returns on time and pay what they show.",
+            "If your budget changes, revise the plan before you miss a payment."
+          ]
+        },
+        "You can change the amount or due date in your online account. An online change costs $6, and the IRS lists no fee for changes to an existing direct debit agreement. By phone, mail or in person, a change costs $89.",
+        {
+          "type": "subheading",
+          "text": "If you get a CP523 notice"
+        },
+        "A [[CP523 notice|https://www.irs.gov/individuals/understanding-your-cp523-notice]] means you defaulted and the IRS intends to end the agreement and may levy your wages or bank accounts. Pay before the termination date on the notice, and contact the IRS no later than 30 days from the notice date. Ask about reinstating the plan. If you disagree and a phone call does not settle it, you can appeal."
+      ]
+    },
+    {
+      "id": "alternatives",
+      "heading": "If you cannot afford the monthly payment",
+      "body": [
+        "The IRS has [[other options|https://www.irs.gov/taxtopics/tc202]] when a standard plan does not fit:",
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "**Partial payment plan:** for a balance you cannot fully pay before the collection period ends. It requires a financial statement and is reviewed every two years.",
+            "**Currently not collectible:** collection may be delayed if paying would keep you from covering basic living expenses. Interest and penalties still grow.",
+            "**Offer in compromise:** settles the debt for less than you owe, if you meet strict eligibility rules. You must first file all returns and make required estimated payments."
+          ]
+        },
+        "You can also ask the IRS to remove or reduce a penalty if you had reasonable cause. Interest generally stays unless the penalty it was charged on is removed.",
+        "Borrowing to pay the IRS only helps if the loan costs less in total than the plan. Include origination fees and compare the full repayment amount, using the steps in [[how to get a personal loan|/guides/how-to-get-a-personal-loan]]."
+      ]
+    },
+    {
+      "id": "next-step",
+      "heading": "Your next step",
+      "body": [
+        "Start by filing, then pay whatever you can without falling behind on essentials. If you can clear the rest within 180 days, the short-term plan avoids a setup fee. If not, a monthly plan with direct debit is the cheapest way to set one up, and paying it off early limits interest and penalties.",
+        "Before you choose an amount, list your other debts and see what your budget can carry with the [[debt payoff calculator|/calculators/debt-payoff-calculator]]. If card balances are part of the squeeze, compare the [[debt snowball and avalanche methods|/guides/debt-snowball-vs-avalanche]]."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is there a minimum monthly payment for an IRS payment plan?",
+      "a": "It depends on your balance and the time available to pay it. If you leave the amount blank on Form 9465, the IRS divides the balance by 72 months."
+    },
+    {
+      "q": "Can I pay off an IRS installment agreement early?",
+      "a": "You can send extra payments. Paying the balance in full stops future penalties and interest."
+    },
+    {
+      "q": "Will the IRS keep my tax refund if I am on a plan?",
+      "a": "Yes. Future refunds are applied to the debt until it is paid, and you still have to make your scheduled payments."
+    },
+    {
+      "q": "Can I apply if I owe more than $50,000?",
+      "a": "Not online for a monthly plan. If you owe less than $100,000, you can still apply online for a short-term plan. Otherwise, call the IRS or apply with Form 9465 and any financial information the IRS asks for."
+    },
+    {
+      "q": "Do penalties stop once my plan is approved?",
+      "a": "No. The failure-to-pay penalty drops to 0.25% a month if you filed on time, and interest keeps accruing until the balance is paid."
+    }
+  ],
+  "sources": [
+    {
+      "label": "IRS: Payment plans and installment agreements",
+      "href": "https://www.irs.gov/payments/payment-plans-installment-agreements"
+    },
+    {
+      "label": "IRS: Online Payment Agreement application",
+      "href": "https://www.irs.gov/payments/online-payment-agreement-application"
+    },
+    {
+      "label": "IRS: Simple Payment Plans",
+      "href": "https://www.irs.gov/payments/simple-payment-plans-for-individuals-and-businesses"
+    },
+    {
+      "label": "IRS: Topic no. 202, Tax payment options",
+      "href": "https://www.irs.gov/taxtopics/tc202"
+    },
+    {
+      "label": "IRS: Instructions for Form 9465",
+      "href": "https://www.irs.gov/instructions/i9465"
+    },
+    {
+      "label": "IRS: Failure to pay penalty",
+      "href": "https://www.irs.gov/payments/failure-to-pay-penalty"
+    },
+    {
+      "label": "IRS: Failure to file penalty",
+      "href": "https://www.irs.gov/payments/failure-to-file-penalty"
+    },
+    {
+      "label": "IRS: Interest rates for the first quarter of 2027",
+      "href": "https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027"
+    },
+    {
+      "label": "IRS: Quarterly interest rates",
+      "href": "https://www.irs.gov/payments/quarterly-interest-rates"
+    },
+    {
+      "label": "IRS: Understanding your CP523 notice",
+      "href": "https://www.irs.gov/individuals/understanding-your-cp523-notice"
+    }
+  ],
+  "calculators": [
+    "debt-payoff-calculator",
+    "loan-comparison-calculator"
+  ],
+  "related": [
+    "debt-snowball-vs-avalanche",
+    "how-to-get-a-personal-loan",
+    "debt-validation-letter"
+  ],
+  "terms": [
+    "interest",
+    "debt",
+    "default",
+    "lien"
+  ]
+}
