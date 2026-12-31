@@ -1,6 +1,108 @@
 {
- "t": "2026-12-31T16:28:33+00:00",
+ "t": "2026-12-31T22:27:24+00:00",
  "events": [
+  {
+   "t": "2026-12-31T22:26:08Z",
+   "sha": "d9fa745",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de empréstimos que aparecem nesta comparação",
+   "pages": [
+    [
+     "/best-loans/mortgage-lenders/",
+     "Best Mortgage Lenders in America"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T22:26:08Z",
+   "sha": "d9fa745",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de Wells Fargo Home Mortgage, U.S. Bank mortgage loans, Better Mortgage home loans",
+   "pages": [
+    [
+     "/best-loans/lenders/",
+     "Lista de empréstimos"
+    ],
+    [
+     "/institutions/",
+     "Instituições"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T22:26:08Z",
+   "sha": "d9fa745",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Taxa: 30-year fixed: 7.375% rate / 7.527% APR → 30-year fixed: 7.500% rate / 7.653% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/wells-fargo-home-mortgage/",
+     "Wells Fargo Home Mortgage"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T22:26:08Z",
+   "sha": "d9fa745",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Taxa: 30-year conventional fixed: 7.375% rate / 7.511% APR → 30-year conventional fixed: 7.375% rate / 7.560% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/us-bank-mortgage/",
+     "U.S. Bank mortgage loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T22:26:08Z",
+   "sha": "d9fa745",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Taxa: 30-year fixed: 6.750% rate / 7.042% APR → 30-year fixed: 6.875% rate / 7.157% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/better-mortgage/",
+     "Better Mortgage home loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T22:26:08Z",
+   "sha": "d9fa745",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de Wells Fargo Home Mortgage",
+   "pages": [
+    [
+     "/institutions/wells-fargo/",
+     "Wells Fargo"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T22:26:08Z",
+   "sha": "d9fa745",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de U.S. Bank mortgage loans",
+   "pages": [
+    [
+     "/institutions/u-s-bank/",
+     "U.S. Bank"
+    ]
+   ]
+  },
   {
    "t": "2026-12-31T16:27:10Z",
    "sha": "46b2712",
