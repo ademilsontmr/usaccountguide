@@ -11369,8 +11369,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed conventional: 7.125% rate / 7.305% APR",
-      "conditions": "Sample shown for demonstration purposes: $350,000 loan, 30-year fixed-rate conventional, ZIP code 60629, with 1.78 discount points. Rates as of 9:51 AM ET, December 30th, 2026."
+      "value": "30-year fixed conventional: 7.125% rate / 7.337% APR",
+      "conditions": "Sample shown for demonstration purposes: $350,000 loan, 30-year fixed-rate conventional, ZIP code 60629, with 2.091 discount points. Rates as of 9:46 AM ET, December 31st, 2026."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -11416,13 +11416,13 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "30-year fixed conventional, $350,000 loan, ZIP 60629, 1.78 points",
-        "value": "7.125% rate / 7.305% APR"
+        "label": "30-year fixed conventional, $350,000 loan, ZIP 60629, 2.091 points",
+        "value": "7.125% rate / 7.337% APR"
       }
     ],
     "officialUrl": "https://www.chase.com/personal/mortgage/mortgage-rates",
-    "asOf": "2026-12-30 (checked)",
-    "termsChanged": "2026-12-30T11:21:00-05:00",
+    "asOf": "2026-12-31 (checked)",
+    "termsChanged": "2026-12-31T11:20:00-05:00",
     "editorial": {
       "bestFor": "Best for grants in eligible neighborhoods",
       "why": "Chase offers a $2,500 or $5,000 Homebuyer Grant in eligible census tracts, a 3% down DreaMaker mortgage, and a closing guarantee that pays $5,000 if an eligible loan does not close on time.",
@@ -11532,8 +11532,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed: 7.250% rate / 7.413% APR",
-      "conditions": "Purchase sample based on a home in Austin, TX with a purchase price of $400,000 and a down payment of $80,000; points $2,800. Rates, terms and fees as of 12/30/2026 10:15 AM Eastern Standard Time. Credit score assumption not shown on the summary page."
+      "value": "30-year fixed: 7.375% rate / 7.527% APR",
+      "conditions": "Purchase sample based on a home in Austin, TX with a purchase price of $400,000 and a down payment of $80,000; points $2,400. Rates, terms and fees as of 12/31/2026 10:15 AM Eastern Standard Time. Credit score assumption not shown on the summary page."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": null,
@@ -11583,25 +11583,25 @@ export const products: FinancialProduct[] = [
     ],
     "rateTable": [
       {
-        "label": "30-year fixed rate (points $2,800)",
-        "value": "7.250% rate / 7.413% APR"
+        "label": "30-year fixed rate (points $2,400)",
+        "value": "7.375% rate / 7.527% APR"
       },
       {
-        "label": "15-year fixed rate (points $2,800)",
-        "value": "6.500% rate / 6.756% APR"
+        "label": "15-year fixed rate (points $3,200)",
+        "value": "6.500% rate / 6.776% APR"
       },
       {
-        "label": "30-year fixed-rate VA (points $2,835)",
-        "value": "6.625% rate / 6.858% APR"
+        "label": "30-year fixed-rate VA (points $2,430)",
+        "value": "6.750% rate / 6.973% APR"
       },
       {
-        "label": "7/6-month ARM (points $2,400)",
-        "value": "6.875% rate / 7.022% APR"
+        "label": "7/6-month ARM (points $3,200)",
+        "value": "6.875% rate / 7.047% APR"
       }
     ],
     "officialUrl": "https://www.wellsfargo.com/mortgage/",
-    "asOf": "2026-12-30 (checked)",
-    "termsChanged": "2026-12-30T11:21:00-05:00",
+    "asOf": "2026-12-31 (checked)",
+    "termsChanged": "2026-12-31T11:20:00-05:00",
     "editorial": {
       "bestFor": "Best for down payment grants",
       "why": "Wells Fargo offers a Homebuyer Access down payment grant starting at $5,000 and a Dream. Plan. Home. closing cost credit of up to $5,000 in certain areas, along with a 3% down fixed-rate mortgage.",
@@ -11617,8 +11617,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year conventional fixed: 6.750% rate / 6.924% APR (as low as)",
-      "conditions": "\"As low as\" rates effective 12/21/2026; 0.750 discount points included. Assumes single-family primary residence, 780 FICO and 25% down up to the conforming loan limit. Most loans carry a 1% origination fee. Rates vary by creditworthiness, loan-to-value, occupancy, property type and loan purpose."
+      "value": "30-year conventional fixed: 6.875% rate / 7.050% APR (as low as)",
+      "conditions": "\"As low as\" rates effective Dec 31, 2026; 0.750 discount points included. Assumes single-family primary residence, 780 FICO and 25% down up to the conforming loan limit. Most loans carry a 1% origination fee. Rates vary by creditworthiness, loan-to-value, occupancy, property type and loan purpose."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "Jumbo loans are amounts above $832,750 in most states",
@@ -11670,56 +11670,56 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "VA loan, 30-year (0.250 point)",
-        "value": "6.500% rate / 6.918% APR"
+        "value": "6.625% rate / 7.046% APR"
       },
       {
         "label": "VA loan, 15-year (0.375 point)",
-        "value": "6.000% rate / 6.686% APR"
+        "value": "6.125% rate / 6.813% APR"
       },
       {
         "label": "Conventional fixed, 30-year (0.750 point)",
-        "value": "6.750% rate / 6.924% APR"
+        "value": "6.875% rate / 7.050% APR"
       },
       {
         "label": "Conventional fixed, 15-year (0.250 point)",
-        "value": "6.125% rate / 6.323% APR"
+        "value": "6.250% rate / 6.449% APR"
       },
       {
         "label": "Conventional fixed, 30-year jumbo (0.750 point)",
-        "value": "7.000% rate / 7.176% APR"
+        "value": "7.125% rate / 7.303% APR"
       },
       {
         "label": "Conventional fixed, 15-year jumbo (0.250 point)",
-        "value": "6.625% rate / 6.826% APR"
+        "value": "6.750% rate / 6.952% APR"
       },
       {
         "label": "Homebuyers Choice, 30-year (0.500 point, 0% down)",
-        "value": "7.625% rate / 7.969% APR"
+        "value": "7.750% rate / 8.097% APR"
       },
       {
         "label": "Homebuyers Choice, 30-year jumbo (0.500 point)",
-        "value": "8.000% rate / 8.352% APR"
+        "value": "8.125% rate / 8.480% APR"
       },
       {
         "label": "Military Choice, 30-year (0.500 point, 0% down)",
-        "value": "7.500% rate / 7.841% APR"
+        "value": "7.625% rate / 7.969% APR"
       },
       {
         "label": "Military Choice, 30-year jumbo (0.500 point)",
-        "value": "7.875% rate / 8.224% APR"
+        "value": "8.000% rate / 8.352% APR"
       },
       {
         "label": "3/5 ARM, conforming or jumbo (0.250 point)",
-        "value": "5.625% rate / 6.594% APR"
+        "value": "5.750% rate / 6.720% APR"
       },
       {
         "label": "5/5 ARM, conforming or jumbo (0.250 point)",
-        "value": "5.875% rate / 6.532% APR"
+        "value": "6.000% rate / 6.657% APR"
       }
     ],
     "officialUrl": "https://www.navyfederal.org/loans-cards/mortgage.html",
-    "asOf": "2026-12-21 (checked)",
-    "termsChanged": "2026-12-21",
+    "asOf": "2026-12-31 (checked)",
+    "termsChanged": "2026-12-31T11:20:00-05:00",
     "editorial": {
       "bestFor": "Best for military families wanting 0% down",
       "why": "Navy Federal publishes daily rates for VA, conventional and two no-down-payment Choice loans, and backs them with a $1,000 Rate Match Guarantee and a $250 No-Refi Rate Drop on select loans.",
@@ -11926,8 +11926,8 @@ export const products: FinancialProduct[] = [
     "type": "mortgage",
     "rate": {
       "kind": "APR",
-      "value": "30-year fixed VA purchase: 6.500% rate / 6.949% APR",
-      "conditions": "Rates as of Dec 30, 2026, with 1.5625 points ($4,609.38). Assumes a 720 credit score, $295,000 loan, no down payment, 30-day lock, owner-occupied primary residence, 181 days of active regular service, no service-connected disability and no prior VA loan use. APR includes the VA Funding Fee."
+      "value": "30-year fixed VA purchase: 6.625% rate / 7.077% APR",
+      "conditions": "Rates as of Dec 31, 2026, with 1.5625 points ($4,609.38). Assumes a 720 credit score, $295,000 loan, no down payment, 30-day lock, owner-occupied primary residence, 181 days of active regular service, no service-connected disability and no prior VA loan use. APR includes the VA Funding Fee."
     },
     "earlyWithdrawalPenalty": null,
     "loanAmount": "Sample rates use a $295,000 loan; jumbo is above the conforming limit",
@@ -11972,40 +11972,40 @@ export const products: FinancialProduct[] = [
     "rateTable": [
       {
         "label": "30-year fixed VA purchase (1.5625 points)",
-        "value": "6.500% rate / 6.949% APR"
+        "value": "6.625% rate / 7.077% APR"
       },
       {
         "label": "20-year fixed VA purchase (1.5625 points)",
-        "value": "6.500% rate / 7.09% APR"
+        "value": "6.625% rate / 7.218% APR"
       },
       {
-        "label": "15-year fixed VA purchase (1.6875 points)",
-        "value": "5.875% rate / 6.618% APR"
+        "label": "15-year fixed VA purchase (1.5625 points)",
+        "value": "5.990% rate / 6.716% APR"
       },
       {
-        "label": "30-year fixed VA jumbo purchase (0.3750 points)",
-        "value": "6.875% rate / 7.219% APR"
+        "label": "30-year fixed VA jumbo purchase (0.7500 points)",
+        "value": "6.875% rate / 7.256% APR"
       },
       {
-        "label": "30-year VA cash-out refinance (0.2500 points)",
-        "value": "6.990% rate / 7.324% APR"
+        "label": "30-year VA cash-out refinance (0.1250 points)",
+        "value": "7.375% rate / 7.705% APR"
       },
       {
-        "label": "30-year VA cash-out jumbo refinance (0.2500 points)",
-        "value": "6.990% rate / 7.324% APR"
+        "label": "30-year VA cash-out jumbo refinance (0.5000 points)",
+        "value": "6.990% rate / 7.349% APR"
       },
       {
-        "label": "30-year Streamline (IRRRL) refinance (2.0000 points)",
-        "value": "6.750% rate / 7.089% APR"
+        "label": "30-year Streamline (IRRRL) refinance (1.8750 points)",
+        "value": "6.875% rate / 7.205% APR"
       },
       {
-        "label": "30-year Streamline (IRRRL) jumbo refinance (1.5000 points)",
-        "value": "6.990% rate / 7.285% APR"
+        "label": "30-year Streamline (IRRRL) jumbo refinance (1.8750 points)",
+        "value": "6.990% rate / 7.322% APR"
       }
     ],
     "officialUrl": "https://www.veteransunited.com/",
-    "asOf": "2026-12-30 (checked)",
-    "termsChanged": "2026-12-30T11:21:00-05:00",
+    "asOf": "2026-12-31 (checked)",
+    "termsChanged": "2026-12-31T11:20:00-05:00",
     "editorial": {
       "bestFor": "Best for VA loan specialists",
       "why": "Veterans United says it provided more VA home loans by volume than any other lender as of Oct. 2026, and it publishes daily VA purchase, jumbo and refinance rates with the points behind them.",
