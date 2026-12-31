@@ -1,6 +1,214 @@
 {
- "t": "2026-12-30T22:26:43+00:00",
+ "t": "2026-12-31T16:28:33+00:00",
  "events": [
+  {
+   "t": "2026-12-31T16:27:10Z",
+   "sha": "46b2712",
+   "robot": true,
+   "note": "",
+   "new": true,
+   "why": "Guia novo",
+   "pages": [
+    [
+     "/guides/irs-payment-plan/",
+     "IRS Payment Plan: Who Qualifies, Fees and Real Costs"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T16:27:10Z",
+   "sha": "46b2712",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Lista com guia novo: IRS Payment Plan: Who Qualifies, Fees and Real Costs",
+   "pages": [
+    [
+     "/",
+     "Página inicial"
+    ],
+    [
+     "/guides/",
+     "Lista de guias"
+    ],
+    [
+     "/guides/page/2/",
+     "Lista de guias, página 2"
+    ],
+    [
+     "/guides/page/3/",
+     "Lista de guias, página 3"
+    ],
+    [
+     "/guides/page/4/",
+     "Lista de guias, página 4"
+    ],
+    [
+     "/guides/page/5/",
+     "Lista de guias, página 5"
+    ],
+    [
+     "/guides/page/6/",
+     "Lista de guias, página 6"
+    ],
+    [
+     "/guides/page/7/",
+     "Lista de guias, página 7"
+    ],
+    [
+     "/guides/page/8/",
+     "Lista de guias, página 8"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T16:27:10Z",
+   "sha": "46b2712",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de Chase Home Lending mortgages, Wells Fargo Home Mortgage, Navy Federal Credit Union Mortgages e mais 1",
+   "pages": [
+    [
+     "/best-loans/",
+     "Best Loans in the USA"
+    ],
+    [
+     "/best-loans/lenders/",
+     "Lista de empréstimos"
+    ],
+    [
+     "/institutions/",
+     "Instituições"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T16:27:10Z",
+   "sha": "46b2712",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de empréstimos que aparecem nesta comparação",
+   "pages": [
+    [
+     "/best-loans/mortgage-lenders/",
+     "Best Mortgage Lenders in America"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T16:27:10Z",
+   "sha": "46b2712",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Taxa: 30-year fixed conventional: 7.125% rate / 7.305% APR → 30-year fixed conventional: 7.125% rate / 7.337% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/chase-home-lending/",
+     "Chase Home Lending mortgages"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T16:27:10Z",
+   "sha": "46b2712",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Taxa: 30-year fixed: 7.250% rate / 7.413% APR → 30-year fixed: 7.375% rate / 7.527% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/wells-fargo-home-mortgage/",
+     "Wells Fargo Home Mortgage"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T16:27:10Z",
+   "sha": "46b2712",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Taxa: 30-year conventional fixed: 6.750% rate / 6.924% APR (as low as) → 30-year conventional fixed: 6.875% rate / 7.050% APR (as low as)",
+   "pages": [
+    [
+     "/best-loans/lenders/navy-federal-mortgage/",
+     "Navy Federal Credit Union Mortgages"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T16:27:10Z",
+   "sha": "46b2712",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Taxa: 30-year fixed VA purchase: 6.500% rate / 6.949% APR → 30-year fixed VA purchase: 6.625% rate / 7.077% APR",
+   "pages": [
+    [
+     "/best-loans/lenders/veterans-united-home-loans/",
+     "Veterans United VA home loans"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T16:27:10Z",
+   "sha": "46b2712",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de Chase Home Lending mortgages",
+   "pages": [
+    [
+     "/institutions/chase/",
+     "Chase"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T16:27:10Z",
+   "sha": "46b2712",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de Wells Fargo Home Mortgage",
+   "pages": [
+    [
+     "/institutions/wells-fargo/",
+     "Wells Fargo"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T16:27:10Z",
+   "sha": "46b2712",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Dados novos de Navy Federal Credit Union Mortgages",
+   "pages": [
+    [
+     "/institutions/navy-federal/",
+     "Navy Federal"
+    ]
+   ]
+  },
+  {
+   "t": "2026-12-31T16:27:10Z",
+   "sha": "46b2712",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Conteúdo revisado",
+   "pages": [
+    [
+     "/debt/",
+     "Debt"
+    ]
+   ]
+  },
   {
    "t": "2026-12-30T22:25:23Z",
    "sha": "4aab7b1",
@@ -1712,62 +1920,6 @@
     [
      "/institutions/chase/",
      "Chase"
-    ]
-   ]
-  },
-  {
-   "t": "2026-12-22T20:49:49-03:00",
-   "sha": "f6f1915",
-   "robot": false,
-   "note": "Add Trump Accounts guide",
-   "new": true,
-   "why": "Guia novo",
-   "pages": [
-    [
-     "/guides/trump-accounts/",
-     "Trump Accounts: How to Claim, $1,000 and SpaceX Shares"
-    ]
-   ]
-  },
-  {
-   "t": "2026-12-22T20:49:49-03:00",
-   "sha": "f6f1915",
-   "robot": false,
-   "note": "Add Trump Accounts guide",
-   "new": false,
-   "why": "Lista com guia novo: Trump Accounts: How to Claim, $1,000 and SpaceX Shares",
-   "pages": [
-    [
-     "/",
-     "Página inicial"
-    ],
-    [
-     "/guides/",
-     "Lista de guias"
-    ],
-    [
-     "/guides/page/2/",
-     "Lista de guias, página 2"
-    ],
-    [
-     "/guides/page/3/",
-     "Lista de guias, página 3"
-    ],
-    [
-     "/guides/page/4/",
-     "Lista de guias, página 4"
-    ],
-    [
-     "/guides/page/5/",
-     "Lista de guias, página 5"
-    ],
-    [
-     "/guides/page/6/",
-     "Lista de guias, página 6"
-    ],
-    [
-     "/guides/page/7/",
-     "Lista de guias, página 7"
     ]
    ]
   }
