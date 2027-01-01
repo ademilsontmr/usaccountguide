@@ -7,33 +7,9 @@
   "loans": 14,
   "mortgage": 6
  },
- "changed": [
-  {
-   "id": "better-mortgage",
-   "name": "Better Mortgage home loans",
-   "group": "mortgage",
-   "from": "30-year fixed: 6.750% rate / 7.042% APR",
-   "to": "30-year fixed: 6.875% rate / 7.157% APR",
-   "url": "https://better.com/mortgage-rates"
-  },
-  {
-   "id": "wells-fargo-home-mortgage",
-   "name": "Wells Fargo Home Mortgage",
-   "group": "mortgage",
-   "from": "30-year fixed: 7.375% rate / 7.527% APR",
-   "to": "30-year fixed: 7.500% rate / 7.653% APR",
-   "url": "https://www.wellsfargo.com/mortgage/rates/"
-  },
-  {
-   "id": "us-bank-mortgage",
-   "name": "U.S. Bank mortgage loans",
-   "group": "mortgage",
-   "from": "30-year conventional fixed: 7.375% rate / 7.511% APR",
-   "to": "30-year conventional fixed: 7.375% rate / 7.560% APR",
-   "url": "https://www.usbank.com/home-loans/mortgage/mortgage-rates.html"
-  }
- ],
+ "changed": [],
  "review": [],
+ "year": null,
  "manual": [
   {
    "id": "ally-spending-account",
@@ -535,7 +511,6 @@
    "why": "a página mudou de texto; não achei o valor com segurança"
   }
  ],
- "year": null,
  "terms": 188,
  "pending": {
   "citi-double-cash:welcomeBonus": [
@@ -768,7 +743,7 @@
   "connexus-xtraordinary-checking:welcomeBonus": 1
  },
  "outcome": "publicado",
- "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/53047608670",
+ "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/53165105461",
  "changes": [
   {
    "id": "better-mortgage",
@@ -1016,6 +991,13 @@
  ],
  "articles": [
   {
+   "slug": "how-long-does-a-wire-transfer-take",
+   "title": "How Long Does a Wire Transfer Take? Can You Reverse It?",
+   "result": "publicado",
+   "why": "",
+   "t": "2027-01-01T16:20:58+00:00"
+  },
+  {
    "slug": "irs-payment-plan",
    "title": "IRS Payment Plan: Who Qualifies, Fees and Real Costs",
    "result": "publicado",
@@ -1052,6 +1034,15 @@
   }
  ],
  "runs": [
+  {
+   "t": "2027-01-01T16:20:58+00:00",
+   "scope": "guide",
+   "checked": 0,
+   "changed": 0,
+   "review": 0,
+   "outcome": "publicado",
+   "run": "https://github.com/ademilsontmr/usaccountguide/actions/runs/53165105461"
+  },
   {
    "t": "2026-12-31T22:25:02+00:00",
    "scope": "all",
