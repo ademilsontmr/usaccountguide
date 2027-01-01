@@ -1,6 +1,246 @@
 {
- "t": "2026-12-31T22:27:24+00:00",
+ "t": "2027-01-01T16:23:26+00:00",
  "events": [
+  {
+   "t": "2027-01-01T16:22:06Z",
+   "sha": "42a0f7d",
+   "robot": true,
+   "note": "",
+   "new": true,
+   "why": "Guia novo",
+   "pages": [
+    [
+     "/guides/how-long-does-a-wire-transfer-take/",
+     "How Long Does a Wire Transfer Take? Can You Reverse It?"
+    ]
+   ]
+  },
+  {
+   "t": "2027-01-01T16:22:06Z",
+   "sha": "42a0f7d",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Lista com guia novo: How Long Does a Wire Transfer Take? Can You Reverse It?",
+   "pages": [
+    [
+     "/",
+     "Página inicial"
+    ],
+    [
+     "/guides/",
+     "Lista de guias"
+    ],
+    [
+     "/guides/page/2/",
+     "Lista de guias, página 2"
+    ],
+    [
+     "/guides/page/3/",
+     "Lista de guias, página 3"
+    ],
+    [
+     "/guides/page/4/",
+     "Lista de guias, página 4"
+    ],
+    [
+     "/guides/page/5/",
+     "Lista de guias, página 5"
+    ],
+    [
+     "/guides/page/6/",
+     "Lista de guias, página 6"
+    ],
+    [
+     "/guides/page/7/",
+     "Lista de guias, página 7"
+    ],
+    [
+     "/guides/page/8/",
+     "Lista de guias, página 8"
+    ]
+   ]
+  },
+  {
+   "t": "2027-01-01T16:22:06Z",
+   "sha": "42a0f7d",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Conteúdo revisado",
+   "pages": [
+    [
+     "/banking/",
+     "Banking"
+    ]
+   ]
+  },
+  {
+   "t": "2027-01-01T16:22:06Z",
+   "sha": "42a0f7d",
+   "robot": true,
+   "note": "",
+   "new": false,
+   "why": "Ano no título passou de 2026 para 2027",
+   "pages": [
+    [
+     "/best-banks/",
+     "Best Banks in the USA"
+    ],
+    [
+     "/best-banks/online-banks/",
+     "Best Online Banks in America"
+    ],
+    [
+     "/best-banks/high-yield-savings-accounts/",
+     "Best High-Yield Savings Accounts"
+    ],
+    [
+     "/best-banks/checking-accounts/",
+     "Best Checking Accounts"
+    ],
+    [
+     "/best-banks/no-monthly-fee-banks/",
+     "Best Banks with No Monthly Fees"
+    ],
+    [
+     "/best-banks/online-vs-traditional-banks/",
+     "Online Banks vs. Traditional Banks"
+    ],
+    [
+     "/best-banks/cd-rates/",
+     "Best CD Rates"
+    ],
+    [
+     "/best-banks/money-market-accounts/",
+     "Best Money Market Accounts"
+    ],
+    [
+     "/best-banks/banking-apps/",
+     "Best Banking Apps and Neobanks"
+    ],
+    [
+     "/best-banks/student-checking-accounts/",
+     "Best Student and Teen Checking Accounts"
+    ],
+    [
+     "/best-banks/teen-checking-accounts/",
+     "Best Checking Accounts for Teens"
+    ],
+    [
+     "/best-banks/international-students/",
+     "Bank Accounts and Credit Cards for International Students in the USA"
+    ],
+    [
+     "/best-credit-cards/",
+     "Best Credit Cards in America"
+    ],
+    [
+     "/best-credit-cards/cash-back/",
+     "Best Cash Back Credit Cards"
+    ],
+    [
+     "/best-credit-cards/travel/",
+     "Best Travel Rewards Credit Cards"
+    ],
+    [
+     "/best-credit-cards/no-annual-fee/",
+     "Best Credit Cards with No Annual Fee"
+    ],
+    [
+     "/best-credit-cards/secured/",
+     "Best Secured Credit Cards"
+    ],
+    [
+     "/best-credit-cards/first-credit-card/",
+     "How to Choose Your First Credit Card"
+    ],
+    [
+     "/best-credit-cards/balance-transfer/",
+     "Best Balance Transfer and 0% APR Credit Cards"
+    ],
+    [
+     "/best-credit-cards/airline/",
+     "Best Airline Credit Cards"
+    ],
+    [
+     "/best-credit-cards/hotel/",
+     "Best Hotel Credit Cards"
+    ],
+    [
+     "/best-credit-cards/business/",
+     "Best Business Credit Cards"
+    ],
+    [
+     "/best-credit-cards/everyday-spending/",
+     "Best Credit Cards for Groceries, Gas and Shopping"
+    ],
+    [
+     "/best-credit-cards/student-credit-cards/",
+     "Best Student Credit Cards"
+    ],
+    [
+     "/best-loans/",
+     "Best Loans in the USA"
+    ],
+    [
+     "/best-loans/personal-loans/",
+     "Best Personal Loans in the USA"
+    ],
+    [
+     "/best-loans/personal-loans-for-bad-credit/",
+     "Personal Loans for Bad and Fair Credit"
+    ],
+    [
+     "/best-loans/auto-loans/",
+     "Best Auto Loan Rates"
+    ],
+    [
+     "/best-loans/used-car-loans/",
+     "Best Used Car Loans"
+    ],
+    [
+     "/best-loans/auto-loan-refinance/",
+     "Best Auto Loan Refinance Lenders"
+    ],
+    [
+     "/best-loans/mortgage-lenders/",
+     "Best Mortgage Lenders in America"
+    ],
+    [
+     "/best-banks/credit-unions/",
+     "Best Credit Unions"
+    ],
+    [
+     "/best-banks/small-business-banks/",
+     "Best Banks for Small Businesses"
+    ],
+    [
+     "/best-banks/banks-for-foreigners/",
+     "Best Banks for Foreigners and Newcomers in the USA"
+    ],
+    [
+     "/best-credit-cards/cards/",
+     "Lista de cartões"
+    ],
+    [
+     "/best-banks/accounts/",
+     "Lista de contas"
+    ],
+    [
+     "/best-loans/lenders/",
+     "Lista de empréstimos"
+    ],
+    [
+     "/best-credit-cards/compare/",
+     "Compare"
+    ],
+    [
+     "/best-banks/compare/",
+     "Compare"
+    ]
+   ]
+  },
   {
    "t": "2026-12-31T22:26:08Z",
    "sha": "d9fa745",
