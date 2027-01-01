@@ -8952,6 +8952,304 @@ export const guides: Guide[] = [
       "lien",
     ],
   },
+  {
+    slug: "how-long-does-a-wire-transfer-take",
+    title: "How Long Does a Wire Transfer Take? Can You Reverse It?",
+    excerpt: "How long does a wire transfer take? Often the same business day in the U.S. See cut-off times, fees, cancel rules and what to do if money goes astray.",
+    category: "Banking",
+    keywords: [
+      "how long does a wire transfer take",
+      "wire transfer time",
+      "can a wire transfer be reversed",
+      "wire transfer cut-off time",
+      "international wire transfer time",
+      "wire transfer fee",
+      "cancel a wire transfer",
+      "wire recall",
+    ],
+    readTime: "7 min",
+    author: "editorial-team",
+    reviewer: "",
+    published: "2027-01-01",
+    updated: "2027-01-01",
+    keyTakeaways: [
+      "A domestic wire often arrives the same business day if you send it before your bank's cut-off time.",
+      "The receiving bank generally must make the money available by the business day after it receives the wire.",
+      "Once your bank has accepted a wire, you usually cannot cancel it unless the bank agrees.",
+      "Many international transfers sent by consumers can be canceled for free within 30 minutes of payment.",
+      "If a wire went to a scammer, call your bank at once and ask for a wire recall.",
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "How Long Does a Wire Transfer Take?",
+        body: [
+          "How long does a wire transfer take? Within the U.S., it often arrives the **same business day** when you send it before your bank's cut-off time. International wires commonly take longer, often one to several business days.",
+          "A [[wire transfer|https://www.consumerfinance.gov/ask-cfpb/what-is-a-wire-transfer-en-1163/]] moves money electronically from one bank account to another, in the U.S. or across borders. Speed is its strength. The catch is that a wire is very hard to take back, so check every detail before you send it.",
+          {
+            type: "table",
+            caption: "Example timing at one large bank",
+            columns: [
+              "Wire",
+              "Usual timing at Bank of America",
+            ],
+            rows: [
+              [
+                "Domestic, outgoing",
+                "Same business day",
+              ],
+              [
+                "Domestic, incoming",
+                "Same business day",
+              ],
+              [
+                "International, outgoing",
+                "1 to 5 business days",
+              ],
+              [
+                "International, incoming",
+                "1 to 2 business days",
+              ],
+            ],
+            note: "From Bank of America's wire transfer page. These are usual times, not guarantees, and other banks differ.",
+          },
+          "Even when a wire is slower than usual, federal rules limit how long the receiving bank can wait. Money from an electronic payment, which includes a wire, must be [[available for withdrawal|https://www.law.cornell.edu/cfr/text/12/229.10]] no later than the business day after the banking day the bank received it. The bank has received it once it has both the money and the details of which account to credit and how much. That differs from the longer [[holds allowed on checks|/guides/how-long-can-a-bank-hold-a-check]].",
+        ],
+      },
+      {
+        id: "cut-off-times",
+        heading: "Cut-Off Times, Weekends and Holidays",
+        body: [
+          "Many U.S. wires travel over Fedwire, the Federal Reserve's wire system. It [[runs Monday through Friday|https://www.frbservices.org/resources/financial-services/wires/operating-hours.html]], except Federal Reserve holidays. Each business day opens at 9:00 p.m. Eastern the evening before and closes at 7:00 p.m., and customer transfers must be in by 6:45 p.m. Eastern.",
+          "Those are the system's hours, not yours. Your bank needs time to review the request, so it sets its own, often earlier, deadline. Bank of America, for example, [[lists 5 p.m. Eastern|https://info.bankofamerica.com/en/digital-banking/wire-transfers]] for outgoing wires.",
+          {
+            type: "subheading",
+            text: "A holiday weekend example",
+          },
+          "January 1, 2027 is a Friday and a holiday. A wire you request on Thursday, December 31, 2026, after your bank's cut-off would generally wait until Monday, January 4. Requested before the cut-off on Thursday, it could go out the same day.",
+          "The Federal Reserve plans to add Sundays and weekday holidays to Fedwire's schedule, but it [[expects that change in 2028 or 2029|https://www.govinfo.gov/content/pkg/FR-2025-11-17/html/2025-19942.htm]]. Saturdays are not part of the plan.",
+          {
+            type: "subheading",
+            text: "What can slow a wire down",
+          },
+          {
+            type: "list",
+            ordered: false,
+            items: [
+              "You sent it after the cut-off, on a weekend or on a holiday.",
+              "The account number, routing number or name has a mistake.",
+              "Your bank needs to confirm that the request really came from you.",
+              "An international wire passes through more than one bank or involves a currency exchange.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "fees",
+        heading: "What a Wire Transfer Costs",
+        body: [
+          "Fees depend on the bank, the account and how you send the money. These are two published examples for personal accounts; your account may waive some charges.",
+          {
+            type: "table",
+            caption: "Published wire fees at two large banks",
+            columns: [
+              "Wire",
+              "Wells Fargo",
+              "Bank of America",
+            ],
+            rows: [
+              [
+                "Incoming",
+                "$0",
+                "Up to $15",
+              ],
+              [
+                "Outgoing domestic",
+                "$30 digital, $40 at a branch",
+                "$30",
+              ],
+              [
+                "Outgoing international in U.S. dollars",
+                "$30 digital, $40 at a branch",
+                "$45",
+              ],
+              [
+                "Outgoing international in foreign currency",
+                "$0 digital",
+                "No transfer fee",
+              ],
+            ],
+            note: "From the Wells Fargo fee page (effective September 11, 2026) and Bank of America's wire page. Other banks in the chain may charge their own fees.",
+          },
+          "A $0 fee on a foreign currency wire does not make it free. The exchange rate can include a markup, so compare how much money actually arrives. Our guide to [[sending money abroad|/guides/send-money-abroad]] covers other options and costs.",
+          "If the transfer is not urgent, ask about an [[ACH transfer|https://www.consumerfinance.gov/ask-cfpb/what-is-an-ach-transaction-en-1065/]]. ACH is the network used for direct deposit and many bill payments. It can be same-day, but some payments take a few days.",
+        ],
+      },
+      {
+        id: "cancel",
+        heading: "Can You Cancel or Reverse a Wire Transfer?",
+        body: [
+          "Sometimes, but do not count on it. Wires between banks are mainly governed by Article 4A of the Uniform Commercial Code, which states have adopted into their laws. The protections you know from debit cards generally do not apply: the federal electronic transfer rule [[excludes Fedwire and similar wire systems|https://www.law.cornell.edu/cfr/text/12/1005.3]].",
+          {
+            type: "subheading",
+            text: "Domestic wires",
+          },
+          "Your cancellation works if your bank [[gets it in time to act before accepting the wire|https://www.law.cornell.edu/ucc/4A/4A-211]]. After acceptance, it generally takes the bank's agreement, and the receiving side has to go along. If the recipient's bank has already accepted the payment, cancellation still generally needs agreement and is limited to cases such as an unauthorized order, a duplicate, the wrong recipient or too large an amount.",
+          "A Fedwire payment is [[final and irrevocable once it settles|https://www.govinfo.gov/content/pkg/FR-2025-11-17/html/2025-19942.htm]] between the banks. A **recall** is a request to get the money back, not a guarantee.",
+          {
+            type: "subheading",
+            text: "International wires and the 30-minute rule",
+          },
+          "A consumer sending more than $15 abroad for personal or household use through a covered company has a [[remittance transfer|https://www.law.cornell.edu/cfr/text/12/1005.30]]. You can generally [[cancel within 30 minutes of paying|https://www.law.cornell.edu/cfr/text/12/1005.34]] if the money has not been picked up or deposited. The provider must refund the full amount, including fees and applicable taxes, within three business days of your request.",
+          "If you schedule the transfer at least three business days ahead, the rule is different: your request must [[arrive at least three business days before|https://www.law.cornell.edu/cfr/text/12/1005.36]] the transfer date. Companies that send 500 or fewer of these transfers a year generally fall outside the rule.",
+        ],
+      },
+      {
+        id: "problems",
+        heading: "Wrong Account, Missing Wire or Unauthorized Transfer",
+        body: [
+          "Call your bank as soon as something looks off. Have the date, amount, recipient details and confirmation number ready, and follow up in writing.",
+          {
+            type: "subheading",
+            text: "You typed the wrong account number",
+          },
+          "The account number matters more than the name. If they point to different people and the receiving bank does not know it, the bank [[may rely on the number|https://www.law.cornell.edu/ucc/4A/4A-207]]. You may still be protected if your own bank cannot show that you were told, before it accepted your order, that the number alone might be used. Check the wire form or agreement you signed, because that notice is often there.",
+          {
+            type: "subheading",
+            text: "The wire never arrived",
+          },
+          "Ask your bank to trace it. If a transfer is never completed to the recipient's bank, you generally [[do not owe the money and can get it back with interest|https://www.law.cornell.edu/ucc/4A/4A-402]]. This does not cover money that reached the account you named by mistake or through a scam.",
+          {
+            type: "subheading",
+            text: "You did not authorize the wire",
+          },
+          "The bank generally [[must refund an unauthorized order|https://www.law.cornell.edu/ucc/4A/4A-204]]. There is a major exception: if you agreed to a [[commercially reasonable security procedure|https://www.law.cornell.edu/ucc/4A/4A-202]] and the bank followed it in good faith, the order can count as yours even though you did not send it.",
+          "Report it fast. Waiting more than a reasonable time, which cannot exceed 90 days after you are notified, can cost you the interest on a refund. Separately, if you do not object within [[one year of a notice|https://www.law.cornell.edu/ucc/4A/4A-505]] that identifies the payment, you can lose the right to dispute the bank keeping the money.",
+          {
+            type: "subheading",
+            text: "An international transfer went wrong",
+          },
+          "For a covered remittance, send an error notice [[within 180 days|https://www.law.cornell.edu/cfr/text/12/1005.33]] of the promised availability date. The provider generally has 90 days to investigate. You can lose the money if you gave a wrong account number and the provider warned you of that risk and meets the rule's other conditions.",
+        ],
+      },
+      {
+        id: "scams",
+        heading: "How to Avoid Wire Fraud",
+        body: [
+          "Scammers like wires because the money moves quickly. Homebuyers are a known target: a fake email that looks like it comes from your agent or title company gives new payment instructions just before closing.",
+          {
+            type: "steps",
+            items: [
+              {
+                title: "Get a trusted phone number early",
+                text: "Write down the number of your settlement agent before any money is due.",
+              },
+              {
+                title: "Confirm by phone or in person",
+                text: "Check the account name and number using that saved number, never one from an email.",
+              },
+              {
+                title: "Treat changes as a warning",
+                text: "Last-minute new instructions are a classic sign of [[closing fraud|https://www.consumerfinance.gov/archive/blog/mortgage-closing-scams-how-protect-yourself-and-your-closing-funds/]].",
+              },
+              {
+                title: "Check again after sending",
+                text: "Ask the recipient to confirm the money arrived.",
+              },
+            ],
+          },
+          "If you sent money to a scammer, contact your bank or wire company immediately and ask for a recall. Then file a report with the FBI at [[ic3.gov|https://www.ic3.gov/]]. You can also tell the FTC at ReportFraud.ftc.gov. For companies such as Western Union or MoneyGram, the [[FTC says to report it to the company right away|https://consumer.ftc.gov/articles/what-do-if-you-were-scammed]] and ask for a refund.",
+        ],
+      },
+      {
+        id: "bottom-line",
+        heading: "The Bottom Line",
+        body: [
+          "Plan around business days and your bank's deadline, not the clock alone. For a payment with a hard due date, such as a home closing, ask your bank a day or more early what its cut-off is, what it charges and how it verifies your request.",
+          "Treat the send button as final. A two-minute phone check of the account number is far easier than a recall.",
+          "Buying a home? Read our [[first-time buyer mortgage guide|/guides/first-time-buyer-mortgage-guide]] to prepare for closing before you wire any funds.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do wire transfers go through on Saturdays?",
+        a: "Fedwire is closed on Saturdays, Sundays and Federal Reserve holidays. A request made then generally waits for the next business day.",
+      },
+      {
+        q: "Is a wire faster than ACH?",
+        a: "A domestic wire often arrives the same business day. ACH can also be same-day, but some ACH payments take a few days. Ask your bank what each option costs and when it would arrive.",
+      },
+      {
+        q: "Can my bank reverse a wire after the recipient has the money?",
+        a: "It can ask, but recovery is not guaranteed. Once the recipient's bank has accepted the payment, cancellation is allowed only in limited cases and generally needs that bank's agreement.",
+      },
+      {
+        q: "Do I pay a fee to receive a wire?",
+        a: "It depends on the bank and account. Wells Fargo lists no incoming wire fee for consumer accounts, while Bank of America lists up to $15.",
+      },
+      {
+        q: "Where can I complain if my bank does not help?",
+        a: "You can submit a complaint to the Consumer Financial Protection Bureau after contacting the company and explaining the problem.",
+      },
+    ],
+    sources: [
+      "CFPB: What is a wire transfer?",
+      "Federal Reserve Financial Services: Fedwire operating hours",
+      "Federal Register: Expansion of Fedwire operating days",
+      "12 CFR 229.10: Next-day availability",
+      "12 CFR 229.2: Regulation CC definitions",
+      "UCC 4A-211: Cancellation of payment orders",
+      "UCC 4A-207: Misdescription of beneficiary",
+      "UCC 4A-202: Authorized and verified payment orders",
+      "UCC 4A-204: Refund of unauthorized payment orders",
+      "UCC 4A-402: Refund if a transfer is not completed",
+      "UCC 4A-505: One-year limit to object",
+      "12 CFR 1005.3: Regulation E coverage",
+      "12 CFR 1005.30: Remittance transfer definitions",
+      "12 CFR 1005.33: Remittance error resolution",
+      "12 CFR 1005.34: Remittance cancellation and refunds",
+      "12 CFR 1005.36: Scheduled remittance transfers",
+      "CFPB: Mortgage closing scams",
+      "CFPB: What is an ACH transaction?",
+      "FTC: What to do if you were scammed",
+      "Bank of America: Wire transfers",
+      "Wells Fargo: Service fees",
+    ],
+    sourceLinks: {
+      "CFPB: What is a wire transfer?": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-wire-transfer-en-1163/",
+      "Federal Reserve Financial Services: Fedwire operating hours": "https://www.frbservices.org/resources/financial-services/wires/operating-hours.html",
+      "Federal Register: Expansion of Fedwire operating days": "https://www.govinfo.gov/content/pkg/FR-2025-11-17/html/2025-19942.htm",
+      "12 CFR 229.10: Next-day availability": "https://www.law.cornell.edu/cfr/text/12/229.10",
+      "12 CFR 229.2: Regulation CC definitions": "https://www.law.cornell.edu/cfr/text/12/229.2",
+      "UCC 4A-211: Cancellation of payment orders": "https://www.law.cornell.edu/ucc/4A/4A-211",
+      "UCC 4A-207: Misdescription of beneficiary": "https://www.law.cornell.edu/ucc/4A/4A-207",
+      "UCC 4A-202: Authorized and verified payment orders": "https://www.law.cornell.edu/ucc/4A/4A-202",
+      "UCC 4A-204: Refund of unauthorized payment orders": "https://www.law.cornell.edu/ucc/4A/4A-204",
+      "UCC 4A-402: Refund if a transfer is not completed": "https://www.law.cornell.edu/ucc/4A/4A-402",
+      "UCC 4A-505: One-year limit to object": "https://www.law.cornell.edu/ucc/4A/4A-505",
+      "12 CFR 1005.3: Regulation E coverage": "https://www.law.cornell.edu/cfr/text/12/1005.3",
+      "12 CFR 1005.30: Remittance transfer definitions": "https://www.law.cornell.edu/cfr/text/12/1005.30",
+      "12 CFR 1005.33: Remittance error resolution": "https://www.law.cornell.edu/cfr/text/12/1005.33",
+      "12 CFR 1005.34: Remittance cancellation and refunds": "https://www.law.cornell.edu/cfr/text/12/1005.34",
+      "12 CFR 1005.36: Scheduled remittance transfers": "https://www.law.cornell.edu/cfr/text/12/1005.36",
+      "CFPB: Mortgage closing scams": "https://www.consumerfinance.gov/archive/blog/mortgage-closing-scams-how-protect-yourself-and-your-closing-funds/",
+      "CFPB: What is an ACH transaction?": "https://www.consumerfinance.gov/ask-cfpb/what-is-an-ach-transaction-en-1065/",
+      "FTC: What to do if you were scammed": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+      "Bank of America: Wire transfers": "https://info.bankofamerica.com/en/digital-banking/wire-transfers",
+      "Wells Fargo: Service fees": "https://www.wellsfargo.com/mobile-online-banking/service-fees/",
+    },
+    calculators: [],
+    related: [
+      "how-long-can-a-bank-hold-a-check",
+      "send-money-abroad",
+      "first-time-buyer-mortgage-guide",
+    ],
+    terms: [
+      "closing-costs",
+      "down-payment",
+    ],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);

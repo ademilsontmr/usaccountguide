@@ -4,4 +4,4 @@
  * a URL and does not count as an update of the page. Years that belong to a fact
  * (tax limits, laws, dates) must stay written out where they are.
  */
-export const SITE_YEAR = 2026;
+export const SITE_YEAR = 2027;
